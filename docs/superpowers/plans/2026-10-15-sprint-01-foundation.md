@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: tarefa 1 autorizada pelo usuário em 2026-10-15 e concluída por execução nativa. Tarefas 2 a 6 permanecem pendentes. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md`.
+Status do plano: tarefas 1 e 2 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Tarefa 2 com testes aprovados; aceite visual da câmera na tarefa 5. Tarefas 3 a 6 permanecem pendentes. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md` e `docs/sprints/sprint-01-task-02-progress.md`.
 
 ## Global Constraints
 
@@ -88,15 +88,17 @@ Em cada tarefa de código, escrever os testes antes da implementação, executar
 
 ### Tarefa 2 — Câmera ortográfica (S01-02 / S01-CAM)
 
+Detalhamento autorizado: [plano da tarefa 2](2026-10-15-sprint-01-task-02-camera.md). Implementação validada com seis testes PlayMode; [evidências](../../sprints/sprint-01-task-02-progress.md). Aceite visual na tarefa 5.
+
 **Files:** criar `Assets/Scripts/Camera/CameraFollow.cs` e `Assets/Tests/PlayMode/CameraFollowTests.cs`.
 
 **Interfaces:** consome Transform do player; produz `CameraFollow : MonoBehaviour` com `void SetTarget(Transform target)`, offset XY serializado e acompanhamento em LateUpdate. Captura Z inicial em Awake; alvo ausente não altera posição nem lança exceção.
 
-- [ ] Escrever `FollowsXYAndPreservesInitialZ`: câmera em Z=-10, alvo muda para (4,3); após atualização, XY corresponde ao alvo+offset e Z continua -10. `MissingTargetKeepsCameraPosition` exige posição preservada.
-- [ ] Executar a fixture e confirmar falha antes da implementação.
-- [ ] Implementar CameraFollow sem zoom ou dependência nova.
-- [ ] Executar a fixture e verificar todos os testes aprovados. O julgamento visual de tremor ocorre na tarefa 5.
-- [ ] Revisar e versionar seletivamente os arquivos da tarefa: `feat: add foundation camera follow`.
+- [x] Escrever `FollowsXYAndPreservesInitialZ`: câmera em Z=-10, alvo muda para (4,3); após atualização, XY corresponde ao alvo+offset e Z continua -10. `MissingTargetKeepsCameraPosition` exige posição preservada.
+- [x] Executar a fixture e confirmar falha antes da implementação.
+- [x] Implementar CameraFollow sem zoom ou dependência nova.
+- [x] Executar a fixture e verificar todos os testes aprovados. O julgamento visual de tremor ocorre na tarefa 5.
+- [x] Revisar e versionar seletivamente os arquivos da tarefa: `feat: add foundation camera follow`.
 
 ### Tarefa 3 — Interação comum e prompt (S01-03 / S01-INT)
 
