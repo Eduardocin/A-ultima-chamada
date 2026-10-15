@@ -1,0 +1,161 @@
+{
+  "task": "S01-01",
+  "date": "2026-10-15",
+  "editor": "6000.5.9f1",
+  "baseCommit": "8801397",
+  "filter": "none",
+  "editMode": {
+    "command": "unity command run_tests --mode editor --caller plugin --skill unity-cli --format json",
+    "summary": {
+      "Total": 3,
+      "Passed": 3,
+      "Failed": 0,
+      "Skipped": 0,
+      "Inconclusive": 0
+    },
+    "tests": [
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+        "Status": "Passed"
+      }
+    ]
+  },
+  "playMode": {
+    "command": "unity command run_tests --mode playmode --async_tests true --caller plugin --skill unity-cli --format json",
+    "summary": {
+      "total": 29,
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    },
+    "tests": [
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+        "Status": "Passed"
+      },
+      {
+        "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+        "Status": "Passed"
+      }
+    ]
+  },
+  "manualIntegratedScene": "Not executed: Foundation scene belongs to task 5",
+  "review": "Independent static review; opposite WASD/arrow regression reproduced and corrected"
+}

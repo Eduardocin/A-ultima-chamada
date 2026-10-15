@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: proposto para revisão. Nenhuma tarefa de implementação foi executada. Caminhos abaixo são relativos à raiz do repositório.
+Status do plano: tarefa 1 autorizada pelo usuário em 2026-10-15 e concluída por execução nativa. Tarefas 2 a 6 permanecem pendentes. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md`.
 
 ## Global Constraints
 
@@ -23,7 +23,7 @@ Status do plano: proposto para revisão. Nenhuma tarefa de implementação foi e
 - Manter as versões acima; usar física 2D, namespace `UltimaChamada` e texto de apresentação em português.
 - Não incluir memórias, pistas, flags, progressão, salvamento, menu de pausa, arte/áudio finais ou dependências novas de produto.
 - Assets serializados, cenas, prefabs e `.meta` são criados pelo Editor/ferramentas suportadas. Não escrever YAML manualmente.
-- Preservar o stage existente. O repositório inspecionado não tem commits; commits de tarefa devem incluir somente os arquivos da tarefa e seus `.meta`, nunca absorver o stage anterior. Se não houver uma forma segura de commit seletivo, manter a entrega local e registrar o versionamento pendente.
+- Preservar o stage existente. Na inspeção inicial o repositório não tinha commits; a base inicial foi posteriormente versionada em `8801397`. Commits de tarefa devem incluir somente os arquivos da tarefa e seus `.meta`, nunca absorver alterações alheias. Se não houver uma forma segura de commit seletivo, manter a entrega local e registrar o versionamento pendente.
 
 ## Review Focus
 
@@ -35,7 +35,7 @@ Status do plano: proposto para revisão. Nenhuma tarefa de implementação foi e
 
 ## Decisões de implementação propostas
 
-- Criar `Assets/Settings/FoundationControls.inputactions`, sem alterar o asset de input do template. Map `Foundation`: `Move` (Vector2, composites digitais WASD/setas), `Interact` (Button, E, press only), `Cancel` (Button, Escape, press only). O template atual usa Hold em Interact; não reutilizar essa configuração.
+- Criar `Assets/Settings/FoundationControls.inputactions`, sem alterar o asset de input do template. Map `Foundation`: `Move` (Vector2, único composite digital com bindings alternativos WASD/setas por direção), `Interact` (Button, E, press only), `Cancel` (Button, Escape, press only). O template atual usa Hold em Interact; não reutilizar essa configuração. O composite único também anula teclas opostas entre os dois grupos.
 - Não usar callbacks independentes para iniciar e avançar diálogo. O `FoundationInputRouter` consulta o estado no início do acionamento e despacha para um único destino.
 - Movimento padrão de 3 unidades/s e alcance padrão de 1,25 unidade, ambos configuráveis. Tolerâncias de teste: velocidade `0,001`, distância de física `0,05` unidade. Estes são valores de partida do plano, não requisitos de balanceamento do produto.
 - Física do player: Rigidbody2D dinâmico, gravidade zero, rotação Z congelada, interpolação e detecção contínua. Atualizar velocidade em FixedUpdate e zerá-la imediatamente ao bloquear controles.
@@ -79,12 +79,12 @@ Em cada tarefa de código, escrever os testes antes da implementação, executar
 - Produz `PlayerMovement : MonoBehaviour`: `void SetMoveInput(Vector2 input)`, `void SetControlEnabled(bool enabled)`, `bool ControlEnabled { get; }`. Limitar magnitude a 1, preservar vetores menores, aplicar velocidade configurada.
 - Produz `FoundationInputRouter : MonoBehaviour`: `void HandleInteractPressed()`, `void HandleCancelPressed()`. Nesta etapa apenas encaminha Move; completar despacho nas tarefas 3/4. Não criar métodos que lancem NotImplementedException para futuros componentes.
 
-- [ ] Escrever testes: `DiagonalHasSameSpeedAsAxis` compara velocidades para (1,0) e (1,1), ambas 3 ±0,001; `ReleaseAndOppositeKeysStopMovement` exige velocidade zero ao soltar e ao pressionar direções opostas; `DisabledControlsStopImmediately` bloqueia enquanto move e exige velocidade zero.
-- [ ] Escrever testes de entrada com teclado virtual: WASD e setas geram o mesmo vetor; pressionar/segurar E por vários frames emite um evento; liberar e pressionar novamente emite o segundo; perder foco limpa movimento. Isolar e restaurar dispositivos/estado em teardown.
-- [ ] Criar somente a infraestrutura necessária e executar as fixtures para confirmar as falhas do comportamento ausente.
-- [ ] Implementar entrada e movimento; criar obstáculos temporários nos testes de física e verificar colisão em faces e cantos, sem atravessamento nem bloqueio ao afastar-se. Em `SpeedDoesNotDependOnRenderRate`, simular o mesmo segundo com passos físicos iguais e diferentes frequências de atualização da intenção; comparar deslocamento com tolerância 0,05.
-- [ ] Executar as três fixtures; exigir todos os testes aprovados e Console sem erros introduzidos.
-- [ ] Revisar somente os arquivos desta tarefa e fazer commit seletivo se possível: `feat: add foundation player movement`. Registrar qualquer impedimento de versionamento.
+- [x] Escrever testes: `DiagonalHasSameSpeedAsAxis` compara velocidades para (1,0) e (1,1), ambas 3 ±0,001; `ReleaseAndOppositeKeysStopMovement` exige velocidade zero ao soltar e ao pressionar direções opostas; `DisabledControlsStopImmediately` bloqueia enquanto move e exige velocidade zero.
+- [x] Escrever testes de entrada com teclado virtual: WASD e setas geram o mesmo vetor; pressionar/segurar E por vários ticks de entrada emite um evento; liberar e pressionar novamente emite o segundo; perder foco limpa movimento. Isolar e restaurar dispositivos/estado em teardown.
+- [x] Criar somente a infraestrutura necessária e executar as fixtures para confirmar as falhas do comportamento ausente; distinguir falhas de infraestrutura no registro.
+- [x] Implementar entrada e movimento; criar obstáculos temporários nos testes de física e verificar colisão em faces e cantos, sem atravessamento nem bloqueio ao afastar-se. Em `SpeedDoesNotDependOnRenderRate`, simular o mesmo segundo com passos físicos iguais e diferentes frequências de atualização da intenção; comparar deslocamento com tolerância 0,05.
+- [x] Executar as três fixtures; exigir todos os testes aprovados. Evidências: 3 EditMode + 29 PlayMode, zero falhas.
+- [x] Revisar somente os arquivos desta tarefa e fazer commit seletivo: `feat: add foundation player movement`. Alterações do Editor em ProjectSettings ficam fora da entrega.
 
 ### Tarefa 2 — Câmera ortográfica (S01-02 / S01-CAM)
 

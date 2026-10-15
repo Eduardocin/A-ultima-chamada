@@ -1,0 +1,5 @@
+{
+    "name": "UltimaChamada.Runtime",
+    "rootNamespace": "UltimaChamada",
+    "references": ["Unity.InputSystem", "Unity.ugui"]
+}

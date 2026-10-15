@@ -1,6 +1,6 @@
 # Sprint 1 — Fundação
 
-Status: spec aprovada em 2026-10-15; plano aguardando revisão e escolha do método de execução.
+Status: spec aprovada em 2026-10-15; tarefa 1 autorizada e concluída por execução nativa. Tarefas 2 a 6 pendentes.
 Objetivo: andar, interagir e conversar em uma cena de teste.
 Contrato de comportamento: `../specs/sprint-01-foundation.md`.
 Plano: [Implementação da fundação](../superpowers/plans/2026-10-15-sprint-01-foundation.md).
@@ -11,7 +11,7 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 
 | Item | Entrega | Requisitos | Depende de | Estado |
 | --- | --- | --- | --- | --- |
-| S01-01 | Player com entrada, movimento e colisão | S01-MOV | Spec e plano aprovados | Não iniciado |
+| S01-01 | Player com entrada, movimento e colisão | S01-MOV | Spec e tarefa 1 autorizadas | Concluído; testes 32/32 |
 | S01-02 | Câmera acompanhando player | S01-CAM | S01-01 | Não iniciado |
 | S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Não iniciado |
 | S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Não iniciado |
@@ -41,7 +41,9 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 
 ## Registro de evidências
 
-Ainda não executado: nenhuma implementação jogável foi realizada nesta preparação.
+Tarefa 1: [registro de execução](sprint-01-task-01-progress.md) e [relatório dos testes](sprint-01-task-01-evidence.json), 3/3 EditMode e 29/29 PlayMode no Unity 6000.5.9f1. A autorização de execução abrange somente a tarefa 1; a revisão das tarefas restantes e os compromissos da equipe continuam pendentes.
+
+O roteiro manual da cena integrada ainda não foi executado, pois depende da tarefa 5. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
 
 Ao validar, registrar requisito, teste/roteiro, resultado, versão do Editor, data, revisão testada e defeitos restantes. Resultados esperados não contam como testes executados. Evidências automatizadas e manuais se complementam.
 
