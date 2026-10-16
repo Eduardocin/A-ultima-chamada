@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-16",
+  "baseRevision": "3af1d47658240a88ad1cbf4f4872cfc68313458b",
+  "scriptSha256": "9e1cb59b8a51a4f053ed25157e65e626dfa11d0568e0fc4e34cde9f95c92fda7",
+  "red": {
+    "unityVersion": "6000.5.9f1",
+    "freshSprites": 64,
+    "reimports": 2,
+    "referencedSprites": 64,
+    "idsStable": false,
+    "fileIdsStable": true,
+    "geometryStable": false,
+    "referencesValid": true
+  },
+  "green": {
+    "unityVersion": "6000.5.9f1",
+    "freshSprites": 64,
+    "reimports": 2,
+    "referencedSprites": 64,
+    "idsStable": true,
+    "fileIdsStable": true,
+    "geometryStable": true,
+    "referencesValid": true,
+    "missingFrameRestored": true
+  },
+  "console": {
+    "errors": 0,
+    "warnings": 1,
+    "warningSource": "Unity AI Toolkit Account API unavailable"
+  },
+  "cleanup": {
+    "temporaryAssetFolders": [],
+    "activeScene": "Assets/Scenes/Foundation.unity",
+    "playing": false
+  },
+  "lfsImagesChecked": 27,
+  "lfsMismatches": [],
+  "review": "approved; no remaining findings",
+  "limitations": [
+    "Executed PR authoring source in connected base-project Editor with two fixture-path constants redirected.",
+    "Actual PracaTeste scene, SpriteWalkAnimator visual cycle and gameplay suite not executed.",
+    "Original routine preserved fileIDs and references in this Editor; broken references were not reproduced."
+  ]
+}

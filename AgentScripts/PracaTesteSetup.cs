@@ -20,7 +20,8 @@ public static class PracaTesteSetup
     private const float CharacterPpu = 256f;
     private static readonly string[] Rows = { "Down", "Left", "Right", "Up" };
 
-    // Initial even-grid slice only. The sheets are not on an even grid: run compute_sprite_rects.py + ApplySpriteRects.Apply afterwards.
+    // Initialize missing frames on a grid; retain existing IDs, tight crops and custom pivots on reimport.
+    // For new sheets, run compute_sprite_rects.py + ApplySpriteRects.Apply afterwards.
     public static string ImportSprites()
     {
         foreach (var name in new[] { "Caio", "DonaMarta", "Elias", "Helena" })
@@ -33,23 +34,27 @@ public static class PracaTesteSetup
             provider.InitSpriteEditorDataProvider();
             var texture = AssetDatabase.LoadAssetAtPath<Texture2D>(path);
             const int cell = 313;
+            var existing = new System.Collections.Generic.List<SpriteRect>(provider.GetSpriteRects());
             var rects = new System.Collections.Generic.List<SpriteRect>();
             for (var row = 0; row < 4; row++)
                 for (var col = 0; col < 4; col++)
-                    rects.Add(new SpriteRect
+                {
+                    var frameName = $"{name}_{Rows[row]}_{col}";
+                    var previous = existing.Find(rect => rect.name == frameName);
+                    rects.Add(previous ?? new SpriteRect
                     {
-                        name = $"{name}_{Rows[row]}_{col}",
+                        name = frameName,
                         spriteID = GUID.Generate(),
                         rect = new Rect(col * cell, texture.height - (row + 1) * cell, cell, cell),
                         alignment = SpriteAlignment.Custom,
                         pivot = new Vector2(0.5f, 0.12f)
                     });
+                }
             provider.SetSpriteRects(rects.ToArray());
             provider.Apply();
             importer.SaveAndReimport();
         }
         Configure(MapPath, MapPpu, SpriteImportMode.Single);
-        AssetDatabase.SaveAssets();
         return "Imported 4 character sheets (4x4) and the map.";
     }
 
