@@ -1977,10 +1977,56 @@
     "currentWarnings": 0,
     "history": "Buffer retém erros resolvidos da tarefa 3 (timeout e CS0619), avisos de declarações mínimas RED resolvidos e avisos Unity AI Account API. Não são erros atuais do fluxo."
   },
-  "independentReview": "pendente nesta revisão inicial",
+  "independentReview": {
+    "status": "completed",
+    "critical": 0,
+    "important": 0,
+    "minor": 0,
+    "scope": "1203263..50fcbc2; somente leitura; revisor não executou Unity",
+    "sourceHashesVerified": 8,
+    "testResultsVerified": true,
+    "rulings": [
+      {
+        "considered": "Troca dinâmica de referências sem ciclo de habilitação",
+        "decision": "manter referências atribuídas antes de habilitar, como contrato aprovado e montagem atual; não há troca em gameplay entregue",
+        "costIfWrong": "extensões que troquem referências precisam desabilitar/habilitar ou acrescentar suporte explícito"
+      },
+      {
+        "considered": "Controladores diferentes/ausentes entre NPC, view e roteador",
+        "decision": "validar controlador compartilhado na montagem da tarefa 5; não alterar fallback de mundo da tarefa 3",
+        "costIfWrong": "uma cena mal ligada pode deixar diálogo sem bloqueio ou sem destino para E/Escape"
+      },
+      {
+        "considered": "Bloqueios simultâneos de outros sistemas",
+        "decision": "não adicionar gerenciador genérico; nenhum outro sistema consumidor existe nesta sprint",
+        "costIfWrong": "integração futura de outro bloqueio precisa coordenar propriedade/restauração"
+      },
+      {
+        "considered": "Assinantes externos que lançam exceções ou reentram na sessão",
+        "decision": "manter protocolo de eventos simples; nenhum consumidor entregue faz isso",
+        "costIfWrong": "consumidores futuros precisam obedecer protocolo ou ampliar seu suporte antes de uso"
+      },
+      {
+        "considered": "Painel ativo com view inicialmente desabilitada ou root contendo view/controlador",
+        "decision": "conferir estado inicial e root filho separado na tarefa 5; não há prefab entregue aqui",
+        "costIfWrong": "montagem incorreta pode mostrar painel vazio ou desativar seus próprios componentes"
+      },
+      {
+        "considered": "Legibilidade, clipping, teclado físico, recarga e standalone",
+        "decision": "aceite visual/integrado na tarefa 5; não afirmar execução de build standalone",
+        "costIfWrong": "qualidade visual final e funcionamento fora do Editor ainda não demonstrados"
+      },
+      {
+        "considered": "Alterações locais preexistentes de pacotes/configurações/cena",
+        "decision": "preservar fora do commit e declarar ambiente local da evidência",
+        "costIfWrong": "reprodução em outro checkout depende do ambiente da equipe"
+      }
+    ]
+  },
   "limitations": [
     "Foundation, prefabs e CaioFoundation.asset são tarefa 5",
     "Legibilidade final em 1920x1080/1280x720, teclado físico e recarga da cena não executados",
     "Build standalone não executado"
-  ]
+  ],
+  "implementationRevision": "50fcbc2"
 }

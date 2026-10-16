@@ -122,7 +122,7 @@ Detalhamento autorizado: [plano da tarefa 3](2026-10-15-sprint-01-task-03-intera
 
 ### Tarefa 4 — Conversa e controle exclusivo da entrada (S01-04 / S01-DIA)
 
-Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialogue.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-04-progress.md). Revisão independente final em andamento; montagem e aceite visual na tarefa 5.
+Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialogue.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-04-progress.md). Revisão independente final concluída sem achados; montagem e aceite visual na tarefa 5.
 
 **Files:** criar os arquivos de Dialogue, NPC e DialogueView da tabela; criar `Assets/Tests/EditMode/DialogueControllerTests.cs` e `Assets/Tests/PlayMode/DialogueInputRoutingTests.cs`; modificar `FoundationInputRouter.cs`.
 
@@ -133,12 +133,12 @@ Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialog
 - Produz `NpcInteractable : MonoBehaviour, IInteractable`: referências a DialogueData e DialogueController; indisponível sem conteúdo/controlador válido ou com sessão já aberta; prompt `Conversar`.
 - Roteador consome IsOpen: se estava aberto no início de E, chama Advance; senão chama TryInteract. Cancel fecha somente a sessão ativa. OpenChanged bloqueia/libera PlayerMovement e PlayerInteraction; ao habilitar o roteador, sincronizar com o estado atual. Ao desabilitar, remover assinaturas e liberar controles.
 
-- [ ] Escrever testes com falas `Primeira`, `Segunda`: abrir mostra Primeira; Advance mostra Segunda; novo Advance fecha; reabrir começa em Primeira. Assert de Speaker, IsOpen, eventos e dados originais inalterados.
-- [ ] Escrever `EmptyDialogueDoesNotLock`, `CloseIsIdempotent`, `DisableReleasesControls`: entradas inválidas retornam false, fechamento repetido não duplica evento e desabilitação restaura movimento/interação.
-- [ ] Escrever testes de integração com teclado virtual: E que abre não avança; E mantido não repete; novo E avança uma fala; movimento/objeto ficam bloqueados; Escape fecha sem interagir; conclusão e cancelamento permitem mover novamente, inclusive com tecla de movimento ainda mantida.
-- [ ] Executar e confirmar falhas; implementar conteúdo, sessão, NPC, view e despacho exclusivo. Encerrar a sessão antes de remover ligações necessárias à liberação de controles.
-- [ ] Executar DialogueControllerTests, DialogueInputRoutingTests e as fixtures de entrada/interação anteriores; exigir aprovação de todos e ausência de exceções.
-- [ ] Revisar e versionar seletivamente: `feat: add basic npc dialogue`.
+- [x] Escrever testes com falas `Primeira`, `Segunda`: abrir mostra Primeira; Advance mostra Segunda; novo Advance fecha; reabrir começa em Primeira. Assert de Speaker, IsOpen, eventos e dados originais inalterados.
+- [x] Escrever `EmptyDialogueDoesNotLock`, `CloseIsIdempotent`, `DisableReleasesControls`: entradas inválidas retornam false, fechamento repetido não duplica evento e desabilitação restaura movimento/interação.
+- [x] Escrever testes de integração com teclado virtual: E que abre não avança; E mantido não repete; novo E avança uma fala; movimento/objeto ficam bloqueados; Escape fecha sem interagir; conclusão e cancelamento permitem mover novamente, inclusive com tecla de movimento ainda mantida.
+- [x] Executar e confirmar falhas; implementar conteúdo, sessão, NPC, view e despacho exclusivo. Encerrar a sessão antes de remover ligações necessárias à liberação de controles.
+- [x] Executar DialogueControllerTests, DialogueInputRoutingTests e as fixtures de entrada/interação anteriores; exigir aprovação de todos e ausência de exceções.
+- [x] Revisar e versionar seletivamente: `feat: add basic npc dialogue`.
 
 ### Tarefa 5 — Cena e prefabs integrados (S01-05 / S01-INTG)
 

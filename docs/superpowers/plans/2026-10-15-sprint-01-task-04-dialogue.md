@@ -10,7 +10,7 @@
 
 **Spec:** [S01-DIA](../../specs/sprint-01-foundation.md#s01-dia--npc-e-diálogo-básico) e prompt/bloqueio de [S01-INT](../../specs/sprint-01-foundation.md#s01-int--interação), aprovados em 2026-10-15. Origem: tarefa 4 do [plano da sprint](2026-10-15-sprint-01-foundation.md). Ler `AGENTS.md` antes de executar.
 
-Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Etapas 4A/4B/4C implementadas; regressão 13/13 EditMode + 93/93 PlayMode. Revisão independente final em andamento. [Registro e limitações](../../sprints/sprint-01-task-04-progress.md). Caminhos relativos à raiz.
+Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Etapas 4A/4B/4C implementadas; regressão 13/13 EditMode + 93/93 PlayMode. Revisão independente final concluída sem achados. Implementação em `50fcbc2`. [Registro e limitações](../../sprints/sprint-01-task-04-progress.md). Caminhos relativos à raiz.
 
 ## Global Constraints
 
@@ -148,8 +148,8 @@ Novas pastas Dialogue/NPC, scripts e testes incluem `.meta` gerados pelo Unity. 
 
 - [x] Executar RED antes de modificar o roteador. Implementar somente contratos 4C, sem alterar o leitor, ações ou APIs de movimento/interação. Executar DialogueInputRoutingTests e fixtures 4A/4B até GREEN, conferindo contagens exatas e teardown.
 - [x] Executar suíte completa EditMode e PlayMode uma vez sobre a implementação final; exigir zero falhas/ignorados/inconclusivos inesperados. Consultar Console/compilação, registrar avisos alheios separadamente e conferir assets/metas. Repetir somente após mudança/falha que justifique.
-- [ ] Realizar revisão independente final no fluxo nativo; corrigir achados relevantes com reprodução RED→GREEN e regressão conforme skill. Não marcar S01-DIA integralmente aceito sem roteiro visual integrado da tarefa 5.
-- [ ] Atualizar README/backlog/plano e salvar evidências por teste, versão do Editor e revisão/working tree em docs/sprints. Conferir stage e diff; commit seletivo `feat: add basic npc dialogue` somente com arquivos da tarefa e `.meta`. Preservar LocalWorkspace e alterações alheias. Sem push/merge.
+- [x] Realizar revisão independente final no fluxo nativo; corrigir achados relevantes com reprodução RED→GREEN e regressão conforme skill. Não marcar S01-DIA integralmente aceito sem roteiro visual integrado da tarefa 5.
+- [x] Atualizar README/backlog/plano e salvar evidências por teste, versão do Editor e revisão/working tree em docs/sprints. Conferir stage e diff; commit seletivo `feat: add basic npc dialogue` somente com arquivos da tarefa e `.meta`. Preservar LocalWorkspace e alterações alheias. Sem push/merge.
 
 ## Verificações e limites
 

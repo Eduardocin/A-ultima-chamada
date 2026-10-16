@@ -1,6 +1,6 @@
 # Tarefa 4 — execução e evidências
 
-Plano: [NPC e diálogo linear](../superpowers/plans/2026-10-15-sprint-01-task-04-dialogue.md). Spec: S01-DIA e prompt/bloqueio de S01-INT. Autorizada em 2026-10-15, método nativo. Base `1203263`, branch `development`, stage inicial vazio. Revisão independente final pendente nesta revisão inicial.
+Plano: [NPC e diálogo linear](../superpowers/plans/2026-10-15-sprint-01-task-04-dialogue.md). Spec: S01-DIA e prompt/bloqueio de S01-INT. Autorizada em 2026-10-15, método nativo. Base `1203263`, branch `development`, stage inicial vazio. Implementação registrada em `50fcbc2`; revisão independente final concluída sem achados Critical/Important/Minor.
 
 ## Implementação
 
@@ -41,3 +41,23 @@ A fixture de referência de controlador ausente foi ajustada para usar alvo cont
 Componentes de S01-DIA e integração de prompt S01-INT têm evidência automatizada; não declarar aceite visual/integrado da sprint. Foundation, CaioFoundation.asset, prefabs, legibilidade em 1920×1080/1280×720, teclado físico e recarga ficam na tarefa 5. Build standalone não executado. A entrega/revisão da equipe continua exigida para a sprint.
 
 Preservar fora do commit: .vscode/settings.json, Packages/manifest.json, Packages/packages-lock.json, ProjectSettings/EditorBuildSettings.asset, ProjectSettings/ProjectSettings.asset, ProjectSettings/Packages/com.unity.ai.assistant/Settings.json, ProjectSettings/SceneTemplateSettings.json e Assets/Scenes/LocalWorkspace.unity/meta. Stage inicial vazio; nenhuma alteração alheia será incluída. Física global não foi modificada nesta tarefa; diff de Physics2DSettings vazio após testes.
+
+## Revisão independente e fechamento
+
+Revisor independente em contexto limpo conferiu produção, fixtures, dependências, oito hashes e resultados individuais. Nenhum achado crítico, importante ou menor; nenhuma rodada de correção necessária e nenhum menor adiado. Revisão somente leitura, sem controlar o Editor. A execução dos testes foi realizada pelo agente principal, conforme evidência. Os cinco focos do plano foram conferidos.
+
+Ruling: Troca dinâmica de referências sem ciclo de habilitação — manter referências atribuídas antes de habilitar, como contrato aprovado e montagem atual; não há troca em gameplay entregue — custo se errado: extensões que troquem referências precisam desabilitar/habilitar ou acrescentar suporte explícito.
+
+Ruling: Controladores diferentes/ausentes entre NPC, view e roteador — validar controlador compartilhado na montagem da tarefa 5; não alterar fallback de mundo da tarefa 3 — custo se errado: uma cena mal ligada pode deixar diálogo sem bloqueio ou sem destino para E/Escape.
+
+Ruling: Bloqueios simultâneos de outros sistemas — não adicionar gerenciador genérico; nenhum outro sistema consumidor existe nesta sprint — custo se errado: integração futura de outro bloqueio precisa coordenar propriedade/restauração.
+
+Ruling: Assinantes externos que lançam exceções ou reentram na sessão — manter protocolo de eventos simples; nenhum consumidor entregue faz isso — custo se errado: consumidores futuros precisam obedecer protocolo ou ampliar seu suporte antes de uso.
+
+Ruling: Painel ativo com view inicialmente desabilitada ou root contendo view/controlador — conferir estado inicial e root filho separado na tarefa 5; não há prefab entregue aqui — custo se errado: montagem incorreta pode mostrar painel vazio ou desativar seus próprios componentes.
+
+Ruling: Legibilidade, clipping, teclado físico, recarga e standalone — aceite visual/integrado na tarefa 5; não afirmar execução de build standalone — custo se errado: qualidade visual final e funcionamento fora do Editor ainda não demonstrados.
+
+Ruling: Alterações locais preexistentes de pacotes/configurações/cena — preservar fora do commit e declarar ambiente local da evidência — custo se errado: reprodução em outro checkout depende do ambiente da equipe.
+
+Commit `50fcbc2` contém somente implementação/testes/metas/documentação da tarefa; conferência de hashes e GUIDs aprovada. `git diff --cached --check` passou para código/documentação; whitespace gerado em `.meta` de pastas preservado. A atualização posterior de encerramento é somente documental e não altera os hashes testados. Branch development preservada conforme fluxo acordado, sem push/merge; arquivos locais alheios continuam fora do stage. Workspace temporário desta tarefa será removido após arquivar evidências, sem tocar workspaces das tarefas anteriores.

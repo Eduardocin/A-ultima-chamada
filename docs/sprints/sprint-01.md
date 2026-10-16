@@ -47,7 +47,7 @@ Tarefa 2: [registro de execução](sprint-01-task-02-progress.md) e [relatório 
 
 Tarefa 3: [registro de execução](sprint-01-task-03-progress.md) e [relatório dos testes](sprint-01-task-03-evidence.json). RED/GREEN por seleção, apresentação e entrada; regressão completa 3/3 EditMode + 64/64 PlayMode. Política de triggers aprovada em ADR-002. S01-INT tem evidência automatizada; interação com NPC/diálogo e roteiro integrado permanecem nas tarefas 4/5.
 
-Tarefa 4: [registro de execução](sprint-01-task-04-progress.md) e [relatório dos testes](sprint-01-task-04-evidence.json). RED/GREEN de sessão, NPC/view e entrada; regressão completa **13/13 EditMode + 93/93 PlayMode**. S01-DIA e bloqueio/prompt S01-INT têm evidência automatizada; revisão independente final em andamento. Cena/prefabs, legibilidade final e roteiro integrado na tarefa 5.
+Tarefa 4: [registro de execução](sprint-01-task-04-progress.md) e [relatório dos testes](sprint-01-task-04-evidence.json). RED/GREEN de sessão, NPC/view e entrada; regressão completa **13/13 EditMode + 93/93 PlayMode**. S01-DIA e bloqueio/prompt S01-INT têm evidência automatizada; revisão independente concluída sem achados. Cena/prefabs, legibilidade final e roteiro integrado na tarefa 5.
 
 O roteiro manual da cena integrada ainda não foi executado, pois depende da tarefa 5. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
 
