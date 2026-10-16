@@ -24,7 +24,9 @@ namespace UltimaChamada.Tests
         private DialogueController dialogue;
         private InvestigationState state;
         private InvestigationNpc caio;
-        private ClueInteractable bench, photo;
+        private ClueInteractable bench, photo, letter;
+        private PlayerMovement movement;
+        private MemoryGate gate;
 
         [UnitySetUp]
         public IEnumerator Setup()
@@ -38,9 +40,12 @@ namespace UltimaChamada.Tests
             state = One<InvestigationState>();
             caio = One<InvestigationNpc>();
             var clues = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ClueInteractable>(true)).ToArray();
-            Assert.That(clues.Length, Is.EqualTo(2));
+            Assert.That(clues.Length, Is.EqualTo(3));
             bench = clues.Single(c => c.name == "ClueBench");
             photo = clues.Single(c => c.name == "CluePhoto");
+            letter = clues.Single(c => c.name == "ClueLetter");
+            movement = interaction.GetComponent<PlayerMovement>();
+            gate = One<MemoryGate>();
             interaction.GetComponent<FoundationInputRouter>().enabled = false;
         }
 
@@ -81,27 +86,56 @@ namespace UltimaChamada.Tests
         private string Hud() => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true))
             .Single(t => t.transform.parent.name == "InvestigationHud").text;
 
-        [UnityTest]
-        public IEnumerator FullInvestigationRecoversTheMemory()
+        private SpriteRenderer Renderer(string name) => scene.GetRootGameObjects()
+            .SelectMany(r => r.GetComponentsInChildren<SpriteRenderer>(true)).Single(r => r.name == name);
+
+        private IEnumerator WalkThroughGate()
         {
-            Assert.That(Hud(), Does.Contain("Pistas 0/2").And.Contain("bloqueada"));
+            body.position = new Vector2(gate.transform.position.x, -4.4f);
+            body.transform.position = body.position;
+            Physics2D.SyncTransforms();
+            movement.SetMoveInput(Vector2.down);
+            yield return new WaitForSeconds(1.6f);
+            movement.SetMoveInput(Vector2.zero);
+        }
+
+        [UnityTest]
+        public IEnumerator FullPlazaLoopRecoversTheMemoryAndOpensTheGate()
+        {
+            Assert.That(Hud(), Does.Contain("Pistas 0/3").And.Contain("bloqueada").And.Contain("explore a praça"));
+            Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"));
+            Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Normal"));
+
+            yield return GoNextTo(gate);
+            Assert.That(interaction.CurrentTarget.Prompt, Is.EqualTo("Examinar portão"));
+            Assert.That(interaction.TryInteract(), Is.True, "Locked gate gives a hint.");
+            while (dialogue.IsOpen) dialogue.Advance();
+            yield return WalkThroughGate();
+            Assert.That(body.position.y, Is.GreaterThan(-5.3f), "A locked gate blocks the south exit.");
 
             yield return Talk(caio);
             Assert.That(state.ClueCount, Is.EqualTo(0));
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.NoClues));
 
-            yield return Talk(bench);
+            yield return Talk(letter);
             Assert.That(state.ClueCount, Is.EqualTo(1));
+            Assert.That(Renderer("ClueLetter").enabled, Is.False, "A collected letter disappears.");
+            Assert.That(Notification(), Does.Contain("Pista descoberta: Carta rasgada"));
+
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(1), "Re-examining must not duplicate the clue.");
+            Assert.That(state.ClueCount, Is.EqualTo(2));
+            yield return Talk(bench);
+            Assert.That(state.ClueCount, Is.EqualTo(2), "Re-examining must not duplicate the clue.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Partial));
+            Assert.That(Hud(), Does.Contain("(2/3)"));
 
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(3));
             yield return GoNextTo(photo);
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(photo), "A collected photo stops being interactable.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
-            Assert.That(Hud(), Does.Contain("Pistas 2/2").And.Contain("pronta para reconstruir"));
+            Assert.That(Hud(), Does.Contain("Pistas 3/3").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
+            Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"), "No transformation before the memory.");
 
             yield return GoNextTo(caio);
             Assert.That(interaction.CurrentTarget.Prompt, Is.EqualTo("Mostrar pistas"));
@@ -109,11 +143,21 @@ namespace UltimaChamada.Tests
             Assert.That(dialogue.IsOpen, Is.True);
             while (dialogue.IsOpen) dialogue.Advance();
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Recovered));
-            Assert.That(Hud(), Does.Contain("recuperada"));
+            Assert.That(Hud(), Does.Contain("recuperada").And.Contain("portão ao sul"));
+            Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Restaurada"));
+            Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Aceso"));
+            Assert.That(Renderer("PlazaLampEast").sprite.name, Is.EqualTo("Poste_Aceso"));
+            Assert.That(gate.IsOpen, Is.True);
+
+            yield return WalkThroughGate();
+            Assert.That(body.position.y, Is.LessThan(-5.8f), "The open gate lets the player leave toward the Cafeteria.");
 
             yield return Talk(caio);
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Recovered));
         }
+
+        private string Notification() => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true))
+            .Single(t => t.transform.parent.name == "Notification").text;
 
         [UnityTest]
         public IEnumerator ClueIsNotRegisteredWhileAnotherDialogueIsOpen()

@@ -23,6 +23,8 @@ namespace UltimaChamada.Investigation
                 var status = state.IsRecovered(memory) ? "recuperada"
                     : state.CanReconstruct(memory) ? "pronta para reconstruir" : "bloqueada";
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
+                text.Append("\n\n").Append(InvestigationObjective.Text(
+                    state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory)));
             }
             return text.ToString();
         }

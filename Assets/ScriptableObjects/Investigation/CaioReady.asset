@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Caio
   lines:
-  - "Esse bilhete... essa fotografia. \xC9ramos n\xF3s dois, aqui, ao p\xF4r do sol."
+  - "Essa carta, esse bilhete, essa fotografia... \xE9ramos n\xF3s dois, aqui, ao
+    p\xF4r do sol."
   - "Eu me lembro. Toc\xE1vamos juntos at\xE9 o sino bater."
   - "Mem\xF3ria recuperada: Amizade."

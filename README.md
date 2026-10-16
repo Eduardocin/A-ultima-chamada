@@ -26,12 +26,13 @@ Projeto Unity com URP 2D. As tarefas 1 a 5 da sprint 1 estão implementadas: pla
 - [Execução e evidências da tarefa 4 — diálogo](docs/sprints/sprint-01-task-04-progress.md).
 - [Execução e evidências da tarefa 5 — cena integrada](docs/sprints/sprint-01-task-05-progress.md).
 - [Spec da sprint 2 — memórias e pistas](docs/specs/sprint-02-memories-clues.md) e [sprint 3 — investigação](docs/specs/sprint-03-investigation.md).
+- [Spec da sprint 4 — vertical slice da Praça](docs/specs/sprint-04-plaza-vertical-slice.md) e [execução e evidências](docs/sprints/sprint-04-progress.md).
 - [Execução e evidências das sprints 2 e 3](docs/sprints/sprint-02-03-progress.md).
 - [Registro de decisões](docs/decisions/README.md).
 
 ## Cena de teste PracaTeste
 
-`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: examine o banco e a fotografia e converse com o Caio para recuperar a memória Amizade. Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
+`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: encontre a carta, examine o banco e a fotografia, converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
 
 ## Fluxo de desenvolvimento
 
