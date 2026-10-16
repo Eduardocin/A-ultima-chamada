@@ -28,5 +28,14 @@ namespace UltimaChamada.Tests
             Assert.That(SpriteWalkAnimator.SelectFacing(new Vector2(1f, 1f), Facing.Up), Is.EqualTo(Facing.Up));
             Assert.That(SpriteWalkAnimator.SelectFacing(new Vector2(1f, 1f), Facing.Left), Is.EqualTo(Facing.Right));
         }
+
+        [Test]
+        public void WalkCycleLoopsAllFramesInOrder()
+        {
+            var seen = new int[8];
+            for (var i = 0; i < 8; i++) seen[i] = SpriteWalkAnimator.WalkFrame(i + 0.5f, 4);
+            Assert.That(seen, Is.EqualTo(new[] { 0, 1, 2, 3, 0, 1, 2, 3 }));
+            Assert.That(SpriteWalkAnimator.WalkFrame(5f, 1), Is.EqualTo(0));
+        }
     }
 }

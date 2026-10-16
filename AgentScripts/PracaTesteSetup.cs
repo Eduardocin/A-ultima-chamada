@@ -20,6 +20,7 @@ public static class PracaTesteSetup
     private const float CharacterPpu = 256f;
     private static readonly string[] Rows = { "Down", "Left", "Right", "Up" };
 
+    // Initial even-grid slice only. The sheets are not on an even grid: run compute_sprite_rects.py + ApplySpriteRects.Apply afterwards.
     public static string ImportSprites()
     {
         foreach (var name in new[] { "Caio", "DonaMarta", "Elias", "Helena" })

@@ -13,7 +13,7 @@ namespace UltimaChamada.Player
         [SerializeField] private Sprite[] left;
         [SerializeField] private Sprite[] right;
         [SerializeField] private Sprite[] up;
-        [SerializeField, Min(0.1f)] private float framesPerSecond = 8f;
+        [SerializeField, Min(0.1f)] private float framesPerSecond = 9f;
         [SerializeField, Min(0f)] private float movingThreshold = 0.05f;
 
         private Facing facing = Facing.Down;
@@ -29,6 +29,10 @@ namespace UltimaChamada.Player
             var vertical = velocity.y < 0f ? Facing.Down : Facing.Up;
             return current == vertical ? vertical : horizontal;
         }
+
+        // The sheets hold one full 4-frame stride per direction; frame 0 doubles as the standing pose.
+        public static int WalkFrame(float elapsedFrames, int frameCount)
+            => frameCount <= 1 ? 0 : Mathf.FloorToInt(elapsedFrames) % frameCount;
 
         private Sprite[] Frames(Facing value) => value switch
         {
@@ -53,9 +57,7 @@ namespace UltimaChamada.Player
                 return;
             }
             time += Time.deltaTime * framesPerSecond;
-            // Frame 0 is the standing pose; loop the remaining frames while walking.
-            var index = frames.Length > 1 ? 1 + Mathf.FloorToInt(time) % (frames.Length - 1) : 0;
-            spriteRenderer.sprite = frames[index];
+            spriteRenderer.sprite = frames[WalkFrame(time, frames.Length)];
         }
     }
 }

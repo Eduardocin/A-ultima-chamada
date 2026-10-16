@@ -22,6 +22,10 @@ Conteúdo: pistas "Bilhete no banco" e "Fotografia da fonte", memória "Amizade"
 - PlayMode: 103/103 (inclui as 2 novas e a regressão da sprint 1).
 - Captura da PracaTeste: HUD "Pistas 0/2 / Memória: Amizade — bloqueada", Elias, Caio, Helena e Dona Marta renderizados.
 
+## Correção da animação de caminhada
+
+Relato do usuário: o andar parecia bugado, sem troca de pés. Causas encontradas: (1) as folhas geradas não seguem grade regular — o personagem se desloca até ~80 px dentro da célula de 313 px, então o fatiamento em grade 4x4 fazia o sprite pular de lado entre frames; (2) o ciclo repetia só os frames 1–3, pulando o frame 0 (contato). Correção: `AgentScripts/compute_sprite_rects.py` calcula o retângulo justo de cada frame e o pivô (pés embaixo, centro da cabeça), `AgentScripts/ApplySpriteRects.cs` aplica sem mudar os IDs dos sprites, e `SpriteWalkAnimator.WalkFrame` percorre os 4 frames em ordem (9 fps). Verificado em Play Mode: frames 0→3 em sequência e o centro do sprite acompanha o jogador sem deslocamento lateral; teste EditMode do ciclo (36/36). A avaliação visual do resultado cabe ao usuário; os frames gerados por IA não são perfeitamente consistentes entre si.
+
 ## Limitações e pendências
 
 - Roteiro humano com teclado real não executado; os testes usam a `PlayerInteraction` e chamadas diretas, não teclas.
