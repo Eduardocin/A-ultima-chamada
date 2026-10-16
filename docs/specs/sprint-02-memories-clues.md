@@ -1,0 +1,49 @@
+# S02 — Memórias e pistas
+
+Status: autorizada pelo usuário em 2026-10-16 ("planejar e executar as próximas duas sprints"); decisões de detalhe registradas em [ADR-003](../decisions/ADR-003-sprint-02-03-investigation.md).
+Fonte: [visão do produto](../product/vision.md), sprint 2 — "Descoberta e atualização do estado da investigação".
+
+## Intenção e sucesso
+
+O jogador examina objetos do mundo, descobre pistas e vê o estado da investigação atualizar. O mundo reage ao estado: o NPC conversa de forma diferente conforme as pistas encontradas. Reconstrução de memória fica na sprint 3.
+
+## Escopo
+
+Dados de conteúdo independentes (ScriptableObjects somente leitura em runtime), estado de partida separado em um componente de cena, objetos investigáveis que registram pistas, HUD simples do progresso. Sem persistência em disco, sem inventário, sem diário navegável (HUD fixo).
+
+## Requisitos e critérios de aceite
+
+### S02-STATE — Estado da investigação
+
+- `ClueData` (id, título, descrição) é conteúdo; o estado descoberto vive em `InvestigationState`, nunca nos assets.
+- Descobrir a mesma pista duas vezes não duplica nem dispara o evento de novo.
+- Mudanças notificam por evento; consultas: pista descoberta, quantidade descoberta.
+- Pista nula ou sem id é rejeitada sem exceção.
+
+Aceite: testes EditMode de descoberta, repetição, entrada inválida e evento.
+
+### S02-CLUE — Objetos investigáveis
+
+- Examinar um objeto com pista abre um diálogo curto e registra a pista, uma única vez.
+- O objeto muda de aparência depois de examinado (sprite "examinado") ou é coletado (some e deixa de ser interativo).
+- Se o diálogo não puder abrir (já há conversa), a pista não é registrada.
+- Reexaminar um objeto não coletado repete o texto sem duplicar a pista.
+
+Aceite: teste PlayMode de examinar, repetir e coletar; inspeção visual na PracaTeste.
+
+### S02-HUD — Progresso visível
+
+- Um painel fixo mostra "Pistas x/y" e a lista (título se descoberta, "???" se não).
+- Atualiza ao descobrir pistas.
+
+Aceite: teste PlayMode do texto antes/depois; captura da tela.
+
+### S02-DIA — Diálogo condicionado ao estado
+
+- A escolha do diálogo do NPC é função pura do estado (nenhuma, parte, todas as pistas); coberta por testes EditMode.
+
+Aceite: testes EditMode da seleção; integração na sprint 3.
+
+## Fora desta sprint
+
+Memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
