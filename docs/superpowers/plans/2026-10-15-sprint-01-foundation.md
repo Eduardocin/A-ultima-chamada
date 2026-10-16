@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: tarefas 1 a 4 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Regressão após tarefa 4: 13/13 EditMode + 93/93 PlayMode. Aceite visual e cena integrada na tarefa 5; tarefas 5/6 pendentes. Caminhos relativos à raiz. Evidências em `docs/sprints/sprint-01-task-0{1,2,3,4}-progress.md`.
+Status do plano: tarefas 1 a 5 autorizadas e implementadas por execução nativa. Foundation integrada e revisão independente sem achados. Regressão final: 17/17 EditMode + 100/100 PlayMode; UI inspecionada nas duas resoluções. Tarefa 6 (roteiro humano e aceite da equipe) permanece pendente. Evidências em `docs/sprints/sprint-01-task-0{1,2,3,4,5}-progress.md`.
 
 ## Global Constraints
 
@@ -142,19 +142,19 @@ Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialog
 
 ### Tarefa 5 — Cena e prefabs integrados (S01-05 / S01-INTG)
 
-Detalhamento autorizado: [plano da tarefa 5](2026-10-15-sprint-01-task-05-foundation-scene.md). Implementado em 6ff1a9e/f258c6f; [evidências](../../sprints/sprint-01-task-05-progress.md). Revisão independente em andamento; aceite humano na tarefa 6.
+Detalhamento autorizado: [plano da tarefa 5](2026-10-15-sprint-01-task-05-foundation-scene.md). Implementado em 6ff1a9e/f258c6f; [evidências](../../sprints/sprint-01-task-05-progress.md). Revisão independente concluída sem achados; aceite humano na tarefa 6.
 
 **Files:** criar cena, três prefabs e CaioFoundation.asset da tabela; criar `Assets/Tests/PlayMode/FoundationSceneTests.cs`. Criar assets visuais placeholder somente se necessários, em `Assets/Art/Placeholders/`. Modificar README com instruções reais de abertura da cena.
 
 **Interfaces:** consome os componentes anteriores por referências serializadas; produz Foundation aberta diretamente no Editor. Testes carregam a cena pelo caminho com suporte de teste do Editor; não é necessário alterar Build Settings nem criar fluxo de build nesta sprint.
 
-- [ ] Escrever FoundationSceneTests: carregar a cena, localizar um player/câmera, validar referências dos componentes e verificar NPC/objeto e Canvas ativos. Confirmar falha pela ausência da cena antes da montagem.
-- [ ] Criar pelo Editor uma cena com chão, limites e obstáculo central, câmera ortográfica, player, NPC e objeto. Configurar ponto/alcance/layers, input, roteador e ligações de UI; salvar prefabs e instâncias sem referências cruzadas inválidas.
-- [ ] Criar três falas para Caio: `Tenho a sensação de que deveria estar esperando alguém.`, `Esta praça parece guardar uma lembrança.`, `Talvez eu consiga entender isso depois.` Não registrar pistas nem memórias.
-- [ ] Configurar Canvas, prompt e diálogo com nomes/textos em português, instruções `WASD / Setas: mover | E: interagir` e `E: continuar | Esc: fechar` no diálogo. Exibir texto completo sem clipping em 1920×1080 e 1280×720 na Game View.
-- [ ] Adicionar testes `ReloadResetsTransientState` e `EnableDisableDoesNotDuplicateInput`: conversar/alterar objeto, recarregar, exigir diálogo fechado, cor inicial e próxima conversa na primeira fala; alternar habilitação do roteador e exigir uma chamada por E.
-- [ ] Executar FoundationSceneTests e suíte PlayMode; percorrer a cena, observar estabilidade da câmera e verificar referências/Console. Corrigir falhas e repetir somente as verificações afetadas.
-- [ ] Revisar assets e `.meta`, atualizar README e versionar seletivamente: `feat: integrate foundation test scene`.
+- [x] Escrever FoundationSceneTests: carregar a cena, localizar um player/câmera, validar referências dos componentes e verificar NPC/objeto e Canvas ativos. Confirmar falha pela ausência da cena antes da montagem.
+- [x] Criar pelo Editor uma cena com chão, limites e obstáculo central, câmera ortográfica, player, NPC e objeto. Configurar ponto/alcance/layers, input, roteador e ligações de UI; salvar prefabs e instâncias sem referências cruzadas inválidas.
+- [x] Criar três falas para Caio: `Tenho a sensação de que deveria estar esperando alguém.`, `Esta praça parece guardar uma lembrança.`, `Talvez eu consiga entender isso depois.` Não registrar pistas nem memórias.
+- [x] Configurar Canvas, prompt e diálogo com nomes/textos em português, instruções `WASD / Setas: mover | E: interagir` e `E: continuar | Esc: fechar` no diálogo. Exibir texto completo sem clipping em 1920×1080 e 1280×720 na Game View.
+- [x] Adicionar testes `ReloadResetsTransientState` e `EnableDisableDoesNotDuplicateInput`: conversar/alterar objeto, recarregar, exigir diálogo fechado, cor inicial e próxima conversa na primeira fala; alternar habilitação do roteador e exigir uma chamada por E.
+- [x] Executar FoundationSceneTests e suíte PlayMode; percorrer a cena, observar estabilidade da câmera e verificar referências/Console. Corrigir falhas e repetir somente as verificações afetadas.
+- [x] Revisar assets e `.meta`, atualizar README e versionar seletivamente: `feat: integrate foundation test scene`.
 
 ### Tarefa 6 — Aceite e evidências (S01-06 / todos)
 

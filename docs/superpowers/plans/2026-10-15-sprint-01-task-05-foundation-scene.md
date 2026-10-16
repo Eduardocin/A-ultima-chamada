@@ -10,7 +10,7 @@
 
 **Spec:** [S01-INTG e critérios integrados](../../specs/sprint-01-foundation.md), aprovados em 2026-10-15; [tarefa 5 do plano da sprint](2026-10-15-sprint-01-foundation.md#tarefa-5--cena-e-prefabs-integrados-s01-05--s01-intg). Ler AGENTS.md, README, visão do produto e backlog da sprint antes da execução.
 
-Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Etapas 1/2 implementadas em 6ff1a9e/f258c6f; verificações da etapa 3 executadas (17/17 EditMode + 100/100 PlayMode), revisão independente pendente. [Evidências e ajustes de execução](../../sprints/sprint-01-task-05-progress.md). Valores de composição abaixo são propostas técnicas para esta demonstração, sem definir arte, balanceamento ou plataforma final do MVP.
+Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Etapas 1/2 implementadas em 6ff1a9e/f258c6f; verificações da etapa 3 executadas (17/17 EditMode + 100/100 PlayMode), revisão independente concluída sem achados. [Evidências e ajustes de execução](../../sprints/sprint-01-task-05-progress.md). Valores de composição abaixo são propostas técnicas para esta demonstração, sem definir arte, balanceamento ou plataforma final do MVP.
 
 ## Global Constraints
 
@@ -141,8 +141,8 @@ Cada asset/pasta nova em Assets inclui `.meta` gerado pelo Unity. Não criar asm
 - [x] Sair/entrar em Play Mode duas vezes e reabrir Foundation do disco: diálogo fechado, objeto na cor inicial, prompt só com alvo e cada novo E inicia/avança uma vez. Registrar que a reentrada real no Editor foi executada; teste de reload não a substitui. Repetir smoke de conversa após a reabertura, preservando outras cenas.
 - [x] Executar regressão completa editor e playmode separadamente sobre a composição final. **Expected:** todos aprovados, sem falhas/ignorados/inconclusivos inesperados; arquivar relatório por caso e revisão/hash dos assets testados. Não repetir suíte após mudança apenas documental.
 - [x] Consultar compilação/Console, auditar Missing Scripts, referências finais, GUIDs/metas e stage. Preservar alterações globais do usuário; se Editor reserializar arquivo inicialmente limpo, registrar e restaurar apenas bytes prévios comprovados. Erros históricos/externos não são defeitos novos, mas devem ser descritos.
-- [ ] Fazer a revisão independente final exigida pelo método nativo. Corrigir achados relevantes na rodada definida pela skill com reprodução RED→GREEN/regressão, sem assumir aprovação antes do parecer. Atualizar README com caminho da cena, controles e dependências; backlog e planos somente com evidência. Guardar registros/capturas da tarefa 5, mantendo `sprint-01-evidence.md` e conclusão formal da sprint na tarefa 6.
-- [ ] Commit seletivo de evidências/documentação e ajustes visuais próprios: `docs: record foundation scene verification` (ou commit de correção apropriado se houver código/assets alterados). Manter branch e arquivos alheios; sem push/merge. Registrar qualquer verificação manual pendente sem declarar S01-INTG integralmente aceito.
+- [x] Fazer a revisão independente final exigida pelo método nativo. Corrigir achados relevantes na rodada definida pela skill com reprodução RED→GREEN/regressão, sem assumir aprovação antes do parecer. Atualizar README com caminho da cena, controles e dependências; backlog e planos somente com evidência. Guardar registros/capturas da tarefa 5, mantendo `sprint-01-evidence.md` e conclusão formal da sprint na tarefa 6.
+- [x] Commit seletivo de evidências/documentação e ajustes visuais próprios: `docs: record foundation scene verification` (ou commit de correção apropriado se houver código/assets alterados). Manter branch e arquivos alheios; sem push/merge. Registrar qualquer verificação manual pendente sem declarar S01-INTG integralmente aceito.
 
 ## Operação dos testes e limites
 

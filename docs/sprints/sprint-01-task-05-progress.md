@@ -1,6 +1,6 @@
 # Tarefa 5 — Foundation integrada
 
-Plano: [tarefa 5](../superpowers/plans/2026-10-15-sprint-01-task-05-foundation-scene.md). Spec S01-INTG e integração de MOV/CAM/INT/DIA. Execução nativa autorizada em 2026-10-15; base 92b1b49, branch development, stage inicial vazio. Revisão independente pendente nesta revisão documental.
+Plano: [tarefa 5](../superpowers/plans/2026-10-15-sprint-01-task-05-foundation-scene.md). Spec S01-INTG e integração de MOV/CAM/INT/DIA. Execução nativa autorizada em 2026-10-15; base 92b1b49, branch development, stage inicial vazio. Revisão independente concluída sem achados Critical/Important/Minor, no intervalo 92b1b49..cbd3d8a.
 
 ## Entrega e uso
 
@@ -63,3 +63,15 @@ Preservados fora dos commits: alterações preexistentes em .vscode, Packages, P
 ## Limites
 
 S01-INTG tem cena/prefabs, testes e inspeção visual assistida no Editor. Não declarar teclado físico humano, conforto subjetivo da câmera ou build standalone como executados. O roteiro humano completo, consolidação de evidências e aceite/revisão da equipe permanecem na tarefa 6; a sprint não foi marcada concluída.
+
+## Revisão final e encerramento
+
+Revisor independente em contexto limpo, somente leitura, conferiu os cinco focos do plano, 29 hashes de implementação e nove capturas. Os relatórios sustentam 17/17 EditMode e 100/100 PlayMode. Nenhum achado crítico, importante ou menor; nenhuma rodada de correção e nenhum menor adiado. O revisor não executou Unity; a execução é a registrada pelo agente principal.
+
+Ruling: Teclado físico e conforto subjetivo da câmera — manter aceite humano na tarefa 6; testes virtuais, imagens e métrica de câmera têm escopo explícito — custo se errado: ergonomia e experiência humana ainda dependem da equipe.
+
+Ruling: Build standalone — não declarar validado, pois não foi executado e não pertence ao plano da tarefa 5 — custo se errado: comportamento fora do Editor ainda não demonstrado.
+
+Ruling: Alterações locais preexistentes — preservar Packages/ProjectSettings/.vscode/LocalWorkspace fora dos commits e declarar ambiente dos testes — custo se errado: reprodução em outro ambiente depende das configurações da equipe.
+
+Entrega local preservada em development, sem push/merge. Documentação posterior à revisão não altera código/assets testados. Workspace temporário desta tarefa será removido após arquivar todos os resultados/decisões, sem tocar outras tarefas. A Foundation permanece aberta no Editor, salva e fora de Play Mode.

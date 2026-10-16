@@ -12,10 +12,10 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 | Item | Entrega | Requisitos | Depende de | Estado |
 | --- | --- | --- | --- | --- |
 | S01-01 | Player com entrada, movimento e colisão | S01-MOV | Spec e tarefa 1 autorizadas | Concluído; testes 32/32 |
-| S01-02 | Câmera acompanhando player | S01-CAM | S01-01 | Implementado; 6/6 testes da câmera; aceite visual na tarefa 5 |
-| S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Implementado e testado com NPC/diálogo; aceite visual na tarefa 5 |
-| S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Implementado; 39 casos novos aprovados; aceite visual na tarefa 5 |
-| S01-05 | Cena Foundation e prefabs integrados | S01-INTG | S01-01 a S01-04 | Implementado; 17/17 EditMode + 100/100 PlayMode; revisão independente em andamento |
+| S01-02 | Câmera acompanhando player | S01-CAM | S01-01 | Implementado; 6/6 testes da câmera; verificação visual assistida na tarefa 5; aceite humano na tarefa 6 |
+| S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Implementado e testado com NPC/diálogo; verificação visual assistida na tarefa 5; aceite humano na tarefa 6 |
+| S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Implementado; 39 casos novos aprovados; verificação visual assistida na tarefa 5; aceite humano na tarefa 6 |
+| S01-05 | Cena Foundation e prefabs integrados | S01-INTG | S01-01 a S01-04 | Implementado; 17/17 EditMode + 100/100 PlayMode; revisão independente concluída sem achados |
 | S01-06 | Evidências de aceite e revisão | Todos | S01-05 | Não iniciado |
 
 ## Definition of Ready
@@ -49,7 +49,7 @@ Tarefa 3: [registro de execução](sprint-01-task-03-progress.md) e [relatório 
 
 Tarefa 4: [registro de execução](sprint-01-task-04-progress.md) e [relatório dos testes](sprint-01-task-04-evidence.json). RED/GREEN de sessão, NPC/view e entrada; regressão completa **13/13 EditMode + 93/93 PlayMode**. S01-DIA e bloqueio/prompt S01-INT têm evidência automatizada; revisão independente concluída sem achados. Cena/prefabs, legibilidade final e roteiro integrado na tarefa 5.
 
-Tarefa 5: [registro](sprint-01-task-05-progress.md) e [evidências](sprint-01-task-05-evidence.json). Foundation/prefabs persistidos; 8/8 verificações ao vivo de faces/cantos, duas reentradas e UI nas duas resoluções. Regressão 17/17 EditMode + 100/100 PlayMode. Revisão independente em andamento.
+Tarefa 5: [registro](sprint-01-task-05-progress.md) e [evidências](sprint-01-task-05-evidence.json). Foundation/prefabs persistidos; 8/8 verificações ao vivo de faces/cantos, duas reentradas e UI nas duas resoluções. Regressão 17/17 EditMode + 100/100 PlayMode. Revisão independente concluída sem achados.
 
 A verificação assistida da cena integrada foi executada na tarefa 5; o roteiro humano completo e o aceite da equipe permanecem na tarefa 6. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
 
