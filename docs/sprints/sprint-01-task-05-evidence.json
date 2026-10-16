@@ -1,0 +1,2284 @@
+{
+  "task": "S01-05",
+  "requirements": [
+    "S01-INTG",
+    "S01-MOV/CAM/INT/DIA integration"
+  ],
+  "date": "2026-10-15 America/Recife",
+  "editor": "6000.5.9f1",
+  "baseRevision": "92b1b49",
+  "implementationRevisions": [
+    "6ff1a9e",
+    "f258c6f"
+  ],
+  "testedRevision": "f258c6f; source/asset hashes below",
+  "environment": "Open Editor + Pipeline; existing local package/configuration changes preserved; no build settings changes",
+  "commands": {
+    "editor": "unity command run_tests --mode editor --async_tests true --caller plugin --skill unity-cli --format json",
+    "playmode": "unity command run_tests --mode playmode --async_tests true --caller plugin --skill unity-cli --format json",
+    "fixtureFilter": "--filter FoundationPrefabTests / FoundationSceneTests; test_status must complete before checking",
+    "gameViewResolution": "UnityEditor.PlayModeWindow.SetCustomRenderingResolution (public installed API), Screen.width/height verified",
+    "capture": "capture_game_view source=screen at matching real viewport dimensions; files copied byte-for-byte from tool output under Assets into docs and temporary capture assets removed through AssetDatabase"
+  },
+  "runs": {
+    "baseline-editor": {
+      "status": "completed",
+      "duration": 0.02,
+      "summary": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.CloseIsIdempotentAndClosedAdvanceDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0003344,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(0)",
+          "Status": "Passed",
+          "Duration": 0.0002494,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(1)",
+          "Status": "Passed",
+          "Duration": 0.0001362,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(2)",
+          "Status": "Passed",
+          "Duration": 0.0001282,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(3)",
+          "Status": "Passed",
+          "Duration": 0.0001337,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(4)",
+          "Status": "Passed",
+          "Duration": 0.0001181,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpensAdvancesClosesAndReopens",
+          "Status": "Passed",
+          "Duration": 0.000228,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpenSessionRejectsReplacement",
+          "Status": "Passed",
+          "Duration": 0.0001784,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SessionUsesContentSnapshot",
+          "Status": "Passed",
+          "Duration": 0.0001176,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SkipsBlankLinesWithoutChangingContent",
+          "Status": "Passed",
+          "Duration": 0.0001268,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+          "Status": "Passed",
+          "Duration": 6.87e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+          "Status": "Passed",
+          "Duration": 4.65e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+          "Status": "Passed",
+          "Duration": 3.41e-05,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "baseline-play": {
+      "status": "completed",
+      "duration": 0.75,
+      "summary": {
+        "total": 93,
+        "passed": 93,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.AppliesConfiguredXYOffset",
+          "Status": "Passed",
+          "Duration": 0.0410368,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.DestroyedTargetKeepsLastPosition",
+          "Status": "Passed",
+          "Duration": 0.048812,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.FollowsXYAndPreservesInitialZ",
+          "Status": "Passed",
+          "Duration": 0.0418457,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.MissingTargetKeepsCameraPosition",
+          "Status": "Passed",
+          "Duration": 0.0396247,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.ReenableResumesWithoutRecapturingDepth",
+          "Status": "Passed",
+          "Duration": 0.0523214,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.SwitchingAndClearingTargetPreservesDepth",
+          "Status": "Passed",
+          "Duration": 0.0517736,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(False)",
+          "Status": "Passed",
+          "Duration": 0.0102637,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(True)",
+          "Status": "Passed",
+          "Duration": 0.006294,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.ClosingPressDoesNotReopenOrInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.006101,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(False)",
+          "Status": "Passed",
+          "Duration": 0.0054913,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(True)",
+          "Status": "Passed",
+          "Duration": 0.0045814,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DialogueBlocksMovementWorldAndPrompt",
+          "Status": "Passed",
+          "Duration": 0.0062302,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0051772,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0043315,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0041807,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(False)",
+          "Status": "Passed",
+          "Duration": 0.0049904,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(True)",
+          "Status": "Passed",
+          "Duration": 0.0044792,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EmptyDialogueNeverAcquiresControlLock",
+          "Status": "Passed",
+          "Duration": 0.0055234,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EnableRouterSynchronizesAlreadyOpenDialogue",
+          "Status": "Passed",
+          "Duration": 0.005149,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.FocusLossDuringDialogueIgnoresCommandsUntilRefocused",
+          "Status": "Passed",
+          "Duration": 0.0052039,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"interaction\")",
+          "Status": "Passed",
+          "Duration": 0.0045019,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"movement\")",
+          "Status": "Passed",
+          "Duration": 0.0043573,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0040932,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"inputReader\")",
+          "Status": "Passed",
+          "Duration": 0.003987,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.OpeningPressDoesNotAdvanceFirstLine",
+          "Status": "Passed",
+          "Duration": 0.0058293,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"data\")",
+          "Status": "Passed",
+          "Duration": 0.0013872,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"speaker\")",
+          "Status": "Passed",
+          "Duration": 0.0010077,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller\")",
+          "Status": "Passed",
+          "Duration": 0.000984,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0009248,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"npc-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0009221,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOpensThroughSharedInteraction",
+          "Status": "Passed",
+          "Duration": 0.0009283,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(False)",
+          "Status": "Passed",
+          "Duration": 0.0015529,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(True)",
+          "Status": "Passed",
+          "Duration": 0.000955,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewEnableSynchronizesOpenSession",
+          "Status": "Passed",
+          "Duration": 0.00104,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewPresentsAndHidesCurrentLine",
+          "Status": "Passed",
+          "Duration": 0.0010167,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.BlockedWorldAndCancelDoNotInteract",
+          "Status": "Passed",
+          "Duration": 0.0036553,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+          "Status": "Passed",
+          "Duration": 0.0036579,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+          "Status": "Passed",
+          "Duration": 0.0037957,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0037789,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0034243,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0035687,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.003309,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+          "Status": "Passed",
+          "Duration": 0.0030077,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossDoesNotInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0041662,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractChangesObjectOnlyOnce",
+          "Status": "Passed",
+          "Duration": 0.0044605,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+          "Status": "Passed",
+          "Duration": 0.0033562,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.MissingRouterDestinationsAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0037014,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+          "Status": "Passed",
+          "Duration": 0.0040927,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+          "Status": "Passed",
+          "Duration": 0.0034547,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+          "Status": "Passed",
+          "Duration": 0.0032152,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+          "Status": "Passed",
+          "Duration": 0.003133,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OutOfRangeInteractDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0046876,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+          "Status": "Passed",
+          "Duration": 0.003944,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+          "Status": "Passed",
+          "Duration": 0.0033288,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterReenableDoesNotDuplicateInteraction",
+          "Status": "Passed",
+          "Duration": 0.0029957,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterWithoutMovementStillUnsubscribes",
+          "Status": "Passed",
+          "Duration": 0.0030223,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+          "Status": "Passed",
+          "Duration": 0.003456,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.BlockedOrDisabledInteractionCannotDispatch",
+          "Status": "Passed",
+          "Duration": 0.0008246,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.InspectableObjectAlternatesColor",
+          "Status": "Passed",
+          "Duration": 0.0007013,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.MissingPresentationReferencesAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0005,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptTracksAvailability",
+          "Status": "Passed",
+          "Duration": 0.0515032,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptUpdatesForSameTarget",
+          "Status": "Passed",
+          "Duration": 0.000819,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.CloserTargetOverridesPreviousSelection",
+          "Status": "Passed",
+          "Duration": 0.0003873,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DenseCandidatesAreNotTruncated",
+          "Status": "Passed",
+          "Duration": 0.007815,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0003859,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0002319,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0002603,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"collider\")",
+          "Status": "Passed",
+          "Duration": 0.0002374,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"availability\")",
+          "Status": "Passed",
+          "Duration": 0.0001915,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.EqualDistanceKeepsCurrentTarget",
+          "Status": "Passed",
+          "Duration": 0.0003809,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.IncludesRangeBoundary",
+          "Status": "Passed",
+          "Duration": 0.0002826,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(True)",
+          "Status": "Passed",
+          "Duration": 0.0003834,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(False)",
+          "Status": "Passed",
+          "Duration": 0.0002564,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MissingPointAndOwnCollidersAreIgnored",
+          "Status": "Passed",
+          "Duration": 0.0002644,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MultipleCollidersInteractOnce",
+          "Status": "Passed",
+          "Duration": 0.0002627,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.NoTargetDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0001855,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.SelectsClosestInRange",
+          "Status": "Passed",
+          "Duration": 0.0002156,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.TargetChangedReportsIdentityTransitionsOnce",
+          "Status": "Passed",
+          "Duration": 0.0002218,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.UsesColliderDistanceInsteadOfPivot",
+          "Status": "Passed",
+          "Duration": 0.000202,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+          "Status": "Passed",
+          "Duration": 0.0099088,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+          "Status": "Passed",
+          "Duration": 0.0111576,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+          "Status": "Passed",
+          "Duration": 0.0083121,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0140977,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.001612,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.005195,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0091292,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0103583,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0006554,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.000497,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.000487,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+          "Status": "Passed",
+          "Duration": 0.0102339,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+          "Status": "Passed",
+          "Duration": 0.0003488,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+          "Status": "Passed",
+          "Duration": 0.0002436,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "prefabs-red": {
+      "status": "completed",
+      "duration": 0.34,
+      "summary": {
+        "total": 3,
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset",
+          "Status": "Failed",
+          "Duration": 0.0243573,
+          "Message": "  Missing persistent Caio content.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset () [0x0000b] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/FoundationPrefabTests.cs:87\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent",
+          "Status": "Failed",
+          "Duration": 0.0011449,
+          "Message": "  Missing reusable prefab: Assets/Prefabs/NPC/Caio.prefab\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationPrefabTests.Prefab (System.String path) [0x00007] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/FoundationPrefabTests.cs:18\nat UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent () [0x00000] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/FoundationPrefabTests.cs:62\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences",
+          "Status": "Failed",
+          "Duration": 0.001147,
+          "Message": "  Missing reusable prefab: Assets/Prefabs/Player/Player.prefab\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationPrefabTests.Prefab (System.String path) [0x00007] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/FoundationPrefabTests.cs:18\nat UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences () [0x00000] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/FoundationPrefabTests.cs:30\n"
+        }
+      ]
+    },
+    "prefabs-green": {
+      "status": "completed",
+      "duration": 0.26,
+      "summary": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset",
+          "Status": "Passed",
+          "Duration": 0.0266371,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent",
+          "Status": "Passed",
+          "Duration": 0.0141331,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences",
+          "Status": "Passed",
+          "Duration": 0.0066868,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "prefabs-final-green": {
+      "status": "completed",
+      "duration": 0.34,
+      "summary": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset",
+          "Status": "Passed",
+          "Duration": 0.0031036,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.FoundationSceneRetainsPrefabSources",
+          "Status": "Passed",
+          "Duration": 0.0282124,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent",
+          "Status": "Passed",
+          "Duration": 0.0016456,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences",
+          "Status": "Passed",
+          "Duration": 0.0039291,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "scene-red": {
+      "status": "completed",
+      "duration": 0.1,
+      "summary": {
+        "total": 7,
+        "passed": 0,
+        "failed": 7,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Failed",
+          "Duration": 0.0271273,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Failed",
+          "Duration": 0.0016316,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Failed",
+          "Duration": 0.0063344,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Failed",
+          "Duration": 0.0004422,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Failed",
+          "Duration": 0.0030515,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Failed",
+          "Duration": 0.0003197,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Failed",
+          "Duration": 0.0028834,
+          "Message": "SetUp :   Missing integrated Foundation scene.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<Load>d__17.MoveNext () [0x0001e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:50\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        }
+      ]
+    },
+    "scene-first-green": {
+      "status": "completed",
+      "duration": 5.78,
+      "summary": {
+        "total": 7,
+        "passed": 0,
+        "failed": 7,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Failed",
+          "Duration": 1.265635,
+          "Message": "  Expected: greater than -4.0f\n  But was:  -5.0f\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<CameraFollowsScenePlayerAndKeepsDepth>d__28.MoveNext () [0x0006b] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:203\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Failed",
+          "Duration": 0.5797485,
+          "Message": "  Expected string length 55 but was 0. Strings differ at index 0.\n  Expected: \"Tenho a sensação de que deveria estar esperando alguém.\"\n  But was:  <string.Empty>\n  -----------^\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput () [0x0009d] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:246\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Failed",
+          "Duration": 0.5866426,
+          "Message": "  Expected: RGBA(1.000, 0.922, 0.016, 1.000)\n  But was:  RGBA(0.950, 0.450, 0.150, 1.000)\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<ReloadResetsTransientState>d__29.MoveNext () [0x0007e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:218\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Failed",
+          "Duration": 0.6131507,
+          "Message": "  Expected: not <empty>\n  But was:  <string.Empty>\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring () [0x0027a] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:127\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Failed",
+          "Duration": 0.6700284,
+          "Message": "  Expected: 3.0f +/- 0.00100000005f\n  But was:  0.0f\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<SceneKeyboardOpensAdvancesCancelsAndRestoresMovement>d__25.MoveNext () [0x00082] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:140\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Failed",
+          "Duration": 0.5638971,
+          "Message": "  Expected: RGBA(1.000, 0.922, 0.016, 1.000)\n  But was:  RGBA(0.950, 0.450, 0.150, 1.000)\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction () [0x0005d] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:170\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Failed",
+          "Duration": 1.4753047,
+          "Message": "  Expected: less than -2.89999986f\n  But was:  -2.5999999f\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests+<SceneObstacleStopsAndAllowsRetreat>d__27.MoveNext () [0x0017e] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:194\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44\n"
+        }
+      ]
+    },
+    "scene-diagnostic": {
+      "status": "completed",
+      "duration": 0.67,
+      "summary": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Failed",
+          "Duration": 0.6298817,
+          "Message": "  Expected: RGBA(1.000, 0.922, 0.016, 1.000)\n  But was:  RGBA(0.950, 0.450, 0.150, 1.000)\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction () [0x0005d] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:175\n"
+        }
+      ]
+    },
+    "scene-from-empty": {
+      "status": "completed",
+      "duration": 0.69,
+      "summary": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Failed",
+          "Duration": 0.6561563,
+          "Message": "  Expected: RGBA(1.000, 0.922, 0.016, 1.000)\n  But was:  RGBA(0.950, 0.450, 0.150, 1.000)\n",
+          "StackTrace": "at UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction () [0x0005d] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/FoundationSceneTests.cs:175\n"
+        }
+      ]
+    },
+    "scene-cache-rebind-failure": {
+      "status": "completed",
+      "duration": 3.74,
+      "summary": {
+        "total": 7,
+        "passed": 0,
+        "failed": 7,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Failed",
+          "Duration": 0.6342949,
+          "Message": "SetUp : System.NullReferenceException : Object reference not set to an instance of an object\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Failed",
+          "Duration": 0.5222876,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Failed",
+          "Duration": 0.5124425,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Failed",
+          "Duration": 0.5100668,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Failed",
+          "Duration": 0.4901757,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Failed",
+          "Duration": 0.5149154,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Failed",
+          "Duration": 0.5135311,
+          "Message": "SetUp : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect\nTearDown : Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.\nParameter name: source'. Use UnityEngine.TestTools.LogAssert.Expect",
+          "StackTrace": "System.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value, System.Collections.Generic.IEqualityComparer`1[T] comparer) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nSystem.Linq.Enumerable.Contains[TSource] (System.Collections.Generic.IEnumerable`1[T] source, TSource value) (at <bfb69b1d338d4d9fb894a658731311b9>:0)\nUnityEngine.InputSystem.InputActionState.FetchActionState (UnityEngine.InputSystem.InputAction action) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputActionState.cs:970)\nUnityEngine.InputSystem.InputAction.get_currentState () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:1915)\nUnityEngine.InputSystem.InputAction.get_phase () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:547)\nUnityEngine.InputSystem.InputAction.get_enabled () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:572)\nUnityEngine.InputSystem.InputAction.Disable () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Actions/InputAction.cs:982)\nUltimaChamada.Player.PlayerInputReader.OnDisable () (at Assets/Scripts/Player/PlayerInputReader.cs:45)\nUnityEngine.GameObject:SetActive(Boolean)\nUltimaChamada.Tests.<Unload>d__20:MoveNext() (at Assets/Tests/PlayMode/FoundationSceneTests.cs:79)\nUnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)\n\n"
+        }
+      ]
+    },
+    "scene-green": {
+      "status": "completed",
+      "duration": 6.03,
+      "summary": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Passed",
+          "Duration": 1.307366,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Passed",
+          "Duration": 0.5330271,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Passed",
+          "Duration": 1.0028808,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Passed",
+          "Duration": 0.5679755,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Passed",
+          "Duration": 0.6630176,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Passed",
+          "Duration": 0.5296437,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Passed",
+          "Duration": 1.3902185,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "final-editor": {
+      "status": "completed",
+      "duration": 0.05,
+      "summary": {
+        "total": 17,
+        "passed": 17,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.CloseIsIdempotentAndClosedAdvanceDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0051972,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(0)",
+          "Status": "Passed",
+          "Duration": 0.0015117,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(1)",
+          "Status": "Passed",
+          "Duration": 0.0003591,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(2)",
+          "Status": "Passed",
+          "Duration": 0.0001876,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(3)",
+          "Status": "Passed",
+          "Duration": 0.0001663,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(4)",
+          "Status": "Passed",
+          "Duration": 0.0001611,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpensAdvancesClosesAndReopens",
+          "Status": "Passed",
+          "Duration": 0.0007527,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpenSessionRejectsReplacement",
+          "Status": "Passed",
+          "Duration": 0.0003839,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SessionUsesContentSnapshot",
+          "Status": "Passed",
+          "Duration": 0.0002818,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SkipsBlankLinesWithoutChangingContent",
+          "Status": "Passed",
+          "Duration": 0.0003614,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset",
+          "Status": "Passed",
+          "Duration": 0.000356,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.FoundationSceneRetainsPrefabSources",
+          "Status": "Passed",
+          "Duration": 0.0073658,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent",
+          "Status": "Passed",
+          "Duration": 0.0002449,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences",
+          "Status": "Passed",
+          "Duration": 0.00044,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+          "Status": "Passed",
+          "Duration": 0.0003601,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+          "Status": "Passed",
+          "Duration": 0.0001574,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+          "Status": "Passed",
+          "Duration": 0.0001284,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "final-play": {
+      "status": "completed",
+      "duration": 7.09,
+      "summary": {
+        "total": 100,
+        "passed": 100,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.AppliesConfiguredXYOffset",
+          "Status": "Passed",
+          "Duration": 0.0402553,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.DestroyedTargetKeepsLastPosition",
+          "Status": "Passed",
+          "Duration": 0.0508601,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.FollowsXYAndPreservesInitialZ",
+          "Status": "Passed",
+          "Duration": 0.038251,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.MissingTargetKeepsCameraPosition",
+          "Status": "Passed",
+          "Duration": 0.0437376,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.ReenableResumesWithoutRecapturingDepth",
+          "Status": "Passed",
+          "Duration": 0.0491703,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.SwitchingAndClearingTargetPreservesDepth",
+          "Status": "Passed",
+          "Duration": 0.0478879,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(False)",
+          "Status": "Passed",
+          "Duration": 0.0446359,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(True)",
+          "Status": "Passed",
+          "Duration": 0.0045033,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.ClosingPressDoesNotReopenOrInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0047096,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(False)",
+          "Status": "Passed",
+          "Duration": 0.0055155,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(True)",
+          "Status": "Passed",
+          "Duration": 0.0047365,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DialogueBlocksMovementWorldAndPrompt",
+          "Status": "Passed",
+          "Duration": 0.0049615,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0060807,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0053935,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0059614,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(False)",
+          "Status": "Passed",
+          "Duration": 0.0056797,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(True)",
+          "Status": "Passed",
+          "Duration": 0.0048436,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EmptyDialogueNeverAcquiresControlLock",
+          "Status": "Passed",
+          "Duration": 0.0047309,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EnableRouterSynchronizesAlreadyOpenDialogue",
+          "Status": "Passed",
+          "Duration": 0.0065371,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.FocusLossDuringDialogueIgnoresCommandsUntilRefocused",
+          "Status": "Passed",
+          "Duration": 0.0048396,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"interaction\")",
+          "Status": "Passed",
+          "Duration": 0.0060165,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"movement\")",
+          "Status": "Passed",
+          "Duration": 0.0041284,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0040217,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"inputReader\")",
+          "Status": "Passed",
+          "Duration": 0.0038114,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.OpeningPressDoesNotAdvanceFirstLine",
+          "Status": "Passed",
+          "Duration": 0.0054775,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"data\")",
+          "Status": "Passed",
+          "Duration": 0.0023754,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"speaker\")",
+          "Status": "Passed",
+          "Duration": 0.0009949,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller\")",
+          "Status": "Passed",
+          "Duration": 0.0009834,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0009268,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"npc-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0009104,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOpensThroughSharedInteraction",
+          "Status": "Passed",
+          "Duration": 0.0012336,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(False)",
+          "Status": "Passed",
+          "Duration": 0.0015339,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(True)",
+          "Status": "Passed",
+          "Duration": 0.0010885,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewEnableSynchronizesOpenSession",
+          "Status": "Passed",
+          "Duration": 0.0013601,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewPresentsAndHidesCurrentLine",
+          "Status": "Passed",
+          "Duration": 0.0013703,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.BlockedWorldAndCancelDoNotInteract",
+          "Status": "Passed",
+          "Duration": 0.005817,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+          "Status": "Passed",
+          "Duration": 0.0036008,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+          "Status": "Passed",
+          "Duration": 0.0035772,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0043116,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0034878,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0041242,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0046037,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+          "Status": "Passed",
+          "Duration": 0.0038082,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossDoesNotInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0033762,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractChangesObjectOnlyOnce",
+          "Status": "Passed",
+          "Duration": 0.003575,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+          "Status": "Passed",
+          "Duration": 0.00341,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.MissingRouterDestinationsAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0031198,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+          "Status": "Passed",
+          "Duration": 0.0043671,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+          "Status": "Passed",
+          "Duration": 0.0052441,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+          "Status": "Passed",
+          "Duration": 0.0035407,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+          "Status": "Passed",
+          "Duration": 0.0032795,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OutOfRangeInteractDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.003673,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+          "Status": "Passed",
+          "Duration": 0.0034613,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+          "Status": "Passed",
+          "Duration": 0.0032516,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterReenableDoesNotDuplicateInteraction",
+          "Status": "Passed",
+          "Duration": 0.0030504,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterWithoutMovementStillUnsubscribes",
+          "Status": "Passed",
+          "Duration": 0.0029329,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+          "Status": "Passed",
+          "Duration": 0.0033102,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Passed",
+          "Duration": 1.1787597,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Passed",
+          "Duration": 0.5510237,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Passed",
+          "Duration": 1.096058,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Passed",
+          "Duration": 0.5690669,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Passed",
+          "Duration": 0.8145965,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Passed",
+          "Duration": 0.5714267,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Passed",
+          "Duration": 1.4562042,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.BlockedOrDisabledInteractionCannotDispatch",
+          "Status": "Passed",
+          "Duration": 0.0030546,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.InspectableObjectAlternatesColor",
+          "Status": "Passed",
+          "Duration": 0.0015597,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.MissingPresentationReferencesAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0007551,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptTracksAvailability",
+          "Status": "Passed",
+          "Duration": 0.0741469,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptUpdatesForSameTarget",
+          "Status": "Passed",
+          "Duration": 0.0020362,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.CloserTargetOverridesPreviousSelection",
+          "Status": "Passed",
+          "Duration": 0.0018234,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DenseCandidatesAreNotTruncated",
+          "Status": "Passed",
+          "Duration": 0.0074407,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0008677,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0002828,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0002112,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"collider\")",
+          "Status": "Passed",
+          "Duration": 0.0002029,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"availability\")",
+          "Status": "Passed",
+          "Duration": 0.0002013,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.EqualDistanceKeepsCurrentTarget",
+          "Status": "Passed",
+          "Duration": 0.000598,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.IncludesRangeBoundary",
+          "Status": "Passed",
+          "Duration": 0.0006263,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(True)",
+          "Status": "Passed",
+          "Duration": 0.0010428,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(False)",
+          "Status": "Passed",
+          "Duration": 0.0003165,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MissingPointAndOwnCollidersAreIgnored",
+          "Status": "Passed",
+          "Duration": 0.0005678,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MultipleCollidersInteractOnce",
+          "Status": "Passed",
+          "Duration": 0.0009325,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.NoTargetDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0004542,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.SelectsClosestInRange",
+          "Status": "Passed",
+          "Duration": 0.0006204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.TargetChangedReportsIdentityTransitionsOnce",
+          "Status": "Passed",
+          "Duration": 0.0007033,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.UsesColliderDistanceInsteadOfPivot",
+          "Status": "Passed",
+          "Duration": 0.0003925,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+          "Status": "Passed",
+          "Duration": 0.0061259,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+          "Status": "Passed",
+          "Duration": 0.0096377,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+          "Status": "Passed",
+          "Duration": 0.0008448,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.009377,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.000935,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0006873,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0006655,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0101997,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.009914,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0090361,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0007419,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+          "Status": "Passed",
+          "Duration": 0.0116047,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+          "Status": "Passed",
+          "Duration": 0.0084718,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+          "Status": "Passed",
+          "Duration": 0.00839,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    }
+  },
+  "assetAndSourceSha256": {
+    "AgentScripts/FoundationAssetSetup.cs": "b1f8514ad4fac189e189cf63e328f407c3b21b8fd4020c888fd4b4c05b1b1b7f",
+    "AgentScripts/FoundationSceneSetup.cs": "6ff389bea960d3636e73b770e048be220c4d2535fa7825f5de5d125f1a010f0e",
+    "Assets/Art.meta": "84fcd048d1c2e0ee3aaeee265e2e67e91dac8c83aeafe3628b4a8eaee57a9283",
+    "Assets/Art/Placeholders.meta": "7cbc3c629497278d84af72ad427328d0c9cddf54df089ff1cce652a09bbd5088",
+    "Assets/Art/Placeholders/FoundationSprite.mat": "233c894574d043aeb2f70ce43ade1f35d53666efdeb68b96a7822195c3e8b50d",
+    "Assets/Art/Placeholders/FoundationSprite.mat.meta": "d9521b22fbd1de6e0d81d1e9de97262bc6dbe967a2e31fd554517a4823733112",
+    "Assets/Art/Placeholders/Square.png": "0595759487aa5410592335d71dbad35beb706bffbb0727e52c79c21ece3d26fc",
+    "Assets/Art/Placeholders/Square.png.meta": "f8b6b4a845c48094f6054fb4841e94eeac221f13c9a83d4f47e4233c465097ed",
+    "Assets/Prefabs.meta": "537c2227e76be8cdf4a0d1c8cb03cb3ed0a1f70110ca3611a7bade8e5aab5256",
+    "Assets/Prefabs/Interactables.meta": "d552d1dc904e038e22a347f5921f3d713cec1174729386cf9f54904248740840",
+    "Assets/Prefabs/Interactables/InspectableObject.prefab": "fe8d179405312e750aae365fa460a354efee8436b9f0e61edb5d01f329519c0f",
+    "Assets/Prefabs/Interactables/InspectableObject.prefab.meta": "433838eaa4690cd5842b92462ba20e416fafa6012ac9e8f198659803f69e2a8e",
+    "Assets/Prefabs/NPC.meta": "470b130b43fd87aae2a4489ff0d9524c00f2ebf19dc57821942d73cad2f45d80",
+    "Assets/Prefabs/NPC/Caio.prefab": "f5fc63c23a1c3998ddae2f4e000974b171d7a2d8c3fab7491e678bdc4e5fad22",
+    "Assets/Prefabs/NPC/Caio.prefab.meta": "60b598d709c0541b733e8e6cfb2f7550078fa00e7f7831aa9227969924852780",
+    "Assets/Prefabs/Player.meta": "5462bdc72c2d47843ef3b9d6b25ffb7c2ed9b3b0935009aff952c13b8977f5ab",
+    "Assets/Prefabs/Player/Player.prefab": "5d3ce46d00566fda3f8bdde61f5c39904d4d58ac8047eda9bd8d0ba381c8c123",
+    "Assets/Prefabs/Player/Player.prefab.meta": "b629bb6409c0d20c82fa235e6b15393af65b3759c8043735460fe8fa51c45071",
+    "Assets/Scenes/Foundation.unity": "1d2b073521ceb1dd31a7c96add8d5474ea3b837e364228f6dd3d2ec244b9e7a8",
+    "Assets/Scenes/Foundation.unity.meta": "ae3c7f69dc2ceb0587086d3c50007c2cb48dffcfaa9ac2026d9e344c26a6ab4c",
+    "Assets/ScriptableObjects.meta": "295486227f102bf02cb1ff1427624ffffe34af1027ccb7c9a0426c54b3c69def",
+    "Assets/ScriptableObjects/Dialogue.meta": "d89e5d0f4bc81465dfce1f8138497a78337ed2058aa983325e2eb982ba0648da",
+    "Assets/ScriptableObjects/Dialogue/CaioFoundation.asset": "2597a400c17c2e58ae26638b02833baad2b20b4e0f525b5b0b8fe51139936bb3",
+    "Assets/ScriptableObjects/Dialogue/CaioFoundation.asset.meta": "53aaad4c268a48e047ddd81abf56d20c42cd90a880ce716664a14715cb0f1d0a",
+    "Assets/Tests/EditMode/FoundationPrefabTests.cs": "f3169ee3acbf51b48c3b22ee8897f9c8b4cabd0049424a8e391764f9ba509a4f",
+    "Assets/Tests/EditMode/FoundationPrefabTests.cs.meta": "0e2688fbe6dfec620ae496d53b3e83c6743d2c846e217662f0075bfc5c35684d",
+    "Assets/Tests/EditMode/UltimaChamada.EditMode.Tests.asmdef": "5f81195ecd373def7af19eb666daf28485e951455cd4307c2edc30d3fc896d2a",
+    "Assets/Tests/PlayMode/FoundationSceneTests.cs": "53dc76d60cd39371dcd6e326b4a9ddb0a38bda06724c32215889eb75ad4727ba",
+    "Assets/Tests/PlayMode/FoundationSceneTests.cs.meta": "beed1daa54f9536b215d50c75b651d93eb10e932237cf66fad17b7f56ee852dc"
+  },
+  "captures": {
+    "docs/sprints/evidence/task-05/foundation-1280x720.png": {
+      "width": 1280,
+      "height": 720,
+      "sha256": "86d811d842a4aecee70cf0b0183c31233ab3d7bb24c269f358e2193d164eb99f",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/prompt-1920.png": {
+      "width": 1920,
+      "height": 1080,
+      "sha256": "32eaf6aa941c58016b1fdc5bfe0a34e32afa1480df9f732066caca052d8e59b6",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/foundation-1920x1080.png": {
+      "width": 1920,
+      "height": 1080,
+      "sha256": "54c349c48a25886a78659f9c95b391c3ffc386ec4aafaafe8211da98dd8e9708",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/dialogue-third-1920.png": {
+      "width": 1920,
+      "height": 1080,
+      "sha256": "60c1bf93ac0d647033dbccd1d5d0eb87941e5de34466a41896234d0ecacae1de",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/dialogue-third-720.png": {
+      "width": 1280,
+      "height": 720,
+      "sha256": "3f0915f09530db3b91d86fb99dabb9c8a297c0b0591bd5a2b0c0eab45c33cacf",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/dialogue-second-720.png": {
+      "width": 1280,
+      "height": 720,
+      "sha256": "445e0b60c61c00f2515e8a903debd71afb67671d3e8cf9973398933e284f3b8c",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/foundation-overview.png": {
+      "width": 1920,
+      "height": 1080,
+      "sha256": "fc6bc79ef77d5cdad7b7efafabef2d5b71338ec62ecceed1850416d3c455b87a",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/dialogue-second-1920.png": {
+      "width": 1920,
+      "height": 1080,
+      "sha256": "fa79b82a550c6125fdc0802b563bf3788b2ac79c7972c646df395fb5237edc86",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    },
+    "docs/sprints/evidence/task-05/prompt-720.png": {
+      "width": 1280,
+      "height": 720,
+      "sha256": "5d893d7175495479878359fcb6e121d16448d00e71c22b5bdf8532db53099ba2",
+      "source": "screen; actual Game View viewport at matching resolution; inspected with view_image"
+    }
+  },
+  "livePhysicsAndCamera": {
+    "method": "Native InputSystem virtual keyboard, real Play Mode physics/render frames",
+    "cases": [
+      {
+        "direction": "(1.00, 0.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.079999,
+        "passed": true
+      },
+      {
+        "direction": "(-1.00, 0.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.079999,
+        "passed": true
+      },
+      {
+        "direction": "(0.00, 1.00)",
+        "contactDistance": -0.00500011444,
+        "retreatDistance": 1.07999957,
+        "passed": true
+      },
+      {
+        "direction": "(0.00, -1.00)",
+        "contactDistance": -0.005000353,
+        "retreatDistance": 1.07999921,
+        "passed": true
+      },
+      {
+        "direction": "(1.00, 1.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.079999,
+        "passed": true
+      },
+      {
+        "direction": "(-1.00, 1.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.079999,
+        "passed": true
+      },
+      {
+        "direction": "(1.00, -1.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.07999849,
+        "passed": true
+      },
+      {
+        "direction": "(-1.00, -1.00)",
+        "contactDistance": -0.00500023365,
+        "retreatDistance": 1.07999849,
+        "passed": true
+      }
+    ],
+    "maxRenderedCameraError": 0.0,
+    "renderedSamples": 616,
+    "completed": true,
+    "passed": true
+  },
+  "firstLiveProbeFailure": {
+    "method": "Native InputSystem virtual keyboard, real Play Mode physics/render frames",
+    "cases": [
+      {
+        "direction": "(1.00, 0.00)",
+        "contactDistance": 0.6799998,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(-1.00, 0.00)",
+        "contactDistance": 0.6799998,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(0.00, 1.00)",
+        "contactDistance": 0.679999948,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(0.00, -1.00)",
+        "contactDistance": 0.6799998,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(1.00, 1.00)",
+        "contactDistance": 0.969949365,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(-1.00, 1.00)",
+        "contactDistance": 0.969949365,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(1.00, -1.00)",
+        "contactDistance": 0.969949245,
+        "retreatDistance": 0.0,
+        "passed": false
+      },
+      {
+        "direction": "(-1.00, -1.00)",
+        "contactDistance": 0.969949245,
+        "retreatDistance": 0.0,
+        "passed": false
+      }
+    ],
+    "maxRenderedCameraError": 0.0,
+    "renderedSamples": 586,
+    "completed": true,
+    "passed": false
+  },
+  "liveProbeSource": "using System;\nusing System.Collections.Generic;\nusing System.IO;\nusing UnityEditor;\nusing UnityEngine;\nusing UnityEngine.InputSystem;\nusing UnityEngine.InputSystem.LowLevel;\nusing UnityEngine.Rendering;\nusing UltimaChamada.Player;\nusing UltimaChamada.Dialogue;\n\npublic static class FoundationLiveProbe\n{\n    [Serializable] public class Row { public string direction; public float contactDistance, retreatDistance; public bool passed; }\n    [Serializable] public class Report { public string method=\"Native InputSystem virtual keyboard, real Play Mode physics/render frames\"; public List<Row> cases=new List<Row>(); public float maxRenderedCameraError; public int renderedSamples; public bool completed, passed; }\n    private static PlayerInputReader reader;\n    private static PlayerMovement movement;\n    private static Rigidbody2D body;\n    private static BoxCollider2D obstacle;\n    private static InputActionAsset controls;\n    private static InputDevice[] originalDevices;\n    private static InputSettings.UpdateMode originalMode;\n    private static Keyboard keyboard;\n    private static InputSettings.EditorInputBehaviorInPlayMode originalEditorBehavior;\n    private static InputSettings.BackgroundBehavior originalBackground;\n    private static Report report;\n    private static int index, stage, frame;\n    private static float began;\n    private static Vector2 contact;\n    private static readonly Vector2[] directions={Vector2.right,Vector2.left,Vector2.up,Vector2.down,new Vector2(1,1),new Vector2(-1,1),new Vector2(1,-1),new Vector2(-1,-1)};\n    public static string Start()\n    {\n        if(!EditorApplication.isPlaying) throw new Exception(\"Play Mode required\");\n        reader=UnityEngine.Object.FindAnyObjectByType<PlayerInputReader>();\n        movement=reader.GetComponent<PlayerMovement>();body=reader.GetComponent<Rigidbody2D>();\n        UnityEngine.Object.FindAnyObjectByType<DialogueController>().Close();\n        obstacle=GameObject.Find(\"CentralObstacle\").GetComponent<BoxCollider2D>();\n        var reference=(InputActionReference)new SerializedObject(reader).FindProperty(\"moveAction\").objectReferenceValue;\n        controls=reference.action.actionMap.asset;\n        originalDevices=controls.devices.HasValue ? controls.devices.Value.ToArray() : null;\n        originalMode=InputSystem.settings.updateMode;\n        originalEditorBehavior=InputSystem.settings.editorInputBehaviorInPlayMode;\n        originalBackground=InputSystem.settings.backgroundBehavior;\n        InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;\n        InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;\n        keyboard=InputSystem.AddDevice<Keyboard>(\"FoundationLiveProbeKeyboard\");\n        controls.devices=new InputDevice[]{keyboard};\n        InputSystem.settings.updateMode=InputSettings.UpdateMode.ProcessEventsManually;\n        reader.SendMessage(\"OnApplicationFocus\",true);\n        report=new Report();index=0;stage=0;frame=-1;\n        RenderPipelineManager.endCameraRendering+=Rendered;\n        EditorApplication.update+=Tick;\n        BeginCase();\n        return \"Live eight-direction collision/retreat probe started\";\n    }\n    private static void Keys(Vector2 direction)\n    {\n        var keys=new List<Key>();\n        if(direction.x>0)keys.Add(Key.D);if(direction.x<0)keys.Add(Key.A);\n        if(direction.y>0)keys.Add(Key.W);if(direction.y<0)keys.Add(Key.S);\n        InputSystem.QueueStateEvent(keyboard,new KeyboardState(keys.ToArray()));InputSystem.Update();\n    }\n    private static void BeginCase()\n    {\n        var d=directions[index];Keys(Vector2.zero);\n        var start=new Vector2(d.x==0?0:Mathf.Sign(d.x)*2.6f,-2+(d.y==0?0:Mathf.Sign(d.y)*2.1f));\n        body.position=start;body.transform.position=start;body.linearVelocity=Vector2.zero;Physics2D.SyncTransforms();\n        Keys(-d);began=Time.fixedTime;stage=0;\n    }\n    private static void Tick()\n    {\n        if(!EditorApplication.isPlaying){ Finish(false);return; }\n        if(Time.frameCount==frame)return;frame=Time.frameCount;\n        if(Time.fixedTime-began<(stage==0?0.8f:0.35f))return;\n        if(stage==0)\n        {\n            contact=body.position;\n            var distance=body.GetComponent<BoxCollider2D>().Distance(obstacle).distance;\n            report.cases.Add(new Row{direction=directions[index].ToString(),contactDistance=distance,passed=distance>=-0.05f && distance<0.15f});\n            Keys(directions[index]);began=Time.fixedTime;stage=1;\n        }\n        else\n        {\n            var row=report.cases[index];row.retreatDistance=Vector2.Dot(body.position-contact,directions[index].normalized);row.passed &= row.retreatDistance>0.2f;\n            index++;if(index==directions.Length){Finish(true);return;}BeginCase();\n        }\n    }\n    private static void Rendered(ScriptableRenderContext context,Camera camera)\n    {\n        if(camera.name!=\"Main Camera\" || Time.fixedTime-began<0.2f)return;\n        report.maxRenderedCameraError=Mathf.Max(report.maxRenderedCameraError,Vector2.Distance(camera.transform.position,body.transform.position));\n        report.renderedSamples++;\n    }\n    private static void Finish(bool complete)\n    {\n        EditorApplication.update-=Tick;RenderPipelineManager.endCameraRendering-=Rendered;\n        if(keyboard!=null && keyboard.added)Keys(Vector2.zero);\n        if(controls!=null)controls.devices=originalDevices;\n        if(keyboard!=null && keyboard.added)InputSystem.RemoveDevice(keyboard);\n        InputSystem.settings.updateMode=originalMode;\n        InputSystem.settings.editorInputBehaviorInPlayMode=originalEditorBehavior;\n        InputSystem.settings.backgroundBehavior=originalBackground;\n        report.completed=complete;report.passed=complete && report.renderedSamples>0 && report.maxRenderedCameraError<0.05f;\n        foreach(var row in report.cases)report.passed &= row.passed;\n        if(body!=null){body.position=new Vector2(-5,0);body.transform.position=new Vector3(-5,0);body.linearVelocity=Vector2.zero;}\n        File.WriteAllText(\".superpowers/sdd/2026-10-15-sprint-01-task-05-foundation-scene/live-probe.json\",Newtonsoft.Json.JsonConvert.SerializeObject(report,Newtonsoft.Json.Formatting.Indented));\n    }\n}\n",
+  "reentry": [
+    {
+      "cycle": 1,
+      "closed": true,
+      "control": true,
+      "position": "(-5.00, 0.00, 0.00)",
+      "originalColor": true,
+      "firstLine": ""
+    },
+    {
+      "cycle": 2,
+      "closed": true,
+      "control": true,
+      "position": "(-5.00, 0.00, 0.00)",
+      "originalColor": true,
+      "firstLine": ""
+    }
+  ],
+  "console": {
+    "entries": [],
+    "cursor": 458,
+    "session": "915cc08397b84eceaecf34b25fa39706",
+    "returned": 0,
+    "dropped": false,
+    "reset": false,
+    "counts": {
+      "error": 48,
+      "warn": 35,
+      "log": 375
+    },
+    "groundTruth": {
+      "sampledUtc": "2026-10-16T02:01:01.62871Z",
+      "ageMs": 43,
+      "compilationFailed": false,
+      "compiling": false,
+      "consoleErrors": 0,
+      "consoleWarnings": 0,
+      "consoleLogs": 12,
+      "seeded": true
+    }
+  },
+  "review": "independent review pending",
+  "limitations": [
+    "No physical human keyboard acceptance performed; virtual key events and live API exercise recorded",
+    "Subjective camera comfort and final team acceptance remain task 6; measured rendered XY error was 0 over 616 live samples",
+    "No standalone build executed; only Editor verified"
+  ]
+}

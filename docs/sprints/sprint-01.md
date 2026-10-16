@@ -1,6 +1,6 @@
 # Sprint 1 — Fundação
 
-Status: spec aprovada em 2026-10-15; tarefas 1 a 4 autorizadas e implementadas por execução nativa. Componentes e diálogo com testes aprovados; aceite visual/integrado na tarefa 5. Tarefas 5 e 6 pendentes.
+Status: spec aprovada em 2026-10-15; tarefas 1 a 5 autorizadas e implementadas por execução nativa. Foundation com testes e inspeção visual assistida; roteiro humano e aceite da equipe na tarefa 6.
 Objetivo: andar, interagir e conversar em uma cena de teste.
 Contrato de comportamento: `../specs/sprint-01-foundation.md`.
 Plano: [Implementação da fundação](../superpowers/plans/2026-10-15-sprint-01-foundation.md).
@@ -15,7 +15,7 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 | S01-02 | Câmera acompanhando player | S01-CAM | S01-01 | Implementado; 6/6 testes da câmera; aceite visual na tarefa 5 |
 | S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Implementado e testado com NPC/diálogo; aceite visual na tarefa 5 |
 | S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Implementado; 39 casos novos aprovados; aceite visual na tarefa 5 |
-| S01-05 | Cena Foundation e prefabs integrados | S01-INTG | S01-01 a S01-04 | Não iniciado |
+| S01-05 | Cena Foundation e prefabs integrados | S01-INTG | S01-01 a S01-04 | Implementado; 17/17 EditMode + 100/100 PlayMode; revisão independente em andamento |
 | S01-06 | Evidências de aceite e revisão | Todos | S01-05 | Não iniciado |
 
 ## Definition of Ready
@@ -49,7 +49,9 @@ Tarefa 3: [registro de execução](sprint-01-task-03-progress.md) e [relatório 
 
 Tarefa 4: [registro de execução](sprint-01-task-04-progress.md) e [relatório dos testes](sprint-01-task-04-evidence.json). RED/GREEN de sessão, NPC/view e entrada; regressão completa **13/13 EditMode + 93/93 PlayMode**. S01-DIA e bloqueio/prompt S01-INT têm evidência automatizada; revisão independente concluída sem achados. Cena/prefabs, legibilidade final e roteiro integrado na tarefa 5.
 
-O roteiro manual da cena integrada ainda não foi executado, pois depende da tarefa 5. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
+Tarefa 5: [registro](sprint-01-task-05-progress.md) e [evidências](sprint-01-task-05-evidence.json). Foundation/prefabs persistidos; 8/8 verificações ao vivo de faces/cantos, duas reentradas e UI nas duas resoluções. Regressão 17/17 EditMode + 100/100 PlayMode. Revisão independente em andamento.
+
+A verificação assistida da cena integrada foi executada na tarefa 5; o roteiro humano completo e o aceite da equipe permanecem na tarefa 6. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
 
 Ao validar, registrar requisito, teste/roteiro, resultado, versão do Editor, data, revisão testada e defeitos restantes. Resultados esperados não contam como testes executados. Evidências automatizadas e manuais se complementam.
 

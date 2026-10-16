@@ -1,6 +1,6 @@
 # Tarefa 5 — Cena Foundation e prefabs integrados Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Entregar Foundation editável e jogável diretamente no Editor, com três prefabs, conteúdo de Caio, referências válidas e evidências de recarga, entrada e apresentação (S01-INTG; integração de S01-MOV/CAM/INT/DIA).
 
@@ -10,7 +10,7 @@
 
 **Spec:** [S01-INTG e critérios integrados](../../specs/sprint-01-foundation.md), aprovados em 2026-10-15; [tarefa 5 do plano da sprint](2026-10-15-sprint-01-foundation.md#tarefa-5--cena-e-prefabs-integrados-s01-05--s01-intg). Ler AGENTS.md, README, visão do produto e backlog da sprint antes da execução.
 
-Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Implementação em andamento; resultados serão registrados em docs/sprints/sprint-01-task-05-progress.md. Valores de composição abaixo são propostas técnicas para esta demonstração, sem definir arte, balanceamento ou plataforma final do MVP.
+Status: execução autorizada pelo usuário em 2026-10-15, método nativo. Etapas 1/2 implementadas em 6ff1a9e/f258c6f; verificações da etapa 3 executadas (17/17 EditMode + 100/100 PlayMode), revisão independente pendente. [Evidências e ajustes de execução](../../sprints/sprint-01-task-05-progress.md). Valores de composição abaixo são propostas técnicas para esta demonstração, sem definir arte, balanceamento ou plataforma final do MVP.
 
 ## Global Constraints
 
@@ -93,8 +93,8 @@ Cada asset/pasta nova em Assets inclui `.meta` gerado pelo Unity. Não criar asm
 
 **Consome:** componentes existentes, subassets InputActionReference e TMP. **Produz:** placeholders, CaioFoundation e três prefabs com dependências internas completas e slots de cena documentados.
 
-- [ ] Conferir Git/stage e ferramentas; ler TDD/Unity CLI/uGUI. Preservar checkout acordado para Editor aberto, confirmar projeto/versão/cena salva, habilitar auto-tick e executar baseline completa editor/playmode. **Expected:** instância correta e regressão sem falhas; números históricos não substituem resultado atual.
-- [ ] Escrever FoundationPrefabTests antes da autoria. Carregar assets por AssetDatabase; referências via SerializedObject/PrefabUtility, sem parsing de YAML. Casos:
+- [x] Conferir Git/stage e ferramentas; ler TDD/Unity CLI/uGUI. Preservar checkout acordado para Editor aberto, confirmar projeto/versão/cena salva, habilitar auto-tick e executar baseline completa editor/playmode. **Expected:** instância correta e regressão sem falhas; números históricos não substituem resultado atual.
+- [x] Escrever FoundationPrefabTests antes da autoria. Carregar assets por AssetDatabase; referências via SerializedObject/PrefabUtility, sem parsing de YAML. Casos:
 
 | Teste | Assertions do contrato |
 | --- | --- |
@@ -102,18 +102,18 @@ Cada asset/pasta nova em Assets inclui `.meta` gerado pelo Unity. Não criar asm
 | `NpcAndObjectPrefabsKeepReusableContent` | Caio aponta para conteúdo persistido válido, collider habilitado, slot controller externo; objeto aponta para renderer interno com sprite/material válidos e cor inicial distinta de amarelo. Nenhum Missing Script nos três prefabs. |
 | `CaioContentPlaysWithoutMutatingAsset` | Abrir conteúdo real num controlador temporário mostra as três falas na ordem acima, fecha e reabre na primeira; Speaker=Caio e conteúdo original permanece inalterado. EditMode chama só APIs públicas, sem simular callbacks físicos. |
 
-- [ ] Executar RED: `unity command run_tests --mode editor --filter FoundationPrefabTests --async_tests true --caller plugin --skill unity-cli --format json`; aguardar test_status completo. **Expected:** assertions de assets/configuração ausentes; zero testes ou erro de compilação não contam como RED.
-- [ ] Escrever e executar FoundationAssetSetup.CreateReusableAssets pelo Editor; criar pastas/metas, assets e prefabs conforme contrato. Reabrir assets salvos para conferir persistência e ausência de referências temporárias.
-- [ ] Repetir a fixture. **Expected:** todos os casos aprovados e compilação sem erros. Auditar assets/metas e diff seletivo; não incluir pacotes/configurações locais.
-- [ ] Commit seletivo dos arquivos desta etapa: `feat: add reusable foundation prefabs`. Registrar comando, resultado e revisão no ledger.
+- [x] Executar RED: `unity command run_tests --mode editor --filter FoundationPrefabTests --async_tests true --caller plugin --skill unity-cli --format json`; aguardar test_status completo. **Expected:** assertions de assets/configuração ausentes; zero testes ou erro de compilação não contam como RED.
+- [x] Escrever e executar FoundationAssetSetup.CreateReusableAssets pelo Editor; criar pastas/metas, assets e prefabs conforme contrato. Reabrir assets salvos para conferir persistência e ausência de referências temporárias.
+- [x] Repetir a fixture. **Expected:** todos os casos aprovados e compilação sem erros. Auditar assets/metas e diff seletivo; não incluir pacotes/configurações locais.
+- [x] Commit seletivo dos arquivos desta etapa: `feat: add reusable foundation prefabs`. Registrar comando, resultado e revisão no ledger.
 
 ## Task 2: Foundation ligada e fluxo real da cena
 
 **Consome:** Task 1 e APIs existentes. **Produz:** Foundation.unity abrível diretamente, referências compartilhadas e integração automatizada comprovada.
 
-- [ ] Criar FoundationSceneTests com InputTestFixture, teclado virtual e UnitySetUp/UnityTearDown. Guardar/restaurar settings e dispositivos. Carregar por `EditorSceneManager.LoadSceneAsyncInPlayMode("Assets/Scenes/Foundation.unity", new LoadSceneParameters(LoadSceneMode.Single))`, sem Build Settings. Validar SceneAsset antes de carregar para RED por assertion, sem exceção do loader.
-- [ ] Resolver componentes somente nos roots da cena carregada; buscas são infraestrutura de teste, não código de produção. Usar referências reais salvas de Input, não substituir o leitor por outro mock. Após carga/refoco, manter updates manuais de Input; Press/Release síncronos para despacho, frames/física reais para movimento/câmera. Rebuscar componentes após reload; não usar wrappers destruídos. No teardown, desabilitar/descarregar os atores antes de base.TearDown do InputTestFixture; criar uma cena runtime vazia de apoio se necessário para não tentar descarregar a última cena. Descarregar somente a Foundation de teste, sem salvar mutações; a saída do Play Mode preserva a cena original do Editor.
-- [ ] Escrever todos os casos abaixo antes de montar Foundation e executar RED da fixture. **Expected:** cena ausente detectada por assertions. Implementar a montagem somente após ler o resultado.
+- [x] Criar FoundationSceneTests com teclado virtual no Input System real e preparação/carga/restauração em UnitySetUp/UnityTearDown (ajuste de execução: a ordem UnitySetUp→SetUp NUnit foi comprovada no runner; ver registro). Guardar/restaurar settings e dispositivos. Carregar por `EditorSceneManager.LoadSceneAsyncInPlayMode("Assets/Scenes/Foundation.unity", new LoadSceneParameters(LoadSceneMode.Single))`, sem Build Settings. Validar SceneAsset antes de carregar para RED por assertion, sem exceção do loader.
+- [x] Resolver componentes somente nos roots da cena carregada; buscas são infraestrutura de teste, não código de produção. Usar referências reais salvas de Input, não substituir o leitor por outro mock. Após carga/refoco, manter updates manuais de Input; Press/Release síncronos para despacho, frames/física reais para movimento/câmera. Rebuscar componentes após reload; não usar wrappers destruídos. No teardown, desabilitar/descarregar os atores antes de restaurar dispositivos/settings da fixture; criar uma cena runtime vazia de apoio se necessário para não tentar descarregar a última cena. Descarregar somente a Foundation de teste, sem salvar mutações; a saída do Play Mode preserva a cena original do Editor.
+- [x] Escrever todos os casos abaixo antes de montar Foundation e executar RED da fixture. **Expected:** cena ausente detectada por assertions. Implementar a montagem somente após ler o resultado.
 
 | Teste | Sequência e assertions |
 | --- | --- |
@@ -125,22 +125,22 @@ Cada asset/pasta nova em Assets inclui `.meta` gerado pelo Unity. Não criar asm
 | `ReloadResetsTransientState` | Alterar cor do objeto e deixar conversa aberta na segunda fala; recarregar por caminho. Sessão fechada, painel oculto, velocidade zero, Player(-5,0), cor inicial e conteúdo asset inalterado. Nova conversa começa na primeira fala, avança uma por E e fecha normalmente. |
 | `EnableDisableDoesNotDuplicateInput` | Repetir dois ciclos de reader/router na cena carregada; depois E gera exatamente 1 abertura, 3 eventos de fala ao completar e 1 fechamento. Para contagem de chamadas ao mundo, substituir apenas na instância transitória InspectableObject por InteractionTestTarget existente: exigir Calls=1 e depois 2, sem salvar cena/asset. |
 
-- [ ] Executar RED: `unity command run_tests --mode playmode --filter FoundationSceneTests --async_tests true --caller plugin --skill unity-cli --format json`; aguardar resultado por caso antes de criar cena.
-- [ ] Escrever/executar FoundationSceneSetup.CreateScene pelo Editor e preencher contrato de cena/UI. Instanciar prefabs, atribuir dependências antes de ativar, persistir overrides e salvar. Reabrir cena salva e inspecionar referências, vínculos dos prefabs e painéis inicialmente ocultos.
-- [ ] Repetir FoundationSceneTests. **Expected:** todos os casos aprovados, zero ignorados/inconclusivos inesperados e nenhum erro de Console introduzido. Corrigir falhas de composição no Editor; defeitos runtime exigem reprodução RED→GREEN e registro do desvio.
-- [ ] Commit seletivo: `feat: integrate foundation test scene`. Registrar os resultados antes de avançar.
+- [x] Executar RED: `unity command run_tests --mode playmode --filter FoundationSceneTests --async_tests true --caller plugin --skill unity-cli --format json`; aguardar resultado por caso antes de criar cena.
+- [x] Escrever/executar FoundationSceneSetup.CreateScene pelo Editor e preencher contrato de cena/UI. Instanciar prefabs, atribuir dependências antes de ativar, persistir overrides e salvar. Reabrir cena salva e inspecionar referências, vínculos dos prefabs e painéis inicialmente ocultos.
+- [x] Repetir FoundationSceneTests. **Expected:** todos os casos aprovados, zero ignorados/inconclusivos inesperados e nenhum erro de Console introduzido. Corrigir falhas de composição no Editor; defeitos runtime exigem reprodução RED→GREEN e registro do desvio.
+- [x] Commit seletivo: `feat: integrate foundation test scene`. Registrar os resultados antes de avançar.
 
 ## Task 3: Apresentação, reentrada e entrega verificadas
 
 **Consome:** Foundation salva e fixtures verdes. **Produz:** evidências visuais/integradas da tarefa, documentação de uso e revisão final. Não encerra automaticamente a tarefa 6 nem o aceite da equipe.
 
-- [ ] Abrir Foundation diretamente, entrar em Play Mode e verificar identificação de player/NPC/objeto, instruções, chão/limites/obstáculo, alcance/prompt e conversa completa em português. Andar contra faces/cantos e recuar; observar câmera em movimento contínuo, diagonais e soltura. Exercitar conclusão/Escape e retorno dos controles. **Expected:** alvos reconhecíveis, nenhum atravessamento/softlock e acompanhamento sem tremor perceptível.
-- [ ] Validar Game View em **1920×1080 e 1280×720**. Em cada tamanho, inspecionar as três falas, nome, instruções de E/Escape e prompt, sem clipping/glyph ausente/sobreposição que impeça leitura. Registrar dimensão efetiva, viewport e texto testado. Não tratar contagem de chars ou screenshot redimensionado como aceite visual.
-- [ ] Salvar capturas `foundation-1920x1080.png` e `foundation-1280x720.png` com a fala mais extensa e instruções visíveis; acrescentar captura extra caso outro estado revele problema. Capturar a Game View real incluindo Canvas overlay (por ScreenCapture em Play Mode ou ferramenta suportada que o inclua). A implementação instalada de screenshot do Pipeline usa Camera.Render em RenderTexture; **não presumir que mostra Screen Space Overlay**. Confirmar dimensões e UI nas imagens e inspecioná-las com view_image.
-- [ ] Descobrir os comandos suportados antes de definir resolução/captura; não inventar flags. Não recorrer à reflexão privada do Editor nem mudar o Canvas salvo só para a imagem parecer correta. Se não houver controle suportado do tamanho, orientar seleção da resolução na Game View e registrar essa dependência; se uma verificação não puder ser realizada, deixá-la explicitamente pendente.
-- [ ] Sair/entrar em Play Mode duas vezes e reabrir Foundation do disco: diálogo fechado, objeto na cor inicial, prompt só com alvo e cada novo E inicia/avança uma vez. Registrar que a reentrada real no Editor foi executada; teste de reload não a substitui. Repetir smoke de conversa após a reabertura, preservando outras cenas.
-- [ ] Executar regressão completa editor e playmode separadamente sobre a composição final. **Expected:** todos aprovados, sem falhas/ignorados/inconclusivos inesperados; arquivar relatório por caso e revisão/hash dos assets testados. Não repetir suíte após mudança apenas documental.
-- [ ] Consultar compilação/Console, auditar Missing Scripts, referências finais, GUIDs/metas e stage. Preservar alterações globais do usuário; se Editor reserializar arquivo inicialmente limpo, registrar e restaurar apenas bytes prévios comprovados. Erros históricos/externos não são defeitos novos, mas devem ser descritos.
+- [x] Abrir Foundation diretamente, entrar em Play Mode e verificar identificação de player/NPC/objeto, instruções, chão/limites/obstáculo, alcance/prompt e conversa completa em português. Andar contra faces/cantos e recuar; observar câmera em movimento contínuo, diagonais e soltura. Exercitar conclusão/Escape e retorno dos controles. **Expected:** alvos reconhecíveis, nenhum atravessamento/softlock e acompanhamento sem tremor perceptível.
+- [x] Validar Game View em **1920×1080 e 1280×720**. Em cada tamanho, inspecionar as três falas, nome, instruções de E/Escape e prompt, sem clipping/glyph ausente/sobreposição que impeça leitura. Registrar dimensão efetiva, viewport e texto testado. Não tratar contagem de chars ou screenshot redimensionado como aceite visual.
+- [x] Salvar capturas `foundation-1920x1080.png` e `foundation-1280x720.png` com a fala mais extensa e instruções visíveis; acrescentar captura extra caso outro estado revele problema. Capturar a Game View real incluindo Canvas overlay (por ScreenCapture em Play Mode ou ferramenta suportada que o inclua). A implementação instalada de screenshot do Pipeline usa Camera.Render em RenderTexture; **não presumir que mostra Screen Space Overlay**. Confirmar dimensões e UI nas imagens e inspecioná-las com view_image.
+- [x] Descobrir os comandos suportados antes de definir resolução/captura; não inventar flags. Não recorrer à reflexão privada do Editor nem mudar o Canvas salvo só para a imagem parecer correta. Se não houver controle suportado do tamanho, orientar seleção da resolução na Game View e registrar essa dependência; se uma verificação não puder ser realizada, deixá-la explicitamente pendente.
+- [x] Sair/entrar em Play Mode duas vezes e reabrir Foundation do disco: diálogo fechado, objeto na cor inicial, prompt só com alvo e cada novo E inicia/avança uma vez. Registrar que a reentrada real no Editor foi executada; teste de reload não a substitui. Repetir smoke de conversa após a reabertura, preservando outras cenas.
+- [x] Executar regressão completa editor e playmode separadamente sobre a composição final. **Expected:** todos aprovados, sem falhas/ignorados/inconclusivos inesperados; arquivar relatório por caso e revisão/hash dos assets testados. Não repetir suíte após mudança apenas documental.
+- [x] Consultar compilação/Console, auditar Missing Scripts, referências finais, GUIDs/metas e stage. Preservar alterações globais do usuário; se Editor reserializar arquivo inicialmente limpo, registrar e restaurar apenas bytes prévios comprovados. Erros históricos/externos não são defeitos novos, mas devem ser descritos.
 - [ ] Fazer a revisão independente final exigida pelo método nativo. Corrigir achados relevantes na rodada definida pela skill com reprodução RED→GREEN/regressão, sem assumir aprovação antes do parecer. Atualizar README com caminho da cena, controles e dependências; backlog e planos somente com evidência. Guardar registros/capturas da tarefa 5, mantendo `sprint-01-evidence.md` e conclusão formal da sprint na tarefa 6.
 - [ ] Commit seletivo de evidências/documentação e ajustes visuais próprios: `docs: record foundation scene verification` (ou commit de correção apropriado se houver código/assets alterados). Manter branch e arquivos alheios; sem push/merge. Registrar qualquer verificação manual pendente sem declarar S01-INTG integralmente aceito.
 
@@ -155,5 +155,5 @@ Antes de alterar a cena ativa ou iniciar Test Runner, garantir que o trabalho do
 - S01-INTG mapeado: conteúdo/prefabs na Task 1, cena/grafo/recarga na Task 2, abertura direta/UI/Console e evidências na Task 3. MOV/CAM/INT/DIA exercitados nos componentes reais e no smoke visual, sem criar sistemas novos.
 - Os cinco focos têm testes ou observação/captura explícita. Input persistente, overrides, root filho, controlador único e reentrada são tratados; não há dependência de Build Settings ou arquivo de conexão dentro do commit.
 - Task 1 → Task 2 consome os caminhos/slots documentados; Task 2 → Task 3 consome Foundation editável. Os títulos Task N permitem o parser SDD; método nativo segue a decisão anterior da sessão.
-- Plano revisado pelo autor quanto a escopo, assinaturas, cobertura e ausência de placeholders. Nenhum código, prefab, cena ou teste foi criado/executado nesta rodada de planejamento.
-- Revisar este plano antes de autorizar execução. As escolhas de montagem são propostas desta tarefa; a spec de comportamento permanece aprovada e inalterada.
+- Plano revisado pelo autor quanto a escopo, assinaturas, cobertura e ausência de placeholders. Autorrevisão original foi documental; execução e evidências posteriores constam no registro da tarefa.
+- Execução autorizada nesta sessão; alterações de infraestrutura da fixture estão registradas, sem alterar a spec de comportamento.
