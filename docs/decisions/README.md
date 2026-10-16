@@ -7,5 +7,6 @@ Uma decisão deve conter: identificador `ADR-NNN`, data, status, contexto, escol
 Status permitidos: proposta, aceita, substituída ou rejeitada. Se uma decisão for substituída, indique o documento sucessor e preserve o histórico.
 
 - [ADR-001 — Fundação da sprint 1](ADR-001-sprint-01-foundation.md): aceita com a aprovação da spec em 2026-10-15.
+- [ADR-002 — Política de triggers na interação](ADR-002-interaction-trigger-query-policy.md): aceita pelo usuário durante a tarefa 3; preservar queriesHitTriggers e testar a política observada do Editor.
 
 A versão atual do Unity e os pacotes existentes são fatos observados do repositório, não escolhas novas feitas pelo agente.

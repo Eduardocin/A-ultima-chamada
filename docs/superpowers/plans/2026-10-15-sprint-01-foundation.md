@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: tarefas 1 e 2 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Tarefa 2 com testes aprovados; aceite visual da câmera na tarefa 5. Tarefas 3 a 6 permanecem pendentes. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md` e `docs/sprints/sprint-01-task-02-progress.md`.
+Status do plano: tarefas 1 a 3 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Tarefa 2 com testes aprovados; aceite visual da câmera na tarefa 5. Tarefas 4 a 6 permanecem pendentes; integração de interação com diálogo e aceite visual nas tarefas 4/5. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md`, `docs/sprints/sprint-01-task-02-progress.md` e `docs/sprints/sprint-01-task-03-progress.md`.
 
 ## Global Constraints
 
@@ -40,12 +40,12 @@ Status do plano: tarefas 1 e 2 autorizadas pelo usuário em 2026-10-15 e impleme
 - Movimento padrão de 3 unidades/s e alcance padrão de 1,25 unidade, ambos configuráveis. Tolerâncias de teste: velocidade `0,001`, distância de física `0,05` unidade. Estes são valores de partida do plano, não requisitos de balanceamento do produto.
 - Física do player: Rigidbody2D dinâmico, gravidade zero, rotação Z congelada, interpolação e detecção contínua. Atualizar velocidade em FixedUpdate e zerá-la imediatamente ao bloquear controles.
 - Câmera sem suavização nesta sprint: acompanhar XY em LateUpdate com profundidade inicial preservada, alvo interpolado e offset XY configurável.
-- Alcance usa a menor distância entre InteractionPoint e o collider do candidato, incluindo o limite. Deduplicar por componente interativo; em empate manter o alvo atual válido, depois usar InstanceID como desempate estável durante a sessão.
+- Alcance usa a menor distância entre InteractionPoint e o collider do candidato, incluindo o limite. Deduplicar por componente interativo; em empate manter o alvo atual válido, depois usar EntityId como desempate estável durante a sessão (GetInstanceID é obsoleto com erro neste Editor). Triggers seguem queriesHitTriggers, conforme ADR-002 aprovada; a implementação preserva essa configuração.
 - uGUI com Canvas Scaler (referência 1920×1080), texto dinâmico com quebra de linha e painel capaz de acomodar as falas do protótipo. A resolução é uma referência de layout desta cena, não uma definição da plataforma final.
 
 ## Estrutura e contratos
 
-Um assembly runtime `Assets/Scripts/UltimaChamada.Runtime.asmdef` referencia Input System e uGUI. Testes usam `UltimaChamada.EditMode.Tests` e `UltimaChamada.PlayMode.Tests`, com referência ao runtime e Test Framework; os de entrada também referenciam a infraestrutura de testes do Input System disponível no pacote instalado. Não alterar os assemblies do template.
+Um assembly runtime `Assets/Scripts/UltimaChamada.Runtime.asmdef` referencia Input System, uGUI e TextMeshPro já instalado. Testes usam `UltimaChamada.EditMode.Tests` e `UltimaChamada.PlayMode.Tests`, com referência ao runtime e Test Framework; os de entrada também referenciam a infraestrutura de testes do Input System disponível no pacote instalado. Não alterar os assemblies do template.
 
 | Área | Arquivos a criar | Responsabilidade |
 | --- | --- | --- |
@@ -102,6 +102,8 @@ Detalhamento autorizado: [plano da tarefa 2](2026-10-15-sprint-01-task-02-camera
 
 ### Tarefa 3 — Interação comum e prompt (S01-03 / S01-INT)
 
+Detalhamento autorizado: [plano da tarefa 3](2026-10-15-sprint-01-task-03-interaction.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-03-progress.md). Integração NPC/diálogo e Foundation nas tarefas 4/5.
+
 **Files:** criar os arquivos de Interaction e InteractionPromptView da tabela; criar `Assets/Tests/PlayMode/PlayerInteractionTests.cs`; modificar `FoundationInputRouter.cs`.
 
 **Interfaces:**
@@ -111,12 +113,12 @@ Detalhamento autorizado: [plano da tarefa 2](2026-10-15-sprint-01-task-02-camera
 - Produz `InspectableObject : MonoBehaviour, IInteractable`, com alternância de cor observável em cada Interact e texto `Examinar objeto`.
 - Roteador consome `PlayerInteraction.TryInteract()` uma vez por evento de E.
 
-- [ ] Escrever `SelectsClosestInRange`, `IncludesRangeBoundary`, `NoTargetDoesNothing`, `EqualDistanceKeepsCurrentTarget` e `MultipleCollidersInteractOnce`: verificar alvo escolhido, retorno e contagem exata de chamadas em dublês de interação.
-- [ ] Escrever `DestroyedOrDisabledTargetIsIgnored` e `PromptTracksAvailability`: remover/desabilitar alvo depois da seleção, pressionar E e exigir zero chamadas, ausência de exceção e prompt oculto; reativar exige redetecção.
-- [ ] Executar os testes e confirmar falha; implementar consulta de colliders 2D, deduplicação, escolha estável, revalidação e prompt. Não impor limite silencioso de candidatos de um buffer fixo.
-- [ ] Conectar roteador à interação e estender FoundationInputTests: manter E não repete a mudança de cor; uma segunda pressão gera a segunda chamada.
-- [ ] Executar PlayerInteractionTests e FoundationInputTests; exigir todos aprovados.
-- [ ] Revisar e versionar seletivamente: `feat: add shared world interaction`.
+- [x] Escrever `SelectsClosestInRange`, `IncludesRangeBoundary`, `NoTargetDoesNothing`, `EqualDistanceKeepsCurrentTarget` e `MultipleCollidersInteractOnce`: verificar alvo escolhido, retorno e contagem exata de chamadas em dublês de interação.
+- [x] Escrever `DestroyedOrDisabledTargetIsIgnored` e `PromptTracksAvailability`: remover/desabilitar alvo depois da seleção, pressionar E e exigir zero chamadas, ausência de exceção e prompt oculto; reativar exige redetecção.
+- [x] Executar os testes e confirmar falha; implementar consulta de colliders 2D, deduplicação, escolha estável, revalidação e prompt. Não impor limite silencioso de candidatos de um buffer fixo.
+- [x] Conectar roteador à interação e estender FoundationInputTests: manter E não repete a mudança de cor; uma segunda pressão gera a segunda chamada.
+- [x] Executar PlayerInteractionTests e FoundationInputTests; exigir todos aprovados.
+- [x] Revisar e versionar seletivamente: `feat: add shared world interaction`.
 
 ### Tarefa 4 — Conversa e controle exclusivo da entrada (S01-04 / S01-DIA)
 

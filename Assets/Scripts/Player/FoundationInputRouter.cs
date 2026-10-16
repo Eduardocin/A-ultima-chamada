@@ -6,6 +6,14 @@ namespace UltimaChamada.Player
     {
         [SerializeField] private PlayerInputReader inputReader;
         [SerializeField] private PlayerMovement movement;
+        [SerializeField] private UltimaChamada.Interaction.PlayerInteraction interaction;
+        private PlayerInputReader subscribedReader;
+
+        private void OnEnable()
+        {
+            subscribedReader = inputReader;
+            if (subscribedReader != null) subscribedReader.InteractPressed += HandleInteractPressed;
+        }
 
         private void Update()
         {
@@ -14,6 +22,8 @@ namespace UltimaChamada.Player
 
         private void OnDisable()
         {
+            if (subscribedReader != null) subscribedReader.InteractPressed -= HandleInteractPressed;
+            subscribedReader = null;
             if (movement == null) return;
             movement.SetMoveInput(Vector2.zero);
             // Stop immediately, including when the router is disabled between physics ticks.
@@ -22,8 +32,12 @@ namespace UltimaChamada.Player
             movement.SetControlEnabled(wasEnabled);
         }
 
-        // World interaction and dialogue destinations are added in tasks 3 and 4.
-        public void HandleInteractPressed() { }
+        public void HandleInteractPressed()
+        {
+            if (isActiveAndEnabled && interaction != null) interaction.TryInteract();
+        }
+
+        // Dialogue cancellation is connected in task 4.
         public void HandleCancelPressed() { }
     }
 }
