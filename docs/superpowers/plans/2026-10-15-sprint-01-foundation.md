@@ -142,6 +142,8 @@ Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialog
 
 ### Tarefa 5 — Cena e prefabs integrados (S01-05 / S01-INTG)
 
+Detalhamento autorizado: [plano da tarefa 5](2026-10-15-sprint-01-task-05-foundation-scene.md). Execução solicitada em 2026-10-15; implementação em andamento.
+
 **Files:** criar cena, três prefabs e CaioFoundation.asset da tabela; criar `Assets/Tests/PlayMode/FoundationSceneTests.cs`. Criar assets visuais placeholder somente se necessários, em `Assets/Art/Placeholders/`. Modificar README com instruções reais de abertura da cena.
 
 **Interfaces:** consome os componentes anteriores por referências serializadas; produz Foundation aberta diretamente no Editor. Testes carregam a cena pelo caminho com suporte de teste do Editor; não é necessário alterar Build Settings nem criar fluxo de build nesta sprint.
