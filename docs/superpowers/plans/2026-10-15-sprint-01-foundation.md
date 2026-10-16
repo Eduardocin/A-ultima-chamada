@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: tarefas 1 a 3 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Tarefa 2 com testes aprovados; aceite visual da câmera na tarefa 5. Tarefas 4 a 6 permanecem pendentes; integração de interação com diálogo e aceite visual nas tarefas 4/5. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md`, `docs/sprints/sprint-01-task-02-progress.md` e `docs/sprints/sprint-01-task-03-progress.md`.
+Status do plano: tarefas 1 a 4 autorizadas pelo usuário em 2026-10-15 e implementadas por execução nativa. Regressão após tarefa 4: 13/13 EditMode + 93/93 PlayMode. Aceite visual e cena integrada na tarefa 5; tarefas 5/6 pendentes. Caminhos relativos à raiz. Evidências em `docs/sprints/sprint-01-task-0{1,2,3,4}-progress.md`.
 
 ## Global Constraints
 
@@ -121,6 +121,8 @@ Detalhamento autorizado: [plano da tarefa 3](2026-10-15-sprint-01-task-03-intera
 - [x] Revisar e versionar seletivamente: `feat: add shared world interaction`.
 
 ### Tarefa 4 — Conversa e controle exclusivo da entrada (S01-04 / S01-DIA)
+
+Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialogue.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-04-progress.md). Revisão independente final em andamento; montagem e aceite visual na tarefa 5.
 
 **Files:** criar os arquivos de Dialogue, NPC e DialogueView da tabela; criar `Assets/Tests/EditMode/DialogueControllerTests.cs` e `Assets/Tests/PlayMode/DialogueInputRoutingTests.cs`; modificar `FoundationInputRouter.cs`.
 

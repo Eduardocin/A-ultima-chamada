@@ -1,6 +1,6 @@
 # Sprint 1 — Fundação
 
-Status: spec aprovada em 2026-10-15; tarefas 1 a 3 autorizadas e implementadas por execução nativa. Componentes com testes aprovados; integração com diálogo na tarefa 4 e aceite visual na tarefa 5. Tarefas 4 a 6 pendentes.
+Status: spec aprovada em 2026-10-15; tarefas 1 a 4 autorizadas e implementadas por execução nativa. Componentes e diálogo com testes aprovados; aceite visual/integrado na tarefa 5. Tarefas 5 e 6 pendentes.
 Objetivo: andar, interagir e conversar em uma cena de teste.
 Contrato de comportamento: `../specs/sprint-01-foundation.md`.
 Plano: [Implementação da fundação](../superpowers/plans/2026-10-15-sprint-01-foundation.md).
@@ -13,8 +13,8 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 | --- | --- | --- | --- | --- |
 | S01-01 | Player com entrada, movimento e colisão | S01-MOV | Spec e tarefa 1 autorizadas | Concluído; testes 32/32 |
 | S01-02 | Câmera acompanhando player | S01-CAM | S01-01 | Implementado; 6/6 testes da câmera; aceite visual na tarefa 5 |
-| S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Implementado e testado; integração NPC/diálogo e aceite visual nas tarefas 4/5 |
-| S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Não iniciado |
+| S01-03 | Contrato de interação, seleção e prompt | S01-INT | S01-01 | Implementado e testado com NPC/diálogo; aceite visual na tarefa 5 |
+| S01-04 | NPC e diálogo linear com controle de entrada | S01-DIA | S01-03 | Implementado; 39 casos novos aprovados; aceite visual na tarefa 5 |
 | S01-05 | Cena Foundation e prefabs integrados | S01-INTG | S01-01 a S01-04 | Não iniciado |
 | S01-06 | Evidências de aceite e revisão | Todos | S01-05 | Não iniciado |
 
@@ -41,11 +41,13 @@ Os itens abaixo representam entregas e dependências, não um plano de implement
 
 ## Registro de evidências
 
-Tarefa 1: [registro de execução](sprint-01-task-01-progress.md) e [relatório dos testes](sprint-01-task-01-evidence.json), 3/3 EditMode e 29/29 PlayMode no Unity 6000.5.9f1. As tarefas 1 a 3 foram autorizadas; a revisão das tarefas restantes e os compromissos da equipe continuam pendentes.
+Tarefa 1: [registro de execução](sprint-01-task-01-progress.md) e [relatório dos testes](sprint-01-task-01-evidence.json), 3/3 EditMode e 29/29 PlayMode no Unity 6000.5.9f1. As tarefas 1 a 4 foram autorizadas; a revisão das tarefas restantes e os compromissos da equipe continuam pendentes.
 
 Tarefa 2: [registro de execução](sprint-01-task-02-progress.md) e [relatório dos testes](sprint-01-task-02-evidence.json). RED da câmera com 1/6 aprovado; GREEN com 6/6. Regressão completa: 3/3 EditMode e 35/35 PlayMode no Unity 6000.5.9f1. S01-CAM tem evidência automatizada; o aceite visual permanece na tarefa 5.
 
 Tarefa 3: [registro de execução](sprint-01-task-03-progress.md) e [relatório dos testes](sprint-01-task-03-evidence.json). RED/GREEN por seleção, apresentação e entrada; regressão completa 3/3 EditMode + 64/64 PlayMode. Política de triggers aprovada em ADR-002. S01-INT tem evidência automatizada; interação com NPC/diálogo e roteiro integrado permanecem nas tarefas 4/5.
+
+Tarefa 4: [registro de execução](sprint-01-task-04-progress.md) e [relatório dos testes](sprint-01-task-04-evidence.json). RED/GREEN de sessão, NPC/view e entrada; regressão completa **13/13 EditMode + 93/93 PlayMode**. S01-DIA e bloqueio/prompt S01-INT têm evidência automatizada; revisão independente final em andamento. Cena/prefabs, legibilidade final e roteiro integrado na tarefa 5.
 
 O roteiro manual da cena integrada ainda não foi executado, pois depende da tarefa 5. A conclusão da tarefa 1 não conclui o aceite integrado nem a sprint.
 
