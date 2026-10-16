@@ -91,7 +91,13 @@ namespace UltimaChamada.Tests
             }
             finally
             {
-                if (controls != null) controls.devices = originalDevices;
+                if (controls != null)
+                {
+                    // A null array converts to a non-null, empty ReadOnlyArray.
+                    // Assign literal null to restore unrestricted device selection.
+                    if (originalDevices == null) controls.devices = null;
+                    else controls.devices = originalDevices;
+                }
                 if (keyboard != null && keyboard.added) InputSystem.RemoveDevice(keyboard);
                 InputSystem.settings.updateMode = originalUpdateMode;
                 controls = null;
@@ -132,6 +138,22 @@ namespace UltimaChamada.Tests
         {
             for (var i = 0; i < count; i++) yield return new WaitForFixedUpdate();
             yield return new WaitForEndOfFrame();
+        }
+
+        [UnityTest]
+        public IEnumerator CleanupRestoresOriginalDeviceAvailability()
+        {
+            var liveControls = controls;
+            var previousDevices = originalDevices;
+            yield return Unload();
+            if (previousDevices == null)
+                Assert.That(liveControls.devices.HasValue, Is.False,
+                    "Cleanup must allow all devices again, rather than restrict input to an empty list.");
+            else
+            {
+                Assert.That(liveControls.devices.HasValue, Is.True);
+                Assert.That(liveControls.devices.Value.ToArray(), Is.EqualTo(previousDevices));
+            }
         }
 
         [Test]
