@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
+  m_Name: CaioReady
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
+  speaker: Caio
+  lines:
+  - "Essa carta, esse bilhete, essa fotografia... \xE9ramos n\xF3s dois, aqui, ao
+    p\xF4r do sol."
+  - "Eu me lembro. Toc\xE1vamos juntos at\xE9 o sino bater."
+  - "Mem\xF3ria recuperada: Amizade."
