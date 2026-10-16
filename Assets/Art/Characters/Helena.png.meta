@@ -1,0 +1,1010 @@
+fileFormatVersion: 2
+guid: 4e5b8b0809c3ad645b8ba6b61a3cbc63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5657324716215345750
+    second: Helena_0
+  - first:
+      213: 5310890501696454161
+    second: Helena_1
+  - first:
+      213: 6560118932156509800
+    second: Helena_2
+  - first:
+      213: -8909877708590095739
+    second: Helena_3
+  - first:
+      213: -8449922574400929351
+    second: Helena_4
+  - first:
+      213: 1859374513366444409
+    second: Helena_5
+  - first:
+      213: -1720334876844367326
+    second: Helena_6
+  - first:
+      213: -8624853835418073602
+    second: Helena_7
+  - first:
+      213: 7278476636070858297
+    second: Helena_8
+  - first:
+      213: -8586822247696830546
+    second: Helena_9
+  - first:
+      213: 3358400025599926452
+    second: Helena_10
+  - first:
+      213: -3948163762320835167
+    second: Helena_11
+  - first:
+      213: -2815323609004292417
+    second: Helena_12
+  - first:
+      213: -946907618283218648
+    second: Helena_13
+  - first:
+      213: -2839172930401481369
+    second: Helena_14
+  - first:
+      213: -7535698266196065252
+    second: Helena_15
+  - first:
+      213: -7735404931462131747
+    second: Helena_16
+  - first:
+      213: 5199628144706198791
+    second: Helena_17
+  - first:
+      213: 3525017049473672211
+    second: Helena_18
+  - first:
+      213: 7766152483656381218
+    second: Helena_19
+  - first:
+      213: 6597576869855135396
+    second: Helena_20
+  - first:
+      213: 7723037106302844315
+    second: Helena_21
+  - first:
+      213: 3658374030511298134
+    second: Helena_22
+  - first:
+      213: 7399525468612187245
+    second: Helena_23
+  - first:
+      213: -6373208442282197888
+    second: Helena_24
+  - first:
+      213: 3356862866414055674
+    second: Helena_25
+  - first:
+      213: 8463127232556352480
+    second: Helena_26
+  - first:
+      213: -382676079266811557
+    second: Helena_27
+  - first:
+      213: -989552116288706786
+    second: Helena_28
+  - first:
+      213: -5357412249549396130
+    second: Helena_29
+  - first:
+      213: -3005317740663250616
+    second: Helena_30
+  - first:
+      213: 7843403818582933370
+    second: Helena_31
+  - first:
+      213: 2578240894849878102
+    second: Helena_32
+  - first:
+      213: 6827888973671429732
+    second: Helena_33
+  - first:
+      213: 2603925130369474324
+    second: Helena_34
+  - first:
+      213: 9026683033815213957
+    second: Helena_35
+  - first:
+      213: 4522813527106739874
+    second: Helena_36
+  - first:
+      213: 4450402256638337082
+    second: Helena_37
+  - first:
+      213: -8838487526758919781
+    second: Helena_38
+  - first:
+      213: 3727640323820958245
+    second: Helena_39
+  - first:
+      213: -5636287610162824245
+    second: Helena_40
+  - first:
+      213: -5544074111528016694
+    second: Helena_41
+  - first:
+      213: -7225763946940160926
+    second: Helena_42
+  - first:
+      213: 2127125252623254580
+    second: Helena_43
+  - first:
+      213: 2909766038021023974
+    second: Helena_44
+  - first:
+      213: -6456028934467059886
+    second: Helena_45
+  - first:
+      213: -6857283317171158276
+    second: Helena_46
+  - first:
+      213: 8117295420127039597
+    second: Helena_47
+  - first:
+      213: 5722239321946916836
+    second: Helena_48
+  - first:
+      213: 6839428577178432293
+    second: Helena_49
+  - first:
+      213: 4599786895824234482
+    second: Helena_50
+  - first:
+      213: -7681382209312925127
+    second: Helena_51
+  - first:
+      213: 3792874092253035042
+    second: Helena_52
+  - first:
+      213: -4123885344864691790
+    second: Helena_53
+  - first:
+      213: 7643587973273181100
+    second: Helena_54
+  - first:
+      213: 6278672752519219167
+    second: Helena_55
+  - first:
+      213: 5678588338076768343
+    second: Helena_56
+  - first:
+      213: 8804984624925272871
+    second: Helena_57
+  - first:
+      213: -1297225810509940443
+    second: Helena_58
+  - first:
+      213: 7308003761689392713
+    second: Helena_59
+  - first:
+      213: -847603620742010766
+    second: Helena_60
+  - first:
+      213: -2433780706762673067
+    second: Helena_61
+  - first:
+      213: 8158928858832045117
+    second: Helena_62
+  - first:
+      213: -6531519361277120248
+    second: Helena_63
+  - first:
+      213: 571410953640280521
+    second: Helena_64
+  - first:
+      213: 6457494466436735256
+    second: Helena_65
+  - first:
+      213: 1916724821433592641
+    second: Helena_66
+  - first:
+      213: 489548379635173438
+    second: Helena_67
+  - first:
+      213: 3046261422568283094
+    second: Helena_68
+  - first:
+      213: 788621972635689274
+    second: Helena_69
+  - first:
+      213: 300290932186803319
+    second: Helena_70
+  - first:
+      213: 2719528991797682493
+    second: Helena_71
+  - first:
+      213: 3319944716208154001
+    second: Helena_72
+  - first:
+      213: 3453280517632937794
+    second: Helena_73
+  - first:
+      213: -3631268348180850458
+    second: Helena_74
+  - first:
+      213: -2639503377473354168
+    second: Helena_75
+  - first:
+      213: 3333113234472358404
+    second: Helena_76
+  - first:
+      213: 1579054085591437582
+    second: Helena_77
+  - first:
+      213: -8597050479241872513
+    second: Helena_78
+  - first:
+      213: 1626291493088124417
+    second: Helena_79
+  - first:
+      213: 3701686896389618296
+    second: Helena_80
+  - first:
+      213: 673691270488410221
+    second: Helena_81
+  - first:
+      213: -7611580350511943196
+    second: Helena_82
+  - first:
+      213: 4997166230334880698
+    second: Helena_83
+  - first:
+      213: -1932167859276879209
+    second: Helena_84
+  - first:
+      213: 5347106921474599625
+    second: Helena_85
+  - first:
+      213: -583953677796794186
+    second: Helena_86
+  - first:
+      213: 41970147823304904
+    second: Helena_87
+  - first:
+      213: 2156262408974968729
+    second: Helena_88
+  - first:
+      213: -6759401975320282940
+    second: Helena_89
+  - first:
+      213: -9129718858070043223
+    second: Helena_90
+  - first:
+      213: -1485527590358368192
+    second: Helena_91
+  - first:
+      213: -7227289823414491866
+    second: Helena_92
+  - first:
+      213: -112053796054890393
+    second: Helena_93
+  - first:
+      213: 7720773158674427118
+    second: Helena_94
+  - first:
+      213: -6401431694027684354
+    second: Helena_95
+  - first:
+      213: -5402531366946936788
+    second: Helena_96
+  - first:
+      213: -8071615196078117859
+    second: Helena_97
+  - first:
+      213: 6675126322883539042
+    second: Helena_98
+  - first:
+      213: -4920677183184067194
+    second: Helena_99
+  - first:
+      213: -5980193876040508986
+    second: Helena_100
+  - first:
+      213: -4422854597814297951
+    second: Helena_101
+  - first:
+      213: 9087203683473504116
+    second: Helena_102
+  - first:
+      213: 3278946280379410584
+    second: Helena_103
+  - first:
+      213: 8035295380964109785
+    second: Helena_104
+  - first:
+      213: -6686641724160754565
+    second: Helena_105
+  - first:
+      213: 5548587416439217375
+    second: Helena_106
+  - first:
+      213: -976475416037830771
+    second: Helena_107
+  - first:
+      213: 4306075660593198689
+    second: Helena_108
+  - first:
+      213: 7411035068277862770
+    second: Helena_109
+  - first:
+      213: -8227270874308809921
+    second: Helena_110
+  - first:
+      213: -7146352015426024593
+    second: Helena_111
+  - first:
+      213: 6659142343180375855
+    second: Helena_112
+  - first:
+      213: 8158807840423805780
+    second: Helena_113
+  - first:
+      213: 8214795817543746020
+    second: Helena_114
+  - first:
+      213: 3630759044056706415
+    second: Helena_115
+  - first:
+      213: -1072298444983056885
+    second: Helena_116
+  - first:
+      213: 2380138850391036190
+    second: Helena_117
+  - first:
+      213: -8028655239595268725
+    second: Helena_118
+  - first:
+      213: 652910711067762012
+    second: Helena_119
+  - first:
+      213: 2521985685551745865
+    second: Helena_120
+  - first:
+      213: -8234115552953892118
+    second: Helena_121
+  - first:
+      213: -3591882185491654966
+    second: Helena_122
+  - first:
+      213: 72802403081978292
+    second: Helena_123
+  - first:
+      213: -6604199025265851840
+    second: Helena_124
+  - first:
+      213: 1806321634440345050
+    second: Helena_125
+  - first:
+      213: 2357012922541835133
+    second: Helena_126
+  - first:
+      213: 7070337311369891713
+    second: Helena_127
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Helena_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099d9e1815d455d4997f5165431da312
+      internalID: -1090036432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc9f8f1cb9cd5bb4ca96798913ed7184
+      internalID: 1882257274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Down_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e63c4acb5e0646409f7a77dd75d1916
+      internalID: -320315535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Down_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429b06bff2051d340b3e96ddf3e76b48
+      internalID: -425195012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c942be5a0117a0e41b6df26edc7ebff4
+      internalID: -330503660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7519911412dfdcc418fdb29758b9cd75
+      internalID: -871492126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Left_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2d7534a2fa6cd4d9eb647bd2442374
+      internalID: 627246618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Left_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c77f5cf2d2db234488da7163f3032fe
+      internalID: 1606993636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0a6bf5dce38d641b30c2bd34d5e5d2
+      internalID: -200906840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 648aa438c1d11c143a8ab76a5f644219
+      internalID: 456756288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Right_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee940a0d7a08d64cb876f2475c144a0
+      internalID: -450476876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Right_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f77e40a42c1e764a9f09387b9b9cccc
+      internalID: -1588717581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0a7f823d1459e49bef68ef1c66f47c
+      internalID: -1442887901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03d7b3256941404ca6fd24479f3f55a
+      internalID: -1974402372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Up_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71bdcbcfd72b6e4c990dc5e2554f45a
+      internalID: 846112248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Helena_Up_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d06ed9d8f422447a7791c0413be57d
+      internalID: 1962830548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f2fdcb2330b018f4d8a1d15f6df42141
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Helena_0: 5657324716215345750
+      Helena_1: 5310890501696454161
+      Helena_10: 3358400025599926452
+      Helena_100: -5980193876040508986
+      Helena_101: -4422854597814297951
+      Helena_102: 9087203683473504116
+      Helena_103: 3278946280379410584
+      Helena_104: 8035295380964109785
+      Helena_105: -6686641724160754565
+      Helena_106: 5548587416439217375
+      Helena_107: -976475416037830771
+      Helena_108: 4306075660593198689
+      Helena_109: 7411035068277862770
+      Helena_11: -3948163762320835167
+      Helena_110: -8227270874308809921
+      Helena_111: -7146352015426024593
+      Helena_112: 6659142343180375855
+      Helena_113: 8158807840423805780
+      Helena_114: 8214795817543746020
+      Helena_115: 3630759044056706415
+      Helena_116: -1072298444983056885
+      Helena_117: 2380138850391036190
+      Helena_118: -8028655239595268725
+      Helena_119: 652910711067762012
+      Helena_12: -2815323609004292417
+      Helena_120: 2521985685551745865
+      Helena_121: -8234115552953892118
+      Helena_122: -3591882185491654966
+      Helena_123: 72802403081978292
+      Helena_124: -6604199025265851840
+      Helena_125: 1806321634440345050
+      Helena_126: 2357012922541835133
+      Helena_127: 7070337311369891713
+      Helena_13: -946907618283218648
+      Helena_14: -2839172930401481369
+      Helena_15: -7535698266196065252
+      Helena_16: -7735404931462131747
+      Helena_17: 5199628144706198791
+      Helena_18: 3525017049473672211
+      Helena_19: 7766152483656381218
+      Helena_2: 6560118932156509800
+      Helena_20: 6597576869855135396
+      Helena_21: 7723037106302844315
+      Helena_22: 3658374030511298134
+      Helena_23: 7399525468612187245
+      Helena_24: -6373208442282197888
+      Helena_25: 3356862866414055674
+      Helena_26: 8463127232556352480
+      Helena_27: -382676079266811557
+      Helena_28: -989552116288706786
+      Helena_29: -5357412249549396130
+      Helena_3: -8909877708590095739
+      Helena_30: -3005317740663250616
+      Helena_31: 7843403818582933370
+      Helena_32: 2578240894849878102
+      Helena_33: 6827888973671429732
+      Helena_34: 2603925130369474324
+      Helena_35: 9026683033815213957
+      Helena_36: 4522813527106739874
+      Helena_37: 4450402256638337082
+      Helena_38: -8838487526758919781
+      Helena_39: 3727640323820958245
+      Helena_4: -8449922574400929351
+      Helena_40: -5636287610162824245
+      Helena_41: -5544074111528016694
+      Helena_42: -7225763946940160926
+      Helena_43: 2127125252623254580
+      Helena_44: 2909766038021023974
+      Helena_45: -6456028934467059886
+      Helena_46: -6857283317171158276
+      Helena_47: 8117295420127039597
+      Helena_48: 5722239321946916836
+      Helena_49: 6839428577178432293
+      Helena_5: 1859374513366444409
+      Helena_50: 4599786895824234482
+      Helena_51: -7681382209312925127
+      Helena_52: 3792874092253035042
+      Helena_53: -4123885344864691790
+      Helena_54: 7643587973273181100
+      Helena_55: 6278672752519219167
+      Helena_56: 5678588338076768343
+      Helena_57: 8804984624925272871
+      Helena_58: -1297225810509940443
+      Helena_59: 7308003761689392713
+      Helena_6: -1720334876844367326
+      Helena_60: -847603620742010766
+      Helena_61: -2433780706762673067
+      Helena_62: 8158928858832045117
+      Helena_63: -6531519361277120248
+      Helena_64: 571410953640280521
+      Helena_65: 6457494466436735256
+      Helena_66: 1916724821433592641
+      Helena_67: 489548379635173438
+      Helena_68: 3046261422568283094
+      Helena_69: 788621972635689274
+      Helena_7: -8624853835418073602
+      Helena_70: 300290932186803319
+      Helena_71: 2719528991797682493
+      Helena_72: 3319944716208154001
+      Helena_73: 3453280517632937794
+      Helena_74: -3631268348180850458
+      Helena_75: -2639503377473354168
+      Helena_76: 3333113234472358404
+      Helena_77: 1579054085591437582
+      Helena_78: -8597050479241872513
+      Helena_79: 1626291493088124417
+      Helena_8: 7278476636070858297
+      Helena_80: 3701686896389618296
+      Helena_81: 673691270488410221
+      Helena_82: -7611580350511943196
+      Helena_83: 4997166230334880698
+      Helena_84: -1932167859276879209
+      Helena_85: 5347106921474599625
+      Helena_86: -583953677796794186
+      Helena_87: 41970147823304904
+      Helena_88: 2156262408974968729
+      Helena_89: -6759401975320282940
+      Helena_9: -8586822247696830546
+      Helena_90: -9129718858070043223
+      Helena_91: -1485527590358368192
+      Helena_92: -7227289823414491866
+      Helena_93: -112053796054890393
+      Helena_94: 7720773158674427118
+      Helena_95: -6401431694027684354
+      Helena_96: -5402531366946936788
+      Helena_97: -8071615196078117859
+      Helena_98: 6675126322883539042
+      Helena_99: -4920677183184067194
+      Helena_Down_0: -1090036432
+      Helena_Down_1: 1882257274
+      Helena_Down_2: -320315535
+      Helena_Down_3: -425195012
+      Helena_Left_0: -330503660
+      Helena_Left_1: -871492126
+      Helena_Left_2: 627246618
+      Helena_Left_3: 1606993636
+      Helena_Right_0: -200906840
+      Helena_Right_1: 456756288
+      Helena_Right_2: -450476876
+      Helena_Right_3: -1588717581
+      Helena_Up_0: -1442887901
+      Helena_Up_1: -1974402372
+      Helena_Up_2: 846112248
+      Helena_Up_3: 1962830548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

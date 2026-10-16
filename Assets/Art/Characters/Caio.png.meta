@@ -1,0 +1,670 @@
+fileFormatVersion: 2
+guid: f059e3ba7e60ac54e9d620c956dced80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6388051974695322513
+    second: Caio_0
+  - first:
+      213: -898121171046113446
+    second: Caio_1
+  - first:
+      213: -3542886955201470884
+    second: Caio_2
+  - first:
+      213: -1699782182776254068
+    second: Caio_3
+  - first:
+      213: -5503988013147938882
+    second: Caio_4
+  - first:
+      213: -8110475880017669259
+    second: Caio_5
+  - first:
+      213: -1266720044440450629
+    second: Caio_6
+  - first:
+      213: -7809379611886887485
+    second: Caio_7
+  - first:
+      213: 6161411607530371520
+    second: Caio_8
+  - first:
+      213: 7909185333753167979
+    second: Caio_9
+  - first:
+      213: 4681717002415045581
+    second: Caio_10
+  - first:
+      213: 1830041213515727640
+    second: Caio_11
+  - first:
+      213: 7206031327813085462
+    second: Caio_12
+  - first:
+      213: -8208334448267496789
+    second: Caio_13
+  - first:
+      213: -5322251980304536269
+    second: Caio_14
+  - first:
+      213: -3051255564956036890
+    second: Caio_15
+  - first:
+      213: -4642517642355125799
+    second: Caio_16
+  - first:
+      213: -5955592317112962285
+    second: Caio_17
+  - first:
+      213: -7562445323425453647
+    second: Caio_18
+  - first:
+      213: 7430618987979999138
+    second: Caio_19
+  - first:
+      213: -491461291830156089
+    second: Caio_20
+  - first:
+      213: 11198471030885129
+    second: Caio_21
+  - first:
+      213: 4346047637263133877
+    second: Caio_22
+  - first:
+      213: -7742484738801740350
+    second: Caio_23
+  - first:
+      213: -5892305286726795915
+    second: Caio_24
+  - first:
+      213: -795928970119431983
+    second: Caio_25
+  - first:
+      213: -8499656919227591110
+    second: Caio_26
+  - first:
+      213: -6858272552160144089
+    second: Caio_27
+  - first:
+      213: 3881289436335702562
+    second: Caio_28
+  - first:
+      213: 953712845144104838
+    second: Caio_29
+  - first:
+      213: 6291518363797825209
+    second: Caio_30
+  - first:
+      213: -3702165319145445305
+    second: Caio_31
+  - first:
+      213: 1662362233993451104
+    second: Caio_32
+  - first:
+      213: -2466322220429691098
+    second: Caio_33
+  - first:
+      213: -3068999698134623105
+    second: Caio_34
+  - first:
+      213: 6650740755297710874
+    second: Caio_35
+  - first:
+      213: 5242347515964489658
+    second: Caio_36
+  - first:
+      213: 416079939380549974
+    second: Caio_37
+  - first:
+      213: -8331933952457990824
+    second: Caio_38
+  - first:
+      213: 2766420000111414846
+    second: Caio_39
+  - first:
+      213: -2374669242695795010
+    second: Caio_40
+  - first:
+      213: 8978949990885529451
+    second: Caio_41
+  - first:
+      213: 1229988741519488358
+    second: Caio_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caio_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051c1604d2e4afb4d8c19dab283b9862
+      internalID: 1684255622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6493f8fcb010cc540809af693036afab
+      internalID: -1652637106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Down_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6b0e25dcb7a77489d25df91e62ec9b
+      internalID: 12896787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Down_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb87f1bc3a41264b9de2dccfad43739
+      internalID: -555210823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48defe7d718c754fb9b6c04e72a618f
+      internalID: -1901013169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2cb865287d6fbc4792e5ee83288a24e
+      internalID: -2020734709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Left_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f127624713be5ad4ba9c3b52dc267c3e
+      internalID: -2106724208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Left_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9f68f9374f6d045925369e5e9357dc
+      internalID: 1435457757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0128d8bfa58f2e64495aabdafd0c020a
+      internalID: 170148161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efe8193571ae6e4e81207ee48132589
+      internalID: -1559270803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Right_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99d9d2202e7cadf4d88388636ad9be80
+      internalID: 409500760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Right_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a40334964da334f9db53a970718580
+      internalID: -248651276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb38560bc58378468210e93e84fc8c4
+      internalID: 504291038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031fdd62c4d7a954db5482a48f84572b
+      internalID: -574808955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Up_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e139d7b396b4fb4ca4704b1deb66563
+      internalID: 591836645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Up_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f2ca2fc8ed9b54a8a28c8ac7b98540
+      internalID: 1604819567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae42e757427a9f94ba5dec0876094bfe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Caio_0: -6388051974695322513
+      Caio_1: -898121171046113446
+      Caio_10: 4681717002415045581
+      Caio_11: 1830041213515727640
+      Caio_12: 7206031327813085462
+      Caio_13: -8208334448267496789
+      Caio_14: -5322251980304536269
+      Caio_15: -3051255564956036890
+      Caio_16: -4642517642355125799
+      Caio_17: -5955592317112962285
+      Caio_18: -7562445323425453647
+      Caio_19: 7430618987979999138
+      Caio_2: -3542886955201470884
+      Caio_20: -491461291830156089
+      Caio_21: 11198471030885129
+      Caio_22: 4346047637263133877
+      Caio_23: -7742484738801740350
+      Caio_24: -5892305286726795915
+      Caio_25: -795928970119431983
+      Caio_26: -8499656919227591110
+      Caio_27: -6858272552160144089
+      Caio_28: 3881289436335702562
+      Caio_29: 953712845144104838
+      Caio_3: -1699782182776254068
+      Caio_30: 6291518363797825209
+      Caio_31: -3702165319145445305
+      Caio_32: 1662362233993451104
+      Caio_33: -2466322220429691098
+      Caio_34: -3068999698134623105
+      Caio_35: 6650740755297710874
+      Caio_36: 5242347515964489658
+      Caio_37: 416079939380549974
+      Caio_38: -8331933952457990824
+      Caio_39: 2766420000111414846
+      Caio_4: -5503988013147938882
+      Caio_40: -2374669242695795010
+      Caio_41: 8978949990885529451
+      Caio_42: 1229988741519488358
+      Caio_5: -8110475880017669259
+      Caio_6: -1266720044440450629
+      Caio_7: -7809379611886887485
+      Caio_8: 6161411607530371520
+      Caio_9: 7909185333753167979
+      Caio_Down_0: 1684255622
+      Caio_Down_1: -1652637106
+      Caio_Down_2: 12896787
+      Caio_Down_3: -555210823
+      Caio_Left_0: -1901013169
+      Caio_Left_1: -2020734709
+      Caio_Left_2: -2106724208
+      Caio_Left_3: 1435457757
+      Caio_Right_0: 170148161
+      Caio_Right_1: -1559270803
+      Caio_Right_2: 409500760
+      Caio_Right_3: -248651276
+      Caio_Up_0: 504291038
+      Caio_Up_1: -574808955
+      Caio_Up_2: 591836645
+      Caio_Up_3: 1604819567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
