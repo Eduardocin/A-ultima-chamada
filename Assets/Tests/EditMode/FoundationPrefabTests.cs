@@ -5,8 +5,11 @@ using UltimaChamada.Interaction;
 using UltimaChamada.NPC;
 using UltimaChamada.Player;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using System.Linq;
 
 namespace UltimaChamada.Tests
 {
@@ -23,6 +26,25 @@ namespace UltimaChamada.Tests
 
         private static Object Reference(Object owner, string field)
             => new SerializedObject(owner).FindProperty(field).objectReferenceValue;
+
+        [Test]
+        public void FoundationSceneRetainsPrefabSources()
+        {
+            const string path = "Assets/Scenes/Foundation.unity";
+            Assert.That(AssetDatabase.LoadAssetAtPath<SceneAsset>(path), Is.Not.Null);
+            var scene = SceneManager.GetSceneByPath(path);
+            var wasLoaded = scene.IsValid() && scene.isLoaded;
+            if (!wasLoaded) scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Additive);
+            try
+            {
+                foreach (var pair in new[] { ("Player", "Player/Player"), ("Caio", "NPC/Caio"), ("InspectableObject", "Interactables/InspectableObject") })
+                {
+                    var actor = scene.GetRootGameObjects().Single(r => r.name == pair.Item1);
+                    Assert.That(PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(actor), Is.EqualTo("Assets/Prefabs/" + pair.Item2 + ".prefab"));
+                }
+            }
+            finally { if (!wasLoaded) EditorSceneManager.CloseScene(scene, true); }
+        }
 
         [Test]
         public void PlayerPrefabHasPersistentInputAndInternalReferences()
