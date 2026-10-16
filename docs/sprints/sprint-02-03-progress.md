@@ -26,6 +26,10 @@ Conteúdo: pistas "Bilhete no banco" e "Fotografia da fonte", memória "Amizade"
 
 Relato do usuário: o andar parecia bugado, sem troca de pés. Causas encontradas: (1) as folhas geradas não seguem grade regular — o personagem se desloca até ~80 px dentro da célula de 313 px, então o fatiamento em grade 4x4 fazia o sprite pular de lado entre frames; (2) o ciclo repetia só os frames 1–3, pulando o frame 0 (contato). Correção: `AgentScripts/compute_sprite_rects.py` calcula o retângulo justo de cada frame e o pivô (pés embaixo, centro da cabeça), `AgentScripts/ApplySpriteRects.cs` aplica sem mudar os IDs dos sprites, e `SpriteWalkAnimator.WalkFrame` percorre os 4 frames em ordem (9 fps). Verificado em Play Mode: frames 0→3 em sequência e o centro do sprite acompanha o jogador sem deslocamento lateral; teste EditMode do ciclo (36/36). A avaliação visual do resultado cabe ao usuário; os frames gerados por IA não são perfeitamente consistentes entre si.
 
+### Segunda correção do andar (uma perna só)
+
+Relato do usuário: o personagem parecia usar sempre a mesma perna. Confirmado nas folhas: nos frames de caminhada da frente e das costas, a mesma perna fica levantada (a outra, apoiada) em todos os quadros, então um ciclo 0-1-2-3 nunca troca de perna. Correção em `SpriteWalkAnimator.WalkStep`: frente/costas alternam passo, parado, passo espelhado (`flipX` em torno do pivô da cabeça), parado; laterais alternam passada, passagem, passada, passagem (espelhar inverteria a direção). Cobertura EditMode (43/43; PlayMode 103/103). Limitação: o espelhamento inverte também a tira da bolsa; a avaliação visual cabe ao usuário.
+
 ## Limitações e pendências
 
 - Roteiro humano com teclado real não executado; os testes usam a `PlayerInteraction` e chamadas diretas, não teclas.

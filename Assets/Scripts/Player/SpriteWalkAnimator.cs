@@ -13,7 +13,7 @@ namespace UltimaChamada.Player
         [SerializeField] private Sprite[] left;
         [SerializeField] private Sprite[] right;
         [SerializeField] private Sprite[] up;
-        [SerializeField, Min(0.1f)] private float framesPerSecond = 9f;
+        [SerializeField, Min(0.1f)] private float framesPerSecond = 8f;
         [SerializeField, Min(0f)] private float movingThreshold = 0.05f;
 
         private Facing facing = Facing.Down;
@@ -30,9 +30,16 @@ namespace UltimaChamada.Player
             return current == vertical ? vertical : horizontal;
         }
 
-        // The sheets hold one full 4-frame stride per direction; frame 0 doubles as the standing pose.
-        public static int WalkFrame(float elapsedFrames, int frameCount)
-            => frameCount <= 1 ? 0 : Mathf.FloorToInt(elapsedFrames) % frameCount;
+        // Every walking frame of the generated sheets lifts the same leg (viewer's left in the front/back rows), so a plain
+        // 0-1-2-3 loop looked like one-legged walking. Front/back alternate by mirroring the stride frame around its pivot;
+        // side views alternate stride and passing frames, since mirroring would reverse the direction.
+        public static (int frame, bool flip) WalkStep(Facing facing, int step)
+        {
+            step = ((step % 4) + 4) % 4;
+            if (facing == Facing.Down || facing == Facing.Up)
+                return step == 0 ? (1, false) : step == 2 ? (1, true) : (0, false);
+            return step == 0 ? (1, false) : step == 2 ? (2, false) : (3, false);
+        }
 
         private Sprite[] Frames(Facing value) => value switch
         {
@@ -53,11 +60,14 @@ namespace UltimaChamada.Player
             if (!moving)
             {
                 time = 0f;
+                spriteRenderer.flipX = false;
                 spriteRenderer.sprite = frames[0];
                 return;
             }
             time += Time.deltaTime * framesPerSecond;
-            spriteRenderer.sprite = frames[WalkFrame(time, frames.Length)];
+            var (frame, flip) = WalkStep(facing, Mathf.FloorToInt(time));
+            spriteRenderer.sprite = frames[Mathf.Min(frame, frames.Length - 1)];
+            spriteRenderer.flipX = flip;
         }
     }
 }

@@ -1,3 +1,4 @@
+using System.Linq;
 using NUnit.Framework;
 using UltimaChamada.Player;
 using UnityEngine;
@@ -30,12 +31,25 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
-        public void WalkCycleLoopsAllFramesInOrder()
+        public void FrontAndBackAlternateLegsByMirroringTheStride()
         {
-            var seen = new int[8];
-            for (var i = 0; i < 8; i++) seen[i] = SpriteWalkAnimator.WalkFrame(i + 0.5f, 4);
-            Assert.That(seen, Is.EqualTo(new[] { 0, 1, 2, 3, 0, 1, 2, 3 }));
-            Assert.That(SpriteWalkAnimator.WalkFrame(5f, 1), Is.EqualTo(0));
+            foreach (var facing in new[] { Facing.Down, Facing.Up })
+            {
+                var steps = new[] { 0, 1, 2, 3 }.Select(i => SpriteWalkAnimator.WalkStep(facing, i)).ToArray();
+                Assert.That(steps[0], Is.EqualTo((1, false)));
+                Assert.That(steps[2], Is.EqualTo((1, true)), "The second stride must use the other leg.");
+                Assert.That(steps[1], Is.EqualTo((0, false)));
+                Assert.That(steps[3], Is.EqualTo((0, false)));
+            }
+        }
+
+        [Test]
+        public void SideViewsNeverMirrorAndWrapAround()
+        {
+            foreach (var facing in new[] { Facing.Left, Facing.Right })
+                for (var i = -4; i < 8; i++)
+                    Assert.That(SpriteWalkAnimator.WalkStep(facing, i).flip, Is.False);
+            Assert.That(SpriteWalkAnimator.WalkStep(Facing.Right, 4), Is.EqualTo(SpriteWalkAnimator.WalkStep(Facing.Right, 0)));
         }
     }
 }
