@@ -17,9 +17,12 @@ Data: 2026-10-17. Unity 6000.5.9f1. Spec: [UI01](../specs/ui-01-memory-card.md).
 ## Resultados
 
 - **EditMode:** 51/51. O teste de HUD antigo foi removido e entraram 9 testes de texto.
-- **PlayMode:** 114/114 na regressão da tarefa 4.
-  - Entraram 11 testes da view.
-  - `MemoryCardCaptures` é `[Explicit]` e só roda por filtro.
+- **PlayMode:** 116 testes executáveis, mais `MemoryCardCaptures`, que é `[Explicit]`. Entraram 13 testes da view e 1 de layout.
+  - Com a janela do Unity em foco, tudo passa.
+  - Em segundo plano, só os testes de teclado de `FoundationSceneTests` falham (ver Limitações).
+- **Revisão final** por um revisor independente: 3 problemas importantes corrigidos (scripts de autoria, texto reconstruído preservado, contagem real dos pedaços).
+  - Também foi corrigido o corte da frase de 100 caracteres: no modo expandido, o texto usa auto-size de 28 a 24.
+  - Pendências menores registradas abaixo.
 - **Capturas** em [evidence/ui-01](evidence/ui-01/), nos quatro momentos (compacto, expandido, reconstruída e entregue) e nas duas resoluções.
   - A primeira rodada mostrou o objetivo em cima da dica de controles. Ele foi movido para `(24, -104)` com largura 860.
   - A altura expandida do cartão caiu de 200 para 160.
@@ -33,4 +36,10 @@ Data: 2026-10-17. Unity 6000.5.9f1. Spec: [UI01](../specs/ui-01-memory-card.md).
 - **Arte e fonte provisórias:** retângulos com a paleta do deck e a fonte padrão do TMP. A fonte Hearth e a moldura em pixel art ficam para a Sprint 6.
 - **Textos provisórios:** fragmentos e frase reconstruída para o Theo revisar.
 - **Capturas:** usam canvas em `ScreenSpaceCamera`, por isso sprites do mundo, como o Caio, aparecem por cima do objetivo. No jogo o canvas é Overlay e fica na frente. A notificação também aparece fixa nas capturas porque o tempo não avança entre elas.
+- **Pendências menores da revisão:**
+  - o cartão pode ficar preso em "recolhendo" se o `DialogueController` for desativado sem `Close()`;
+  - o fallback da frase não ignora pistas nulas;
+  - as capturas mostram a notificação antiga;
+  - na Scene view aparece um cartão vazio;
+  - o layout usa uma linha para ícone e rótulo e outra para a frase.
 - **Roteiro humano:** o Marcos ainda não jogou a `PracaTeste` com teclado real.
