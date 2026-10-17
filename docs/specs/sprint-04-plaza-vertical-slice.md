@@ -18,6 +18,7 @@ Aceite: PlayMode — três pistas necessárias; a carta desaparece ao ser coleta
 ### S04-OBJ — Próximo passo claro
 
 - O HUD mostra uma linha "Objetivo:" derivada só do progresso (função pura): sem pistas, parcial com contagem, pronto (mostrar ao Caio), recuperada (atravessar o portão).
+- Alterado por [UI01-OBJ](ui-01-memory-card.md#ui01-obj--objetivo-sem-contagem) em 2026-10-17: sem contagem no estágio parcial e sem citar o Caio no estágio pronto.
 
 Aceite: EditMode da função; PlayMode do texto em cada estágio.
 
