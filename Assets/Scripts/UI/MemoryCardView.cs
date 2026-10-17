@@ -28,6 +28,8 @@ namespace UltimaChamada.UI
         [SerializeField, Min(0.5f)] private float recoverSeconds = 3f;
         [SerializeField] private float compactHeight = 96f;
         [SerializeField] private float expandedHeight = 160f;
+        [SerializeField] private float phraseSize = 28f;
+        [SerializeField] private float minPhraseSize = 24f;
 
         private InvestigationState subscribedState;
         private DialogueController subscribedDialogue;
@@ -37,7 +39,8 @@ namespace UltimaChamada.UI
 
         public Mode CurrentMode { get; private set; } = Mode.Hidden;
         public string Phrase => phraseLabel != null ? phraseLabel.text : "";
-        public int FilledPieces => state != null && memory != null ? state.CountFound(memory) : 0;
+        // Counts what is actually painted, so tests catch a broken render (not just the state).
+        public int FilledPieces => CurrentMode == Mode.Hidden ? 0 : pieces.Count(p => p != null && p.enabled && p.color.a >= 1f);
         public bool IsGolden => CurrentMode != Mode.Hidden && Stage >= InvestigationNpc.Stage.Ready;
 
         private InvestigationNpc.Stage Stage => state == null || memory == null
@@ -153,6 +156,11 @@ namespace UltimaChamada.UI
                 phraseLabel.textWrappingMode = compact ? TMPro.TextWrappingModes.NoWrap : TMPro.TextWrappingModes.Normal;
                 phraseLabel.overflowMode = TMPro.TextOverflowModes.Ellipsis;
                 phraseLabel.maxVisibleLines = compact ? 1 : 3;
+                // Expanded text may shrink to fit the 100-char limit in 3 lines; 24 keeps 16 px lines at 720p.
+                phraseLabel.enableAutoSizing = !compact;
+                phraseLabel.fontSizeMin = minPhraseSize;
+                phraseLabel.fontSizeMax = phraseSize;
+                if (compact) phraseLabel.fontSize = phraseSize;
                 phraseLabel.color = golden ? GoldColor : Color.white;
             }
             if (frame != null)

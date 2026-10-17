@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using NUnit.Framework;
 using UltimaChamada.Dialogue;
 using UltimaChamada.Investigation;
@@ -179,6 +180,23 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
+        public void ReadyPaintsPiecesAndPhraseGold()
+        {
+            BuildCard(dialogue);
+            Show();
+            state.DiscoverClue(a);
+            var lilacPiece = PieceColors()[0];
+            state.DiscoverClue(b);
+            state.DiscoverClue(c);
+            var gold = (Color)new Color32(0xE0, 0xB4, 0x5A, 0xFF);
+            foreach (var color in PieceColors()) Assert.That(color, Is.EqualTo(gold));
+            Assert.That(lilacPiece, Is.Not.EqualTo(gold), "Pieces are lilac before the memory is reconstructed.");
+            Assert.That(card.GetComponentsInChildren<TMPro.TMP_Text>(true).Single(t => t.text == card.Phrase).color, Is.EqualTo(gold));
+        }
+
+        private Color[] PieceColors() => card.GetComponentsInChildren<Image>(true).Where(i => i.name.StartsWith("Piece")).Select(i => i.color).ToArray();
+
+        [Test]
         public void RecoveryWaitsForDialogueToClose()
         {
             BuildCard(dialogue);
@@ -217,6 +235,8 @@ namespace UltimaChamada.Tests
             Recover();
             Show();
             Assert.That(card.CurrentMode, Is.EqualTo(Mode.Hidden));
+            Assert.That(cardObject.GetComponent<Image>().enabled, Is.False, "No card background flashes.");
+            Assert.That(cardObject.transform.Find("Content").gameObject.activeSelf, Is.False);
             card.Tick(5f);
             Assert.That(card.CurrentMode, Is.EqualTo(Mode.Hidden));
         }
