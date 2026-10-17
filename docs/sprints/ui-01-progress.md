@@ -42,4 +42,4 @@ Data: 2026-10-17. Unity 6000.5.9f1. Spec: [UI01](../specs/ui-01-memory-card.md).
   - as capturas mostram a notificação antiga;
   - na Scene view aparece um cartão vazio;
   - o layout usa uma linha para ícone e rótulo e outra para a frase.
-- **Roteiro humano:** o Marcos ainda não jogou a `PracaTeste` com teclado real.
+- **Roteiro humano:** o Marcos jogou a `PracaTeste` com teclado real em 2026-10-17 e aprovou o cartão.
