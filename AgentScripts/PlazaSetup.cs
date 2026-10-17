@@ -36,7 +36,8 @@ public static class PlazaSetup
 
         var fragment = Clue("fragment", "Carta rasgada", "Um pedaço de carta: '...nos vemos na praça quando o sino tocar...'");
         var memory = Load<MemoryData>("Memory_friendship");
-        memory.Initialize("friendship", "Amizade", "caio", new[] { fragment, Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") });
+        memory.Initialize("friendship", "Amizade", "caio", new[] { fragment, Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") },
+            memory.ReconstructedText); // keep the UI01 text written by Narrativa
         EditorUtility.SetDirty(memory);
 
         Dialogue("LetterExamine", "Você", "Um pedaço de carta rasgada, quase apagado.", "\"...nos vemos na praça quando o sino tocar...\"");

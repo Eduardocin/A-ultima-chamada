@@ -11,7 +11,8 @@ using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
 // Editor authoring only (UI01): provisional memory texts and the memory card + objective in PracaTeste.
-// Run after PlazaSetup.BuildScene, which no longer creates the old checklist HUD.
+// Full regeneration order: PlazaSetup.CreateContent -> MemoryCardSetup.CreateContent -> PlazaSetup.BuildScene -> MemoryCardSetup.BuildScene.
+// PlazaSetup.BuildScene no longer creates the old checklist HUD.
 // Batch: copy to Assets/Editor/_AgentTemp/, then
 //   Unity -batchmode -projectPath . -executeMethod MemoryCardSetup.CreateContent -quit
 //   Unity -batchmode -projectPath . -executeMethod MemoryCardSetup.BuildScene -quit

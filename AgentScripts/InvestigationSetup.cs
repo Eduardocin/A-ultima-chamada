@@ -102,6 +102,24 @@ public static class InvestigationSetup
         return "PracaTeste wired.";
     }
 
+    private static T Load<T>(string name) where T : Object
+    {
+        var guid = AssetDatabase.FindAssets(name + " t:" + typeof(T).Name, new[] { "Assets/ScriptableObjects/Investigation" }).FirstOrDefault();
+        if (guid == null) throw new InvalidOperationException("Missing asset " + name);
+        return AssetDatabase.LoadAssetAtPath<T>(AssetDatabase.GUIDToAssetPath(guid));
+    }
+
+    private static ClueData Clue(string id, string title, string description)
+    {
+        var path = Data + "Clue_" + id + ".asset";
+        var asset = AssetDatabase.LoadAssetAtPath<ClueData>(path);
+        if (asset != null) return asset;
+        asset = ScriptableObject.CreateInstance<ClueData>();
+        asset.Initialize(id, title, description);
+        AssetDatabase.CreateAsset(asset, path);
+        return asset;
+    }
+
     private static void Memory(string id, string title, string npcId, params ClueData[] required)
     {
         var path = Data + "Memory_" + id + ".asset";
