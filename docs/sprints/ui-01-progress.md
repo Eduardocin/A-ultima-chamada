@@ -30,7 +30,7 @@ Data: 2026-10-17. Unity 6000.5.9f1. Spec: [UI01](../specs/ui-01-memory-card.md).
 ## Limitações e pendências
 
 - **Testes instáveis da `Foundation`.** Os testes de teclado de `FoundationSceneTests` dependem de a Game View do Unity estar em foco.
-  - Com o Editor em segundo plano, de 1 a 5 desses testes falham.
+  - Com o Editor em segundo plano, até 6 desses testes falham.
   - O último commit antes desta mudança também falhou uma vez nas mesmas condições.
   - Não foram alterados aqui. A correção fica com o eixo Gameplay.
 - **Arte e fonte provisórias:** retângulos com a paleta do deck e a fonte padrão do TMP. A fonte Hearth e a moldura em pixel art ficam para a Sprint 6.
