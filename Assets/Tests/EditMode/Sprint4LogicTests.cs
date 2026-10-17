@@ -5,13 +5,17 @@ namespace UltimaChamada.Tests
 {
     public class Sprint4LogicTests
     {
-        [TestCase(0, 3, false, "explore a praça")]
-        [TestCase(2, 3, false, "(2/3)")]
-        [TestCase(3, 3, false, "mostre as pistas ao Caio")]
-        [TestCase(3, 3, true, "portão ao sul")]
+        // UI01-OBJ: no counts and no owner name in the objective line.
+        [TestCase(0, 3, false, "Objetivo: explore a praça e procure fragmentos.")]
+        [TestCase(2, 3, false, "Objetivo: continue procurando pistas.")]
+        [TestCase(3, 3, false, "Objetivo: descubra a quem pertence esta memória.")]
+        [TestCase(3, 3, true, "Objetivo: atravesse o portão ao sul, rumo à Cafeteria.")]
         public void ObjectiveFollowsProgress(int found, int required, bool recovered, string expected)
         {
-            Assert.That(InvestigationObjective.Text(found, required, recovered), Does.Contain(expected));
+            var text = InvestigationObjective.Text(found, required, recovered);
+            Assert.That(text, Is.EqualTo(expected));
+            Assert.That(text, Does.Not.Match(@"\d"));
+            Assert.That(text, Does.Not.Contain("Caio"));
         }
 
         [Test]
