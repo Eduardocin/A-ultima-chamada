@@ -32,7 +32,7 @@ Projeto Unity com URP 2D. As tarefas 1 a 5 da sprint 1 estão implementadas: pla
 
 ## Cena de teste PracaTeste
 
-`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: encontre a carta, examine o banco e a fotografia, converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
+`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: encontre a carta, examine o banco e a fotografia, converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). O progresso aparece no cartão de memória do canto superior direito, sem contagem de pistas ([UI01](docs/specs/ui-01-memory-card.md), evidências em [docs/sprints/ui-01-progress.md](docs/sprints/ui-01-progress.md)). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
 
 ## Fluxo de desenvolvimento
 

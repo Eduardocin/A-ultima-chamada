@@ -99,7 +99,7 @@ public static class MemoryCardSetup
         EditorUtility.SetDirty(view);
         card.gameObject.SetActive(true);
 
-        var objective = Rect(ui, "Objective", new Vector2(0, 1), new Vector2(24, -24), new Vector2(640, 56));
+        var objective = Rect(ui, "Objective", new Vector2(0, 1), new Vector2(24, -104), new Vector2(860, 48)); // below the Controls hint band and the centered notification
         objective.gameObject.SetActive(false);
         var objectiveBackground = objective.gameObject.AddComponent<Image>();
         objectiveBackground.color = new Color(Background.r, Background.g, Background.b, 0.6f);

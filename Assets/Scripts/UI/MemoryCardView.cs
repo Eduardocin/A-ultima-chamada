@@ -27,7 +27,7 @@ namespace UltimaChamada.UI
         [SerializeField, Min(0.5f)] private float expandSeconds = 4f;
         [SerializeField, Min(0.5f)] private float recoverSeconds = 3f;
         [SerializeField] private float compactHeight = 96f;
-        [SerializeField] private float expandedHeight = 200f;
+        [SerializeField] private float expandedHeight = 160f;
 
         private InvestigationState subscribedState;
         private DialogueController subscribedDialogue;
