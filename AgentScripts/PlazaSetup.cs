@@ -9,7 +9,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-// Editor authoring only: sprint 4 content and PracaTeste wiring (letter, objective HUD, notifications, transformation, gate).
+// Editor authoring only: sprint 4 content and PracaTeste wiring (letter, notifications, transformation, gate).
 // run_script --file AgentScripts/PlazaSetup.cs --entry PlazaSetup.CreateContent
 // run_script --file AgentScripts/PlazaSetup.cs --entry PlazaSetup.BuildScene
 public static class PlazaSetup
@@ -139,26 +139,12 @@ public static class PlazaSetup
     private static void BuildUi(InvestigationState state, MemoryData memory)
     {
         var ui = GameObject.Find("FoundationUI").transform;
-        foreach (var name in new[] { "InvestigationHud", "Notification" })
+        foreach (var name in new[] { "InvestigationHud", "Notification" }) // old HUD removed for UI01
         {
             var old = ui.Find(name);
             if (old != null) Object.DestroyImmediate(old.gameObject);
         }
-        var clues = new[] { Load<ClueData>("Clue_fragment"), Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") };
-
-        var hudRoot = Panel(ui, "InvestigationHud", new Vector2(1, 1), new Vector2(-24, -24), new Vector2(580, 330), 0.8f);
-        var hudLabel = Label(hudRoot.transform, 26, TextAlignmentOptions.TopLeft);
-        hudRoot.SetActive(false);
-        var hud = hudRoot.AddComponent<InvestigationHudView>();
-        Set(hud, "state", state);
-        Set(hud, "memory", memory);
-        Set(hud, "label", hudLabel);
-        var so = new SerializedObject(hud);
-        var prop = so.FindProperty("clues");
-        prop.arraySize = clues.Length;
-        for (var i = 0; i < clues.Length; i++) prop.GetArrayElementAtIndex(i).objectReferenceValue = clues[i];
-        so.ApplyModifiedPropertiesWithoutUndo();
-        hudRoot.SetActive(true);
+        // The memory card and objective (UI01) replace the old checklist HUD: run MemoryCardSetup.BuildScene afterwards.
 
         var toastRoot = Panel(ui, "Notification", new Vector2(0.5f, 1), new Vector2(0, -24), new Vector2(760, 72), 0.9f);
         var toastLabel = Label(toastRoot.transform, 32, TextAlignmentOptions.Center);

@@ -90,17 +90,5 @@ namespace UltimaChamada.Tests
             friendship.Initialize("free", "Livre", "caio", new ClueData[0]);
             Assert.That(state.CanReconstruct(friendship), Is.True);
         }
-
-        [Test]
-        public void HudShowsOnlyDiscoveredTitles()
-        {
-            var clues = new[] { photo, note };
-            Assert.That(InvestigationHudView.Format(state, clues, friendship),
-                Does.Contain("Pistas 0/2").And.Contain("[ ] ???").And.Contain("bloqueada"));
-            state.DiscoverClue(photo);
-            Assert.That(InvestigationHudView.Format(state, clues, friendship), Does.Contain("Pistas 1/2").And.Contain("[x] photo"));
-            state.DiscoverClue(note);
-            Assert.That(InvestigationHudView.Format(state, clues, friendship), Does.Contain("pronta para reconstruir"));
-        }
     }
 }
