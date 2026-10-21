@@ -1,6 +1,6 @@
 # S01 — Fundação jogável
 
-Status: aprovada pelo usuário em 2026-10-15; implementação não iniciada.
+Status: aprovada pelo usuário em 2026-10-15; fundação implementada, com aceite humano/equipe pendente. Complementos FE-03/04/05 aprovados em 2026-10-21; evidências no registro específico.
 Data: 2026-10-15.
 Fonte: plano técnico fornecido pelo usuário, seção 28, Sprint 1; contexto em `../product/vision.md`.
 
@@ -36,7 +36,7 @@ Aceite: executar movimento axial e diagonal, soltar as teclas e caminhar contra 
 
 - Câmera ortográfica acompanha o personagem mantendo sua posição de profundidade.
 - A cena de teste oferece espaço para observar o acompanhamento.
-- Não há zoom, transições, limites de mapa ou dependência nova de câmera nesta sprint.
+- Não há zoom, transições ou dependência nova de câmera nesta sprint. O complemento FE-04, aprovado em 2026-10-21, acrescenta limites opcionais da sala conforme [spec complementar](sprint-01-fe-03-04-05.md).
 
 Aceite: percorrer a área e confirmar personagem visível e acompanhamento estável, sem tremor perceptível em movimento contínuo.
 

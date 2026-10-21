@@ -6,6 +6,8 @@ Jogo 2D top-down de exploração narrativa em Aurora. O jogador investiga pistas
 
 Projeto Unity com URP 2D. As tarefas 1 a 5 da sprint 1 estão implementadas: player, câmera, interação, diálogo e cena Foundation com prefabs. Regressão: 17/17 EditMode + 100/100 PlayMode. Apresentação inspecionada em 1920×1080/1280×720; roteiro humano e aceite da equipe permanecem na tarefa 6. Não há build standalone ou CI verificados.
 
+Complementos FE-03/04/05 implementados na branch `codex/fe-03-04-05`: paredes da Foundation em Tilemap/Composite, limites opcionais de câmera e InteractionPoint direcional. Verificação em 2026-10-21: 51/51 EditMode e 123/124 PlayMode; permanece uma falha preexistente de sprite nulo da fonte na Praça. [Entrega e limites da validação](docs/sprints/sprint-01-fe-03-04-05-progress.md).
+
 ## Começar
 
 1. Abra a pasta do repositório pelo Unity Hub com Unity `6000.5.9f1`.

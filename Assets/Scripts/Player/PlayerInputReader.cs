@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -13,10 +14,13 @@ namespace UltimaChamada.Player
         public event Action InteractPressed;
         public event Action CancelPressed;
         private bool hasFocus = true;
+        private enum Command { Interact, Cancel }
+        private readonly Queue<Command> pendingCommands = new Queue<Command>();
 
         private void OnEnable()
         {
             hasFocus = true;
+            InputSystem.onAfterUpdate += FlushCommands;
             if (moveAction != null && moveAction.action != null)
             {
                 moveAction.action.performed += OnMove;
@@ -38,6 +42,8 @@ namespace UltimaChamada.Player
 
         private void OnDisable()
         {
+            InputSystem.onAfterUpdate -= FlushCommands;
+            pendingCommands.Clear();
             if (moveAction != null && moveAction.action != null)
             {
                 moveAction.action.performed -= OnMove;
@@ -62,17 +68,30 @@ namespace UltimaChamada.Player
 
         private void OnInteract(InputAction.CallbackContext context)
         {
-            if (hasFocus) InteractPressed?.Invoke();
+            if (hasFocus) pendingCommands.Enqueue(Command.Interact);
+        }
+
+        private void FlushCommands()
+        {
+            // Resolve Move first, while preserving occurrence order between E and Escape.
+            var count = pendingCommands.Count;
+            for (var i = 0; i < count && pendingCommands.Count > 0 && hasFocus && isActiveAndEnabled; i++)
+            {
+                var command = pendingCommands.Dequeue();
+                if (command == Command.Interact) InteractPressed?.Invoke();
+                else CancelPressed?.Invoke();
+            }
         }
 
         private void OnCancel(InputAction.CallbackContext context)
         {
-            if (hasFocus) CancelPressed?.Invoke();
+            if (hasFocus) pendingCommands.Enqueue(Command.Cancel);
         }
 
         private void OnApplicationFocus(bool focused)
         {
             hasFocus = focused;
+            if (!focused) pendingCommands.Clear();
             Move = focused && isActiveAndEnabled && moveAction != null && moveAction.action != null
                 ? moveAction.action.ReadValue<Vector2>() : Vector2.zero;
         }
