@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "geometryEqual": true,
+  "coreEqual": true,
+  "restoredFountainAndTrees": 66,
+  "bedCells": {
+    "NW-main": 19,
+    "NW-outer": 15,
+    "SW-upper": 24,
+    "SW-lower": 23,
+    "SE-upper": 22,
+    "SE-lower": 22,
+    "NE-spot": 13
+  },
+  "zones": [
+    "Base",
+    "NW",
+    "NE",
+    "SW",
+    "SE"
+  ]
+}

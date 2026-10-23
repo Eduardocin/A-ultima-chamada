@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "AgentScripts/PlazaLevelDesignSetup.cs",
+      "entry": "PlazaLevelDesignSetup.ValidatePhysicalScale",
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 209,
+      "executeMs": 12,
+      "assemblyName": "PipelineRunScript_PlazaLevelDesignSetup_33468a0a762c447caa4358ea3da43a44",
+      "success": true,
+      "result": "PASS: all environment transforms unit scale; rendering dimensions do not shrink footprints"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

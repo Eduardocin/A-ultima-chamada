@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "format": "json"
+    },
+    "result": {
+      "status": "completed",
+      "duration": 0.25,
+      "summary": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.PlazaLevelDesignIntegrationTests.RevisedPlazaRoutesAreConnectedAndTwoUnitsWide",
+          "Status": "Passed",
+          "Duration": 0.134469,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlazaLevelDesignIntegrationTests.RevisedPlazaSeparatesSurfacesAndKeepsSharedReferences",
+          "Status": "Passed",
+          "Duration": 0.0713417,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "requirement": "PLAZA-ART-06",
+  "tool": "image_gen built-in",
+  "unityVersion": "6000.5.9f1",
+  "dimensions": [
+    1219,
+    1290
+  ],
+  "ppu": 360,
+  "pivot": [
+    0.53,
+    0.115
+  ],
+  "firstFrame": 10387,
+  "lastFrame": 11797,
+  "consoleErrors": 0,
+  "consoleWarnings": 0,
+  "protectedFilesUnchanged": 41,
+  "spriteHashesVerified": 9,
+  "missingMetaCount": 0,
+  "capture": "trees-play.png"
+}

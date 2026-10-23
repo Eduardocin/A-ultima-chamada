@@ -1,0 +1,1677 @@
+{
+  "props": [
+    {
+      "id": "Planter_-9_-5",
+      "region": "Fountain",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": -9.0,
+        "y": -5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "Planter_-9_5",
+      "region": "Fountain",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": -9.0,
+        "y": 5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "Planter_9_-5",
+      "region": "Fountain",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": 9.0,
+        "y": -5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "Planter_9_5",
+      "region": "Fountain",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": 9.0,
+        "y": 5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "Urn_-7_-8",
+      "region": "Fountain",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -7.0,
+        "y": -8.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "Urn_-7_8",
+      "region": "Fountain",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -7.0,
+        "y": 8.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "Urn_7_-8",
+      "region": "Fountain",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": 7.0,
+        "y": -8.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "Urn_7_8",
+      "region": "Fountain",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": 7.0,
+        "y": 8.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-27",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -27.0,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-24.7",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -24.7,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-22.4",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -22.4,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-20.1",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -20.1,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-17.8",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -17.8,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-15.5",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -15.5,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "NorthWall_-13.2",
+      "region": "Garden",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -13.2,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "Shrub_-28_5",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -28.0,
+        "y": 5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-28_7.4",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -28.0,
+        "y": 7.4
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-28_9.8",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -28.0,
+        "y": 9.8
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-28_12.2",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -28.0,
+        "y": 12.2
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-28_14.6",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -28.0,
+        "y": 14.6
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-12_5",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -12.0,
+        "y": 5.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-12_7.4",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -12.0,
+        "y": 7.4
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-12_9.8",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -12.0,
+        "y": 9.8
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-12_12.2",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -12.0,
+        "y": 12.2
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "Shrub_-12_14.6",
+      "region": "Garden",
+      "spriteId": "PlazaDryShrubBefore",
+      "position": {
+        "x": -12.0,
+        "y": 14.6
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.25
+        },
+        "size": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "SouthHedge_-27",
+      "region": "Garden",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -27.0,
+        "y": 3.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "SouthHedge_-24.5",
+      "region": "Garden",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -24.5,
+        "y": 3.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "SouthHedge_-22",
+      "region": "Garden",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -22.0,
+        "y": 3.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "SouthHedge_-17",
+      "region": "Garden",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -17.0,
+        "y": 3.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "SouthHedge_-14.5",
+      "region": "Garden",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -14.5,
+        "y": 3.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "Urn_-26",
+      "region": "Garden",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -26.0,
+        "y": 13.6
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "Urn_-20",
+      "region": "Garden",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -20.0,
+        "y": 13.6
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "Urn_-14",
+      "region": "Garden",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -14.0,
+        "y": 13.6
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "WestStorefront",
+      "region": "Commerce",
+      "spriteId": "PlazaBoardedStorefrontBefore",
+      "position": {
+        "x": 16.5,
+        "y": 11.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.4
+        },
+        "size": {
+          "x": 2.65,
+          "y": 0.8
+        }
+      }
+    },
+    {
+      "id": "EastStorefront",
+      "region": "Commerce",
+      "spriteId": "PlazaShutteredStorefrontBefore",
+      "position": {
+        "x": 24.0,
+        "y": 11.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.4
+        },
+        "size": {
+          "x": 3.2,
+          "y": 0.8
+        }
+      }
+    },
+    {
+      "id": "BackWall_14",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 14.0,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_16.3",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 16.3,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_18.6",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 18.6,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_20.9",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 20.9,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_23.2",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 23.2,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_25.5",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 25.5,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_27.8",
+      "region": "Commerce",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": 27.8,
+        "y": 17.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "Crate_27_11.5",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenCrateBefore",
+      "position": {
+        "x": 27.0,
+        "y": 11.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.65,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Crate_28_11.5",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenCrateBefore",
+      "position": {
+        "x": 28.0,
+        "y": 11.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.65,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Crate_27_12.5",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenCrateBefore",
+      "position": {
+        "x": 27.0,
+        "y": 12.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.65,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Barrel_14_11.5",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenBarrelBefore",
+      "position": {
+        "x": 14.0,
+        "y": 11.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.55,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Barrel_14_13",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenBarrelBefore",
+      "position": {
+        "x": 14.0,
+        "y": 13.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.55,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Barrel_28_14",
+      "region": "Commerce",
+      "spriteId": "PlazaWoodenBarrelBefore",
+      "position": {
+        "x": 28.0,
+        "y": 14.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.2
+        },
+        "size": {
+          "x": 0.55,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "Planter_18.5",
+      "region": "Commerce",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": 18.5,
+        "y": 10.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "Planter_21.5",
+      "region": "Commerce",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": 21.5,
+        "y": 10.5
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "BackWall_-22",
+      "region": "Investigation",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -22.0,
+        "y": -9.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_-19.7",
+      "region": "Investigation",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -19.7,
+        "y": -9.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_-17.4",
+      "region": "Investigation",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -17.4,
+        "y": -9.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "BackWall_-15.1",
+      "region": "Investigation",
+      "spriteId": "PlazaStoneWallBefore",
+      "position": {
+        "x": -15.1,
+        "y": -9.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.14
+        },
+        "size": {
+          "x": 1.95,
+          "y": 0.28
+        }
+      }
+    },
+    {
+      "id": "WestUrn",
+      "region": "Investigation",
+      "spriteId": "PlazaDryUrnBefore",
+      "position": {
+        "x": -21.0,
+        "y": -12.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.16
+        },
+        "size": {
+          "x": 0.5,
+          "y": 0.32
+        }
+      }
+    },
+    {
+      "id": "EastHedge",
+      "region": "Investigation",
+      "spriteId": "PlazaDryHedgeBefore",
+      "position": {
+        "x": -14.0,
+        "y": -12.0
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.19
+        },
+        "size": {
+          "x": 1.05,
+          "y": 0.38
+        }
+      }
+    },
+    {
+      "id": "ClosedGate",
+      "region": "Exit",
+      "spriteId": "PlazaClosedGateBefore",
+      "position": {
+        "x": 0.0,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-12.6",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -12.6,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-10.5",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -10.5,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-8.4",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -8.4,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-6.3",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -6.3,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-4.2",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -4.2,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_-2.1",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": -2.1,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_2.1",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 2.1,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_4.2",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 4.2,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_6.3",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 6.3,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_8.4",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 8.4,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_10.5",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 10.5,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "Fence_12.6",
+      "region": "Exit",
+      "spriteId": "PlazaIronFenceBefore",
+      "position": {
+        "x": 12.6,
+        "y": 22.15
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.125
+        },
+        "size": {
+          "x": 2.0,
+          "y": 0.25
+        }
+      }
+    },
+    {
+      "id": "GardenPlanter_-25",
+      "region": "Garden",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": -25,
+        "y": 10
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "GardenPlanter_-15",
+      "region": "Garden",
+      "spriteId": "PlazaDryPlanterBefore",
+      "position": {
+        "x": -15,
+        "y": 10
+      },
+      "uniformScale": 1,
+      "footprint": {
+        "shape": "box",
+        "offset": {
+          "x": 0,
+          "y": 0.175
+        },
+        "size": {
+          "x": 1.16,
+          "y": 0.35
+        }
+      }
+    }
+  ],
+  "originalRoutes": "docs/plaza-exploration-layout.json",
+  "version": 1,
+  "verificationDetours": [
+    {
+      "afterWaypoint": 9,
+      "stops": [
+        {
+          "capture": "",
+          "point": {
+            "y": 8,
+            "x": -27
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 10.5,
+            "x": -27
+          }
+        },
+        {
+          "capture": "shrub-behind",
+          "point": {
+            "y": 10.5,
+            "x": -28
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 10.5,
+            "x": -27
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9,
+            "x": -27
+          }
+        },
+        {
+          "capture": "shrub-front",
+          "point": {
+            "y": 9,
+            "x": -28
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9,
+            "x": -27
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 8,
+            "x": -27
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 8,
+            "x": -20
+          }
+        }
+      ]
+    },
+    {
+      "afterWaypoint": 22,
+      "stops": [
+        {
+          "capture": "",
+          "point": {
+            "y": 12.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "storefront-behind",
+          "point": {
+            "y": 12.5,
+            "x": 16.5
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 12.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9.5,
+            "x": 16.5
+          }
+        },
+        {
+          "capture": "west-storefront-front",
+          "point": {
+            "y": 10.4,
+            "x": 16.5
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9.5,
+            "x": 16.5
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9.5,
+            "x": 20
+          }
+        },
+        {
+          "point": {
+            "x": 24,
+            "y": 9.5
+          },
+          "capture": ""
+        },
+        {
+          "capture": "east-storefront-front",
+          "point": {
+            "y": 10.4,
+            "x": 24
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 9.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 12.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "east-storefront-behind",
+          "point": {
+            "y": 12.5,
+            "x": 24
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 12.5,
+            "x": 20
+          }
+        },
+        {
+          "capture": "",
+          "point": {
+            "y": 8,
+            "x": 20
+          }
+        }
+      ]
+    }
+  ]
+}

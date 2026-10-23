@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 7fe1ce74a1af4ed459361902b3c0b7c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3547571377200502793
+    second: CherryTreeBeforeRestored_0
+  - first:
+      213: -9050920468630876028
+    second: CherryTreeBeforeRestored_1
+  - first:
+      213: -247991768333397124
+    second: CherryTreeBeforeRestored_2
+  - first:
+      213: 155393191145659092
+    second: CherryTreeBeforeRestored_3
+  - first:
+      213: 2985855228657248167
+    second: CherryTreeBeforeRestored_4
+  - first:
+      213: -1430514325864388040
+    second: CherryTreeBeforeRestored_5
+  - first:
+      213: -2881617243101015375
+    second: CherryTreeBeforeRestored_6
+  - first:
+      213: 5795100983133623897
+    second: CherryTreeBeforeRestored_7
+  - first:
+      213: -8409515426672607489
+    second: CherryTreeBeforeRestored_8
+  - first:
+      213: 1426084298396154889
+    second: CherryTreeBeforeRestored_9
+  - first:
+      213: -2923869344363652794
+    second: CherryTreeBeforeRestored_10
+  - first:
+      213: -1637891648968967831
+    second: CherryTreeBeforeRestored_11
+  - first:
+      213: 5065550978757355212
+    second: CherryTreeBeforeRestored_12
+  - first:
+      213: 225491809093134863
+    second: CherryTreeBeforeRestored_13
+  - first:
+      213: -8452471824897561253
+    second: CherryTreeBeforeRestored_14
+  - first:
+      213: -5370373839780602814
+    second: CherryTreeBeforeRestored_15
+  - first:
+      213: -6371700106673745134
+    second: CherryTreeBeforeRestored_16
+  - first:
+      213: 1364786764776241399
+    second: CherryTreeBeforeRestored_17
+  - first:
+      213: 3829229751200186793
+    second: CherryTreeBeforeRestored_18
+  - first:
+      213: -1897141044015897442
+    second: CherryTreeBeforeRestored_19
+  - first:
+      213: -5545265568189855242
+    second: CherryTreeBeforeRestored_20
+  - first:
+      213: -3806456124239481995
+    second: CherryTreeBeforeRestored_21
+  - first:
+      213: 5774369667552363777
+    second: CherryTreeBeforeRestored_22
+  - first:
+      213: -217384845730590582
+    second: CherryTreeBeforeRestored_23
+  - first:
+      213: -8289728329016801150
+    second: CherryTreeBeforeRestored_24
+  - first:
+      213: -7890400655526027108
+    second: CherryTreeBeforeRestored_25
+  - first:
+      213: 2114349139596309031
+    second: CherryTreeBeforeRestored_26
+  - first:
+      213: 4134723052694445979
+    second: CherryTreeBeforeRestored_27
+  - first:
+      213: 1408998780707547559
+    second: CherryTreeBeforeRestored_28
+  - first:
+      213: -9117793511161623865
+    second: CherryTreeBeforeRestored_29
+  - first:
+      213: 6277080688650158405
+    second: CherryTreeBeforeRestored_30
+  - first:
+      213: 3223898238963274300
+    second: CherryTreeBeforeRestored_31
+  - first:
+      213: 6653172547599609358
+    second: CherryTreeBeforeRestored_32
+  - first:
+      213: 1260851426277047751
+    second: CherryTreeBeforeRestored_33
+  - first:
+      213: -5030913474522232534
+    second: CherryTreeBeforeRestored_34
+  - first:
+      213: -6904713306436359293
+    second: CherryTreeBeforeRestored_35
+  - first:
+      213: -4769197305023804981
+    second: CherryTreeBeforeRestored_36
+  - first:
+      213: -8162853069926693041
+    second: CherryTreeBeforeRestored_37
+  - first:
+      213: -4514350017804251245
+    second: CherryTreeBeforeRestored_38
+  - first:
+      213: 6524276761302506187
+    second: CherryTreeBeforeRestored_39
+  - first:
+      213: -6513173365984501435
+    second: CherryTreeBeforeRestored_40
+  - first:
+      213: 1286485791358764805
+    second: CherryTreeBeforeRestored_41
+  - first:
+      213: 1022283017519782079
+    second: CherryTreeBeforeRestored_42
+  - first:
+      213: -8210293943623880823
+    second: CherryTreeBeforeRestored_43
+  - first:
+      213: 504921533884755659
+    second: CherryTreeBeforeRestored_44
+  - first:
+      213: 5542013262515446171
+    second: CherryTreeBeforeRestored_45
+  - first:
+      213: -917735920040356488
+    second: CherryTreeBeforeRestored_46
+  - first:
+      213: 1667599727210045305
+    second: CherryTreeBeforeRestored_47
+  - first:
+      213: -8322118743694334928
+    second: CherryTreeBeforeRestored_48
+  - first:
+      213: 2902763729929862187
+    second: CherryTreeBeforeRestored_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.53, y: 0.115}
+  spritePixelsToUnits: 360
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_0
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1279
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90811692f518b3130800000000000000
+      internalID: 3547571377200502793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_1
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1275
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480d1f0a9cba46280800000000000000
+      internalID: -9050920468630876028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_2
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1277
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c735445fcc4fe8cf0800000000000000
+      internalID: -247991768333397124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1214
+        height: 1274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da50c6b841182200800000000000000
+      internalID: 155393191145659092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_4
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1259
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7abdeb283ef6920800000000000000
+      internalID: 2985855228657248167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_5
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1227
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aeeb0cccac52ce0800000000000000
+      internalID: -1430514325864388040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_6
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1253
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2d25682607208d0800000000000000
+      internalID: -2881617243101015375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_7
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1257
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9565231f3a55c6050800000000000000
+      internalID: 5795100983133623897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1241
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffef20466466b4b80800000000000000
+      internalID: -8409515426672607489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_9
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1239
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c3aa91d187ac310800000000000000
+      internalID: 1426084298396154889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_10
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1239
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649dc8792545c67d0800000000000000
+      internalID: -2923869344363652794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1227
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96930a2293a0549e0800000000000000
+      internalID: -1637891648968967831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_12
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1224
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6e678d6c37c4640800000000000000
+      internalID: 5065550978757355212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1220
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0aa1cc0b9b112300800000000000000
+      internalID: 225491809093134863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_14
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1227
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dabfa88a9c2ba80800000000000000
+      internalID: -8452471824897561253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_15
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1217
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c93d832799875b0800000000000000
+      internalID: -5370373839780602814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1112
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213946ef28c2397a0800000000000000
+      internalID: -6371700106673745134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1031
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f874a4e452b0f210800000000000000
+      internalID: 1364786764776241399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_18
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1063
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a105abab28242530800000000000000
+      internalID: 3829229751200186793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_19
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 966
+        width: 68
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e946e9e95400ca5e0800000000000000
+      internalID: -1897141044015897442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_20
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 997
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9c6d688524b03b0800000000000000
+      internalID: -5545265568189855242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_21
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 934
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573789d8250cc2bc0800000000000000
+      internalID: -3806456124239481995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_22
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 821
+        width: 35
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105cf346e9ea22050800000000000000
+      internalID: 5774369667552363777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_23
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 908
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80dca272a1bbfcf0800000000000000
+      internalID: -217384845730590582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 878
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28806707108f4fc80800000000000000
+      internalID: -8289728329016801150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_25
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 827
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90acdfa86aaf7290800000000000000
+      internalID: -7890400655526027108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 824
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7227ac4175da75d10800000000000000
+      internalID: 2114349139596309031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_27
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 820
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f9870b5bc716930800000000000000
+      internalID: 4134723052694445979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_28
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 803
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a928050de4cd8310800000000000000
+      internalID: 1408998780707547559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_29
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 798
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca89d71c17177180800000000000000
+      internalID: -9117793511161623865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_30
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 688
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541057101abac1750800000000000000
+      internalID: 6277080688650158405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_31
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 682
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32d96d0e569dbc20800000000000000
+      internalID: 3223898238963274300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_32
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 668
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e2e099e21d45c50800000000000000
+      internalID: 6653172547599609358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_33
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 640
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdb9c121b17f7110800000000000000
+      internalID: 1260851426277047751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_34
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 620
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29406f89da9e2ab0800000000000000
+      internalID: -5030913474522232534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_35
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 519
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ba2fd94d78d20a0800000000000000
+      internalID: -6904713306436359293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_36
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 507
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc94e42c15860ddb0800000000000000
+      internalID: -4769197305023804981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_37
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 489
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47005da168b7be80800000000000000
+      internalID: -8162853069926693041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_38
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 470
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fcffca39ec951c0800000000000000
+      internalID: -4514350017804251245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_39
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 452
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca95c5b523ea8a50800000000000000
+      internalID: 6524276761302506187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_40
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 355
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54165f7f45f8c95a0800000000000000
+      internalID: -6513173365984501435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 334
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507c68ad2048ad110800000000000000
+      internalID: 1286485791358764805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_42
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 119
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb85e27fcf0ef2e00800000000000000
+      internalID: 1022283017519782079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_43
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 35
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fe1c4882d2f0e80800000000000000
+      internalID: -8210293943623880823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_44
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 33
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce65aab577d10700800000000000000
+      internalID: 504921533884755659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_45
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 31
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91acbc03bf29ec40800000000000000
+      internalID: 5542013262515446171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_46
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 39
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d0680b0c8343f0800000000000000
+      internalID: -917735920040356488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_47
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 33
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f94e7dd11842710800000000000000
+      internalID: 1667599727210045305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_48
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 38
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034aa775815e18c80800000000000000
+      internalID: -8322118743694334928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryTreeBeforeRestored_49
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 17
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c7b5d9b30b84820800000000000000
+      internalID: 2902763729929862187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CherryTreeBeforeRestored_0: 3547571377200502793
+      CherryTreeBeforeRestored_1: -9050920468630876028
+      CherryTreeBeforeRestored_10: -2923869344363652794
+      CherryTreeBeforeRestored_11: -1637891648968967831
+      CherryTreeBeforeRestored_12: 5065550978757355212
+      CherryTreeBeforeRestored_13: 225491809093134863
+      CherryTreeBeforeRestored_14: -8452471824897561253
+      CherryTreeBeforeRestored_15: -5370373839780602814
+      CherryTreeBeforeRestored_16: -6371700106673745134
+      CherryTreeBeforeRestored_17: 1364786764776241399
+      CherryTreeBeforeRestored_18: 3829229751200186793
+      CherryTreeBeforeRestored_19: -1897141044015897442
+      CherryTreeBeforeRestored_2: -247991768333397124
+      CherryTreeBeforeRestored_20: -5545265568189855242
+      CherryTreeBeforeRestored_21: -3806456124239481995
+      CherryTreeBeforeRestored_22: 5774369667552363777
+      CherryTreeBeforeRestored_23: -217384845730590582
+      CherryTreeBeforeRestored_24: -8289728329016801150
+      CherryTreeBeforeRestored_25: -7890400655526027108
+      CherryTreeBeforeRestored_26: 2114349139596309031
+      CherryTreeBeforeRestored_27: 4134723052694445979
+      CherryTreeBeforeRestored_28: 1408998780707547559
+      CherryTreeBeforeRestored_29: -9117793511161623865
+      CherryTreeBeforeRestored_3: 155393191145659092
+      CherryTreeBeforeRestored_30: 6277080688650158405
+      CherryTreeBeforeRestored_31: 3223898238963274300
+      CherryTreeBeforeRestored_32: 6653172547599609358
+      CherryTreeBeforeRestored_33: 1260851426277047751
+      CherryTreeBeforeRestored_34: -5030913474522232534
+      CherryTreeBeforeRestored_35: -6904713306436359293
+      CherryTreeBeforeRestored_36: -4769197305023804981
+      CherryTreeBeforeRestored_37: -8162853069926693041
+      CherryTreeBeforeRestored_38: -4514350017804251245
+      CherryTreeBeforeRestored_39: 6524276761302506187
+      CherryTreeBeforeRestored_4: 2985855228657248167
+      CherryTreeBeforeRestored_40: -6513173365984501435
+      CherryTreeBeforeRestored_41: 1286485791358764805
+      CherryTreeBeforeRestored_42: 1022283017519782079
+      CherryTreeBeforeRestored_43: -8210293943623880823
+      CherryTreeBeforeRestored_44: 504921533884755659
+      CherryTreeBeforeRestored_45: 5542013262515446171
+      CherryTreeBeforeRestored_46: -917735920040356488
+      CherryTreeBeforeRestored_47: 1667599727210045305
+      CherryTreeBeforeRestored_48: -8322118743694334928
+      CherryTreeBeforeRestored_49: 2902763729929862187
+      CherryTreeBeforeRestored_5: -1430514325864388040
+      CherryTreeBeforeRestored_6: -2881617243101015375
+      CherryTreeBeforeRestored_7: 5795100983133623897
+      CherryTreeBeforeRestored_8: -8409515426672607489
+      CherryTreeBeforeRestored_9: 1426084298396154889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

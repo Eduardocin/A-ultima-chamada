@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "AgentScripts/PlazaDressingSetup.cs",
+      "entry": "PlazaDressingSetup.CheckDivergentStatesRejected",
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 286,
+      "executeMs": 3408,
+      "assemblyName": "PipelineRunScript_PlazaDressingSetup_fc0fe1b32b4e4e5c999cb4490b37ad2d",
+      "success": false,
+      "error": "Runtime Error",
+      "errorDetails": "InvalidOperationException: Divergent states accepted: inactive group, inactive prop, disabled sprite, disabled depth, rotated prop\n  at PlazaDressingSetup.CheckDivergentStatesRejected () [0x001e1] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\AgentScripts\\PlazaDressingSetup.cs:142 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <816f70bc2a9c4332b0bd119906a8d40e>:0 "
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

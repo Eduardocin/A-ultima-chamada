@@ -1,0 +1,883 @@
+{
+  "source": "C:/Users/Eduar/Downloads/aurora_terrain_v2_unity/aurora_terrain_v2/Assets/Art/Environment/AuroraTerrainV2",
+  "destination": "Assets/Art/Environment/AuroraTerrainV2",
+  "count": 146,
+  "files": [
+    {
+      "relative": "After/Grass/Grass_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "678D39C6E2C396B99DE3D2DA3A4C734144D19008CECC67388DF7CC54F3A7DA71"
+    },
+    {
+      "relative": "After/Grass/Grass_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8862A8DBDB9540E2F6C139FFFCE07FD1E0CA0418826DD7BDD0F9E6AB0705209A"
+    },
+    {
+      "relative": "After/Grass/Grass_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7332E450C09BFEB4A80EE8B0799C928A3366E074520E730265AD0197AFD6C7C2"
+    },
+    {
+      "relative": "After/Grass/Grass_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "relative": "After/Grass/Grass_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "829E31C10E13951256277644E9C38F7CE807A2C93D567917B878DED00F88F870"
+    },
+    {
+      "relative": "After/Grass/Grass_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "14BD6A83C74A010B74FD38337F5CA2E790F60833613078DC2ECBF8451A3100DC"
+    },
+    {
+      "relative": "After/Grass/Grass_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "32985303EE8AFAFE3CA247321E60CC7AFDA1FFF6AFC7A9247EC039AA0BA0BBAD"
+    },
+    {
+      "relative": "After/Grass/Grass_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "DDBB5624E53ACA2B4932D3B8023632C486D34ABE49061918E7B560A4C7A09CEF"
+    },
+    {
+      "relative": "After/Grass/Grass_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "BD87783EA052C5E37EF7BFA1AC7A4483866A2E7E970F080D6C0FB1AB690FB62D"
+    },
+    {
+      "relative": "After/Grass/Grass_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "C578F78EF19EADF36F8B3C01FED67C9F6BF5684180FB45AA5584F40D9C5AFE68"
+    },
+    {
+      "relative": "After/Grass/Grass_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "376D4BBD0F5D60AEE1155A7CF0648A7DA34CD3E4D123425D57DA0442D599C415"
+    },
+    {
+      "relative": "After/Grass/Grass_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "927C882928CD7088D6FF25A5B0B7247B45710EAD0021AE1013D00818F458FC8A"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "81B55DC444A695B8702EBCF7E107F11711DFE5024058437D51AE22A3BB1179C9"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "864C89ED957D6AF04C83D3C73F874D17176708F1D4FEB4A1F446B9ADB8B53219"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "191B22AC96686B5162596FCDD4CD7A068B11757B5172C9855FED3A8F376D4CA1"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "908952F680036A55DB67B3F7AE8EEE6562533C9ECD4782DA2458A1BC55BD7F73"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9E211FA421FDF2998610941B87E321DB9F20DD32E4852C7B18709D2DC48F4977"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9D1416D7FA344F9A6BE9CB0AFC5C189CC7156B57A833FE027CFC7C9DBE1C896A"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "EEB3833429EE7F77AAE7B7DE09C39E1D8ADB16FA107F8287E1E605916FE706B6"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "E2DCAB80BDA79169A270496DB6191CD4ABBAC6082C8859A8D36C4A1CF12C1DD9"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "A8BB83D17FE895CDC6FB57FF7AE29C891D9BC6AA58038EE18FC7777673F7E83C"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "283AF77A8EF7509EBAD85C71E7AD8AEB68902E523C3753A253C9AD6867CDAACD"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9E99E0FB3BDACEEE210B1AD7639DC3CAD9027A0B03C4D07EB5EEB0B6C8E74FEF"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "77F1450F377D3AA0BF4DC037821CD0C9BCC016A7AA9D676A0AA9ADE2CF6E0A3A"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_12.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "A133A54D1092AB8F60E509427D77AF7307A5ADC5A45BCDD1A2081D9D0EED1079"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_13.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "787234372A4C5C91FEFFE4518C2D8851B2087F941029798C772BEE8D6204C98A"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_14.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "2517195446440DF850C77E905ADFB1C493B1DD9136EB55867CDB9E6B9A621262"
+    },
+    {
+      "relative": "After/GrassOnStone/GrassOnStone_15.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "EEA63549C86A342C41C1D8A57EBFDB6B2F4ACD0E8D9D600A054270E625E75AF0"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "BDF656874315322F131F94CCC459029B277E506A4E1F170467CC15A1D63BED95"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B646D004133C289555A6F41B547C02FBF49CC673A4C097D77630E405F93F6A4A"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "EEF20EB88FBC846F1AB57FF31068E67B1187B8AC3DEBB6A4CF006A258FC7E086"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B43DC74EB8BEAD6B935A2D7FD743DBE28D1DFB6CE1858ADE12FA939DDDCF02D2"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "F685F96B6E867F08DE966302CD7B10B9013517F06E6CB2AF4BFD4E378BD92D9B"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "C6F93E46B37C84CAF6AE593BC9F3AF57F0406A5C1C26B5DFD8EC7D340B01CD5D"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "249708EE4BF45A8042A3D5236C15655DF0706AD14A7878E127362C3DAC8F554D"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7D32D8F57CECEBB0ED1035D332734DF10681FD40C700ADEAD0EF868C42C0550F"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "AF6C151213C989D2BA7293736B7D6E17131C113D3C9677D6939CB2705DE3FDA8"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1C4EEB8FF7F8E91EE4E82D3576037D742447E9FF2912F3F997E490D0C2BBD9C2"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6298BC2FDA36959F5E2EB8B15CE53209FFE33D960F01D94FC031E11A2AA31D39"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "CFF61A2D23B51179EBD4FE70D37001568247894237EC7155FE8B858CC02DECAF"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B157DB3408DB217A8AC6A5DF052337C2A8D9C0549DF47FCB1874321460F47C83"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "F7D94BCF423FFF49B1CA30A735B811F55BEE1925F435092E36286A1D0C98E05A"
+    },
+    {
+      "relative": "After/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "FDBFCACDE80AAD64667C0F640C161CB8D8D306B2BC0D7A336F00B2F5983C1603"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0E6B0AF84C4FC6E4FCD20600FB531E66734811B14D95FEB51F2EF4506E49332D"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "3E31A478E00A39EB4C6D9662ED45FF0E39925877B43C99E86ECEE90714358C9C"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5ADBEA6F4554A17BF78B07F19A05872241BE80A6D597E9F1135F88063E0FD96D"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "A2C61514D9D0AC742BB6FAEAA837527E1FD556EF773A1A7E028A9FAB20B38586"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B0DF1053A8DC0DEB78433FDB5AFE8B544107A28298B85B384E3297637F1EC975"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "AC5F89D0DCA06DE88BF820A88DCBE746968BF0BC9E194A88DBF8997400A6C376"
+    },
+    {
+      "relative": "After/Overlays/StoneDetail_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "AD98B8ADAC8E341CCD5D9D43610FB1DD8F7A8B5B4154FC3ACB562A7480565C0B"
+    },
+    {
+      "relative": "After/Shrubs/Hedge_00.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "3545989FF920E406D04285C074421C80971DEAE2BEA38BD6240D1DF6E05407B6"
+    },
+    {
+      "relative": "After/Shrubs/Hedge_01.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "75BECF603A30E90787B9C3AACC1F915E397C4AFFD0F1D6E2CD03F23B8BBA9592"
+    },
+    {
+      "relative": "After/Shrubs/Hedge_02.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "AF24F0F95F3634B2E7CF4C5ADEBEA42073C4407D08613FD1DFA561170A150871"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_00.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "874BF0FCED5B03A5AFFD50534E57F983C76086087DDEB3E7D024DF351ADE1AA5"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_01.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "15EC29CF4C4AE47819EF63A03C32C68CF40EB43AEBEAA4A67CB87E9B73FC61A3"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_02.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "0256C5CBECA9F598782B3974930A3782D68C4F1938AAEFE1B7912F94314583B6"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_03.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "3F038652B0E1D60B5BFE84F1F19938C0531E9B7445392FCAA9D21F2D072275EE"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_04.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "87B8B51DE18FE3A06298D6D7F8A62232ECA104945688A3B3F9F2E8F06BB2DFDA"
+    },
+    {
+      "relative": "After/Shrubs/Shrub_05.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "C643F42B8442DB4AE7D9FF9751181EFEB5D31E952ABDD417DF3F6FAAC34BFEA1"
+    },
+    {
+      "relative": "After/Stone/Stone_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "CC277913B45938CB2B1A465B0957A1FA50500F01499789AC292CF218A7A6A020"
+    },
+    {
+      "relative": "After/Stone/Stone_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "77FEDFE318B40B67B9741E0470CED6F95BF7C329711E3F8E50079CC1DC8EECB5"
+    },
+    {
+      "relative": "After/Stone/Stone_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "96BFE63DF9F029B7C78E636E9483ABE6B9A1137F28D05BD273E53BE7C465C1A9"
+    },
+    {
+      "relative": "After/Stone/Stone_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "84FC73DA73F7D43A9C1956E71A52D0E55B76ADD9533FF72B3487F504A5F9D2CE"
+    },
+    {
+      "relative": "After/Stone/Stone_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "400B2148DB22E3C94036FFC11D5E87A6A10A2AC2C971C6D966B69E37EEED9259"
+    },
+    {
+      "relative": "After/Stone/Stone_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "D198F27A6C907B15EF03D75C635F822B41804BC1AF61016AB3EE789FC4B0784E"
+    },
+    {
+      "relative": "After/Stone/Stone_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "C0B4CEDCE026CEBFEB41F569D9D732192FBA1799129EB534699752BCFD1BA235"
+    },
+    {
+      "relative": "After/Stone/Stone_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "73D37CE0CA19E2471509BD9BABF05BC17B5536D17F437BF8409F16B1D678D532"
+    },
+    {
+      "relative": "After/Stone/Stone_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "CA9E66C7D847713333B7E0497B8F7A4986D924A7BDB5DE5D554F570D222B914E"
+    },
+    {
+      "relative": "After/Stone/Stone_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "C590B7FFE16781BA7B6122BF67019B95E9D6F524DD069A109CB4B46DFCE6D3F5"
+    },
+    {
+      "relative": "After/Stone/Stone_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "EBA3CCD70FC391DB522D19600AF77E0CEC75A77CB06A5437AC95A3E944D5D9A8"
+    },
+    {
+      "relative": "After/Stone/Stone_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "EC3BAA37BA22DED9908076F2CE55391FFD24DF92558EAD41849BE4C064051DCF"
+    },
+    {
+      "relative": "Before/Grass/Grass_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "41A4D5E83611C53520DBA744D68AABC70AE92AE3485A5D598A74D828D050E3E2"
+    },
+    {
+      "relative": "Before/Grass/Grass_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7F25F0B14A1C7F5A290A0BEA9BBFCFB625B42013C63B169B8082494CC4BA3E63"
+    },
+    {
+      "relative": "Before/Grass/Grass_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5911E4ABE0E2327B5960E58A3163D430B72554B5C998424C424B5AEBCF90B7F6"
+    },
+    {
+      "relative": "Before/Grass/Grass_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "relative": "Before/Grass/Grass_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9A51D55665C780458D0738D3F7B8BA5657B058D2035814DBAA64692712401C21"
+    },
+    {
+      "relative": "Before/Grass/Grass_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5161F94119EDE842DD99072F22B2ACD08F93DBCAEC6CDFAA9A0545A9342716E6"
+    },
+    {
+      "relative": "Before/Grass/Grass_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "07022AA55845D641F0E87D67293A93F2A474F826FCD80ABC44F71E06F04339EF"
+    },
+    {
+      "relative": "Before/Grass/Grass_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "E65C72885490227AF08C7211435F9C5261D3E3D5E84538965EBC4E5ABF2DA203"
+    },
+    {
+      "relative": "Before/Grass/Grass_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "285FB806406EA135F42305E1BB36D209F26F047CEB83B44A75284E1E3EEB98C9"
+    },
+    {
+      "relative": "Before/Grass/Grass_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "E2AF9370B1FEBE634CCA06D7C0DD9A997CEE14235137125E19AF7689A3566705"
+    },
+    {
+      "relative": "Before/Grass/Grass_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5B05EC413B7E7252244442EAF16ADBB914C7E6C9EA625C448522D2271B6FDCBB"
+    },
+    {
+      "relative": "Before/Grass/Grass_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6B99758E8E5E7656577172BBC6CD692A81B34E7DDCA77A7BEACFD871870AD05A"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "2BE3522F72D1FC90F4A8ADDDD65EFEAEBE588FFEA9F6981AE6F458FCE3131DD2"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "BE738981F54CBB454AA665C9962AE347ABA661C4CCF795928E8816D50F150697"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "D73613B13E993237A8DD5A7C94CC9511B4D1BFB96131CF51423A6F6DFF9E73E4"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "3F37819F49C93E4D4E4F020EC56329F04CF4AB3B6D8A6F1EAFFC7471D6CED156"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8B3D69036D20BF56BCB2B9719D87BD5C450679F2D3E96541BCC05233C8BC4181"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "111B99DD5908C9E5A9EF822B98037192A11AA3EE195899D13648C6AF1FDA6658"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "2BDE72E4E770869D0F4BA53D7689C0273CF34B2D00F480C7306E35A9D262D8DC"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6A8C41D29992375B61379024C031465D59927B4B55FFB14C94E00487C2D750C0"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "3D824050745207761797BBCCA7F99DABB6768F93A213ADBFB9E9E1777C3B1AFE"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "99ED02EB32E82A321B23DC868E1A7D565402F151674EE4106D02400BF613F807"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B74847F91694C7AF6380CA5DD0D752C4C7ADF7CCB30396A9E259A7598485D3B7"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "611A673F08652EBCC86A1020649FC7B84D9084FE68829760A3AF56CF32475408"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_12.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "F0FCEAF84B9E731CBC35EDEB1852AE1A14CE7B303DEB138C7071B16F9D513074"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_13.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "556D16CCB3F2A73695594743C264EF9C82AAF90089EF3333CFF7F43A5E6A366D"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_14.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9BE36DBB2C7E4F1ECFED2B7AA7A1E133AB14CEC4B3F468A744CD0A48ACCB2158"
+    },
+    {
+      "relative": "Before/GrassOnStone/GrassOnStone_15.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "3D8B04F2EF01676A62EFDC5FF68B9380D4F1842602D3AB2679DBEF9B1099940C"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "F029853C32AF599ADAFE5749DD3F6BD711616ECA0EB1C8D872F7441F659DA82D"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6646C0A222E3B4E618E1C9A269F6DA5EAFC934E8A016A3F9BFCCCFCD8F1ABF74"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "BDF28F1D4BCA1F8E06C114FBC2019A34C5A7C8E9EBDF1ACC14707DD7F1A4A894"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5B446A131EC95F08FA683406C18140E8802D28C774DDF6C598F2F45DA7B179B0"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "169719EC4BE73CB08258F9B59E729F72E727FE67798C94B43BA7C00A7B9FF2E8"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1BEA4AD8C0AEEEC04303B37DDFCD59DBF3B5D6B875F6811D2D99B8337F8C54A5"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "2C9D2D8C36A1B1865580D49ECE12A114F19347C085C646B7AFAE0FB721468CDF"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "F7B3A9E3738EAFA7AAD13CB68D5F135B835845A03AD4DB8C87FA477FAD7D3D0F"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "451783900CE8803A5253D308AEC84964D3DED324882804E16155E07136FB8747"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "744113639ABF0805E386F47B103A25B283D643384379440830437AE7B4A03730"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "E471D87F49C3F9FDAB8773765E0DC83F9BEE3BEF0FD2B738C86A0AB90D204736"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "AC89A94A658158C799CD2CDD1EFA3F92B5371B9DC4BF10846DAFD9B963CEBFDD"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "D1E8D674065673606BF30414ED6E0859ECFD5D507765A7D65D169F7D968ECE1D"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "51E0988659BA0BDE7C608DD1B7D0F4873FF7A215FB7971896A22C95D8D8AFACD"
+    },
+    {
+      "relative": "Before/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "791610C1CDA9478F4A813C02C9A386F5817905734FA2440BC1719F092497816F"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "AFFC7C1EABD2BCA8929418E6CD45222416B96A2E514BAC7456A49B7B8EA9F4D4"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "68EA474C566F1C00EC7A90F7FCA63A68131C8F7BEFCB27FF15071CAC35361BC0"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "34C4AF2B7C768D5E45563D1C12A41C357E78C3155B325D5C14BB2B378F90E295"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "D8C524E829FAF3E00F1683BD004171E07589683D505F7D612641BC00919CE7E0"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "775F1872A70072ED244626EFFE28B18C9F89DF1BC97E1C1A7C5A8746E9C18BFA"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "E8BABA17D59BB0CF6F63286D059612B6346B9BC0F611B023FB1B24A0A07DD5EB"
+    },
+    {
+      "relative": "Before/Overlays/StoneDetail_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1CD2F0DBE9427945A8E7A4C851F7611B83FD081B510FE738A643D9F851DD34CD"
+    },
+    {
+      "relative": "Before/Shrubs/Hedge_00.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "9D9E60D1706A0D4539ECEACA7FF4A79B2DDF57573113938BAB10B371E715CFD9"
+    },
+    {
+      "relative": "Before/Shrubs/Hedge_01.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "1B374F337A26515151A62F18F5FE46DD06DA9AA0CE94B51835E89B3B791AFA53"
+    },
+    {
+      "relative": "Before/Shrubs/Hedge_02.png",
+      "width": 256,
+      "height": 128,
+      "sha256": "7F6BEC3A269C811DE52AFBA6BF07D5B64CDB80F6664AA0788485EF16CBC0437F"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_00.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "83210B76B3F5D477758A721F85CC450585F5A484AF9BA859E3EC35B29CA0724C"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_01.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "1F4AB7A318F2D97EF32D73B2032FD45BA911EE794B16144AEA3B682564C80143"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_02.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "25974F5C76138D9BC5D9B310F26EC155F317891090D8CB416BF12A56C8C5A56A"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_03.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "F1257F2B9F0A864B8613FBA3753BE685A886E94470A63396178D08DD5151384A"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_04.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "4C38F09F0B8F3F5D62CF0D011E60EC04E16293E50D75D1F6AA8D183BBCD31093"
+    },
+    {
+      "relative": "Before/Shrubs/Shrub_05.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "C411654ED70BA40887BC0D5B7A21ED2C74755EF6CCA6D312B013198D3B193C6A"
+    },
+    {
+      "relative": "Before/Stone/Stone_00.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0890B38F618A3355F29EDB935ED72BB8FADD30A78D7964299E0E6DE24D101968"
+    },
+    {
+      "relative": "Before/Stone/Stone_01.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "CE64E0F605E139311C2ACBB51F0B4067B3724C7B30AAB3EF32F9F9C7C8363097"
+    },
+    {
+      "relative": "Before/Stone/Stone_02.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "877F429DCC677999C2E39B61BB17D036B47041BD2EE7A96C3B1FAFC094187187"
+    },
+    {
+      "relative": "Before/Stone/Stone_03.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "71F6B0035A5DD4E027B83B2FF63D21ACC94837F6A7AAB82A3944FCFE1C89E84F"
+    },
+    {
+      "relative": "Before/Stone/Stone_04.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ABADC445FF245111E1730031491946D5FF27CFEB6A9EC9AAFF5B9B743102BC82"
+    },
+    {
+      "relative": "Before/Stone/Stone_05.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0E40E19D3CEA056DBD71177CC74A3C72559503212B70E9C87CA3AE4489AC423E"
+    },
+    {
+      "relative": "Before/Stone/Stone_06.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7CC5AF715A220059375B172173B30C37669915780AB544696A8A725557FDFC27"
+    },
+    {
+      "relative": "Before/Stone/Stone_07.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1BEC44DA0A8B658F3F7C175C2E387E11ECB7154B370958223B203683E5CDA40D"
+    },
+    {
+      "relative": "Before/Stone/Stone_08.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "33F0D7A83247C8B1905CA0906987B3A7A475E166BA8D28977994BD3E2F94D667"
+    },
+    {
+      "relative": "Before/Stone/Stone_09.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "DF22266F48F9B3A55D0942A928F1E7662F23F67D77DDABA9B2FEC09BC00CACAE"
+    },
+    {
+      "relative": "Before/Stone/Stone_10.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "A6FA13AD47CD42C3C1A0DD52FDF6D97BB4160A10ACED04A44205550689C2640E"
+    },
+    {
+      "relative": "Before/Stone/Stone_11.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "95F857B6FF1FABF29DD2577BF520714B4B1E57A3A5DB6281A128533D9DD016C9"
+    }
+  ]
+}

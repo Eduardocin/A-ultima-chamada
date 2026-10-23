@@ -1,0 +1,35 @@
+{
+  "revision": "FULL-05-fountain-trees",
+  "pairs": [
+    {
+      "Before": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+      "After": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png",
+      "count": 1,
+      "source": "Assets/Art/Environment/Plaza/Structures/PlazaFountainAfter.png",
+      "beforeSha256": "70CBCB0548361B92355C9B57D5A2E48E15B04A56A8594941E677D6C879F9E29D",
+      "afterSha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E",
+      "beforeWorldHeight": 3.76623368,
+      "afterWorldHeight": 3.90572381
+    },
+    {
+      "Before": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+      "After": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+      "count": 1,
+      "source": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "beforeSha256": "F8E61819304CC0F0FCC9D1266F24EEEE667B06AD1E297477F564B02D1C2BA5DF",
+      "afterSha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161",
+      "beforeWorldHeight": 5.489362,
+      "afterWorldHeight": 5.489362
+    },
+    {
+      "Before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "After": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "count": 64,
+      "beforeSha256": "16888A159615AD91B8F9021C0B36BE83EBE8F01EB1F5B339AB4A8A043143DACB",
+      "afterSha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161",
+      "beforeWorldHeight": 3.583333,
+      "afterWorldHeight": 3.583333
+    }
+  ],
+  "note": "Source PNG bytes unchanged; derivatives only align import width/foot pivot. Existing transforms and colliders unchanged."
+}

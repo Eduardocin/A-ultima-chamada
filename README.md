@@ -6,12 +6,18 @@ Jogo 2D top-down de exploração narrativa em Aurora. O jogador investiga pistas
 
 Projeto Unity com URP 2D e `SampleScene`. A spec da sprint 1 foi aprovada e o usuário autorizou a tarefa 1 do plano: leitura de teclado, movimento e colisão do player. As tarefas 2 a 6 permanecem pendentes. A cena integrada Foundation ainda não existe; será entregue na tarefa 5. Não há fluxo de build ou CI configurado.
 
+A Praça possui dois protótipos separados: `PlazaArtPrototype` compara os sprites Before/After; `PlazaExplorationPrototype` permite explorar um mapa de 64×48 tiles com cinco regiões, câmera limitada ao mapa, colisões 2D e player provisório a 5 unidades/s. A composição artística acrescenta 11 sprites e 71 objetos: fachadas, canteiros, recipientes, muros, cercas e portão fechado. Comércio e portão são cenário estático. O protótipo não conclui os requisitos de interação, diálogo ou memória. Testes registrados: 17/17 EditMode e 40/40 PlayMode. O aceite com teclado físico permanece pendente; veja as [evidências da composição](docs/plaza-dressing-evidence.md) e a [base explorável](docs/plaza-exploration-evidence.md).
+
 ## Começar
+
+A expansão seletiva Aurora Terrain v2 está na cena separada `Assets/Scenes/PlazaTerrainV2Prototype.unity`: terreno modular nos 64×48 tiles, sete canteiros e somente o par de arbustos aprovado (`Shrub_00`). Os demais arbustos e hedges ficam para revisão futura. A cópia está salva em Before; a comparação After inclui terreno, fonte e todas as 65 árvores com seus pares existentes. Confira as [capturas, validações e limitações](docs/aurora-terrain-v2-world-evidence.md) e o [desenho de colocação](docs/aurora-terrain-v2-placement.md). A cena original da praça foi preservada. A [amostra inicial](docs/aurora-terrain-v2-evidence.md) permanece documentada como histórico.
 
 1. Abra a pasta do repositório pelo Unity Hub com Unity `6000.5.9f1`.
 2. Aguarde a resolução dos pacotes descritos em `Packages/manifest.json`.
 3. Abra `Assets/Scenes/SampleScene.unity` para inspecionar a base existente.
 4. Leia a spec aprovada e revise o plano de implementação antes de iniciar a execução.
+
+Para experimentar a praça, abra `Assets/Scenes/PlazaExplorationPrototype.unity`, pressione Play e mova com WASD ou setas. A cena está salva e não depende dos auxiliares em AgentScripts. `SampleScene`, os controles e os scripts compartilhados de movimento foram preservados.
 
 ## Documentação
 
@@ -22,6 +28,10 @@ Projeto Unity com URP 2D e `SampleScene`. A spec da sprint 1 foi aprovada e o us
 - [Backlog e checklist da sprint 1](docs/sprints/sprint-01.md).
 - [Execução e evidências da tarefa 1](docs/sprints/sprint-01-task-01-progress.md).
 - [Registro de decisões](docs/decisions/README.md).
+- [Spec da praça explorável](docs/specs/plaza-exploration-prototype.md).
+- [Evidências, testes e limitações da praça](docs/plaza-exploration-evidence.md).
+- [Spec da composição artística](docs/specs/plaza-visual-dressing.md).
+- [Composição aplicada, capturas e verificações](docs/plaza-dressing-evidence.md).
 
 ## Fluxo de desenvolvimento
 
