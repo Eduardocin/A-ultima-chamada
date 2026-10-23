@@ -1,0 +1,17 @@
+{
+  "mergePerformed": false,
+  "implementationCommit": "d50c0bf3a3f6174a1f32d64e47c2690620bb4533",
+  "pullRequestCreated": false,
+  "verifiedRemoteCommit": "d50c0bf3a3f6174a1f32d64e47c2690620bb4533",
+  "status": "published",
+  "url": "https://github.com/Eduardocin/A-ultima-chamada/tree/codex/aurora-terrain-v2",
+  "branch": "codex/aurora-terrain-v2",
+  "localEditorFilesExcluded": [
+    "ProjectSettings/ProjectSettings.asset",
+    "ProjectSettings/EditorBuildSettings.asset",
+    "ProjectSettings/SceneTemplateSettings.json"
+  ],
+  "lfsObjectsUploaded": 390,
+  "verifiedAtUtc": "2026-10-23T12:43:13.3124493Z",
+  "lfsMBUploaded": 132
+}

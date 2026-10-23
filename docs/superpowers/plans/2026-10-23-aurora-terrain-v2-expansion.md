@@ -34,7 +34,7 @@ Review Focus: distinguir terreno visível de camadas históricas ocultas; detect
 
 ## Task 3 — Branch distinta (autorização posterior do usuário)
 
-- [ ] Após revisão final, inspecionar alterações acumuladas da praça e dependências; excluir caches, logs e artefatos temporários. Confirmar stage original vazio e integridade de assets/metas.
-- [ ] Criar `codex/aurora-terrain-v2` sem alterar os arquivos; registrar os arquivos pertinentes, incluindo os protótipos anteriores de que a cena depende. Usar Git LFS já configurado para imagens.
-- [ ] Enviar somente a nova branch para origin, verificar SHA remoto/upstream e relatar link/commit. Não fazer merge nem criar PR sem solicitação.
+- [x] Após revisão final, inspecionar alterações acumuladas da praça e dependências; excluir caches, logs e artefatos temporários. Confirmar stage original vazio e integridade de assets/metas.
+- [x] Criar `codex/aurora-terrain-v2` sem alterar os arquivos; registrar os arquivos pertinentes, incluindo os protótipos anteriores de que a cena depende. Usar Git LFS já configurado para imagens.
+- [x] Enviar somente a nova branch para origin, verificar SHA remoto/upstream e relatar link/commit. Não fazer merge nem criar PR sem solicitação.
 
