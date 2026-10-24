@@ -10,5 +10,6 @@ Status permitidos: proposta, aceita, substituída ou rejeitada. Se uma decisão 
 - [ADR-002 — Protótipo separado da Praça explorável](ADR-002-praca-exploravel.md): aceita com a aprovação da spec PLAZA-EXP nesta sessão; execução depende da revisão do plano.
 - [ADR-003 — Composição artística da praça](ADR-003-composicao-artistica-praca.md): aceita com a aprovação da spec PLAZA-DRESS e do plano nesta sessão.
 - [ADR-004 — Terreno modular seletivo](ADR-004-terreno-modular-seletivo.md): aceita pela instrução de aplicar as partes boas e adiar arbustos com recortes ruins; apenas na cópia V2.
+- [ADR-005 — Hierarquia do chão por cor de célula](ADR-005-hierarquia-do-chao.md): aceita com a aprovação da spec GROUND, do blockout e das cores finais em 2026-10-23; apenas na cópia V2.
 
 A versão atual do Unity e os pacotes existentes são fatos observados do repositório, não escolhas novas feitas pelo agente.
