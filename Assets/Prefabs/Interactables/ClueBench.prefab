@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1505578076136010607}
   - component: {fileID: 779492810285927733}
   - component: {fileID: 962933712627148115}
-  - component: {fileID: 1996787176980057341}
+  - component: {fileID: 2772769606751382297}
   m_Layer: 0
   m_Name: ClueBench
   m_TagString: Untagged
@@ -140,7 +140,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.4, y: 0.5}
   m_EdgeRadius: 0
---- !u!114 &1996787176980057341
+--- !u!114 &2772769606751382297
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -149,12 +149,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 7997728414355814802}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6981cfc5436b0c4d856b0bfee1ee064, type: 3}
+  m_Script: {fileID: 11500000, guid: 45665b36673090725bb5f3f603bd1620, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueInteractable
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueObject
   clue: {fileID: 0}
   examineDialogue: {fileID: 0}
-  state: {fileID: 0}
+  clueManager: {fileID: 0}
   dialogueController: {fileID: 0}
   spriteRenderer: {fileID: 779492810285927733}
   examinedSprite: {fileID: 21300000, guid: 4108e2637c789294c9b7d5cbafda2f11, type: 3}

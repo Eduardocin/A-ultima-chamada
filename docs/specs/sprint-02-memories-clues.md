@@ -54,6 +54,15 @@ Contrato detalhado e aceite: [spec da S2-FE-01](../superpowers/specs/2026-10-27-
 - Conteúdo/referências inválidos ou diálogo ocupado impedem consumo. Repetição, segundo pickup da mesma memória e reativação não duplicam descoberta.
 - Testes isolados de Gameplay cobrem o contrato sem depender da cena de Mundo.
 
+## S2-FE-02 — Objetos de pista e gerente (ajuste aprovado em 2026-10-27)
+
+Contrato detalhado e aceite: [spec da S2-FE-02](../superpowers/specs/2026-10-27-s2-fe-02-clue-objects-design.md); decisão [ADR-007](../decisions/ADR-007-clue-manager-objects.md).
+
+- `ClueObject` e `InspectableObject` configurado com `ClueData` usam `ClueManager.RegisterClue` após abrir um diálogo válido; o gerente encaminha ao `InvestigationState`, que continua único dono de contagem, deduplicação e eventos.
+- `InspectableObject` sem pista preserva a inspeção provisória da Foundation. Com pista, o primeiro exame fixa a cor e o reexame repete o texto sem novo registro.
+- Banco e fotografia da `PracaTeste` são `ClueObject` e continuam sendo as duas pistas de Amizade; Carta rasgada permanece `MemoryPickup`.
+- `ClueInteractable` permanece legado para cenas ainda não migradas. `IInteractable`, IDs, eventos e dados existentes permanecem estáveis.
+
 ## Fora desta sprint
 
 Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.

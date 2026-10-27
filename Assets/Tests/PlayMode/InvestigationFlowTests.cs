@@ -24,7 +24,7 @@ namespace UltimaChamada.Tests
         private DialogueController dialogue;
         private InvestigationState state;
         private InvestigationNpc caio;
-        private ClueInteractable bench, photo;
+        private ClueObject bench, photo;
         private MemoryPickup letter;
         private MemoryData memory;
         private PlayerMovement movement;
@@ -40,11 +40,16 @@ namespace UltimaChamada.Tests
             body = interaction.GetComponent<Rigidbody2D>();
             dialogue = One<DialogueController>();
             state = One<InvestigationState>();
+            var manager = One<ClueManager>();
+            Assert.That(manager.CanRegister, Is.True);
             caio = One<InvestigationNpc>();
-            var clues = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ClueInteractable>(true)).ToArray();
+            var clues = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ClueObject>(true)).ToArray();
             Assert.That(clues.Length, Is.EqualTo(2));
+            Assert.That(clues.All(c => c.GetType() == typeof(ClueObject)), Is.True, "Plaza clues use ClueObject.");
             bench = clues.Single(c => c.name == "ClueBench");
             photo = clues.Single(c => c.name == "CluePhoto");
+            foreach (var clue in clues)
+                Assert.That(new SerializedObject(clue).FindProperty("clueManager").objectReferenceValue, Is.SameAs(manager));
             letter = One<MemoryPickup>();
             memory = AssetDatabase.LoadAssetAtPath<MemoryData>("Assets/ScriptableObjects/Investigation/Memory_friendship.asset");
             movement = interaction.GetComponent<PlayerMovement>();

@@ -16,3 +16,4 @@ Status permitidos: proposta, aceita, substituída ou rejeitada. Se uma decisão 
 A versão atual do Unity e os pacotes existentes são fatos observados do repositório, não escolhas novas feitas pelo agente.
 
 - [ADR-006 — Descoberta de memória por MemoryPickup](ADR-006-memory-pickup-discovery.md): aceita em 2026-10-27 após aprovação da direção e do plano S2-FE-01.
+- [ADR-007 — Registro de pistas por ClueManager](ADR-007-clue-manager-objects.md): aceita em 2026-10-27 após aprovação da direção e do plano S2-FE-02.
