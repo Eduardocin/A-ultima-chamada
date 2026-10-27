@@ -63,3 +63,13 @@ Ao validar, registrar requisito, teste/roteiro, resultado, versão do Editor, da
 - [ ] Sem erros introduzidos no Console nem referências ausentes.
 - [ ] Assets e `.meta` incluídos corretamente na entrega.
 - [ ] Documentação atualizada e entrega versionada/revisada pela equipe.
+
+## Complementos da lista da equipe — 2026-10-21
+
+Spec/plano aprovados para FE-03, FE-04 e FE-05, implementados na branch `codex/fe-03-04-05`. [Registro de execução](sprint-01-fe-03-04-05-progress.md) e [evidências](sprint-01-fe-03-04-05-evidence.json).
+
+- FE-03: paredes da Foundation em Tilemap/Composite; contatos, emendas e recuo verificados em Play Mode.
+- FE-04: limites opcionais considerando o enquadramento; testes de dois aspectos e sala menor.
+- FE-05: ponto na direção da entrada, retenção ao parar e bloqueio no diálogo; ordenação de Move/E/Escape e contato físico testados.
+
+Regressão completa: 51/51 EditMode e 123/124 PlayMode. A falha preexistente de sprite nulo em PlazaFountain permanece; os testes dos complementos e a Foundation integrada passam. Commit/push e PR para development autorizados pelo usuário após a verificação. Sem merge, build ou aceite humano nesta entrega. S01-06 e a Definition of Done da sprint permanecem pendentes.

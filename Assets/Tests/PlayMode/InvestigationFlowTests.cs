@@ -69,7 +69,12 @@ namespace UltimaChamada.Tests
 
         private IEnumerator GoNextTo(Component target)
         {
-            body.position = (Vector2)target.transform.position + Vector2.down * 0.3f;
+            // Approach the gate from inside the plaza; its collider is offset above its sprite origin.
+            var collider = target.GetComponent<Collider2D>();
+            body.position = target == gate
+                ? new Vector2(collider.bounds.center.x, collider.bounds.max.y + 0.45f)
+                : (Vector2)target.transform.position + Vector2.down * 0.7f;
+            interaction.SetFacingInput(target == gate ? Vector2.down : Vector2.up);
             body.transform.position = body.position;
             Physics2D.SyncTransforms();
             yield return new WaitForFixedUpdate();

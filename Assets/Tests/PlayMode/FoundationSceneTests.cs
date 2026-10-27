@@ -232,7 +232,8 @@ namespace UltimaChamada.Tests
             Assert.That(objectRenderer.color, Is.EqualTo(Color.yellow));
             Place(new Vector2(-3, 1)); E();
             Assert.That(dialogue.IsOpen, Is.True);
-            inspected.transform.position = new Vector3(-3, 1.7f);
+            // Keep the object closer than the NPC to the new downward interaction point.
+            inspected.transform.position = new Vector3(-3, 0.1f);
             Physics2D.SyncTransforms();
             Assert.That(interaction.TryInteract(), Is.False);
             E(); E(); E();

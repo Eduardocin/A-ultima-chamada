@@ -11,4 +11,6 @@ Status permitidos: proposta, aceita, substituída ou rejeitada. Se uma decisão 
 - [ADR-003 — Sprints 2 e 3: pistas, memória e investigação](ADR-003-sprint-02-03-investigation.md): aceita pelo pedido do usuário em 2026-10-16; detalhes escolhidos pelo agente, sujeitos a revisão.
 - [ADR-004 — Sprint 4: vertical slice da Praça](ADR-004-sprint-04-plaza-slice.md): aceita pelo pedido do usuário em 2026-10-16; detalhes escolhidos pelo agente, sujeitos a revisão.
 
+- [ADR-005 — Complementos FE-03, FE-04 e FE-05](ADR-005-sprint-01-fe-complements.md): aceita em 2026-10-21; Tilemap/Composite, limites opcionais da câmera e InteractionPoint direcional.
+
 A versão atual do Unity e os pacotes existentes são fatos observados do repositório, não escolhas novas feitas pelo agente.
