@@ -34,21 +34,21 @@
 
 **Interfaces:** `ClueManager : MonoBehaviour` com `[SerializeField] InvestigationState state`, `bool CanRegister { get; }`, `bool RegisterClue(ClueData clue)` e `bool HasClue(ClueData clue)`. `RegisterClue` delega a `state.DiscoverClue`; `HasClue` delega a `state.HasClue`. Sem coleção/evento próprios.
 
-- [ ] Escrever `ClueManagerTests` para primeiro registro, repetição/segundo objeto, eventos exatamente uma vez, dado nulo/ID vazio, estado ausente/desativado e consulta.
-- [ ] Executar `unity command run_tests --mode editor --filter ClueManagerTests --result-only` e registrar RED.
-- [ ] Implementar o gerente e gerar metas pelo Editor; rodar o mesmo filtro e confirmar GREEN.
-- [ ] Revisar contrato público e mudanças locais; guardar evidência do resultado.
+- [x] Escrever `ClueManagerTests` para primeiro registro, repetição/segundo objeto, eventos exatamente uma vez, dado nulo/ID vazio, estado ausente/desativado e consulta.
+- [x] Executar `unity command run_tests --mode editor --filter ClueManagerTests --result-only` e registrar RED.
+- [x] Implementar o gerente e gerar metas pelo Editor; rodar o mesmo filtro e confirmar GREEN.
+- [x] Revisar contrato público e mudanças locais; guardar evidência do resultado.
 
 ### Task 2: Componente `ClueObject`
 
-**Files:** criar `Assets/Scripts/Investigation/ClueObject.cs` e `.meta`, `Assets/Tests/PlayMode/ClueObjectTests.cs` e `.meta`; modificar `Assets/Scripts/Investigation/ClueInteractable.cs`.
+**Files:** criar `Assets/Scripts/Investigation/ClueObject.cs` e `.meta`, `Assets/Tests/PlayMode/ClueObjectTests.cs` e `.meta`; preservar `Assets/Scripts/Investigation/ClueInteractable.cs` para cenas legadas (decisão da execução).
 
 **Interfaces:** `ClueObject : MonoBehaviour, IInteractable` preserva campos `clue`, `examineDialogue`, `dialogueController`, `spriteRenderer`, `examinedSprite`, `collectOnExamine`; substitui `state` por `ClueManager clueManager`. `ClueInteractable` conserva sua implementação legada para cenas ainda não migradas (decisão registrada no ledger da execução). `CanInteract` exige dados, gerente, controlador e diálogo válidos; `Interact` chama `TryOpen` antes de `RegisterClue`.
 
-- [ ] Escrever testes PlayMode isolados que interagem via `PlayerInteraction`: pista não coletável com diálogo/visual/reexame; pista coletável que some; duplicata entre dois objetos/eventos uma vez; diálogo ocupado/inválido/referências faltantes sem efeito.
-- [ ] Executar o filtro `ClueObjectTests` em PlayMode assíncrono (`--async_tests`, depois `test_status`) e registrar RED.
-- [ ] Mover a lógica para `ClueObject`, deixar adaptador legado e gerar metas pelo Editor; confirmar GREEN no mesmo filtro.
-- [ ] Revisar comportamento quando outro objeto já registrou a pista: texto e apresentação locais funcionam sem novo evento.
+- [x] Escrever testes PlayMode isolados que interagem via `PlayerInteraction`: pista não coletável com diálogo/visual/reexame; pista coletável que some; duplicata entre dois objetos/eventos uma vez; diálogo ocupado/inválido/referências faltantes sem efeito.
+- [x] Executar o filtro `ClueObjectTests` em PlayMode assíncrono (`--async_tests`, depois `test_status`) e registrar RED.
+- [x] Implementar a lógica em `ClueObject`, preservar o componente legado funcional e gerar metas pelo Editor; confirmar GREEN no mesmo filtro.
+- [x] Revisar comportamento quando outro objeto já registrou a pista: texto e apresentação locais funcionam sem novo evento.
 
 ### Task 3: Inspeção opcional com pista
 
@@ -56,10 +56,10 @@
 
 **Interfaces:** campos opcionais `ClueData clue`, `DialogueData examineDialogue`, `ClueManager clueManager`, `DialogueController dialogueController`; sem `clue`, preservar alternância. Com `clue`, usar `clueManager.RegisterClue` após `TryOpen` e fixar cor de examinado após sucesso.
 
-- [ ] Escrever testes do modo pista via `PlayerInteraction`: descoberta/diálogo/cor, reexame sem duplicação, dado inválido, gerente/controlador/diálogo ausentes ou ocupados sem mutação.
-- [ ] Executar filtro `InspectableObjectClueTests` e o teste Foundation `InspectableObjectAlternatesColor` para registrar RED do novo modo e baseline do antigo.
-- [ ] Implementar modo opcional; confirmar ambos os filtros GREEN e prefab Foundation sem necessidade de nova configuração.
-- [ ] Verificar que `InspectableObject` não altera `ClueData` ou cor/material de outro renderer.
+- [x] Escrever testes do modo pista via `PlayerInteraction`: descoberta/diálogo/cor, reexame sem duplicação, dado inválido, gerente/controlador/diálogo ausentes ou ocupados sem mutação.
+- [x] Executar filtro `InspectableObjectClueTests` e o teste Foundation `InspectableObjectAlternatesColor` para registrar RED do novo modo e baseline do antigo.
+- [x] Implementar modo opcional; confirmar ambos os filtros GREEN e prefab Foundation sem necessidade de nova configuração.
+- [x] Verificar que `InspectableObject` não altera `ClueData` ou cor/material de outro renderer.
 
 ### Task 4: Migração da Praça, autoria e evidência
 
@@ -67,12 +67,12 @@
 
 **Interfaces:** `ClueManager` no objeto de cena `InvestigationState`; instâncias de banco/foto referenciam gerente, diálogos e dados existentes; prefabs guardam somente referências internas e configuração visual. Auxiliar idempotente usa `PrefabUtility.LoadPrefabContents`/`SaveAsPrefabAsset` e `EditorSceneManager`/`SerializedObject`, preserva GUIDs e rejeita cena suja; não reconstrói a Praça inteira. `InvestigationSetup` cria o novo arranjo se usado no futuro; `MemoryPickupSetup` reconhece o componente antigo/novo na carta.
 
-- [ ] Atualizar teste de integração para exigir um gerente, dois `ClueObject`, uma carta `MemoryPickup`, duas pistas e referências sem `null`; registrar RED na cena atual.
-- [ ] Migrar os dois prefabs e a cena pelo Editor, somente nos objetos afetados; restaurar overrides explícitos e atualizar auxiliares de autoria.
-- [ ] Executar `InvestigationFlowTests`, `FoundationPrefabTests`, EditMode e PlayMode completos; verificar Console sem novos erros, scripts/referências presentes, HUD/notificação, Caio, transformação e portão.
-- [ ] Inspecionar no GameView a interação com banco/fotografia e comparar antes/depois; registrar versão do Editor, comandos, contagens, capturas e limites em `docs/sprints/sprint-02-fe-02-progress.md` e evidência estruturada.
-- [ ] Atualizar spec e ADR com a mudança aprovada, sem reescrever relatórios históricos; revisar `git diff` e arquivos staged, preservando alterações locais alheias.
-- [ ] Fazer revisão independente prevista pela skill de execução; corrigir problemas bloqueantes, repetir validação afetada e entregar a FE-02 para revisão sem push/merge.
+- [x] Atualizar teste de integração para exigir um gerente, dois `ClueObject`, uma carta `MemoryPickup`, duas pistas e referências sem `null`; registrar RED na cena atual.
+- [x] Migrar os dois prefabs e a cena pelo Editor, somente nos objetos afetados; restaurar overrides explícitos e atualizar auxiliares de autoria.
+- [x] Executar `InvestigationFlowTests`, `FoundationPrefabTests`, EditMode e PlayMode completos; verificar Console sem novos erros, scripts/referências presentes, HUD/notificação, Caio, transformação e portão.
+- [x] Inspecionar no GameView a interação com banco/fotografia e comparar antes/depois; registrar versão do Editor, comandos, contagens, capturas e limites em `docs/sprints/sprint-02-fe-02-progress.md` e evidência estruturada.
+- [x] Atualizar spec e ADR com a mudança aprovada, sem reescrever relatórios históricos; revisar `git diff` e arquivos staged, preservando alterações locais alheias.
+- [x] Fazer revisão independente prevista pela skill de execução; corrigir problemas bloqueantes, repetir validação afetada e entregar a FE-02 para revisão sem push/merge.
 
 ## Auto-revisão
 
@@ -80,4 +80,4 @@ Task 1 cobre A; Task 2 cobre B; Task 3 cobre C; Task 4 cobre D/E. Os cinco ponto
 
 ## Execução
 
-Plano proposto; implementação aguarda revisão do usuário. Execução nativa nesta sessão após aprovação, como na FE-01. O PR dependente e eventual integração serão tratados separadamente.
+Plano aprovado e executado nesta sessão. Testes, inspeção visual e revisão independente estão registrados em `docs/sprints/sprint-02-fe-02-progress.md`; commit local `6fdee1d` iniciou o versionamento da FE-02. Push, PR dependente e integração serão tratados separadamente.

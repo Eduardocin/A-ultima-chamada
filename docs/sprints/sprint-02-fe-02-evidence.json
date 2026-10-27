@@ -31,13 +31,18 @@
     "resolution": "760x576",
     "before": "docs/sprints/evidence/s2-fe-02/s2-fe-02-before.png",
     "after": "docs/sprints/evidence/s2-fe-02/s2-fe-02-after.png",
+    "photo_before": "docs/sprints/evidence/s2-fe-02/s2-fe-02-photo-before.png",
+    "photo_after": "docs/sprints/evidence/s2-fe-02/s2-fe-02-photo-after.png",
     "before_clues": 0,
     "after_clues": 1,
     "bench_sprite_before": "Banco_Normal",
     "bench_sprite_after": "Banco_Examinado",
     "dialogue_opened": true,
-    "notification_visible": true
+    "notification_visible": true,
+    "photo_visible_before": true,
+    "photo_visible_after": false
   },
   "console": { "errors": 0, "warnings": 0 },
+  "independent_review": { "critical": 0, "important": 0, "minor_deferred": 1 },
   "limitations": ["no standalone build", "no FE-02 human acceptance", "no full-resolution layout assessment", "team integration pending"]
 }

@@ -46,6 +46,40 @@ public static class ClueObjectInspection
         return Check();
     }
 
+    public static async Task<string> CapturePhotoBefore()
+    {
+        if (!Application.isPlaying) throw new InvalidOperationException("Enter Play Mode first.");
+        var load = UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(
+            "Assets/Scenes/PracaTeste.unity", new LoadSceneParameters(LoadSceneMode.Single));
+        while (!load.isDone) await Task.Yield();
+        var interaction = UnityEngine.Object.FindAnyObjectByType<PlayerInteraction>();
+        interaction.GetComponent<FoundationInputRouter>().enabled = false;
+        var photo = Find("CluePhoto");
+        var body = interaction.GetComponent<Rigidbody2D>();
+        body.position = (Vector2)photo.transform.position + Vector2.down * 0.7f;
+        body.transform.position = body.position;
+        Physics2D.SyncTransforms();
+        interaction.SetFacingInput(Vector2.up);
+        interaction.RefreshTarget();
+        if (!ReferenceEquals(interaction.CurrentTarget, photo))
+            throw new InvalidOperationException("Photo is not selected.");
+        EditorWindow.GetWindow(Type.GetType("UnityEditor.GameView,UnityEditor")).Focus();
+        for (var i = 0; i < 8; i++) await Task.Yield();
+        ScreenCapture.CaptureScreenshot("/tmp/s2-fe-02-photo-before.png");
+        return Check();
+    }
+
+    public static async Task<string> CapturePhotoAfter()
+    {
+        var interaction = UnityEngine.Object.FindAnyObjectByType<PlayerInteraction>();
+        if (!interaction.TryInteract()) throw new InvalidOperationException("Photo interaction failed.");
+        if (Find("CluePhoto").GetComponent<SpriteRenderer>().enabled)
+            throw new InvalidOperationException("Collected photo is still visible.");
+        for (var i = 0; i < 8; i++) await Task.Yield();
+        ScreenCapture.CaptureScreenshot("/tmp/s2-fe-02-photo-after.png");
+        return Check();
+    }
+
     public static string Check()
     {
         var roots = SceneManager.GetActiveScene().GetRootGameObjects();
