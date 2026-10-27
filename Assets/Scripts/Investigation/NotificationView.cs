@@ -11,6 +11,7 @@ namespace UltimaChamada.Investigation
         private NotificationQueue queue;
 
         public static string ClueMessage(ClueData clue) => $"Pista descoberta: {clue.Title}";
+        public static string FragmentMessage(MemoryData memory) => $"Fragmento encontrado: {memory.Title}";
         public static string MemoryMessage(MemoryData memory) => $"Memória recuperada: {memory.Title}";
 
         private void Awake() => queue = new NotificationQueue(secondsPerMessage);
@@ -20,6 +21,7 @@ namespace UltimaChamada.Investigation
             if (state == null) return;
             state.ClueDiscovered += OnClue;
             state.MemoryRecovered += OnMemory;
+            state.MemoryDiscovered += OnFragment;
             Render();
         }
 
@@ -28,9 +30,11 @@ namespace UltimaChamada.Investigation
             if (state == null) return;
             state.ClueDiscovered -= OnClue;
             state.MemoryRecovered -= OnMemory;
+            state.MemoryDiscovered -= OnFragment;
         }
 
         private void OnClue(ClueData clue) { queue.Enqueue(ClueMessage(clue)); Render(); }
+        private void OnFragment(MemoryData memory) { queue.Enqueue(FragmentMessage(memory)); Render(); }
         private void OnMemory(MemoryData memory) { queue.Enqueue(MemoryMessage(memory)); Render(); }
 
         private void Update()

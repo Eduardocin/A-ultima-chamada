@@ -24,7 +24,8 @@ namespace UltimaChamada.Investigation
             return found > 0 ? Stage.Partial : Stage.NoClues;
         }
 
-        public Stage CurrentStage => SelectStage(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
+        public Stage CurrentStage => !state.IsDiscovered(memory) ? Stage.NoClues
+            : SelectStage(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
         public string Prompt => HasReferences && CurrentStage == Stage.Ready ? "Mostrar pistas" : "Conversar";
         private bool HasReferences => state != null && memory != null && dialogueController != null;
 
