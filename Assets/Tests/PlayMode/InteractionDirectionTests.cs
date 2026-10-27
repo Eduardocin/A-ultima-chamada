@@ -107,6 +107,16 @@ namespace UltimaChamada.Tests
             dialogue.Close(); router.SendMessage("Update"); PositionIs(0,0.5f);
         }
 
+        [Test] public void ExternalLockFreezesDirectionUntilReleased()
+        {
+            Build(); Press(keyboard.dKey); router.SendMessage("Update"); PositionIs(0.5f,0);
+            router.SetExternalLock(true);
+            Release(keyboard.dKey); Press(keyboard.wKey); router.SendMessage("Update");
+            PositionIs(0.5f,0);
+            router.SetExternalLock(false); router.SendMessage("Update");
+            PositionIs(0,0.5f);
+        }
+
         [TestCase(false)] [TestCase(true)]
         public void SameInputEventFacesBeforeSelectingRegardlessOfActionOrder(bool interactFirst)
         {

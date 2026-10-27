@@ -279,6 +279,108 @@ namespace UltimaChamada.Tests
             Assert.That(scene.Controller.IsOpen, Is.False);
             Assert.That(scene.Movement.ControlEnabled, Is.True);
         }
+
+        [Test]
+        public void ControlStateTracksDialogueAndExternalLockWithoutDuplicateTransitions()
+        {
+            var transitions = new List<PlayerControlState>();
+            router.ControlStateChanged += transitions.Add;
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Free));
+
+            router.SetExternalLock(true);
+            router.SetExternalLock(true);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            Assert.That(scene.Controller.TryOpen(scene.Data), Is.True);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.InDialogue));
+            scene.Controller.Close();
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            router.SetExternalLock(false);
+            router.SetExternalLock(false);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Free));
+            Assert.That(transitions, Is.EqualTo(new[]
+            {
+                PlayerControlState.Locked,
+                PlayerControlState.InDialogue,
+                PlayerControlState.Locked,
+                PlayerControlState.Free
+            }));
+        }
+
+        [Test]
+        public void ExternalLockActivatedDuringDialogueRemainsAfterClose()
+        {
+            Assert.That(scene.Controller.TryOpen(scene.Data), Is.True);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.InDialogue));
+            router.SetExternalLock(true);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.InDialogue));
+            scene.Controller.Close();
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            router.SetExternalLock(false);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Free));
+        }
+
+        [Test]
+        public void ExternalLockImmediatelyStopsMovementAndWorldInteractionUntilReleased()
+        {
+            Press(keyboard.wKey); MoveTick();
+            Assert.That(Velocity, Is.EqualTo(Vector2.up * 3f));
+            Assert.That(scene.PromptPanel.activeSelf, Is.True);
+            router.SetExternalLock(true);
+            Assert.That(Velocity, Is.EqualTo(Vector2.zero));
+            Assert.That(scene.Movement.ControlEnabled, Is.False);
+            Assert.That(scene.PromptPanel.activeSelf, Is.False);
+            BringWorldCloser();
+            Assert.That(scene.Interaction.TryInteract(), Is.False);
+            E(); MoveTick();
+            Assert.That(scene.Controller.IsOpen, Is.False);
+            Assert.That(world.Calls, Is.Zero);
+            Assert.That(Velocity, Is.EqualTo(Vector2.zero));
+            router.SetExternalLock(false);
+            Assert.That(scene.Movement.ControlEnabled, Is.True);
+            scene.Movement.SendMessage("FixedUpdate");
+            Assert.That(Velocity, Is.EqualTo(Vector2.up * 3f));
+            E();
+            Assert.That(world.Calls, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void ExternalLockAllowsOpenDialogueToAdvanceAndCancelWithoutUnlockingWorld()
+        {
+            Press(keyboard.wKey); MoveTick();
+            E();
+            router.SetExternalLock(true);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.InDialogue));
+            E();
+            Assert.That(scene.Controller.CurrentLine, Is.EqualTo("Segunda"));
+            Press(keyboard.escapeKey);
+            Assert.That(scene.Controller.IsOpen, Is.False);
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            Assert.That(scene.Movement.ControlEnabled, Is.False);
+            Assert.That(Velocity, Is.EqualTo(Vector2.zero));
+            BringWorldCloser();
+            E();
+            Assert.That(world.Calls, Is.Zero);
+        }
+
+        [Test]
+        public void ExternalLockSurvivesControllerAndRouterDisableCycles()
+        {
+            router.SetExternalLock(true);
+            Assert.That(scene.Controller.TryOpen(scene.Data), Is.True);
+            scene.Controller.enabled = false;
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            Assert.That(scene.Movement.ControlEnabled, Is.False);
+            router.enabled = false;
+            Assert.That(scene.Movement.ControlEnabled, Is.False);
+            router.enabled = true;
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Locked));
+            Assert.That(scene.Movement.ControlEnabled, Is.False);
+            BringWorldCloser();
+            Assert.That(scene.Interaction.TryInteract(), Is.False);
+            router.SetExternalLock(false);
+            Assert.That(scene.Movement.ControlEnabled, Is.True);
+            Assert.That(scene.Interaction.TryInteract(), Is.True);
+        }
     }
 }
 #endif

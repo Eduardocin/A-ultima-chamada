@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace UltimaChamada.Player
@@ -10,7 +11,27 @@ namespace UltimaChamada.Player
         [SerializeField] private UltimaChamada.Dialogue.DialogueController dialogueController;
         private PlayerInputReader subscribedReader;
         private UltimaChamada.Dialogue.DialogueController subscribedController;
-        private bool dialogueLockApplied;
+        private bool externalLock;
+
+        public PlayerControlState ControlState { get; private set; } = PlayerControlState.Free;
+        public event Action<PlayerControlState> ControlStateChanged;
+
+        public void SetExternalLock(bool locked)
+        {
+            externalLock = locked;
+            RefreshControlState();
+            ApplyWorldControl();
+        }
+
+        private void RefreshControlState()
+        {
+            var next = subscribedController != null && subscribedController.IsOpen
+                ? PlayerControlState.InDialogue
+                : externalLock ? PlayerControlState.Locked : PlayerControlState.Free;
+            if (next == ControlState) return;
+            ControlState = next;
+            ControlStateChanged?.Invoke(next);
+        }
 
         private void OnEnable()
         {
@@ -34,14 +55,14 @@ namespace UltimaChamada.Player
 
         private void UpdateFacing(Vector2 input)
         {
-            if (subscribedController != null && subscribedController.IsOpen) return;
+            if (ControlState != PlayerControlState.Free) return;
             if (movement != null && !movement.ControlEnabled) return;
             if (interaction != null) interaction.SetFacingInput(input);
         }
 
         private void OnDisable()
         {
-            // Close while subscribed, so UI and both control gates can release together.
+            // Close while subscribed so the dialogue state and UI update before unsubscription.
             if (subscribedController != null && subscribedController.IsOpen) subscribedController.Close();
             HandleDialogueOpenChanged(false);
             if (subscribedController != null) subscribedController.OpenChanged -= HandleDialogueOpenChanged;
@@ -68,6 +89,7 @@ namespace UltimaChamada.Player
                 subscribedController.Advance();
                 return;
             }
+            if (ControlState != PlayerControlState.Free) return;
             UpdateFacing(inputReader != null ? inputReader.Move : Vector2.zero);
             if (interaction != null) interaction.TryInteract();
         }
@@ -78,24 +100,21 @@ namespace UltimaChamada.Player
                 subscribedController.Close();
         }
 
-        private void HandleDialogueOpenChanged(bool open)
+        private void HandleDialogueOpenChanged(bool _)
         {
-            if (open)
+            RefreshControlState();
+            ApplyWorldControl();
+        }
+
+        private void ApplyWorldControl()
+        {
+            var enabled = ControlState == PlayerControlState.Free;
+            if (movement != null)
             {
-                dialogueLockApplied = true;
-                if (movement != null) movement.SetControlEnabled(false);
-                if (interaction != null) interaction.SetInteractionEnabled(false);
+                movement.SetControlEnabled(enabled);
+                if (enabled) movement.SetMoveInput(inputReader != null ? inputReader.Move : Vector2.zero);
             }
-            else if (dialogueLockApplied)
-            {
-                dialogueLockApplied = false;
-                if (movement != null)
-                {
-                    movement.SetControlEnabled(true);
-                    movement.SetMoveInput(inputReader != null ? inputReader.Move : Vector2.zero);
-                }
-                if (interaction != null) interaction.SetInteractionEnabled(true);
-            }
+            if (interaction != null) interaction.SetInteractionEnabled(enabled);
         }
     }
 }

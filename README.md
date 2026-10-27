@@ -69,3 +69,7 @@ Implementação de `MemoryPickup`: descoberta da memória separada de pistas e r
 ## S2-FE-02 — Objetos de pista
 
 `ClueObject` registra banco e fotografia por `ClueManager`, que encaminha ao estado da investigação. `InspectableObject` aceita uma pista opcional; sem ela preserva o comportamento da Foundation. Validação em Unity 6000.5.9f1: 58/58 EditMode e 153/153 PlayMode, além de inspeção visual na Praça e Console sem erros/avisos. [Evidências e limites](docs/sprints/sprint-02-fe-02-progress.md). A integração na `development` permanece com a equipe.
+
+## S2-FE-03 — Estados de controle do Player
+
+`FoundationInputRouter` expõe `Free`, `InDialogue` e `Locked`. O diálogo e a trava externa são independentes: fechar uma conversa mantém o Player travado se a trava ainda estiver ativa. E/Escape continuam funcionando durante a fala. Verificação em Unity 6000.5.9f1: 58/58 EditMode e 159/159 PlayMode. [Evidências e limites](docs/sprints/sprint-02-fe-03-progress.md).

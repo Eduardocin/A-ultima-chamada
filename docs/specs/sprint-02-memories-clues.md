@@ -63,6 +63,15 @@ Contrato detalhado e aceite: [spec da S2-FE-02](../superpowers/specs/2026-10-27-
 - Banco e fotografia da `PracaTeste` são `ClueObject` e continuam sendo as duas pistas de Amizade; Carta rasgada permanece `MemoryPickup`.
 - `ClueInteractable` permanece legado para cenas ainda não migradas. `IInteractable`, IDs, eventos e dados existentes permanecem estáveis.
 
+## S2-FE-03 — Estados de controle do Player (aprovada em 2026-10-27)
+
+Contrato detalhado e aceite: [spec da S2-FE-03](../superpowers/specs/2026-10-27-s2-fe-03-player-control-states-design.md).
+
+- `PlayerControlState` expõe `Free`, `InDialogue` e `Locked`; o roteador deriva o estado da sessão de diálogo e de uma trava externa independente, com evento apenas nas mudanças efetivas.
+- `InDialogue` e `Locked` param o movimento imediatamente, bloqueiam interação/prompt e congelam a direção do ponto de interação. Ao voltar a `Free`, a intenção de movimento mantida pelo teclado pode retomar.
+- Uma trava externa não impede E/Escape de concluir um diálogo aberto. Fechar ou desabilitar o diálogo libera apenas seu próprio bloqueio; a trava externa continua até ser removida explicitamente.
+- A API de trava é `FoundationInputRouter.SetExternalLock(bool)`. Nenhuma cena ou prefab requer componente novo.
+
 ## Fora desta sprint
 
 Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
