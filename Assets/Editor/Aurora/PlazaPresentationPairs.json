@@ -1,0 +1,154 @@
+{
+  "pairs": [
+    {
+      "before": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+      "after": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+      "after": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront00.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Storefront00.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront01.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Storefront01.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront02.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Storefront02.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront03.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Storefront03.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront04.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Storefront04.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof01.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof01.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof03.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof03.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof05.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof05.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof08.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof08.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof10.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof10.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof11.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof11.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof12.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof12.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof13.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof13.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Roof15.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Roof15.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra00.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra00.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra02.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra02.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra04.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra04.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra07.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra07.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra08.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra08.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra09.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra09.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Buildings/Before/Extra11.png",
+      "after": "Assets/Art/Environment/Plaza/Buildings/After/Extra11.png"
+    },
+    {
+      "before": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png",
+      "after": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png"
+    }
+  ],
+  "tints": [
+    {
+      "before": [
+        0.8,
+        0.8,
+        0.86
+      ],
+      "after": [
+        0.84,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "before": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "after": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "before": [
+        0.96,
+        0.93,
+        0.88
+      ],
+      "after": [
+        1.0,
+        0.94,
+        0.86
+      ]
+    },
+    {
+      "before": [
+        0.72,
+        0.68,
+        0.7
+      ],
+      "after": [
+        0.78,
+        0.68,
+        0.66
+      ]
+    }
+  ]
+}
