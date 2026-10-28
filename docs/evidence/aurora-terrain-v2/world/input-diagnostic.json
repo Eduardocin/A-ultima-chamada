@@ -11,9 +11,9 @@
     "actionEnabled": true,
     "routerEnabled": true,
     "deviceAdded": true,
-    "deviceCount": 7,
+    "deviceCount": 4,
     "physicsMode": "FixedUpdate",
     "bodyType": "Dynamic",
     "actionName": "Move",
-    "controls": "/Keyboard/w,/Keyboard1/w,/Keyboard2/w,/Keyboard3/w,/Keyboard4/w,/Keyboard5/w,/Keyboard/upArrow,/Keyboard1/upArrow,/Keyboard2/upArrow,/Keyboard3/upArrow,/Keyboard4/upArrow,/Keyboard5/upArrow,/Keyboard/s,/Keyboard1/s,/Keyboard2/s,/Keyboard3/s,/Keyboard4/s,/Keyboard5/s,/Keyboard/downArrow,/Keyboard1/downArrow,/Keyboard2/downArrow,/Keyboard3/downArrow,/Keyboard4/downArrow,/Keyboard5/downArrow,/Keyboard/a,/Keyboard1/a,/Keyboard2/a,/Keyboard3/a,/Keyboard4/a,/Keyboard5/a,/Keyboard/leftArrow,/Keyboard1/leftArrow,/Keyboard2/leftArrow,/Keyboard3/leftArrow,/Keyboard4/leftArrow,/Keyboard5/leftArrow,/Keyboard/d,/Keyboard1/d,/Keyboard2/d,/Keyboard3/d,/Keyboard4/d,/Keyboard5/d,/Keyboard/rightArrow,/Keyboard1/rightArrow,/Keyboard2/rightArrow,/Keyboard3/rightArrow,/Keyboard4/rightArrow,/Keyboard5/rightArrow"
+    "controls": "/Keyboard/w,/Keyboard1/w,/Keyboard2/w,/Keyboard/upArrow,/Keyboard1/upArrow,/Keyboard2/upArrow,/Keyboard/s,/Keyboard1/s,/Keyboard2/s,/Keyboard/downArrow,/Keyboard1/downArrow,/Keyboard2/downArrow,/Keyboard/a,/Keyboard1/a,/Keyboard2/a,/Keyboard/leftArrow,/Keyboard1/leftArrow,/Keyboard2/leftArrow,/Keyboard/d,/Keyboard1/d,/Keyboard2/d,/Keyboard/rightArrow,/Keyboard1/rightArrow,/Keyboard2/rightArrow"
 }

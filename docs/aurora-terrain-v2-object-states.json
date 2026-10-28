@@ -24,12 +24,28 @@
     {
       "Before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
       "After": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
-      "count": 64,
+      "count": 58,
       "beforeSha256": "16888A159615AD91B8F9021C0B36BE83EBE8F01EB1F5B339AB4A8A043143DACB",
       "afterSha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161",
       "beforeWorldHeight": 3.583333,
       "afterWorldHeight": 3.583333
     }
   ],
-  "note": "Source PNG bytes unchanged; derivatives only align import width/foot pivot. Existing transforms and colliders unchanged."
+  "note": "Source PNG bytes unchanged; derivatives only align import width/foot pivot. Existing transforms and colliders unchanged.",
+  "buildings3aRemoval": {
+    "requirements": [
+      "BLD-04",
+      "BLD-05"
+    ],
+    "removedTrees": [
+      "EastTree41",
+      "EastTree43",
+      "NorthTree8",
+      "NorthTree10",
+      "NorthTree12",
+      "NorthTree14"
+    ],
+    "remainingCherryTrees": 58,
+    "remainingHeroTrees": 1
+  }
 }

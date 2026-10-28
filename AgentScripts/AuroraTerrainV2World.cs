@@ -124,9 +124,12 @@ public static class AuroraTerrainV2World
         var pairs=(JArray)JObject.Parse(File.ReadAllText(ObjectStates))["pairs"];
         foreach(var sr in GameObject.Find("Plaza/Environment").GetComponentsInChildren<SpriteRenderer>(true))
         {
+            if(sr.GetComponentInParent<FountainWaterEffect>()&&!sr.GetComponent<FountainWaterEffect>())continue;
             string path=AssetDatabase.GetAssetPath(sr.sprite);var pair=pairs.FirstOrDefault(p=>(string)p["Before"]==path||(string)p["After"]==path);
             if(pair!=null){var sprite=AssetDatabase.LoadAssetAtPath<Sprite>((string)pair[state]);Require(sprite,"Missing object-state sprite "+pair[state]);sr.sprite=sprite;}
         }
+        foreach(var effect in GameObject.Find("Plaza/Environment").GetComponentsInChildren<FountainWaterEffect>(true))effect.RefreshPresentation();
+        foreach(var effect in GameObject.Find("Plaza/Environment").GetComponentsInChildren<VillageDecorPresentation>(true))effect.RefreshPresentation();
     }
     static void DeriveImport(string source,string destination,Sprite before,bool matchWidth)
     {
@@ -238,7 +241,7 @@ public static class AuroraTerrainV2World
         var root=GameObject.Find("Plaza");
         foreach(var t in root.GetComponentsInChildren<Transform>(true))Require(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject)==0,"Missing script "+t.name);
         foreach(var s in root.GetComponentsInChildren<SpriteRenderer>(true))
-        {Require(s.sprite,"Missing sprite "+s.name);string p=AssetDatabase.GetAssetPath(s.sprite);if(p.Contains("Shrub")||p.Contains("Hedge"))Require(p==Art+State()+"/Shrubs/Shrub_00.png","Rejected vegetation "+p);}
+        {Require(s.sprite,"Missing sprite "+s.name);if(s.GetComponentInParent<VillageDecorPresentation>())continue;string p=AssetDatabase.GetAssetPath(s.sprite);if(p.Contains("Shrub")||p.Contains("Hedge"))Require(p==Art+State()+"/Shrubs/Shrub_00.png","Rejected vegetation "+p);}
         if(GameObject.Find(Root).transform.Find("ObjectStates_FountainTrees"))
         foreach(var pair in JObject.Parse(File.ReadAllText(ObjectStates))["pairs"])
         {
@@ -247,7 +250,7 @@ public static class AuroraTerrainV2World
             Require(Hash((string)pair["Before"])==(string)pair["beforeSha256"]&&Hash((string)pair["After"])==(string)pair["afterSha256"],"Object state pixels changed");
             Require(Vector2.Distance(before.pivot/before.rect.size,after.pivot/after.rect.size)<.0001f&&Mathf.Abs(before.bounds.size.x-after.bounds.size.x)<.0001f,"Object state support/width changed");
             Require(Mathf.Abs(before.bounds.size.y-(float)pair["beforeWorldHeight"])<.0001f&&Mathf.Abs(after.bounds.size.y-(float)pair["afterWorldHeight"])<.0001f,"Object state import height changed");
-            string path=(string)pair[State()];Require(root.GetComponentsInChildren<SpriteRenderer>(true).Count(s=>AssetDatabase.GetAssetPath(s.sprite)==path)==(int)pair["count"],"Wrong fountain/tree state "+path);
+            string path=(string)pair[State()];Require(root.GetComponentsInChildren<SpriteRenderer>(true).Count(s=>(!s.GetComponentInParent<FountainWaterEffect>()||s.GetComponent<FountainWaterEffect>())&&AssetDatabase.GetAssetPath(s.sprite)==path)==(int)pair["count"],"Wrong fountain/tree state "+path);
         }
         Require(ground.GetComponent<TilemapRenderer>().enabled&&ground.GetComponents<Collider2D>().Length==0,"Ground visibility/collision");
         return "PASS: 3072 cells; "+Applied().Count+"/5 zones; "+green.Count+" green cells; paired state "+State()+"; protected components unchanged";

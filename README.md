@@ -10,7 +10,9 @@ A Praça possui dois protótipos separados: `PlazaArtPrototype` compara os sprit
 
 ## Começar
 
-A expansão seletiva Aurora Terrain v2 está na cena separada `Assets/Scenes/PlazaTerrainV2Prototype.unity`: terreno modular nos 64×48 tiles, sete canteiros e somente o par de arbustos aprovado (`Shrub_00`). Os demais arbustos e hedges ficam para revisão futura. A cópia está salva em Before; a comparação After inclui terreno, fonte e todas as 65 árvores com seus pares existentes. Confira as [capturas, validações e limitações](docs/aurora-terrain-v2-world-evidence.md) e o [desenho de colocação](docs/aurora-terrain-v2-placement.md). A cena original da praça foi preservada. A [amostra inicial](docs/aurora-terrain-v2-evidence.md) permanece documentada como histórico.
+A expansão seletiva Aurora Terrain v2 está na cena separada `Assets/Scenes/PlazaTerrainV2Prototype.unity`: terreno modular nos 64×48 tiles, sete canteiros e somente o par de arbustos aprovado (`Shrub_00`). Os demais arbustos e hedges ficam para revisão futura. A cópia está salva em Before. Após a fase 3a, a comparação After inclui terreno, fonte, 59 árvores restantes e onze prédios com pares existentes. Confira as [capturas, validações e limitações](docs/aurora-terrain-v2-world-evidence.md) e o [desenho de colocação](docs/aurora-terrain-v2-placement.md). A cena original da praça foi preservada. A [amostra inicial](docs/aurora-terrain-v2-evidence.md) permanece documentada como histórico.
+
+A fase 3a acrescenta cinco lojas no nordeste e seis prédios no norte (base y≈16,8), incluindo a fachada da Cafeteria. Os 42 recortes e sete variantes de prefab usam a prancha existente; o usuário aprovou as seis capturas Before/After em 2026-10-26. Veja as [evidências e limitações](docs/aurora-buildings-3a-evidence.md) e a [ADR-006](docs/decisions/ADR-006-predios-bordas.md). A cena original da praça foi preservada.
 
 1. Abra a pasta do repositório pelo Unity Hub com Unity `6000.5.9f1`.
 2. Aguarde a resolução dos pacotes descritos em `Packages/manifest.json`.

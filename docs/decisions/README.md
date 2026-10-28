@@ -13,3 +13,7 @@ Status permitidos: proposta, aceita, substituída ou rejeitada. Se uma decisão 
 - [ADR-005 — Hierarquia do chão por cor de célula](ADR-005-hierarquia-do-chao.md): aceita com a aprovação da spec GROUND, do blockout e das cores finais em 2026-10-23; apenas na cópia V2.
 
 A versão atual do Unity e os pacotes existentes são fatos observados do repositório, não escolhas novas feitas pelo agente.
+- [ADR-006 — Prédios das bordas norte e nordeste](ADR-006-predios-bordas.md): aceita pela spec BLD, pelo deslocamento da base norte para y≈16,8 e pelo aceite das seis capturas em 2026-10-26.
+- [ADR-007 — Água animada local da fonte](ADR-007-agua-fonte.md): aceita pela spec WATER e execução nesta sessão; finalização visual/revisão registrada como pendente nas evidências.
+- [ADR-008 — Jardins e luzes locais da vila](ADR-008-jardins-luzes-vila.md): aceita pela spec VILA, com preservação do layout atual, luz real e aceite visual da fonte em 2026-10-27.
+- [ADR-009 — Mobiliário no After](ADR-009-mobiliario-after.md): novos After de banco e mureta aprovados pelo usuário em 2026-10-27, mantendo o layout e física atuais.

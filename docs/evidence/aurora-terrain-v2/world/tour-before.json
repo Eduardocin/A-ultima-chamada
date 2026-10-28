@@ -1,12 +1,12 @@
 {
-    "status": "completed",
-    "visited": 41,
-    "total": 41,
-    "firstFrame": 286,
-    "lastFrame": 32389,
-    "elapsed": 70.39543914794922,
+    "status": "running",
+    "visited": 5,
+    "total": 47,
+    "firstFrame": 13,
+    "lastFrame": 2502,
+    "elapsed": 10.306923866271973,
     "displacement": 0.0,
-    "x": -0.07659399509429932,
-    "y": -17.91213035583496,
+    "x": -19.977855682373048,
+    "y": 7.846469402313232,
     "aspect": 1.7777777910232545
 }

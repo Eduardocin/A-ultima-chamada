@@ -15,6 +15,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEngine.Tilemaps;
 using UltimaChamada.Player;
+using UltimaChamada.World;
 using Object=UnityEngine.Object;
 
 namespace UltimaChamada.Tests
@@ -58,8 +59,9 @@ namespace UltimaChamada.Tests
         }
         [UnityTest] public IEnumerator TerrainV2LiveWalksRegionsAndCaptures()
         {
-            var points=new[]{new Vector2(0,-3.3f),new Vector2(-4,-4),new Vector2(-4,0),new Vector2(-20,0),new Vector2(-20,8),new Vector2(-22,10.4f),new Vector2(-22,13),new Vector2(-22,10.4f),new Vector2(-20,0),new Vector2(-4,0),new Vector2(-4,4),new Vector2(0,6),new Vector2(4,4),new Vector2(4,0),new Vector2(20,0),new Vector2(20,11),new Vector2(20,9.5f),new Vector2(15.5f,9.5f),new Vector2(20,9.5f),new Vector2(20,13),new Vector2(15.5f,13),new Vector2(20,13),new Vector2(20,0),new Vector2(20,-10),new Vector2(18,-10),new Vector2(18,-18),new Vector2(0,-18),new Vector2(-18,-18),new Vector2(-18,-15),new Vector2(-18,-18),new Vector2(0,-18),new Vector2(0,-4),new Vector2(-4,-4),new Vector2(-4,4),new Vector2(0,6),new Vector2(0,21),new Vector2(0,6),new Vector2(-4,4),new Vector2(-4,-4),new Vector2(0,-4),new Vector2(0,-18)};
-            var labels=new Dictionary<int,string>{{0,"fountain"},{5,"garden"},{6,"tree-behind"},{7,"tree-front"},{15,"commerce"},{17,"facade-front"},{20,"facade-behind"},{24,"terrace"},{28,"investigation"},{35,"exit"},{40,"returned"}};
+            // BLD-04: approach the middle shop from the south and go around the east end before testing its back.
+            var points=new[]{new Vector2(0,-3.3f),new Vector2(-4,-4),new Vector2(-4,0),new Vector2(-20,0),new Vector2(-20,8),new Vector2(-22,10.4f),new Vector2(-22,13),new Vector2(-22,10.4f),new Vector2(-20,0),new Vector2(-4,0),new Vector2(-4,4),new Vector2(0,6),new Vector2(4,4),new Vector2(4,0),new Vector2(20,0),new Vector2(20,9.5f),new Vector2(15.5f,9.5f),new Vector2(20,9.5f),new Vector2(28.85f,9.5f),new Vector2(28.85f,13.5f),new Vector2(20,13.5f),new Vector2(20,13),new Vector2(15.5f,13),new Vector2(20,13),new Vector2(20,13.5f),new Vector2(28.85f,13.5f),new Vector2(28.85f,9.5f),new Vector2(20,9.5f),new Vector2(20,0),new Vector2(20,-10),new Vector2(18,-10),new Vector2(18,-18),new Vector2(0,-18),new Vector2(-18,-18),new Vector2(-18,-15),new Vector2(-18,-18),new Vector2(0,-18),new Vector2(0,-4),new Vector2(-4,-4),new Vector2(-4,4),new Vector2(0,6),new Vector2(0,21),new Vector2(0,6),new Vector2(-4,4),new Vector2(-4,-4),new Vector2(0,-4),new Vector2(0,-18)};
+            var labels=new Dictionary<int,string>{{0,"fountain"},{5,"garden"},{6,"tree-behind"},{7,"tree-front"},{15,"commerce"},{16,"facade-front"},{22,"facade-behind"},{30,"terrace"},{34,"investigation"},{41,"exit"},{46,"returned"}};
             string phase="before";
             float start=Time.time,lastProgress=start;Vector2 previous=body.position;int firstFrame=Time.frameCount;
             for(int index=0;index<points.Length;index++)
@@ -89,8 +91,8 @@ namespace UltimaChamada.Tests
         [UnityTest] public IEnumerator RestorationChangesFountainAndEveryTree()
         {
             var root=loaded.GetRootGameObjects().Single(g=>g.name=="Plaza");
-            var originals=root.GetComponentsInChildren<SpriteRenderer>(true).Where(s=>s.sprite&&(s.sprite.name.Contains("Tree")||s.sprite.name.Contains("Fountain"))).ToDictionary(s=>s,s=>s.sprite);
-            Assert.That(originals.Count,Is.EqualTo(66),"One fountain and all 65 trees must be represented");
+            var originals=root.GetComponentsInChildren<SpriteRenderer>(true).Where(s=>(!s.GetComponentInParent<FountainWaterEffect>()||s.GetComponent<FountainWaterEffect>())&&s.sprite&&(s.sprite.name.Contains("Tree")||s.sprite.name.Contains("Fountain"))).ToDictionary(s=>s,s=>s.sprite);
+            Assert.That(originals.Count,Is.EqualTo(60),"BLD-04/05: one fountain and 59 remaining trees after six approved removals");
             var positions=originals.Keys.ToDictionary(s=>s,s=>s.transform.position);
             Present("After");
             foreach(var pair in originals)
@@ -119,10 +121,13 @@ namespace UltimaChamada.Tests
             var bindings=JsonUtility.FromJson<ObjectPairs>(File.ReadAllText("docs/aurora-terrain-v2-object-states.json"));
             foreach(var renderer in root.transform.Find("Environment").GetComponentsInChildren<SpriteRenderer>(true))
             {
+                if(renderer.GetComponentInParent<FountainWaterEffect>()&&!renderer.GetComponent<FountainWaterEffect>())continue;
                 string path=AssetDatabase.GetAssetPath(renderer.sprite);var pair=bindings.pairs.FirstOrDefault(p=>p.Before==path||p.After==path);if(pair==null)continue;
                 var sprite=AssetDatabase.LoadAssetAtPath<Sprite>(state=="After"?pair.After:pair.Before);Assert.That(sprite,Is.Not.Null);
                 Assert.That(sprite.bounds.size.x,Is.EqualTo(renderer.sprite.bounds.size.x).Within(.0001f));Assert.That(Vector2.Distance(sprite.pivot/sprite.rect.size,renderer.sprite.pivot/renderer.sprite.rect.size),Is.LessThan(.0001f));renderer.sprite=sprite;
             }
+            foreach(var effect in root.GetComponentsInChildren<FountainWaterEffect>(true))effect.RefreshPresentation();
+            foreach(var effect in root.GetComponentsInChildren<VillageDecorPresentation>(true))effect.RefreshPresentation();
             Assert.That(Geometry(root),Is.EqualTo(geometry),"FULL-05: presentation changed physics");
         }
         static string Geometry(GameObject root)=>string.Join("|",root.GetComponentsInChildren<Collider2D>(true).Select(c=>EditorJsonUtility.ToJson(c)+c.transform.position));
