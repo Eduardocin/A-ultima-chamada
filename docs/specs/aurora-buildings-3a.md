@@ -50,13 +50,13 @@ Aceite: teste confere que cada prédio tem um único collider, na base, e que um
 
 - 5 lojas voltadas para o sul, base em y≈11, entre x≈12 e x≈29,5, com centros aproximados em x≈13,5 / 17 / 20,5 / 24 / 27,5. As lojas têm até cerca de 3,6 unidades de largura; o espaçamento final segue as larguras reais medidas no recorte, sem sobrepor prédios (vão mínimo de 0,1).
 - A loja do meio fica na ponta do caminho do comércio (20; 8).
-- Saem `WestStorefront`, `EastStorefront` (com seus colliders) e `EastTree41`, `EastTree43`.
+- Saem `WestStorefront`, `EastStorefront` (com seus colliders), os volumes das duas fachadas cinza `WestHouseVolume` e `EastHouseVolume` em `Environment/Landscape`, e `EastTree41`, `EastTree43`.
 
 Aceite: teste confere as 5 instâncias, sem sobreposição e dentro do mapa, os objetos removidos ausentes e a ponta do caminho a no máximo 3,5 unidades da base da loja do meio.
 
 ### BLD-05 — Casas e Cafeteria no norte
 
-- 3 prédios de cada lado do portão, base em y≈19,5: casas em x≈−4,5 / −8 / −11,5; Cafeteria em x≈4,5 (colada à saída bloqueada, com placa de loja) e casas em x≈8 / 11,5. Mesma regra de espaçamento do comércio (larguras reais, sem sobreposição); a borda interna dos dois prédios junto ao portão fica a pelo menos 3 unidades de x=0 (com loja de 3,6 de largura, o centro passa para |x|≈4,9; os outros se deslocam junto).
+- 3 prédios de cada lado do portão, base em y≈16,8: casas em x≈−4,5 / −8 / −11,5; Cafeteria em x≈4,5 (colada à saída bloqueada, com placa de loja) e casas em x≈8 / 11,5. Mesma regra de espaçamento do comércio (larguras reais, sem sobreposição); a borda interna dos dois prédios junto ao portão fica a pelo menos 3 unidades de x=0 (com loja de 3,6 de largura, o centro passa para |x|≈4,9; os outros se deslocam junto).
 - Saem as `NorthTree` cobertas pelos prédios (`NorthTree8`, `NorthTree10`, `NorthTree12`, `NorthTree14`, em x=±9 e ±13) e os gradis cobertos (`Fence_±4.2` a `Fence_±12.6`); ficam o `ClosedGate`, `Fence_-2.1`, `Fence_2.1` e as outras 8 `NorthTree` (|x| ≥ 17), que são escopo da 3b. Correção de fato feita ao escrever o plano: a fileira tem 12 árvores em y=21,2, não 7.
 - A Cafeteria é só fachada: sem interior, abertura ou desbloqueio.
 
@@ -81,3 +81,15 @@ Aceite: testes novos e existentes passam; cena salva e reaberta em Before; evid�
 ## Fora desta fase
 
 Coluna de árvores a leste e jardins (3b); mobiliário da praça e mesas da Cafeteria (3c); entrada sul (3d); interiores; abertura da Cafeteria; memória, diálogo e portão funcional; geração de imagens; packs externos; commit, push e merge sem autorização.
+
+## Decisão de encaixe aprovada em 2026-10-26
+
+O usuário escolheu mover a fileira norte para y≈16,8, mantendo 48,5 PPU e telhados. A altura dos pares de fachada + telhado mede 6,247–7,072 unidades; a base anterior em 19,5 ultrapassava y=24. A faixa de teste da base norte passa a [16,55; 17,05]. Os demais critérios de BLD-05 permanecem. Evidência dimensional: docs/evidence/buildings-3a/north-height-conflict.json e .png.
+
+
+Correção de identificação verificada no Editor em 2026-10-26: as duas fachadas cinza descritas na intenção também incluem os volumes WestHouseVolume/EastHouseVolume. Os nomes WestStorefront/EastStorefront identificavam apenas os sprites de loja antigos. A remoção dos volumes implementa a substituição já aprovada, sem ampliar para os móveis e recipientes vizinhos.
+
+
+## Registro de execução — 2026-10-26
+
+42 derivados, sete variantes de prefab e onze instâncias implementadas pelo Editor. O usuário aprovou as seis capturas Before/After (norte, comércio e visão geral) nesta sessão. Testes e limitações estão em docs/aurora-buildings-3a-evidence.md; decisão consolidada na ADR-006. A revisão independente terminou sem achados críticos ou importantes. O percurso V2 corrigido passou 47/47 pontos; uma nova execução integral ficou sem relatório final e permanece por repetir; não marca o backlog de gameplay como concluído.

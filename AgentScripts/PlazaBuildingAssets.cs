@@ -111,11 +111,25 @@ public static class PlazaBuildingAssets
     // Records the user's selection: base ids (e.g. "storefront02") accept both states of the pair; everything else is rejected.
     public static string Decide(string[] accepted)
     {
-        var manifest=JObject.Parse(File.ReadAllText(Manifest));var slices=(JArray)manifest["slices"];var wanted=new HashSet<string>(accepted);
+        var manifest=JObject.Parse(File.ReadAllText(Manifest));var slices=(JArray)manifest["slices"];
+        var byId=slices.ToDictionary(s=>(string)s["id"]);var wanted=new HashSet<string>();
+        foreach(string baseId in accepted)
+        {
+            Require(byId.TryGetValue(baseId+"Before",out var before),"Unknown selection: "+baseId);
+            string partner=(string)before["pair"];
+            Require(partner!=null&&byId.ContainsKey(partner),"Accepted slice has no pair: "+before["id"]);
+            Require((string)byId[partner]["pair"]==(string)before["id"]&&(string)byId[partner]["state"]=="After","Invalid pair: "+partner);
+            wanted.Add((string)before["id"]);wanted.Add(partner);
+            string role=(string)before["role"];
+            if(new[]{"roof11","roof12","roof15"}.Contains(baseId))role="chimney";
+            if(baseId=="extra04")role="sign";
+            if(new[]{"extra07","extra08","extra11"}.Contains(baseId))role="lantern";
+            if(new[]{"extra00","extra02","extra09"}.Contains(baseId))role="banner";
+            before["role"]=role;byId[partner]["role"]=role;
+        }
         foreach(var s in slices)
         {
-            string baseId=((string)s["id"]).Replace("Before","").Replace("After","");bool ok=wanted.Contains(baseId);
-            Require(!ok||s["pair"].Type!=JTokenType.Null,"Accepted slice has no pair: "+s["id"]);
+            bool ok=wanted.Contains((string)s["id"]);
             s["decision"]=ok?"accepted":"rejected";
         }
         int count=slices.Count(s=>(string)s["decision"]=="accepted");Require(count==accepted.Length*2,"Unknown ids in selection");
@@ -202,7 +216,7 @@ public static class PlazaBuildingAssets
                     var (t,residual)=MeasureFringe(p,cw,ch);int cleared=0;for(int i=0;i<p.Length;i++)if(p[i].a>0&&p[i].a<=t){p[i].a=0;cleared++;}
                     s["fringeThreshold"]=t;s["fringePixelsCleared"]=cleared;s["fringeResidualReddish"]=residual;
                     raw=PadWidth(raw,cw,ch,target);p=PadWidth(p,cw,ch,target);s["paddedWidth"]=target;
-                    string name=FileName((string)s["id"]),state=(string)s["state"],destination=Folder+state+"/"+name+".png";
+                    string name=FileName((string)before["id"]),state=(string)s["state"],destination=Folder+state+"/"+name+".png";
                     Review(name+"-"+state,raw,p,target,ch);
                     var output=new Texture2D(target,ch,TextureFormat.RGBA32,false);
                     try{output.SetPixels32(p);output.Apply();var png=output.EncodeToPNG();Directory.CreateDirectory(Folder+state);File.WriteAllBytes(destination,png);s["derivedSha256"]=Hash(png);}
@@ -223,5 +237,32 @@ public static class PlazaBuildingAssets
             importer.SaveAndReimport();
         }
         return written.Count+" derivatives written and imported; reviews in "+Evidence;
+    }
+
+    public static string Validate()
+    {
+        var manifest=JObject.Parse(File.ReadAllText(Manifest));
+        Require(Hash(File.ReadAllBytes(Source))==(string)manifest["sourceSha256"],"Source sheet changed");
+        var slices=((JArray)manifest["slices"]).Where(s=>(string)s["decision"]=="accepted").ToDictionary(s=>(string)s["id"]);
+        Require(slices.Count>0,"No accepted slices");
+        foreach(var s in slices.Values)
+        {
+            string id=(string)s["id"],path=(string)s["destination"],pairId=(string)s["pair"];
+            Require(pairId!=null&&slices.ContainsKey(pairId),"Missing accepted partner: "+id);
+            Require((string)slices[pairId]["pair"]==id,"Non-reciprocal pair: "+id);
+            Require(path!=null&&File.Exists(path),"Missing derivative: "+id);
+            var bytes=File.ReadAllBytes(path);Require(Hash(bytes)==(string)s["derivedSha256"],"Derivative hash changed: "+id);
+            var importer=AssetImporter.GetAtPath(path) as TextureImporter;
+            Require(importer&&importer.spritePixelsPerUnit==Ppu&&importer.filterMode==FilterMode.Point&&!importer.mipmapEnabled&&importer.textureCompression==TextureImporterCompression.Uncompressed,"Import settings: "+id);
+            var sprite=AssetDatabase.LoadAssetAtPath<Sprite>(path);var partner=AssetDatabase.LoadAssetAtPath<Sprite>((string)slices[pairId]["destination"]);
+            Require(sprite&&partner,"Missing sprite: "+id);
+            Require(Vector2.Distance(new Vector2(sprite.pivot.x/sprite.rect.width,sprite.pivot.y/sprite.rect.height),new Vector2(.5f,0))<.001f,"Pivot: "+id);
+            Require(Mathf.Abs(sprite.bounds.size.x-partner.bounds.size.x)<.0001f,"Pair width: "+id);
+            int threshold=(int)s["fringeThreshold"];Require(threshold>=0&&threshold<=64,"Fringe threshold: "+id);
+            var texture=new Texture2D(2,2,TextureFormat.RGBA32,false);
+            try{Require(texture.LoadImage(bytes),"Unreadable derivative: "+id);Require(!texture.GetPixels32().Any(p=>p.a>0&&p.a<=threshold),"Residual low alpha: "+id);}
+            finally{Object.DestroyImmediate(texture);}
+        }
+        return "PASS BLD-01/02: "+slices.Count+" derivatives; source hash, reciprocal pairs, import settings, pivots, widths, thresholds and derivative hashes";
     }
 }
