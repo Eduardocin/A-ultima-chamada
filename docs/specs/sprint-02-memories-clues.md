@@ -72,6 +72,14 @@ Contrato detalhado e aceite: [spec da S2-FE-03](../superpowers/specs/2026-10-27-
 - Uma trava externa não impede E/Escape de concluir um diálogo aberto. Fechar ou desabilitar o diálogo libera apenas seu próprio bloqueio; a trava externa continua até ser removida explicitamente.
 - A API de trava é `FoundationInputRouter.SetExternalLock(bool)`. Nenhuma cena ou prefab requer componente novo.
 
+## S2-FE-04 — Destaque do alvo interativo (aprovada em 2026-10-27)
+
+Contrato detalhado e aceite: [spec da S2-FE-04](../superpowers/specs/2026-10-27-s2-fe-04-interaction-highlight-design.md).
+
+- Uma camada luminosa discreta acompanha somente o alvo elegível selecionado por `PlayerInteraction`, sem alterar sua cor, sprite, material ou o contrato `IInteractable`.
+- O efeito troca junto com o alvo e desaparece ao perder elegibilidade, entrar em diálogo, travar o Player ou desabilitar a interação.
+- Prefabs/cenas de teste usam referências explícitas; a ausência de apresentação não impede interagir.
+
 ## Fora desta sprint
 
 Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
