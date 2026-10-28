@@ -22,7 +22,7 @@ A abordagem 2 foi aprovada para implementação.
 - Um enum público `PlayerControlState` expõe `Free`, `InDialogue` e `Locked` (nomes de C# em inglês; correspondem a Livre, Em diálogo e Travado).
 - O estado inicial é `Free` quando não há diálogo nem trava. Abrir diálogo válido produz `InDialogue`; fechar restaura `Free`, salvo se houver trava externa.
 - Uma API explícita no roteador permite ativar/desativar a trava externa de forma idempotente. Com trava e sem diálogo, o estado é `Locked`. Com ambos ativos, `InDialogue` tem prioridade de exibição; ao fechar, o estado volta a `Locked`.
-- A transição de estado é notificável uma vez por mudança efetiva. Não há evento para repetir o mesmo estado.
+- A transição de estado é notificável uma vez por mudança efetiva, depois de aplicar seus bloqueios ao movimento e à interação. Não há evento para repetir o mesmo estado.
 
 Aceite: testes de estado inicial, abertura/fechamento, repetição, ordem trava→diálogo e diálogo→trava, e transições notificadas.
 
@@ -31,6 +31,7 @@ Aceite: testes de estado inicial, abertura/fechamento, repetição, ordem trava�
 - `InDialogue` e `Locked` interrompem imediatamente a velocidade do Rigidbody2D, ignoram movimento recebido e impedem novas interações com o mundo e prompt.
 - A direção do `InteractionPoint` não muda enquanto o controle do mundo está bloqueado.
 - `Free` restabelece o controle, inclusive a intenção de movimento já mantida pelo teclado, seguindo o comportamento existente da Foundation.
+- Se a trava externa for removida com o roteador desabilitado, o movimento permanece parado até o roteador voltar a processar a entrada; soltar a tecla nesse intervalo não deixa intenção antiga armazenada.
 
 Aceite: PlayMode com teclado virtual para movimento, prompt, alvo interativo, direção e retomada; integração sem regressão nas cenas Foundation e PracaTeste.
 

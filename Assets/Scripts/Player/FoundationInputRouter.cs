@@ -20,7 +20,6 @@ namespace UltimaChamada.Player
         {
             externalLock = locked;
             RefreshControlState();
-            ApplyWorldControl();
         }
 
         private void RefreshControlState()
@@ -28,8 +27,13 @@ namespace UltimaChamada.Player
             var next = subscribedController != null && subscribedController.IsOpen
                 ? PlayerControlState.InDialogue
                 : externalLock ? PlayerControlState.Locked : PlayerControlState.Free;
-            if (next == ControlState) return;
+            if (next == ControlState)
+            {
+                ApplyWorldControl();
+                return;
+            }
             ControlState = next;
+            ApplyWorldControl();
             ControlStateChanged?.Invoke(next);
         }
 
@@ -103,7 +107,6 @@ namespace UltimaChamada.Player
         private void HandleDialogueOpenChanged(bool _)
         {
             RefreshControlState();
-            ApplyWorldControl();
         }
 
         private void ApplyWorldControl()
@@ -112,7 +115,7 @@ namespace UltimaChamada.Player
             if (movement != null)
             {
                 movement.SetControlEnabled(enabled);
-                if (enabled) movement.SetMoveInput(inputReader != null ? inputReader.Move : Vector2.zero);
+                if (enabled) movement.SetMoveInput(isActiveAndEnabled && inputReader != null ? inputReader.Move : Vector2.zero);
             }
             if (interaction != null) interaction.SetInteractionEnabled(enabled);
         }

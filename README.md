@@ -72,4 +72,4 @@ Implementação de `MemoryPickup`: descoberta da memória separada de pistas e r
 
 ## S2-FE-03 — Estados de controle do Player
 
-`FoundationInputRouter` expõe `Free`, `InDialogue` e `Locked`. O diálogo e a trava externa são independentes: fechar uma conversa mantém o Player travado se a trava ainda estiver ativa. E/Escape continuam funcionando durante a fala. Verificação em Unity 6000.5.9f1: 58/58 EditMode e 159/159 PlayMode. [Evidências e limites](docs/sprints/sprint-02-fe-03-progress.md).
+`FoundationInputRouter` expõe `Free`, `InDialogue` e `Locked`. O diálogo e a trava externa são independentes: fechar uma conversa mantém o Player travado se a trava ainda estiver ativa. E/Escape continuam funcionando durante a fala. Verificação em Unity 6000.5.9f1: 58/58 EditMode e 161/161 PlayMode. [Evidências e limites](docs/sprints/sprint-02-fe-03-progress.md).

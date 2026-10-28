@@ -381,6 +381,42 @@ namespace UltimaChamada.Tests
             Assert.That(scene.Movement.ControlEnabled, Is.True);
             Assert.That(scene.Interaction.TryInteract(), Is.True);
         }
+
+        [Test]
+        public void ReleasingLockWhileRouterDisabledDoesNotLeaveStaleMovement()
+        {
+            Press(keyboard.wKey); MoveTick();
+            router.SetExternalLock(true);
+            router.enabled = false;
+            router.SetExternalLock(false);
+            Release(keyboard.wKey);
+            scene.Movement.SendMessage("FixedUpdate");
+            Assert.That(Velocity, Is.EqualTo(Vector2.zero));
+            router.enabled = true;
+            Assert.That(router.ControlState, Is.EqualTo(PlayerControlState.Free));
+            scene.Movement.SendMessage("FixedUpdate");
+            Assert.That(Velocity, Is.EqualTo(Vector2.zero));
+        }
+
+        [Test]
+        public void StateChangeNotificationObservesWorldAlreadyBlocked()
+        {
+            Press(keyboard.wKey); MoveTick();
+            bool? movementEnabledAtNotification = null;
+            Vector2? velocityAtNotification = null;
+            bool? promptVisibleAtNotification = null;
+            router.ControlStateChanged += state =>
+            {
+                if (state != PlayerControlState.Locked) return;
+                movementEnabledAtNotification = scene.Movement.ControlEnabled;
+                velocityAtNotification = Velocity;
+                promptVisibleAtNotification = scene.PromptPanel.activeSelf;
+            };
+            router.SetExternalLock(true);
+            Assert.That(movementEnabledAtNotification, Is.False);
+            Assert.That(velocityAtNotification, Is.EqualTo(Vector2.zero));
+            Assert.That(promptVisibleAtNotification, Is.False);
+        }
     }
 }
 #endif
