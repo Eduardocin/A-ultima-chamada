@@ -1,0 +1,2282 @@
+{
+  "backup": "Assets/_Recovery/BeforeVillageDressing-20261027.unity",
+  "originalDirty": true,
+  "objects": 290,
+  "baselineSnapshot": "Logs/VillageDressing/baseline.json",
+  "snapshotSha256": "67A558D166C1847E6A9572BB1E20C8503CDBAF3A3244AA2FFDFA4BE95CC8E3EE",
+  "protectedFiles": [
+    {
+      "path": "Assets/Art/Environment.meta",
+      "sha256": "DBEDA0E14D2917370249C22E13E3025DFC1DD6AD4653713A89BAD91FBBDCD27A"
+    },
+    {
+      "path": "Assets/Art/Player.meta",
+      "sha256": "551A78EEA96676CC61EA513257FA5CAAF6921C6C57D0541235316E66DE5B6C6B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2.meta",
+      "sha256": "B94E35AE150EBA77788D5371DF020392D1D1881CA82E0C6D960E6C8B48E03B8C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza.meta",
+      "sha256": "626BE9A1A44D206C733F7461A5F8DD74EF968235A6FD5806860D2132381B62EE"
+    },
+    {
+      "path": "Assets/Art/Player/PlazaPlayerPlaceholder.png",
+      "sha256": "23C16178CCBE25A6483DCD3A97324D14B4A9E33F3A85A03E0FB4C6F3CB81E751"
+    },
+    {
+      "path": "Assets/Art/Player/PlazaPlayerPlaceholder.png.meta",
+      "sha256": "396C23ECEC87DA09CEB2ADE45616F7616D0FB73D5FF95686F5E3AED7F50AFABB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After.meta",
+      "sha256": "B294A8920049A4B2A043018B034DF09738DAA9836A358CAE02F657499B4DF336"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before.meta",
+      "sha256": "7155846250AAECB48321410018CE813D99E3215B97F3F83F3EB7C0AAB4F14A84"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings.meta",
+      "sha256": "D03F0B44683EB9CE80A3C4AED7D3DD842BA8778263F9C66E150B096212C50FA0"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign.meta",
+      "sha256": "A3BFD0238972C033F6B951897CBFCE72E11927A3DDD7033E14B51BAD72FBB96A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/PlazaScaleReference.mat",
+      "sha256": "4F53F5C480C211D0213F9B9AC9566D4EB0036B0379DD4886C370B239AD0DF70C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/PlazaScaleReference.mat.meta",
+      "sha256": "DA7DAEDB1D7E2265D16D093674424404F5B07BF3856E9477EB8DE62905F4C4FA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props.meta",
+      "sha256": "AF77A058224A0EAD01BAEC99B00C9BB783C7AB491B3851BCE66B3DABD11DB885"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source.meta",
+      "sha256": "4761CAF7F430C005B69702BBDB6A2F0E2AF5D079A758E143A0676ECB94A8BA9B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures.meta",
+      "sha256": "0E676F61AA388EE7E0DB5C2BA433E73B15583ED3BA43739719ACCAFF4BEAF110"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain.meta",
+      "sha256": "8731CBBDE1395B0B481A34B1A7085BD3FA539279C50EFA32145A99F5767491DD"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation.meta",
+      "sha256": "D710C44D02A5B404621B8F47A2696B29AF7D76BCA15900230DC65064D6E0FB4F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass.meta",
+      "sha256": "AF49403632E6ED723FE610ADF9C1F20F6D58251898D4B3B7934483ED2AEAF2A2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone.meta",
+      "sha256": "06202D7770B47BD75221896B3D47ECE0E5DFBEDB479D96C303AD15D3FF4F544A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed.meta",
+      "sha256": "85DB3713BF5DDEE3146211AA2C0F84741217135B073F8096295470591AA15F28"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays.meta",
+      "sha256": "71970761254E15C48F974FC9F6E8D19E0BEC7D06057BD2B474AB7CDC075B38A6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs.meta",
+      "sha256": "1255B73C151B9C1C1C503C630F6DA2EB41895F8863236C0EB77F32CF9208B9A8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone.meta",
+      "sha256": "8913C7BBDE1B3868B910338347A9A7E2341667A165AF76111148A3C73D285E0E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass.meta",
+      "sha256": "8CA2BB0A982E0DC6519AA32C58DDBA884A28C0FEEDC4BF123F194B6413EC5144"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone.meta",
+      "sha256": "EC53035D5542312A9B5CA3B957BC91C4381D1FE9728BB1B4E4DBB9ADB37EF757"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed.meta",
+      "sha256": "B9D5C0F2449311531588275010C8C230E23554ABF59D2D207ECDBAC43CAE32D4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays.meta",
+      "sha256": "9A582603E1F8D6AA3B01ECAEF55387C328272492AF001BE9FBD41EFE2AB0AEC9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs.meta",
+      "sha256": "484097900612BD59361057AA83EDB3957B57A7B97142954DF3E70C464A6F5D10"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone.meta",
+      "sha256": "4B0A5807B39E0F7D711C9A6604203E02F8508EC5FAC7E8F2B11D886EBDE176C4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After.meta",
+      "sha256": "877F44ACDBA9860E26938E32E5D13362F47F6E44199EAA0D2219248F6364B26A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before.meta",
+      "sha256": "6C46EF819E2CBF50CA09062D1775E538E704970762F82474C5C7047673B35393"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/Blockout.asset",
+      "sha256": "FF50467FDBBCDCF6B899D1BCB87F413CBD1A7F2073526EAAF9986B1A18AABB74"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/Blockout.asset.meta",
+      "sha256": "892DB5CF579582EF9D9D682DB9621887AFC93FCC3560F944CC7A58C45C03ED11"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/Blockout.png",
+      "sha256": "82E8394A3122DEB48992B7C6DF384CBA4B04BC389B776F3D26100C390815E091"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/Blockout.png.meta",
+      "sha256": "97A336E81C3109DB3C25CD2934C66C986320144A791522C04B10630BAAE4D2AE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutBed.asset",
+      "sha256": "CBD8745F7959A257A85691C5270079DF2011FA11EA2B31DCB8AE40BEC09321C6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutBed.asset.meta",
+      "sha256": "FDADD03395DC4DE0EC2FC8BBAE49E3B7A9FC5748708FFD55A6EF780E498EB614"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutBorder.asset",
+      "sha256": "C859AEF53F836C72F73483E028464192756E60DBDA900648CFBCE5159D40C3AA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutBorder.asset.meta",
+      "sha256": "358802A7540B0406C06838BA5922CC2ED06DC80406F12C3707CA9ECB53AD8BFB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutCourt.asset",
+      "sha256": "8AC81FF5FAEB0EB666844594D93CC481BCA9D9058EA270770918CD75BE6E4C38"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutCourt.asset.meta",
+      "sha256": "3567E78AD5F9866BC8DF130F4A8B1A246DF9A22BD1B0EECF4864F6B6A250F86E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutGround.asset",
+      "sha256": "2AD2ED96D9671B8BC629021A76D7898D0D25608163F1C4B5BD2465D05E278687"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutGround.asset.meta",
+      "sha256": "9051F1FCB67F40E19FED779F3742C26AD1EB8A4CF16E9769FE77C93372B33DCA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutPath.asset",
+      "sha256": "88DA47DE5969D65F3EF89A9472FADB19B6381D1B687DE6C0FBBF29ABBEE38993"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutPath.asset.meta",
+      "sha256": "2FF22621AC40C9CE43125F491F0BC506B11A3C2B0887B80272F766EF661D5EBF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutSoil.asset",
+      "sha256": "6C244B9711CDA87E43007856FE2E23E17FF400D5EE93493D77C2BD2A93DBD868"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/BlockoutSoil.asset.meta",
+      "sha256": "4C75C775EB4E4F3FEB5E15CA680D7B7130075E43C1D984B20D206B56E066D72D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleBorder.asset",
+      "sha256": "AFE8FB4F814AD1ACC427AA4168065FFDD7B5617913FD53512AB7B1BAE08C493B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleBorder.asset.meta",
+      "sha256": "88ECDF2667288C5CB26A80D8F04ACB427A28314D0C34DC46A15F523002DE7DEB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleCourt.asset",
+      "sha256": "81250C078A23AABE713D0A6AE4AB010E161B726C328CEAEADAC3E8C9D6AE068A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleCourt.asset.meta",
+      "sha256": "0015D37BF7A94F6189950753CE9AC6D41185852F34F7B76464A0971AA9C28E3C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleInnerBorder.asset",
+      "sha256": "AE21A64F04D8D6014149DD92E93DA6BF63A20B893A5F495297185EB3FD2CF9E6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/CircleInnerBorder.asset.meta",
+      "sha256": "BD2F6DD9D56C87DDAA6B077EFE07DC51D7BE8EF920ACE51E6EF7D3B527D96B15"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/FountainBed.asset",
+      "sha256": "45C63F396F2A1A22B614B70BBD1A3A21D61FF307369D0FC5F39C0E3D10BAD3FA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/FountainBed.asset.meta",
+      "sha256": "F37904A66EA9E868AAB898671FD2853BAA123B380914424EAF450D19BBE90482"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDBorderMaterial.mat",
+      "sha256": "5FD297D5ED93558C4AA195ADDE1AC10B72F4F56E38325ED6932AB7D24D111AA1"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDBorderMaterial.mat.meta",
+      "sha256": "A1C8E95EAEB0054E5716C3603363F83D6EC5DF1CD154EFA105DB2D501D458B17"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCentralMaterial.mat",
+      "sha256": "E353BCC00AB5927B9B215BE56E719E610BAFF4D5DD6713162AAB4C668AB70603"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCentralMaterial.mat.meta",
+      "sha256": "6856661EE8910A9FEDAA7AE52ED980F7600961B43AE23ACAC364E9EE650B36BF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCornerWall.png",
+      "sha256": "343E7FB04F1C074742D5EB98FF04FBBF1F90607EC2946345F8FD9CBDFC096E61"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCornerWall.png.meta",
+      "sha256": "DBFA6CEE518E42CFB0A026A61FCE7A3886F97055000F4768C01DA6575453FD4E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCourtStone.asset",
+      "sha256": "FC2141B522AEDE2DFB949E71CEB51FEEA7FD4A26854B8F351D01CB49DB064529"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDCourtStone.asset.meta",
+      "sha256": "AB385CADD8C795679AB2C21A9C814844B2EE85441677B2E466D925D8B68206B4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "sha256": "8831DB7FEFEB10F248DBCD3CCD4B70377989A0EFE99BCD9FFDF00F98E453814E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png.meta",
+      "sha256": "7D25471D776A29674E7D811927385AED763A01B0501B7BAB27AD3B6CFE0F0C0F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "sha256": "6D605CAE7305DE644AB30053BAD68F1324C8C26D77083E6654CF81DF94E5F9A4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png.meta",
+      "sha256": "C552958D46D22F52762A887DA33EF6C1AE5A4FBF74827D39CE43112E2FA6A66E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png",
+      "sha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png.meta",
+      "sha256": "69A4C0B1422967E77EB7A1AC9A2D7B5884AABEFCD6CA53D40F355E5489E1A4CF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+      "sha256": "70CBCB0548361B92355C9B57D5A2E48E15B04A56A8594941E677D6C879F9E29D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png.meta",
+      "sha256": "F1CCC2D3C8A9B7DF9BF3141D001D89A94C11D638446F316C26E6F94D8FB65243"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDGroundStone.asset",
+      "sha256": "FACF0A0C5F4312EE21D424D969DC38BE0E499CEBBA308180387B0255333CB572"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDGroundStone.asset.meta",
+      "sha256": "1ADFC0D90FC6377035E80A651C7AF5428B206DBDDCF852A2D065FD70B0AAFA57"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+      "sha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png.meta",
+      "sha256": "1DC69FB7E7CE777605DDEF311A6DDA415727CE7763EBCE5BDE7A68795D968C68"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+      "sha256": "F8E61819304CC0F0FCC9D1266F24EEEE667B06AD1E297477F564B02D1C2BA5DF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png.meta",
+      "sha256": "A184822E1AFB691CA867B812D8084D1399EEFC4B06D80A400ED36DB1393D71EE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLocalLeafStone.asset",
+      "sha256": "B27F522D05A8E41D5F9F3ABFF1AFC25870E2EA01BBAA2232AF176B2DE95942A6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLocalLeafStone.asset.meta",
+      "sha256": "C1276A595307E157B11E1CFD5FD287D1473C4F82B216428C7FDBAB4729AFFBEC"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLocalSteps.asset",
+      "sha256": "02857D6D82B6A9AEC96D8EA0C700890769B03DCE4A976AACD32F5C16BCCBE473"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLocalSteps.asset.meta",
+      "sha256": "8BB14B1BCD2993E662F0D6F7EF5E8DE52E64B5A66AB2436F94EF4993E14ED487"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "sha256": "FD705D91E56118690E2BBBE77AF16725C4FCA900C1D0B8BB962873A59C8D857F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png.meta",
+      "sha256": "44A9C5BF1D08EC3C3D17B8E29F41D10AAD3F1DC83C1918FE07CD117572E01657"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+      "sha256": "D10D424DB36019B6564FF2114B8B451F304222DFD8DA11EA2C1F3FBCD8117BB6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png.meta",
+      "sha256": "3E16249532CEF79A8A906928FA5B7426BB36D4A6C18C063843016561A76FD49E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDPathCoverage.asset",
+      "sha256": "15BA05DD280D8FC2DAAC51D1B1B135780AFC4E3B60A6EDD889D6EB277633B497"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDPathCoverage.asset.meta",
+      "sha256": "38F212954901272049FAF4917F4B7465A3D2EE004FA298B3CB7203E6E7446B02"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDPathMaterial.mat",
+      "sha256": "87809FAC9281D9C6EA917274FCAE3A3E5D3966C9C77169D2548FDB4983A40591"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDPathMaterial.mat.meta",
+      "sha256": "D4DD386432DC3F0BA144FD0B0ACAA4DC24B9A82E865EB8EB9C38C4FF4A8A6752"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofLeft.png",
+      "sha256": "A6DB8055853DABF8B48EFCD83B7F004F9D54AD68B1AA6B00DDCA107B67406B17"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofLeft.png.meta",
+      "sha256": "FF9DDC15305734B3F9F0911944D875D927022B81A7AA48818D0B6DCBD8DD858B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofMiddle.png",
+      "sha256": "0CFB4E55CF52BA1132C54450A6E2A52DA0ADA10C320FFAFFEFD4BCE4DFC661A9"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofMiddle.png.meta",
+      "sha256": "14D47FEC53AA3B94141ADCBE1DD22E44EDC24A91C01431806DBF1D67553AFC0B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofRight.png",
+      "sha256": "6957D12FA38E76DD622E57E57116E308F4D035147281F3895E0EE93CB92E3B1C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDRoofRight.png.meta",
+      "sha256": "5BF2CA8199CC2A8A9CCAA4A8A3077F31DA43490A0DE08C79C963907D4F55B32C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDShopSign.png",
+      "sha256": "680C1E57357420027105C63F1EE93845F9574919CFF7C055084EE6F472137735"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDShopSign.png.meta",
+      "sha256": "63F7F39163B49B903AD3164850F13BE3401FB205650740583D3E03D173E9AE49"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDSoilBase.asset",
+      "sha256": "CEB9792231D181BD3DA529417C34B5BD3C5808590452B98E28CB7A9D6708582E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDSoilBase.asset.meta",
+      "sha256": "195D24DC7F3060C89D122C545C1F785DA25152D5F5472539868297116AAF6751"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDSoilMaterial.mat",
+      "sha256": "EDAC7704B2CEBE77A23FD101897DDF075E97C3A0B94935ECF31E3471445E0CAB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDSoilMaterial.mat.meta",
+      "sha256": "A94CC5BE79AE9C19E510ACFBB82519A21213B519145D19C17BD6ED651DBCB551"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDStoneNeutralA.png",
+      "sha256": "323AD9AB1856370E3629E021F657F8B7C14937B8798C03789D6DC735B611A013"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDStoneNeutralA.png.meta",
+      "sha256": "B4FD35F79A4F469C763029D2DB98760EC575AD38A4F8A831AAEAC480A1857B10"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDStoneSteps.png",
+      "sha256": "D0E8333C8BDA7D6D9F97C7E57097CD1581CC49474D41D1EFC8793DC16F24EC25"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDStoneSteps.png.meta",
+      "sha256": "1F8FE71464EF81CA0754A4F144C7D72BA026343E55FEC4411AAA060788689DF2"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDWallPanel.png",
+      "sha256": "EC967CFFF5AD75BE7BC6F2FF8636A432B5AFC3D86F923F2909D39D08F216FBFE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDWallPanel.png.meta",
+      "sha256": "44956B18D746258CB437F6F8CC7B4EBAACFFD68262322032A084702FF0424EB7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDWindow.png",
+      "sha256": "3D8A51FC774D81B01131DBB08F0C3CEFB09823277F1762408AA36C7A0D1D5198"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDWindow.png.meta",
+      "sha256": "D6163EE2927438B588ED69BAC71C789535BE16CA0386FE364C13C0601FCF3495"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/PathBorders.asset",
+      "sha256": "BBCC80E5AB54179A935D51C01DD9994B2A3ADD0B13D9AF45FD57C5AC28EF3F28"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/PathBorders.asset.meta",
+      "sha256": "EAA78681CD92E8DEF242D31E927E4F3432E029B9DAF8E64027EEF1C16274D09F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/PathStone.asset",
+      "sha256": "2988868306C99CEF1ACCE945FC9F195AC00605BF501BF7CB6A3B60D9C44B131A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/PathStone.asset.meta",
+      "sha256": "D8961EBC32F0C49BD5E0C7679096D4A0DE6B05CC813E03C7621DF288CD28788D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchAfter.png",
+      "sha256": "2BFAE62410856645AD470BC7AA1852770ACC40F249F722C093539697DA02A092"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchAfter.png.meta",
+      "sha256": "0F38993B3FC7092EBB101850EBEA2DE18E720FC10B81E602FA61176BE1A8C3AF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "sha256": "F3C2284EEF7C4A8468BC3B299ED58624E0FA40FBF19AB957705120B41F309338"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png.meta",
+      "sha256": "7B181D1F5FD2F6F8762D059C16A2A483917C660E22AAE3F47420D8CBA2EB2598"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "sha256": "CC7A32483D77F2603B85DD0FAA1FB70E22529B3964CD06690C2B60DF27710DD1"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png.meta",
+      "sha256": "AB47BC6745685D10D98D57ABD11357B6742B12344ECF99CCD2190CAF422BE900"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "sha256": "4074A4D42C69DFC1759C44FF12E3B5CFEC4E73828BFEA071092FCAF95869F027"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png.meta",
+      "sha256": "88040A76FEBCFFA31721884D85CD9E6F9E496ACDE12DAC92772261A565AC0553"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "sha256": "CA1CFC8B50E34241600C4CB867E0A784062598C038E8BE50BF4BC9869C472C69"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png.meta",
+      "sha256": "874CB2A7D8C5ECF05C820A16BD41D23554D234ABBEFF6A654B08D19B1F8B2989"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "sha256": "3C637341AF7A66E97141E6BBE02C847F61527443278D710B76479739FC6BC4F3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png.meta",
+      "sha256": "2C3462A7E057A3F55B20AE47694FA8CFCDFADC9D49308068B7A92B635240253F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_35 PM-1.png",
+      "sha256": "F60B01329C512EAC63914F85B77EC5872A52BBD853F20CE8864736DC9BFA908E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_35 PM-1.png.meta",
+      "sha256": "90DB9E42CDDB6EFA3514510ADE59BAC8D5D7C3634A682FD501D4032863FD7EDB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_36 PM-2.png",
+      "sha256": "5F8C10E2F2E6DCFD6C66EB5B45461B3B83EBBFB239EF536CFC5D33626C82100A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_36 PM-2.png.meta",
+      "sha256": "F09CF573CDB6AC9D89EE826453DC9773B597D1F58C2726B6E07993579022B4B9"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_41 PM-1.png",
+      "sha256": "040EC8B70561349C6215246EDCA71B0714F9406A280762FB1F904FFD8DAF4193"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_41 PM-1.png.meta",
+      "sha256": "87CAF932B2072F14A1FE9E974EA7A2DDCAD357340E5D2D26A57514B83337B8FC"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_42 PM-2.png",
+      "sha256": "1B7AFB70A9F3E5DC0AFC9F2FEB0F263622A87FD87D538E729E18E25AB51B7B8D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_42 PM-2.png.meta",
+      "sha256": "2265D1EA729386AD029FB6033070F6E5E3E4042E0BFCF1FADB89E60DF7850BF3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Pixel Art Plaza Before and After-2.png",
+      "sha256": "1BB1C58F99DEC77FAE0F33A341650E672E18C914C6567D7F2E3876364A4D1ABA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Pixel Art Plaza Before and After-2.png.meta",
+      "sha256": "60935439A1E6DA73FAAC62B55FDA11A2B020184539D76B26B0ADF817869EC4A2"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora-1.png",
+      "sha256": "16D5C3290696FD98C4026CD00A8661B3D1CB8563D438EFA6BE520B790182562C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora-1.png.meta",
+      "sha256": "237798067F2E6D3ABB54323DA5AECF40B3F0B21B512B9BD0ED7462BD3FFBF2CB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora.png",
+      "sha256": "16D5C3290696FD98C4026CD00A8661B3D1CB8563D438EFA6BE520B790182562C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora.png.meta",
+      "sha256": "799506EC542B169BEEF8051D3D57B9939A8A281F9E7F08E6195518A062DD27D7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaBoardedStorefrontBefore.png",
+      "sha256": "2B897A2179FAE97EE83E7A48DF0DCE59D1F060712A07087A941FA2D488403FCD"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaBoardedStorefrontBefore.png.meta",
+      "sha256": "8DBBE4356518391984194977EED3DA0217F7E0CE7E239407F06BD568DD0FB464"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaClosedGateBefore.png",
+      "sha256": "9B973842366C19E581AB05F99A6D1B1C5FE1A740EEA817E4BADC3D0C279B2908"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaClosedGateBefore.png.meta",
+      "sha256": "7791622F3A20DD18D1BDFB78BD2CB5F8BEB09DC7CEF1E65CDB80BAC645A692E6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainAfter.png",
+      "sha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainAfter.png.meta",
+      "sha256": "4E6361F503741F7D6EE0B321E21ED08C42BFE6B6138EF1F72B97CB6C58B6B0A4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainBefore.png",
+      "sha256": "70CBCB0548361B92355C9B57D5A2E48E15B04A56A8594941E677D6C879F9E29D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainBefore.png.meta",
+      "sha256": "B9800A1514FD23F151BFDC65B433E7340CC372DC059530499FE55753254EB0B8"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "sha256": "FF930C40886D1C92AE5B820E3EA7BE99A1545B6FBCB3A350032B142845002CAE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png.meta",
+      "sha256": "BBED280F5DD0AB975AD0DAA1F405B20E3D4964C91C709922A3B54C279A163789"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaShutteredStorefrontBefore.png",
+      "sha256": "A76EF75F3C462C65D2BECF3FB1CF6FF862123A840F92EB4B672A9BCA451461C4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaShutteredStorefrontBefore.png.meta",
+      "sha256": "FF84898EAD329F9FDBA378CE290D9901EEB7F319D755AA3D000405A9CB73051F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "sha256": "088C8D094187F22FB7EAF56229DD671226384ADE682247FB6A4684E6416DE7E6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png.meta",
+      "sha256": "78D30374CA866F97089EDFC0CA0608253E8E504B573BBF5650FEEA51A9EA7391"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.asset",
+      "sha256": "0BD779DC4447E45662A0861C32E56F53277230965015AF9953D9D421DB83D675"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.asset.meta",
+      "sha256": "69E5FDB7FA2FCAEF2FCDE4DBFFB9F8001F69177C955A1049FD735E9883AF77F1"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.png",
+      "sha256": "CACD92827C59A20C9183C0FD64381B765CC5E7408EA28C42578BD6DA60B80ADF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.png.meta",
+      "sha256": "A2FB86C01BFAAD439DF87CAE100F8FAEE94FFF098419F08322D6485D07C9D3AC"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "sha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png.meta",
+      "sha256": "07CDBF1B62E014EBB0149460BE49C0350E924EE92924EDC3DF042DA7E297D29A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "sha256": "16888A159615AD91B8F9021C0B36BE83EBE8F01EB1F5B339AB4A8A043143DACB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png.meta",
+      "sha256": "30ABC67520C56F47024BA651FF6A1C995012B010538BA6C7622C5897ECD68DD4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "sha256": "3E7484C645F1E1978EAC792E9A314A5EEF4B9B114A2CE92753398C039001A937"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png.meta",
+      "sha256": "8231DE6269107B0A5CAEEEBB09B12CB0BCC352D9B9BC18E933C7850D7D5E22F3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "sha256": "653015EC34E7B3BE398C59B7993EBCA205C985BDBA4A1CD423D5C0A5692C9A10"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png.meta",
+      "sha256": "069FD518898C3AE713FBAA2CAA12AFAAB65032DA282F8EDC8DC99BE9A92EB277"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "sha256": "C59C0DD247DDE01A26B3283822D41A2DF5CFF0515103374A4B404471E3FA1A10"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png.meta",
+      "sha256": "7C36F59111B475F326BC5A0B9E28AF50FC78FFF747F3E9D81B4D128DC159CEA3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "sha256": "232A7A9B90322ADDAE32EC045903E58E910C945C3DD9D722104AE1BFDC6BB121"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png.meta",
+      "sha256": "4405B603CAE249E64485C02753DDE14FD4C8718984DD04AAAEE67AC80382052A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_00.png",
+      "sha256": "678D39C6E2C396B99DE3D2DA3A4C734144D19008CECC67388DF7CC54F3A7DA71"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_00.png.meta",
+      "sha256": "AA9551DBBA638D975D4D4FAE835839C4F8758FEE25E69919B205942B492790F6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_01.png",
+      "sha256": "8862A8DBDB9540E2F6C139FFFCE07FD1E0CA0418826DD7BDD0F9E6AB0705209A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_01.png.meta",
+      "sha256": "E1203F82A915429AD676085022F3DE43DBC5F498474B523DEE14720984300D33"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_02.png",
+      "sha256": "7332E450C09BFEB4A80EE8B0799C928A3366E074520E730265AD0197AFD6C7C2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_02.png.meta",
+      "sha256": "04199DDEA58A46F4A463EC4569DBD49463C995DE3DDC3701784529505E37419F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_03.png",
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_03.png.meta",
+      "sha256": "5DD7EBDA4F76DD741364801D8914AD43624BB0570391AC7F4F927A50F07B7AA8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_04.png",
+      "sha256": "829E31C10E13951256277644E9C38F7CE807A2C93D567917B878DED00F88F870"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_04.png.meta",
+      "sha256": "13EEF4C0E8E4D579CD473C388687C9BC1D064F4C291BB842455CE454D8BA95E5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_05.png",
+      "sha256": "14BD6A83C74A010B74FD38337F5CA2E790F60833613078DC2ECBF8451A3100DC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_05.png.meta",
+      "sha256": "4E26B7A4810B59B3FE679A0E3541FEE6B00FCB4FD0166544FFF0F71218D679A2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_06.png",
+      "sha256": "32985303EE8AFAFE3CA247321E60CC7AFDA1FFF6AFC7A9247EC039AA0BA0BBAD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_06.png.meta",
+      "sha256": "97D300970DF58917AEFB89BF5DFB50D6E971CD1430313E9B1D92839DF501C3A4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_07.png",
+      "sha256": "DDBB5624E53ACA2B4932D3B8023632C486D34ABE49061918E7B560A4C7A09CEF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_07.png.meta",
+      "sha256": "44A0AE1FE60A126BB778B883A48E525931434E7657FADE9A750E0D137BD1DC59"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_08.png",
+      "sha256": "BD87783EA052C5E37EF7BFA1AC7A4483866A2E7E970F080D6C0FB1AB690FB62D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_08.png.meta",
+      "sha256": "E5A6E5D0C15D8BC1C9B4A479F1757545577814DA696446FC8EB98FE6B9C3A5B7"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_09.png",
+      "sha256": "C578F78EF19EADF36F8B3C01FED67C9F6BF5684180FB45AA5584F40D9C5AFE68"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_09.png.meta",
+      "sha256": "08AF5D7199B57D2C09CC0BC00396E0352BFF65202331E71765E9A0D4F9128F49"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_10.png",
+      "sha256": "376D4BBD0F5D60AEE1155A7CF0648A7DA34CD3E4D123425D57DA0442D599C415"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_10.png.meta",
+      "sha256": "6EC7C92C1013D79761246A4D7844DEF2B007E9D52E8456724E446ECDFF6BBC8B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_11.png",
+      "sha256": "927C882928CD7088D6FF25A5B0B7247B45710EAD0021AE1013D00818F458FC8A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Grass/Grass_11.png.meta",
+      "sha256": "1360AE12E7282CA1B218A14BB96197A4ACA0D87EF4B3ECC33BAED32795FBF337"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_00.png",
+      "sha256": "81B55DC444A695B8702EBCF7E107F11711DFE5024058437D51AE22A3BB1179C9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_00.png.meta",
+      "sha256": "5D7A0C807513CEDC78CE83FDBE32063379EF7CD4F68C9EB4A758CE9F8E0C13A0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_01.png",
+      "sha256": "864C89ED957D6AF04C83D3C73F874D17176708F1D4FEB4A1F446B9ADB8B53219"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_01.png.meta",
+      "sha256": "77B6F60563EFCAF1F2AE508997D11A57CC3BF3F697D5C8C3EB7D6B869DF6B133"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_02.png",
+      "sha256": "191B22AC96686B5162596FCDD4CD7A068B11757B5172C9855FED3A8F376D4CA1"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_02.png.meta",
+      "sha256": "7B49388F91ADE4A5B5541582AC0ABB6153E6D30645933CDA5739AA3E344E7232"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_03.png",
+      "sha256": "908952F680036A55DB67B3F7AE8EEE6562533C9ECD4782DA2458A1BC55BD7F73"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_03.png.meta",
+      "sha256": "D2DD72B5142E1D8C0F0F49BEF6DE8E8C54C3F7C5745FBFCC142BD1771CB47E07"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_04.png",
+      "sha256": "9E211FA421FDF2998610941B87E321DB9F20DD32E4852C7B18709D2DC48F4977"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_04.png.meta",
+      "sha256": "F14BD3D9734A56EB9A24090C82EA529ECC4D003217B66A3B50C6E1FE0FD81C14"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_05.png",
+      "sha256": "9D1416D7FA344F9A6BE9CB0AFC5C189CC7156B57A833FE027CFC7C9DBE1C896A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_05.png.meta",
+      "sha256": "7B562227CEF3A57ECDF9A250A99C6BF8EF4E914595C0DEDC8291802DD00DD174"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_06.png",
+      "sha256": "EEB3833429EE7F77AAE7B7DE09C39E1D8ADB16FA107F8287E1E605916FE706B6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_06.png.meta",
+      "sha256": "870DC1431E9054EFD4B10A98672C9D0FE33DCB847424A75DF533379F929D61FF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_07.png",
+      "sha256": "E2DCAB80BDA79169A270496DB6191CD4ABBAC6082C8859A8D36C4A1CF12C1DD9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_07.png.meta",
+      "sha256": "A4693480A90D1C4B37E0C375AB2F2F920F0B46D407B06F9749E7795278CA0EE7"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_08.png",
+      "sha256": "A8BB83D17FE895CDC6FB57FF7AE29C891D9BC6AA58038EE18FC7777673F7E83C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_08.png.meta",
+      "sha256": "EAE1DEE55B5A4077F46CE156AA6628A97DD4CDD6FE182F1CB93F5FE12DD12BBA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_09.png",
+      "sha256": "283AF77A8EF7509EBAD85C71E7AD8AEB68902E523C3753A253C9AD6867CDAACD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_09.png.meta",
+      "sha256": "79FDF64CD9EFCEFA3AE1E58157910651AF304C8DDF5942FF21BA711A968BC284"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_10.png",
+      "sha256": "9E99E0FB3BDACEEE210B1AD7639DC3CAD9027A0B03C4D07EB5EEB0B6C8E74FEF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_10.png.meta",
+      "sha256": "DFC1C5E0496095A1815954EC3DFD36B6851E1015610DFBF3D3BD094815AC49CE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_11.png",
+      "sha256": "77F1450F377D3AA0BF4DC037821CD0C9BCC016A7AA9D676A0AA9ADE2CF6E0A3A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_11.png.meta",
+      "sha256": "AF5EA55BDE611F38BF4BA2A1C0103A811487198B5777E465E57627A3FA7F4998"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_12.png",
+      "sha256": "A133A54D1092AB8F60E509427D77AF7307A5ADC5A45BCDD1A2081D9D0EED1079"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_12.png.meta",
+      "sha256": "A4D07073C38EA6B44ACD5D1916682FBD06DA66ECC980BA3D5D48D7B9C83947CD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_13.png",
+      "sha256": "787234372A4C5C91FEFFE4518C2D8851B2087F941029798C772BEE8D6204C98A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_13.png.meta",
+      "sha256": "ABDD3CB23B500537F270CA22719F6C0649813C4F70D64707381EA3C769F51D3E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_14.png",
+      "sha256": "2517195446440DF850C77E905ADFB1C493B1DD9136EB55867CDB9E6B9A621262"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_14.png.meta",
+      "sha256": "7F76024B854D713904B833CB472F1E2D71CE4167C88365C9736298A34B24E527"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_15.png",
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStone/GrassOnStone_15.png.meta",
+      "sha256": "4714E10CD4643D4CADFD57901B043F91E6EE55FDA30243164C3A5530DF37C380"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png",
+      "sha256": "EEA63549C86A342C41C1D8A57EBFDB6B2F4ACD0E8D9D600A054270E625E75AF0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png.meta",
+      "sha256": "9CECD0D454C69C81B0BA20789D33685559C467E2FFDFE47266169DC441FDD65A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png",
+      "sha256": "BDF656874315322F131F94CCC459029B277E506A4E1F170467CC15A1D63BED95"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png.meta",
+      "sha256": "91876611641327607686661B237F78A3A3AA8F705A64346C22123DD35A9157AA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png",
+      "sha256": "B646D004133C289555A6F41B547C02FBF49CC673A4C097D77630E405F93F6A4A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png.meta",
+      "sha256": "B6D1B527479DEFA2723A40D1ED1A5D6B5D2939779FBFBBFD500207433A87CB34"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png",
+      "sha256": "EEF20EB88FBC846F1AB57FF31068E67B1187B8AC3DEBB6A4CF006A258FC7E086"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png.meta",
+      "sha256": "5F243D85D02E313A7EB1BE26BD2E7CE3A20FF8CDB3B73CE3D1328288C15E7354"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png",
+      "sha256": "B43DC74EB8BEAD6B935A2D7FD743DBE28D1DFB6CE1858ADE12FA939DDDCF02D2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png.meta",
+      "sha256": "0B189042B0A45A9F9ABA1F729A9053D06DF2125F42452C8C0C47CC238227542F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png",
+      "sha256": "F685F96B6E867F08DE966302CD7B10B9013517F06E6CB2AF4BFD4E378BD92D9B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png.meta",
+      "sha256": "0CE9ECFD332983A2509341FFE224705BC38F5D3746C32F9B489D21CECCECFEA8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png",
+      "sha256": "C6F93E46B37C84CAF6AE593BC9F3AF57F0406A5C1C26B5DFD8EC7D340B01CD5D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png.meta",
+      "sha256": "85942A775C80167FE8C3CB31E1C026C8A588D1DDE1D333EBCEF7EC4C45B7B048"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png",
+      "sha256": "249708EE4BF45A8042A3D5236C15655DF0706AD14A7878E127362C3DAC8F554D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png.meta",
+      "sha256": "73E6F2AB2D60AB20040A12AEC6281734684009C6256D203F9C40CA3664894A0D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png",
+      "sha256": "7D32D8F57CECEBB0ED1035D332734DF10681FD40C700ADEAD0EF868C42C0550F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png.meta",
+      "sha256": "A0CF6BF63D5D7E47E0161395683722D31B08A8782BD068FAD487D7B89EB192CA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png",
+      "sha256": "AF6C151213C989D2BA7293736B7D6E17131C113D3C9677D6939CB2705DE3FDA8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png.meta",
+      "sha256": "3B54CAAEDA155E3A943B7DBEFF6809F77F6D7B84FE308017912D918BF44A66BA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png",
+      "sha256": "1C4EEB8FF7F8E91EE4E82D3576037D742447E9FF2912F3F997E490D0C2BBD9C2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png.meta",
+      "sha256": "FCD5BD667EF8EED77A92A9CD69BDCF62A2FC0A53379F1639C6B84BFF7F35C6BD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png",
+      "sha256": "6298BC2FDA36959F5E2EB8B15CE53209FFE33D960F01D94FC031E11A2AA31D39"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png.meta",
+      "sha256": "EB23135153F59EDD4B2477B0E830A52D5B42C5B46EE5F74339DEF14A35293E04"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png",
+      "sha256": "CFF61A2D23B51179EBD4FE70D37001568247894237EC7155FE8B858CC02DECAF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png.meta",
+      "sha256": "DDADF755EF49F9A7F7C2F225B914E1B89265FF4D7FE804052BF9F8A04840D072"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png",
+      "sha256": "B157DB3408DB217A8AC6A5DF052337C2A8D9C0549DF47FCB1874321460F47C83"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png.meta",
+      "sha256": "EF02BFD4865A8CB7A213063FC91BF736203F08393ACFA28E68AA19FE3E6F41E4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png",
+      "sha256": "F7D94BCF423FFF49B1CA30A735B811F55BEE1925F435092E36286A1D0C98E05A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png.meta",
+      "sha256": "6F126CF8BA2A982307582A8CC79EF0AE3186335D82DA82690EA89CBA20C453E5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png",
+      "sha256": "711C76B03DA5B16F3DB6DAAE9C3ED39528C17140A110CD71C706AAC316230CDA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png.meta",
+      "sha256": "55A1A0546EBEC5868054048B238C7DE3572B6C5622AD589C88BF7022765CEC64"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_00.png",
+      "sha256": "FDBFCACDE80AAD64667C0F640C161CB8D8D306B2BC0D7A336F00B2F5983C1603"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_00.png.meta",
+      "sha256": "D6D78CC71006A1DB92640BAA459C5B340D21351EEA901535818F022BE2E698AA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_01.png",
+      "sha256": "0E6B0AF84C4FC6E4FCD20600FB531E66734811B14D95FEB51F2EF4506E49332D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_01.png.meta",
+      "sha256": "3A869149F70B97E52DAD0C33ED6851AB43CEA433A828CF20273D66B22B41A1C9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_02.png",
+      "sha256": "3E31A478E00A39EB4C6D9662ED45FF0E39925877B43C99E86ECEE90714358C9C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_02.png.meta",
+      "sha256": "AB09A66698F5DD20E6B3843095BB20CC4DAA102799B3E94B0C69135BCAB77CA7"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_03.png",
+      "sha256": "5ADBEA6F4554A17BF78B07F19A05872241BE80A6D597E9F1135F88063E0FD96D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_03.png.meta",
+      "sha256": "0EA17E7C869CD2829E1E9CB815FB827F952682E92FC4C732599B8362BC6D138A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_04.png",
+      "sha256": "A2C61514D9D0AC742BB6FAEAA837527E1FD556EF773A1A7E028A9FAB20B38586"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_04.png.meta",
+      "sha256": "49D7E597AB509BA7E5E87E09A41643DF09D4FEE09C3C33E09957EE7C72FDF377"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_05.png",
+      "sha256": "B0DF1053A8DC0DEB78433FDB5AFE8B544107A28298B85B384E3297637F1EC975"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_05.png.meta",
+      "sha256": "017AF2DB17F80C89174C44AC527E977C44B9DA98018D7E6FC5A3BE645C32FA53"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_06.png",
+      "sha256": "AC5F89D0DCA06DE88BF820A88DCBE746968BF0BC9E194A88DBF8997400A6C376"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_06.png.meta",
+      "sha256": "40E86363F595FDEEB114BCF712A733420CA31CA203599C27984F1B5C619F3F4B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_07.png",
+      "sha256": "AD98B8ADAC8E341CCD5D9D43610FB1DD8F7A8B5B4154FC3ACB562A7480565C0B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Overlays/StoneDetail_07.png.meta",
+      "sha256": "D7C1003CF9D1B5C5BC8182A035CB2AA63A4835F75678F7CDA0CEA1FD6BFB0857"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_00.png",
+      "sha256": "3545989FF920E406D04285C074421C80971DEAE2BEA38BD6240D1DF6E05407B6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_00.png.meta",
+      "sha256": "E1E8FD2F827F3E059C7169F8EAD7D5930842D3E31026DF6C4ECE72D62449CB6F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_01.png",
+      "sha256": "75BECF603A30E90787B9C3AACC1F915E397C4AFFD0F1D6E2CD03F23B8BBA9592"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_01.png.meta",
+      "sha256": "A76AAC9A356266AA994FE0BAA529FB647C0367E367C99B5A27B332CAA299949C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_02.png",
+      "sha256": "AF24F0F95F3634B2E7CF4C5ADEBEA42073C4407D08613FD1DFA561170A150871"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Hedge_02.png.meta",
+      "sha256": "AF677E7CD107210FDA5B287E40A4A9E1AB996331719EA84E02088681F149482D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png",
+      "sha256": "874BF0FCED5B03A5AFFD50534E57F983C76086087DDEB3E7D024DF351ADE1AA5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png.meta",
+      "sha256": "37F615B99D508E079F35C5117E683BC6DF89A184FFBEB8572F7E042A18B8E1ED"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_01.png",
+      "sha256": "15EC29CF4C4AE47819EF63A03C32C68CF40EB43AEBEAA4A67CB87E9B73FC61A3"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_01.png.meta",
+      "sha256": "9544481B385DBFA1680B6FB17C232EAB5AE6E55F7641E7DB52185076ABC90140"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_02.png",
+      "sha256": "0256C5CBECA9F598782B3974930A3782D68C4F1938AAEFE1B7912F94314583B6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_02.png.meta",
+      "sha256": "062E09E428E517292DCDA7E20C157A0C7A20018C8B98C3DF08914A962230D864"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_03.png",
+      "sha256": "3F038652B0E1D60B5BFE84F1F19938C0531E9B7445392FCAA9D21F2D072275EE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_03.png.meta",
+      "sha256": "AF615F6D5CC41C2FA8F9D55DF719A99D9D0619B730F371100F1C176EBD4065D0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_04.png",
+      "sha256": "87B8B51DE18FE3A06298D6D7F8A62232ECA104945688A3B3F9F2E8F06BB2DFDA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_04.png.meta",
+      "sha256": "8218037D668083B69E5AF49790D2C19FF432F2922AA452DF68D2DA44E5156FB1"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_05.png",
+      "sha256": "C643F42B8442DB4AE7D9FF9751181EFEB5D31E952ABDD417DF3F6FAAC34BFEA1"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_05.png.meta",
+      "sha256": "0C1D22BED25FB05A910EDB335EE12D323438BFF6E513B1B4A83B2AA461ECA83B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_00.png",
+      "sha256": "CC277913B45938CB2B1A465B0957A1FA50500F01499789AC292CF218A7A6A020"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_00.png.meta",
+      "sha256": "36B0CB2384053888F83B95871184C85689B0711FF102D3EDA0ABA6C8A2C78F6E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_01.png",
+      "sha256": "77FEDFE318B40B67B9741E0470CED6F95BF7C329711E3F8E50079CC1DC8EECB5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_01.png.meta",
+      "sha256": "821CB6E80C7A82E4FC4477E817B50FB414D0AC8672B731FEEAE67084A84BA8B6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_02.png",
+      "sha256": "96BFE63DF9F029B7C78E636E9483ABE6B9A1137F28D05BD273E53BE7C465C1A9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_02.png.meta",
+      "sha256": "FC9E0D7230A10E0A143213260CAA949C08D9EB897DDED7FC94A3169EAE8EF7E0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_03.png",
+      "sha256": "84FC73DA73F7D43A9C1956E71A52D0E55B76ADD9533FF72B3487F504A5F9D2CE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_03.png.meta",
+      "sha256": "DEBFFE8FD195B9388BF00FA5C397BF25B94419D0D9873C09CA3D7D3D0FCACDFC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_04.png",
+      "sha256": "400B2148DB22E3C94036FFC11D5E87A6A10A2AC2C971C6D966B69E37EEED9259"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_04.png.meta",
+      "sha256": "12876AEDA0363B80C6010528B951C9C5EC11EE0DAFCFD82782A1FDF585125D21"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_05.png",
+      "sha256": "D198F27A6C907B15EF03D75C635F822B41804BC1AF61016AB3EE789FC4B0784E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_05.png.meta",
+      "sha256": "A72D39F9FC17312502DD11D21BCD6DE2A0844D09DB3095B82A7D1212B9BB8C4A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_06.png",
+      "sha256": "C0B4CEDCE026CEBFEB41F569D9D732192FBA1799129EB534699752BCFD1BA235"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_06.png.meta",
+      "sha256": "096E1E469F871CFB39A26661E5880B97AAF56AF667E96B1A233E28AB14CA44B9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_07.png",
+      "sha256": "73D37CE0CA19E2471509BD9BABF05BC17B5536D17F437BF8409F16B1D678D532"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_07.png.meta",
+      "sha256": "8F327FD9A5E2CF7E1B77341679928703BA144CFC858C51C688CE54474E2F38D6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_08.png",
+      "sha256": "CA9E66C7D847713333B7E0497B8F7A4986D924A7BDB5DE5D554F570D222B914E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_08.png.meta",
+      "sha256": "8EF7CF9088A067C8481F28CF535FD4898827AE7126C9D250CC7885B8E1A7D09A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_09.png",
+      "sha256": "C590B7FFE16781BA7B6122BF67019B95E9D6F524DD069A109CB4B46DFCE6D3F5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_09.png.meta",
+      "sha256": "FDFFDBE1C40AB4F97FB0DB7E63018C393691C8FD97C020F8FAB7F10969E11693"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_10.png",
+      "sha256": "EBA3CCD70FC391DB522D19600AF77E0CEC75A77CB06A5437AC95A3E944D5D9A8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_10.png.meta",
+      "sha256": "96321CFC7D72027AB88966B42D0935928E7C1B51C72505BC219264540F63C3EB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_11.png",
+      "sha256": "EC3BAA37BA22DED9908076F2CE55391FFD24DF92558EAD41849BE4C064051DCF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/After/Stone/Stone_11.png.meta",
+      "sha256": "E178EBD4E053829B54AE7CE83C8A8BF0347BEE99C80F8FB33B1DD2625B3D7A44"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_00.png",
+      "sha256": "41A4D5E83611C53520DBA744D68AABC70AE92AE3485A5D598A74D828D050E3E2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_00.png.meta",
+      "sha256": "31B5AAB34AC27B83A66F52BC4A31A1753A374C66CC1B00B363BF389C90A5C300"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_01.png",
+      "sha256": "7F25F0B14A1C7F5A290A0BEA9BBFCFB625B42013C63B169B8082494CC4BA3E63"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_01.png.meta",
+      "sha256": "EFE1950F5B9C79C52722A173D2D773B07D377DF4B28231439EAFA4AA7AD04189"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_02.png",
+      "sha256": "5911E4ABE0E2327B5960E58A3163D430B72554B5C998424C424B5AEBCF90B7F6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_02.png.meta",
+      "sha256": "CAE6680D7CF375F730DD12D5FCB3A3F33EB49E8358F494AF4C8BCBC1AB66EE21"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_03.png",
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_03.png.meta",
+      "sha256": "9B46DD66BCB01D22AF95AF80D1C7B2D619BABBFDFF32AD8EBAE05EBBF78C5D71"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_04.png",
+      "sha256": "9A51D55665C780458D0738D3F7B8BA5657B058D2035814DBAA64692712401C21"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_04.png.meta",
+      "sha256": "2B9CE07FF93BF30B0041E5C19945A3F52758B19EFEC904F0846C995A6F7D943C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_05.png",
+      "sha256": "5161F94119EDE842DD99072F22B2ACD08F93DBCAEC6CDFAA9A0545A9342716E6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_05.png.meta",
+      "sha256": "D71DDA365EF48553DD014655916C62B32CA368723D15E5739A8679D76999DDBF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_06.png",
+      "sha256": "07022AA55845D641F0E87D67293A93F2A474F826FCD80ABC44F71E06F04339EF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_06.png.meta",
+      "sha256": "C5FFC9EA788C7C90FFF1E7763961AD7C8144AEFD4BCD78825537585CEB5C1498"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_07.png",
+      "sha256": "E65C72885490227AF08C7211435F9C5261D3E3D5E84538965EBC4E5ABF2DA203"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_07.png.meta",
+      "sha256": "8870FD1B837C2900F6847B3CA9C9301A5A9E3CF3ABA7FA8E4F86F92D6C1CE0A6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_08.png",
+      "sha256": "285FB806406EA135F42305E1BB36D209F26F047CEB83B44A75284E1E3EEB98C9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_08.png.meta",
+      "sha256": "E224167BCE7EBE6C185B42905D258A5CA8559A6409DACB318E4A1C53B4DD9583"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_09.png",
+      "sha256": "E2AF9370B1FEBE634CCA06D7C0DD9A997CEE14235137125E19AF7689A3566705"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_09.png.meta",
+      "sha256": "C8E91BA24E19F3803B812D25B13032E3966341A8A4E1F01F4C2F86711897DB37"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_10.png",
+      "sha256": "5B05EC413B7E7252244442EAF16ADBB914C7E6C9EA625C448522D2271B6FDCBB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_10.png.meta",
+      "sha256": "4E50E9B6B3C22C1308F52236325289AA6AF2A0C1607C0DA9CDD032F7A823F550"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_11.png",
+      "sha256": "6B99758E8E5E7656577172BBC6CD692A81B34E7DDCA77A7BEACFD871870AD05A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Grass/Grass_11.png.meta",
+      "sha256": "D15F39EB8E36F9ABC6E1E27FAD9FA089A55FC70305FDF4E376392EBC37EF08F8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_00.png",
+      "sha256": "2BE3522F72D1FC90F4A8ADDDD65EFEAEBE588FFEA9F6981AE6F458FCE3131DD2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_00.png.meta",
+      "sha256": "8B0C7BB08A983B42F1ABC9E818CE389A14C3F2BD9F2D047C76FB8D11005070A1"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_01.png",
+      "sha256": "BE738981F54CBB454AA665C9962AE347ABA661C4CCF795928E8816D50F150697"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_01.png.meta",
+      "sha256": "E75C983ED2756919EC93BDD482D4A0C01D8ED1595E5B376BC1F0073E86C46E9E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_02.png",
+      "sha256": "D73613B13E993237A8DD5A7C94CC9511B4D1BFB96131CF51423A6F6DFF9E73E4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_02.png.meta",
+      "sha256": "8FD55B1C4330216BB7DDEE3F24C936BB947592AF1F923B4680156A86A48B061A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_03.png",
+      "sha256": "3F37819F49C93E4D4E4F020EC56329F04CF4AB3B6D8A6F1EAFFC7471D6CED156"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_03.png.meta",
+      "sha256": "619B2AB30EC0A091DAB70C3632E0C8F05F1E84F40AED80B46E288A0CE8A0E199"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_04.png",
+      "sha256": "8B3D69036D20BF56BCB2B9719D87BD5C450679F2D3E96541BCC05233C8BC4181"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_04.png.meta",
+      "sha256": "1325CDC2EDF30E5E393785CAE11CEF87EE8D99FE66C30EAA6799DDCA93491A57"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_05.png",
+      "sha256": "111B99DD5908C9E5A9EF822B98037192A11AA3EE195899D13648C6AF1FDA6658"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_05.png.meta",
+      "sha256": "D8392809EAEAA542D2D7B48B17863CAF26660BA7B34CE065230A8207A46D8981"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_06.png",
+      "sha256": "2BDE72E4E770869D0F4BA53D7689C0273CF34B2D00F480C7306E35A9D262D8DC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_06.png.meta",
+      "sha256": "5088A75B6F778DB884272DB4B5F40607253ECD7FBAF9180D0FC61D77CCBD1AC3"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_07.png",
+      "sha256": "6A8C41D29992375B61379024C031465D59927B4B55FFB14C94E00487C2D750C0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_07.png.meta",
+      "sha256": "21265054C1DA26052F0435E14B4C2491E5C51E9DF016B8222A75D7FB01F9AA78"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_08.png",
+      "sha256": "3D824050745207761797BBCCA7F99DABB6768F93A213ADBFB9E9E1777C3B1AFE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_08.png.meta",
+      "sha256": "38134E42EC1556FC94529797B958C20E5598611B0851F3B6DCE2F146A2BC5679"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_09.png",
+      "sha256": "99ED02EB32E82A321B23DC868E1A7D565402F151674EE4106D02400BF613F807"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_09.png.meta",
+      "sha256": "8A506A80F2A9627299C7F24C2E62E15D6205A7619C4D2297CB74C31D892B27F5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_10.png",
+      "sha256": "B74847F91694C7AF6380CA5DD0D752C4C7ADF7CCB30396A9E259A7598485D3B7"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_10.png.meta",
+      "sha256": "FD5B09B29765F4C91E6083A198CBE5D4276FE7EB68B55F6D8A33A97AD35B109F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_11.png",
+      "sha256": "611A673F08652EBCC86A1020649FC7B84D9084FE68829760A3AF56CF32475408"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_11.png.meta",
+      "sha256": "CF12B55590B53405D8CE00691F95E525D1FBBE11BF5BDA88F0E14BA8D1B55957"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_12.png",
+      "sha256": "F0FCEAF84B9E731CBC35EDEB1852AE1A14CE7B303DEB138C7071B16F9D513074"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_12.png.meta",
+      "sha256": "385A10F124D9790D407B6D606655BEF8536C564271F3042609015DBC0F19204D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_13.png",
+      "sha256": "556D16CCB3F2A73695594743C264EF9C82AAF90089EF3333CFF7F43A5E6A366D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_13.png.meta",
+      "sha256": "D1E924A154205E94929B2F67E663F316F5DB0C975C5C881CEC3E67DBB25B4C10"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_14.png",
+      "sha256": "9BE36DBB2C7E4F1ECFED2B7AA7A1E133AB14CEC4B3F468A744CD0A48ACCB2158"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_14.png.meta",
+      "sha256": "C1A25D4FC9E82FF1AD989A229772F70B5FBC8BE81AA934D5B8D39FE8DA4B2535"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_15.png",
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStone/GrassOnStone_15.png.meta",
+      "sha256": "AF8BDC29FE48D8DA0D156C9AC8FBC5A84D307064DE2F790E8A57BCE4D16AFF20"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png",
+      "sha256": "3D8B04F2EF01676A62EFDC5FF68B9380D4F1842602D3AB2679DBEF9B1099940C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_00.png.meta",
+      "sha256": "8F0BC508D225286700E1DFE0D7585EC54335DBCBF7F7195A746AAF3BB6E00858"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png",
+      "sha256": "F029853C32AF599ADAFE5749DD3F6BD711616ECA0EB1C8D872F7441F659DA82D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_01.png.meta",
+      "sha256": "E4E98F1D47B3969A371385CA704F8628A32AD75E1BDAF89CC9A21D963650EFC2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png",
+      "sha256": "6646C0A222E3B4E618E1C9A269F6DA5EAFC934E8A016A3F9BFCCCFCD8F1ABF74"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_02.png.meta",
+      "sha256": "E5B156CFDA97A2BB7CE237B8EAD961D88FA8B335A35CA85DEB8400B837AA9379"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png",
+      "sha256": "BDF28F1D4BCA1F8E06C114FBC2019A34C5A7C8E9EBDF1ACC14707DD7F1A4A894"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_03.png.meta",
+      "sha256": "22E834A19008122D0DAAB646F852CCB5618D379FE01299E7260E8EBAFEB51664"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png",
+      "sha256": "5B446A131EC95F08FA683406C18140E8802D28C774DDF6C598F2F45DA7B179B0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_04.png.meta",
+      "sha256": "29EBCE594DD6C268D9AB8D6CCB234944A0E6594634CA6A4FC0A233368E5E7F37"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png",
+      "sha256": "169719EC4BE73CB08258F9B59E729F72E727FE67798C94B43BA7C00A7B9FF2E8"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_05.png.meta",
+      "sha256": "E40F65C112A07EEAEFE7AD3D4658544A3E5536911C6C2656574A1DB6E8EF9C26"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png",
+      "sha256": "1BEA4AD8C0AEEEC04303B37DDFCD59DBF3B5D6B875F6811D2D99B8337F8C54A5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_06.png.meta",
+      "sha256": "663E10F355FF6CAE5994EEFEA7A65D5DF88477D456768569E87B7C2BAB680123"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png",
+      "sha256": "2C9D2D8C36A1B1865580D49ECE12A114F19347C085C646B7AFAE0FB721468CDF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_07.png.meta",
+      "sha256": "2B94F362BB311B5E3C79F686607A4182EF873D7807F509D922025F21B70BC644"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png",
+      "sha256": "F7B3A9E3738EAFA7AAD13CB68D5F135B835845A03AD4DB8C87FA477FAD7D3D0F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_08.png.meta",
+      "sha256": "9C2B72AA45D73399C4B91E48FC53B8F1F1D18B9141B0E887B60DE607E7D48056"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png",
+      "sha256": "451783900CE8803A5253D308AEC84964D3DED324882804E16155E07136FB8747"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_09.png.meta",
+      "sha256": "E32AA977B77EF5943ABF389E9BEFC6AFEE27F6C64C3968A1EBFACD9A06CDA7F1"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png",
+      "sha256": "744113639ABF0805E386F47B103A25B283D643384379440830437AE7B4A03730"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_10.png.meta",
+      "sha256": "9222B5B7ED374C3C84571C707D88C13486024182EFDFB1864648B1B125AA7EEF"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png",
+      "sha256": "E471D87F49C3F9FDAB8773765E0DC83F9BEE3BEF0FD2B738C86A0AB90D204736"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_11.png.meta",
+      "sha256": "08F77152928F3C487BF512907609101AAD734E92A732816833934ED51396B111"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png",
+      "sha256": "AC89A94A658158C799CD2CDD1EFA3F92B5371B9DC4BF10846DAFD9B963CEBFDD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_12.png.meta",
+      "sha256": "6D227354FB0C8454A901F8C64610B740747433E89AF621E824250E69435B19DC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png",
+      "sha256": "D1E8D674065673606BF30414ED6E0859ECFD5D507765A7D65D169F7D968ECE1D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_13.png.meta",
+      "sha256": "D09AF7AEA3C1F58913E0605505AED88B4BFE7325F379278F3B7ED74A5B738B21"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png",
+      "sha256": "51E0988659BA0BDE7C608DD1B7D0F4873FF7A215FB7971896A22C95D8D8AFACD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_14.png.meta",
+      "sha256": "4E830AC908BF16269C99AE532163785BCA7C3241F262E85C9C705C84BA9D8F65"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png",
+      "sha256": "B3E609ED7E3E68A5F389CD5A8DADA0C31764C04094DEDDD1FC509DF79817778A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/GrassOnStoneCurbed/GrassOnStoneCurbed_15.png.meta",
+      "sha256": "524580051FCFC06BAD70A6AF3977922E47B558D03BC96425CCA4873A3039B12E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_00.png",
+      "sha256": "791610C1CDA9478F4A813C02C9A386F5817905734FA2440BC1719F092497816F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_00.png.meta",
+      "sha256": "5115CFA472799E34278B884F5A6D3BB5D31A889F6F053EC1C905E208F3714647"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_01.png",
+      "sha256": "AFFC7C1EABD2BCA8929418E6CD45222416B96A2E514BAC7456A49B7B8EA9F4D4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_01.png.meta",
+      "sha256": "2B8D86F0B88D954A6522204EACE1F40D1324203FB04B8458B66D3EB79C1E18D3"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_02.png",
+      "sha256": "68EA474C566F1C00EC7A90F7FCA63A68131C8F7BEFCB27FF15071CAC35361BC0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_02.png.meta",
+      "sha256": "60EF0D2487D3DD1152F5D3CB2EE0E35CC84C55B082E33512386F494E418588A6"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_03.png",
+      "sha256": "34C4AF2B7C768D5E45563D1C12A41C357E78C3155B325D5C14BB2B378F90E295"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_03.png.meta",
+      "sha256": "755EDFE6D2E08A830B3BD33AFC4DC3616CC065603A730D82E4BE4696EE53E13C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_04.png",
+      "sha256": "D8C524E829FAF3E00F1683BD004171E07589683D505F7D612641BC00919CE7E0"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_04.png.meta",
+      "sha256": "C3D1A6E1FE6BC62F307AB848821165997D1CC26E7BBF5A9A251DFE2615B7A1BE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_05.png",
+      "sha256": "775F1872A70072ED244626EFFE28B18C9F89DF1BC97E1C1A7C5A8746E9C18BFA"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_05.png.meta",
+      "sha256": "2F8EF0F26124B9F1D086A22EF94B3364220EFC02AF2500D363DC6C84E28F6D1C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_06.png",
+      "sha256": "E8BABA17D59BB0CF6F63286D059612B6346B9BC0F611B023FB1B24A0A07DD5EB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_06.png.meta",
+      "sha256": "64885EFE54A9666E78D18E0238C8DE1E79C072AA160130892C84FF3711A62986"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_07.png",
+      "sha256": "1CD2F0DBE9427945A8E7A4C851F7611B83FD081B510FE738A643D9F851DD34CD"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Overlays/StoneDetail_07.png.meta",
+      "sha256": "BE497629E4292A567B1286475BBC849FA9335E91405EAAB50C5D3ED829D71706"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_00.png",
+      "sha256": "9D9E60D1706A0D4539ECEACA7FF4A79B2DDF57573113938BAB10B371E715CFD9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_00.png.meta",
+      "sha256": "C9723E5EDDD9ECB061F48CF45D239DF19566D85FABC5998140ABD87DFDB264ED"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_01.png",
+      "sha256": "1B374F337A26515151A62F18F5FE46DD06DA9AA0CE94B51835E89B3B791AFA53"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_01.png.meta",
+      "sha256": "7904CB26356B49D57B3F5BF1CDD607E87F316E270AECD31DA1AE8D173FA017FC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_02.png",
+      "sha256": "7F6BEC3A269C811DE52AFBA6BF07D5B64CDB80F6664AA0788485EF16CBC0437F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Hedge_02.png.meta",
+      "sha256": "2AD2DED8DC3D9E42AD978A362502E2B515B425607895ED876222A9B61235C66B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png",
+      "sha256": "83210B76B3F5D477758A721F85CC450585F5A484AF9BA859E3EC35B29CA0724C"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png.meta",
+      "sha256": "0D64BD1B5FBA91A1D949C01075FBFC8C4FA47EDA2C1CD2F31767009F10AB8416"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_01.png",
+      "sha256": "1F4AB7A318F2D97EF32D73B2032FD45BA911EE794B16144AEA3B682564C80143"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_01.png.meta",
+      "sha256": "E325E3B4C2958E1CC56C27461F669476756050D8A220FF099B715B50A3444B5B"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_02.png",
+      "sha256": "25974F5C76138D9BC5D9B310F26EC155F317891090D8CB416BF12A56C8C5A56A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_02.png.meta",
+      "sha256": "1B92EA8CA961F921094F6403D65DB7CFC4E3E4844EC44163D945ADDEF74743A5"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_03.png",
+      "sha256": "F1257F2B9F0A864B8613FBA3753BE685A886E94470A63396178D08DD5151384A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_03.png.meta",
+      "sha256": "AEB36719EA91DD4BDEC8EF961477B2BC9E5B964813C423B90F3877D4E56EA900"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_04.png",
+      "sha256": "4C38F09F0B8F3F5D62CF0D011E60EC04E16293E50D75D1F6AA8D183BBCD31093"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_04.png.meta",
+      "sha256": "1E5881E6B8C5378065CF8CBCE073C3406C7F44CC04A43C1C950BCA33FC0B324D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_05.png",
+      "sha256": "C411654ED70BA40887BC0D5B7A21ED2C74755EF6CCA6D312B013198D3B193C6A"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_05.png.meta",
+      "sha256": "A6A6484E726E20D76EC5A29E263B6FD41F512FFDD9D1727A9BE0220EF9B32BCB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_00.png",
+      "sha256": "0890B38F618A3355F29EDB935ED72BB8FADD30A78D7964299E0E6DE24D101968"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_00.png.meta",
+      "sha256": "A2448F598FE4BE9BEEC0F7443686B0CC0ECFC832DFA26317F1E1B91CB4A272F2"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_01.png",
+      "sha256": "CE64E0F605E139311C2ACBB51F0B4067B3724C7B30AAB3EF32F9F9C7C8363097"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_01.png.meta",
+      "sha256": "41DB309F1820F3888F9A65C74FBD7849CB0B450C861DC4ABE602E5C4A9BCB650"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_02.png",
+      "sha256": "877F429DCC677999C2E39B61BB17D036B47041BD2EE7A96C3B1FAFC094187187"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_02.png.meta",
+      "sha256": "9A9AFCF70A86A25CC53A3B8B6FFE3D112A7213D3550B6892292F4635F85D96E4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_03.png",
+      "sha256": "71F6B0035A5DD4E027B83B2FF63D21ACC94837F6A7AAB82A3944FCFE1C89E84F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_03.png.meta",
+      "sha256": "F795B96C9001058AC59A7265BD23C1236561186F68A30B95F2CC7329CB3484D3"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_04.png",
+      "sha256": "ABADC445FF245111E1730031491946D5FF27CFEB6A9EC9AAFF5B9B743102BC82"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_04.png.meta",
+      "sha256": "B49646DB27FC9EC63ECD85057A17DB6BEFE74154DA9615596C7E78676853260F"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_05.png",
+      "sha256": "0E40E19D3CEA056DBD71177CC74A3C72559503212B70E9C87CA3AE4489AC423E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_05.png.meta",
+      "sha256": "49D6A4A67A75787AD616C5662D565431856F68418BE79F6D36F496FF9DAE1CEC"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_06.png",
+      "sha256": "7CC5AF715A220059375B172173B30C37669915780AB544696A8A725557FDFC27"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_06.png.meta",
+      "sha256": "4FE9DF06106FF22D4313781E13F109FF6A95681B8FC72612D853A99809B7CF44"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_07.png",
+      "sha256": "1BEC44DA0A8B658F3F7C175C2E387E11ECB7154B370958223B203683E5CDA40D"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_07.png.meta",
+      "sha256": "A7B93FC1FF91820D3AB4FB7DC42527971C74CC2922460B7CC586124E347B0207"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_08.png",
+      "sha256": "33F0D7A83247C8B1905CA0906987B3A7A475E166BA8D28977994BD3E2F94D667"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_08.png.meta",
+      "sha256": "6FDD96C99A03F1583F44F94B3864FA5FB835C75F69331680D5D87EF8341242ED"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_09.png",
+      "sha256": "DF22266F48F9B3A55D0942A928F1E7662F23F67D77DDABA9B2FEC09BC00CACAE"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_09.png.meta",
+      "sha256": "C389E4E2CF0AAEE95B589F431C38F150DC9891CD53ED70351EB90708BA4B81E4"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_10.png",
+      "sha256": "A6FA13AD47CD42C3C1A0DD52FDF6D97BB4160A10ACED04A44205550689C2640E"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_10.png.meta",
+      "sha256": "AC0947C55349FBEB8C780E7480DC74CFFA4133B83F5825CC52F897B2C47DAABB"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_11.png",
+      "sha256": "95F857B6FF1FABF29DD2577BF520714B4B1E57A3A5DB6281A128533D9DD016C9"
+    },
+    {
+      "path": "Assets/Art/Environment/AuroraTerrainV2/Before/Stone/Stone_11.png.meta",
+      "sha256": "1A8FFBE23B17163FC643226CEB61D64C2EE384E4AD059D266F8E8CBA43D299D7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra00.png",
+      "sha256": "584E70AD410040B05C2243B43AD3DB8ADA54114D1EA508474847E17F561A0922"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra00.png.meta",
+      "sha256": "B7C2D143F15D44F26F733AFD553A17A83AE17C9A22C751BBA191DA94891948A4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra02.png",
+      "sha256": "14B1C30511B0FFF56F06F004CF763C0841A4BE46D9A52B6C4DACF2A385CB6836"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra02.png.meta",
+      "sha256": "0FE958AE52894B65C3E2066796A5CA7925E02D899C84C1BCC41B68D4385476D7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra04.png",
+      "sha256": "63CC991B742DC83E42B891C481E75DD9D65CD4FECE78175DEBAFB1C0DDDEFE9B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra04.png.meta",
+      "sha256": "C08D359239EA2A370C22DDA05D4D3613622CA4DCCFDB660A6EC6ADF21A82BB3C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra07.png",
+      "sha256": "76286A6FF10EAA18388D72B16FA98C74DDD0F9DDF0CD69D04D47F92415C6F40F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra07.png.meta",
+      "sha256": "EF07DEF9661865A585ED6A1297357B2AD888039C7818B935FB3722A4D8242AAC"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra08.png",
+      "sha256": "8221210260528168D7C0741D324CF0CC4776402B577C30F7BCB58A197E37423F"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra08.png.meta",
+      "sha256": "C88AB772DC3EE7611A6DEF91420188A3C2C3489B703BE1093331DE8C171E19C6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra09.png",
+      "sha256": "0BD1DD4FDFFADC4EB3A9FB68B0DFB7C7ED8F457DC609F79B4A471E9A4533DBA2"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra09.png.meta",
+      "sha256": "F28934F0124316D5FB7A80C92D911C035F43AAE624E3EEF4A94966420132A675"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra11.png",
+      "sha256": "052079D97D0615A4B5F74EBF299513747010B07454164BDFB3BE60AFAD598F42"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Extra11.png.meta",
+      "sha256": "E94DBD41C804881EAF5E7046B4B353B9B91D9B010FB1D3FEC58601D4988A8456"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof01.png",
+      "sha256": "E61BD4E0E60341CD77675B1673F09CD86E40215BEE3C35DC8FCA17C0E0480876"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof01.png.meta",
+      "sha256": "BB7376D06A810F18C4B7DC914767F72C8ADB5410F2F665379675A23D5F8584E8"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof03.png",
+      "sha256": "C5AE7ED7E5054B9F2F595B8F6293AEA6D4501A42088F766CB9E4036A50F5A7D4"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof03.png.meta",
+      "sha256": "52439EB90F619C37797DE19F4FE56DF97A4912ADB4CF83A584FE995B3FED1D45"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof05.png",
+      "sha256": "13A2ADE5EA0C7CD5369316A1585947FD3FFDC56FF910E78D2EBBC11DCFCFCFFD"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof05.png.meta",
+      "sha256": "135C72D806A44F6E921729EEA9A07B1325096AE4DB719DAF1A886CC67C02A038"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof08.png",
+      "sha256": "778FC4BCCDA8293EDADA2661B3D1F7EE538188F1449C32C77F052466C3363E32"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof08.png.meta",
+      "sha256": "BD7F5F3F4D5026CE030000492782D93265F4253EDC443A8F047BEE1DF5A195D3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof10.png",
+      "sha256": "0A757E920B038F5E5AA868FD90BD0050DDE5970B86F411AF634AD1DF6B67829B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof10.png.meta",
+      "sha256": "38283C405BF75A032A3C2C72954A0CF46606C22520E3552AD3D97A156F5D751B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof11.png",
+      "sha256": "A907BBC99FAEEFB4141DD15EBD0EBC92367BD3B99846529B513EDF1C2114856C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof11.png.meta",
+      "sha256": "101DB4F4C93F0D19BFF3B9F134A9EB4545027793B431ED21835F0C26D0569607"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof12.png",
+      "sha256": "D3E3A8C8E22F998D8559713C24451110344FAE1FA4C5C626598130A84DC77186"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof12.png.meta",
+      "sha256": "888C35548DB7137A688AC2851809548C1566C412B67476870EEE0B740C31185A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof13.png",
+      "sha256": "8D835D3994AAE438A9D9C1A84B272DEA84C3995533717EBFA8C3085DA9B56B44"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof13.png.meta",
+      "sha256": "7B5AE678855198795E2236D4D84B73FC94393B9CF3F09E2A64CA718403345DCE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof15.png",
+      "sha256": "B820A7EDA84DE86B1AADB27A0C2F7C3BC06FD1944CBD282306FCAEB9557D88CD"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Roof15.png.meta",
+      "sha256": "5D30A5BBA01256E689C0D67CB41264016C4DBFFF28D4E5BED6758A1EA97A0538"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront00.png",
+      "sha256": "4E2EA6B45FCC733914989488AF31A24BA6C497D2A0BC407F17D62FC5AAFBF1AE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront00.png.meta",
+      "sha256": "3BAEE58B90CB11E698B643767E8C939CD0581B10722577CBCD37671D65ACDE1A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront01.png",
+      "sha256": "4C182420268C41ABB8367CB923583BC3E3EE246EEA24D19BE09215F9D12AAC1C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront01.png.meta",
+      "sha256": "4617EDC77302A2648511C871FB4F812D94B4F6804C6511EBC3BE36A4E5306036"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront02.png",
+      "sha256": "560FCD357175E432EDEE41A30FF547D63E451A7353D87D06A0585CDDE2A7C714"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront02.png.meta",
+      "sha256": "45D73F957E2D3A6336CD7BCF68DDE49FF1F0E2BF8E00B308EF925BB87A5755D3"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront03.png",
+      "sha256": "C8B00E4D879BD6A668634BB805BF41BBBA9D1937C299995DC250059945C3C2FC"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront03.png.meta",
+      "sha256": "4FD0B0DFDBCF4C3D68E4C8C4EC93CC50BF466599275DC4D4A1B9C19057659231"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront04.png",
+      "sha256": "BD47861165F6A36082AE73D4006D6CEC6E7B8DD7D784E36E097185C220B19192"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/After/Storefront04.png.meta",
+      "sha256": "93A1CF2CF55DDDBC686D560CB89BB9B64A3B38B114EE551E0D699DEDC0ADF61B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra00.png",
+      "sha256": "18064091683EBE0528FDDFA2A42FA50F96177881C3E59FEED5C445FDDCC1917D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra00.png.meta",
+      "sha256": "0186DC8C2CB822EE2AD6A910E256BCE397490794A6AB1D0AAD9D78884BFDD0C6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra02.png",
+      "sha256": "83D4657F8F54DE239460260F6DBA040492345CE7784DE3581D83290CC8F4DE48"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra02.png.meta",
+      "sha256": "67210FA551823C3C34375FC1F447A3967469FCB2C46B9167EF7E317EE66E9074"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra04.png",
+      "sha256": "348A7C7B94E03E8E576D0CB207F31FA23D414EEBBE87DBF0D9931A072701F856"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra04.png.meta",
+      "sha256": "2A5D0A0DAC3D7125F72656571D2957369A471E5C028356AC19F483B2C9868BE2"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra07.png",
+      "sha256": "A0DE66CDABC4299BB790BADCBA7A19E32A3B867BBB1C14B11BDA64E717E69098"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra07.png.meta",
+      "sha256": "A0B5F1BBFBB9A7940D64E3D968ED6F0C961BEF1C07A165B3DB9D88075F9CE869"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra08.png",
+      "sha256": "57912E0E2CA8EDF737A3283039BC31517BA5C46B23F09BC9F37BDA1EB3142659"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra08.png.meta",
+      "sha256": "AC43911D8D82F5B865461F414F6A4E78E288EC185AB36DBDBB6E16F7503F7439"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra09.png",
+      "sha256": "1557E07CD9547CCC6B31B389C9B5AB7CE9ADF6D8CC294A25FF230D8ABDBBEBA1"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra09.png.meta",
+      "sha256": "FE029D677D125B2E997BB0FD2FE60465896CFDC77EB2077874A2EDCE63EE9F94"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra11.png",
+      "sha256": "BF9AF48E8B06BF1DBB9CB7D765EE34B30058C6D0390F2F3E736E44B6D36F6BA7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Extra11.png.meta",
+      "sha256": "30340936D986C087A6CC095481C38AADE68C7814C392BBBD0C23AB85BEF9869C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof01.png",
+      "sha256": "35951D7420819D6BC775FA1404EBF7FC1D8D623DB5E9335E905F1580E43344BE"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof01.png.meta",
+      "sha256": "D82DAC2E1EA496F607537CA543528532A28FEAFBB404754FD9AA1C018D85177A"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof03.png",
+      "sha256": "D59ED91573F2797DD1E2D5062B4143B698D1262F73E78CB267C6ECC74363ED67"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof03.png.meta",
+      "sha256": "2C8F9A57FBB9709F4B510F47377C75E6C60EF0D4953F3DC62C507B02D690A4BF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof05.png",
+      "sha256": "DC52A6C49AD4203C52B107E3DE6B4C6C4ABCBF447C376E14A2B8DEF58A1E4F97"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof05.png.meta",
+      "sha256": "4DF399080A22B052CCBA340C5F9936E36AB31DB14AAD44CDF53942B43CA0EA19"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof08.png",
+      "sha256": "3DC5FF4EB90BB114CD95A092610EEA7F4260D9C3D90F175B9F7CBFB50C4417A7"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof08.png.meta",
+      "sha256": "FCA4878126FFABFCA96BEF97A1FE6DFA93CC953FF3ABEDD5BA3E45EAE66317EA"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof10.png",
+      "sha256": "83F3E3B5E3A3B7D6F7587B9FE322A1DD46C5BEB91A735936581B4F4240A5450B"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof10.png.meta",
+      "sha256": "3B9AFB11EACE079E1E096D3F51980CE924155F883E07E6FB8D9E08203FA2E66E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof11.png",
+      "sha256": "F1C85D182E9C1C162C06C69F357931481E0B08324B2CB6633050BFAEA915B709"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof11.png.meta",
+      "sha256": "06AC2F0707BD2FF7EBCD4B19850D659E109467D1EE5DD342D669DD11F685DCD1"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof12.png",
+      "sha256": "2C18AE36C19E3597C7805DAEEAACF516752CD13DDF36F32C491BE6BD07D16392"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof12.png.meta",
+      "sha256": "8685032EFEB78B4E9AEAE1C277BD43DDAED2BE25B9928699090EDC4E2DFF18CF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof13.png",
+      "sha256": "437B1F3523947B336416FD5A43EB934AA9418629F6F35989B7756C3CAC722615"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof13.png.meta",
+      "sha256": "01C9D4ABDD31E78CAF21052EB2BF1F26093A3EAD832FF5A81BADBD678342F5C0"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof15.png",
+      "sha256": "1E068F9BA6E7D33143730C1C2DE60E95F98CFE2F12CCA6EBD84CAC62E4E1EC37"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Roof15.png.meta",
+      "sha256": "3E5A4B26423CA9C33512F3BBB5677B6BB7CBA57EDCA0A4A5D46C4C056DDEE3CF"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront00.png",
+      "sha256": "B1F05B885DC96D54087973D7387C62F724168CB482DE6CEF9E536C353FA23A85"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront00.png.meta",
+      "sha256": "CF53B5B0A1C9355CE1ABEF2794DC84EA9DADC79C5E9CE83322FB1075DD48AD8D"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront01.png",
+      "sha256": "2F6121AB59AFBF47A092BC8D972A56CDFB9BF0C6A1A2F3DCADD489ED287882A6"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront01.png.meta",
+      "sha256": "B639AE3D0E0D1467E8BE749AF5EA6733C62397F3534E14865029564AEA05BBF0"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront02.png",
+      "sha256": "BE2D01C4F432AD708EFB88748CD954B253DA0BC9B53C0AEF940C5C7CCF412781"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront02.png.meta",
+      "sha256": "A59D37FE11E16867E5AE0F939BB88160299C238BCD096DB008F515DAE3B83245"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront03.png",
+      "sha256": "F554A0762FD0E125985B9E9831C172E3304048BBD461060552FC8854B1B953FB"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront03.png.meta",
+      "sha256": "122C3877593433CFF981502B30389EA3A8B389D2708F75F2AB0AA9F8DBAF671C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront04.png",
+      "sha256": "048C4E06D0B6B37E847A7FAE5A50A03D00CB7B1450E5D423ACFB51245961237C"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront04.png.meta",
+      "sha256": "C84DE4EA3ECF88A7EF4A636F548321920A17DA8EA514C0F6C37D27C4FF5106A1"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "4442E504EB46DEC8E0B2BE7A2DC602D583CCDE04EB02C00BAC937201262C94A5"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "CA0137D80F07A367EF09E06B240F6E8EF30D23AE59843D77F6AE15E05CD14A7E"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "sha256": "8EA7310582D58FF1F126C99E27EAFD6DD46DA3BAC1A4D2AED264C54D3367244C"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "sha256": "635E85F5E1A81F160A2BDF6A15AEB765DABF1308DBBF03CB02BD527E4448B926"
+    },
+    {
+      "path": "Assets/Settings/Renderer2D.asset",
+      "sha256": "900455794D0D788504847C3AA54E03A0374FD3635AFA295ED05C2F646F974705"
+    }
+  ],
+  "inspection": {
+    "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+    "playing": false,
+    "dirty": true,
+    "fountainPosition": "(-0.11, -2.05, 0)",
+    "fountainSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+    "fountainBounds": "Center: (-0.11, -0.17, 0.00), Extents: (2.00, 1.88, 0.10)",
+    "sourceMaterial": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat",
+    "poleCount": 12,
+    "poles": [
+      {
+        "path": "Plaza/Environment/Lamp-3_-17",
+        "position": "(-4, -20.5, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp-3_-10",
+        "position": "(-4, -11, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp-3_-10 (1)",
+        "position": "(-4, -8.76, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp-3_9",
+        "position": "(-6, 8.2, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp-3_16",
+        "position": "(-4, 15, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp-3_20",
+        "position": "(-4, 20, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_-17",
+        "position": "(4, -20.5, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_-10",
+        "position": "(4, -11, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_-10 (1)",
+        "position": "(4, -8.8, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_9",
+        "position": "(6, 8.2, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_16",
+        "position": "(4, 15, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      },
+      {
+        "path": "Plaza/Environment/Lamp3_20",
+        "position": "(4, 20, 0)",
+        "material": "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      }
+    ]
+  },
+  "sourceSceneSha256": "0B4E18CA1DCA3F152ACECFB9BA20BBDC48E164D30C15DDA1389B59FFE61180E2"
+}

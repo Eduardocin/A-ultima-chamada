@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "duration": 3.12,
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.AfterLightsRealEmitterAndReversesWithoutAccumulation",
+      "Status": "Passed",
+      "Duration": 0.083569,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.BeforeRestoresPairedSpritesAndSwitchesLightOff",
+      "Status": "Passed",
+      "Duration": 0.0101986,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.InvalidSourcePairOwnerOrDisabledComponentFailsClosed",
+      "Status": "Passed",
+      "Duration": 0.0154636,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.PresentationPreservesSupportMaterialPhysicsAndDepth",
+      "Status": "Passed",
+      "Duration": 0.0280111,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.CurrentUserEnvironmentPosesAndBaseMaterialsRemain",
+      "Status": "Passed",
+      "Duration": 2.0369117,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidContactRetreatAndFrontBehindUseActualV2Player",
+      "Status": "Passed",
+      "Duration": 0.2544199,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidsUseBaseAndKeepPreviouslyClearTwoUnitRoutes",
+      "Status": "Passed",
+      "Duration": 0.1064092,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.RealLightAndWaterRoundTripInCurrentV2",
+      "Status": "Passed",
+      "Duration": 0.3048913,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.SavedV2HasCompleteBeforeBindingsAndOwnedAssets",
+      "Status": "Passed",
+      "Duration": 0.2275316,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

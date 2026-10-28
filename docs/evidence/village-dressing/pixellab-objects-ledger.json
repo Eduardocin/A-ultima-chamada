@@ -1,0 +1,25 @@
+{
+  "budgetObjects": 20,
+  "reservedCharacter": 20,
+  "entries": [
+    {
+      "id": "OBJ-001",
+      "tool": "edit_image_pixen",
+      "asset": "FlowerPlanterAfter",
+      "source": "Assets\\Art\\Environment\\Plaza\\VillageDressing\\Before\\FlowerPlanter.png",
+      "prompt": "Restore this exact stone flower planter for a cozy fantasy village. Keep its rectangular masonry container, camera angle, pixel size, silhouette and ground contact in the same place. Replace dry brown vegetation with abundant green leaves and small pink, white and soft yellow blossoms. Warm detailed pixel art matching the original. One isolated planter only, transparent background, no ground patch, no glow, no neighboring objects.",
+      "width": 128,
+      "height": 96,
+      "no_background": true,
+      "seed": 271026,
+      "reservedGenerations": 0,
+      "confirmedDebit": 1,
+      "balanceBefore": 40,
+      "status": "completed-awaiting-review",
+      "costEvidence": "MCP tool schema: edit_image_pixen costs 1 generation",
+      "reason": "After atlas crop contains neighboring props and opaque background; Before container is accepted clean art",
+      "job_id": "cba51820-7a0a-42e5-b2f6-da7bcba21aee",
+      "asset_id": "be388267-195c-5569-b6c2-7f9b8fb6b356"
+    }
+  ]
+}

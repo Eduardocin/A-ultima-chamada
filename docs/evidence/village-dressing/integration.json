@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "state": "Before",
+  "shrubs": 71,
+  "planters": 3,
+  "newPoles": 2,
+  "localLights": 14,
+  "preservation": "PASS: 290 original objects and 550 file hashes preserved",
+  "sceneSha256": "BD873B159385007B7D56981F13DA4B980893F587232C0EAA2964962A7B12C1DC",
+  "lowStoneBeds": 20
+}

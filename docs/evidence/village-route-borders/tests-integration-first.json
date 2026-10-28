@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "duration": 1.66,
+  "summary": {
+    "total": 11,
+    "passed": 8,
+    "failed": 3,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.AfterLightsRealEmitterAndReversesWithoutAccumulation",
+      "Status": "Passed",
+      "Duration": 0.0349373,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.BeforeRestoresPairedSpritesAndSwitchesLightOff",
+      "Status": "Passed",
+      "Duration": 0.0233141,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.InvalidSourcePairOwnerOrDisabledComponentFailsClosed",
+      "Status": "Passed",
+      "Duration": 0.0237969,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.PresentationPreservesSupportMaterialPhysicsAndDepth",
+      "Status": "Passed",
+      "Duration": 0.0316597,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.CurrentUserEnvironmentPosesAndBaseMaterialsRemain",
+      "Status": "Passed",
+      "Duration": 0.300594,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidContactRetreatAndFrontBehindUseActualV2Player",
+      "Status": "Failed",
+      "Duration": 0.2314531,
+      "Message": "  Contact Planter7\r\n  Expected: less than 0.0299999993f\r\n  But was:  0.757352889f\r\n",
+      "StackTrace": "at UltimaChamada.Tests.VillageDressingTests+<NewSolidContactRetreatAndFrontBehindUseActualV2Player>d__13.MoveNext () [0x00128] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\VillageDressingTests.cs:104\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidsUseBaseAndKeepPreviouslyClearTwoUnitRoutes",
+      "Status": "Passed",
+      "Duration": 0.1095926,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.RealLightAndWaterRoundTripInCurrentV2",
+      "Status": "Passed",
+      "Duration": 0.2939722,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.SavedV2HasCompleteBeforeBindingsAndOwnedAssets",
+      "Status": "Passed",
+      "Duration": 0.2429422,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges",
+      "Status": "Failed",
+      "Duration": 0.1005182,
+      "Message": "  Expected: 45\r\n  But was:  53\r\n",
+      "StackTrace": "at UltimaChamada.Tests.VillageFurnitureTests+<EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges>d__7.MoveNext () [0x00035] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\VillageFurnitureTests.cs:31\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.SavedFurniturePairsKeepWidthSolidFootAndReferences",
+      "Status": "Failed",
+      "Duration": 0.2254788,
+      "Message": "  MOB-01 saved wall bindings\r\n  Expected: 34\r\n  But was:  42\r\n",
+      "StackTrace": "at UltimaChamada.Tests.VillageFurnitureTests+<SavedFurniturePairsKeepWidthSolidFootAndReferences>d__9.MoveNext () [0x001d8] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\VillageFurnitureTests.cs:68\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

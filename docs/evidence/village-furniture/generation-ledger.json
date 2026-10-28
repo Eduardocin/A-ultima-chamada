@@ -1,0 +1,37 @@
+{
+  "priorObjectGenerations": 1,
+  "objectLimit": 20,
+  "characterReserve": 20,
+  "entries": [
+    {
+      "id": "OBJ-002",
+      "family": "Bench",
+      "source": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "prompt": "Restore and refine this exact bench for a cozy fantasy village plaza. Rich honey-brown wooden slats, elegant dark wrought-iron curved arms and legs, subtle brass details, careful highlights and craftsmanship. Match detailed warm pixel art of a blossom town. Keep frontal top-down camera, silhouette, size, feet and ground contact exactly aligned. Remove decay, dirt, dead leaves and clutter. One isolated complete bench, transparent background. No flowers covering the seat, no floor, no glow.",
+      "width": 216,
+      "height": 112,
+      "tool": "edit_image_pixen",
+      "reserved": 0,
+      "debit": 1,
+      "status": "approved-and-integrated",
+      "balanceBefore": 39,
+      "job_id": "6c49fb3f-9705-4d5f-b796-3e30ec9b8180",
+      "preview": "docs\\evidence\\village-furniture\\BenchAfter-trial.png"
+    },
+    {
+      "id": "OBJ-003",
+      "family": "Wall",
+      "source": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "prompt": "Restore and refine this exact low stone garden wall for a cozy blossom village. Beautiful warm pale-grey masonry, crisp individual stone blocks, thick clean capstones and small square stone end posts. Detailed warm fantasy pixel art, subtle age, carefully crafted rather than ruined. Keep top-down frontal camera, low height, width, silhouette and ground contact aligned. One isolated horizontal wall segment, transparent background. No floor, no fence, no plants, no glow, no neighboring objects.",
+      "width": 180,
+      "height": 64,
+      "tool": "edit_image_pixen",
+      "reserved": 0,
+      "debit": 1,
+      "status": "approved-and-integrated",
+      "balanceBefore": 38,
+      "job_id": "88adec98-2d68-4908-ae68-1ebcb12122ce",
+      "preview": "docs\\evidence\\village-furniture\\WallAfter-trial.png"
+    }
+  ]
+}
