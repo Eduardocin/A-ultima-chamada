@@ -1,0 +1,46 @@
+[
+  {
+    "file": "four-directions.gif",
+    "frames": 4,
+    "size": [
+      384,
+      576
+    ],
+    "durationMs": [
+      120,
+      130,
+      120,
+      130
+    ],
+    "loop": 0,
+    "sourceIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "resized": false
+  },
+  {
+    "file": "four-directions-slow.gif",
+    "frames": 4,
+    "size": [
+      384,
+      576
+    ],
+    "durationMs": [
+      250,
+      250,
+      250,
+      250
+    ],
+    "loop": 0,
+    "sourceIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "resized": false
+  }
+]

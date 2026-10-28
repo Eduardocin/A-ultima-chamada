@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "duration": 2.9,
+  "summary": {
+    "total": 3,
+    "passed": 0,
+    "failed": 3,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.DiagonalTieKeepsPreviousAxisAndReenableResetsSampling",
+      "Status": "Failed",
+      "Duration": 2.6112381,
+      "Message": "SetUp :   ELIAS-06: caminhada ainda não integrada ao player da V2\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.EliasWalkTests+<LoadV2>d__7.MoveNext () [0x000ed] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\EliasWalkTests.cs:39\r\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\EnumeratorHelper.cs:35\r\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Commands\\BeforeAfterTestCommandBase.cs:155\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.FourDirectionsCycleAllFramesAndStopFacingLastDirection",
+      "Status": "Failed",
+      "Duration": 0.1109266,
+      "Message": "SetUp :   ELIAS-06: caminhada ainda não integrada ao player da V2\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.EliasWalkTests+<LoadV2>d__7.MoveNext () [0x000ed] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\EliasWalkTests.cs:39\r\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\EnumeratorHelper.cs:35\r\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Commands\\BeforeAfterTestCommandBase.cs:155\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.SolidWallStopsBothMovementAndWalkAndAllowsLeaving",
+      "Status": "Failed",
+      "Duration": 0.1079299,
+      "Message": "SetUp :   ELIAS-06: caminhada ainda não integrada ao player da V2\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.EliasWalkTests+<LoadV2>d__7.MoveNext () [0x000ed] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\EliasWalkTests.cs:39\r\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\EnumeratorHelper.cs:35\r\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Commands\\BeforeAfterTestCommandBase.cs:155\r\n"
+    }
+  ]
+}

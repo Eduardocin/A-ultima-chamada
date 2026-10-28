@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "id: bf127dc8-2a1e-4a2e-938a-26fff2415574\njob_id: bf127dc8-2a1e-4a2e-938a-26fff2415574\ndescription: Elias, a young brown-haired traveler with an asymmetric dark brown coat with gold trim, red scarf, dark trousers and brown boots, original detailed chibi pixel art, exact same hairstyle, face, colors and costume\naction: walk in place\nframes: 8\nsize: 256x256px\ntransparent: True\ncost: 3 generations\nstatus: processing (~4 min)\n\nhint: get_image(job_id=\"bf127dc8-2a1e-4a2e-938a-26fff2415574\")\nasset_id: f60c29d3-771e-5edf-a580-ddb6aade3140\nasset_status: pending (saved to your gallery when generation completes)"
+    }
+  ],
+  "isError": false
+}

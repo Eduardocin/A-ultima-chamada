@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "duration": 3.51,
+  "summary": {
+    "total": 3,
+    "passed": 1,
+    "failed": 2,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.DiagonalTieKeepsPreviousAxisAndReenableResetsSampling",
+      "Status": "Passed",
+      "Duration": 0.8507792,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.FourDirectionsCycleAllFramesAndStopFacingLastDirection",
+      "Status": "Failed",
+      "Duration": 1.3094939,
+      "Message": "  ELIAS-02: fases ausentes em Down\r\n  Expected: 4\r\n  But was:  1\r\n",
+      "StackTrace": "at UltimaChamada.Tests.EliasWalkTests+<FourDirectionsCycleAllFramesAndStopFacingLastDirection>d__13.MoveNext () [0x001d2] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\EliasWalkTests.cs:85\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.SolidWallStopsBothMovementAndWalkAndAllowsLeaving",
+      "Status": "Failed",
+      "Duration": 1.2808754,
+      "Message": "  Expected: less than 0.0299999993f\r\n  But was:  1.78998935f\r\n",
+      "StackTrace": "at UltimaChamada.Tests.EliasWalkTests+<SolidWallStopsBothMovementAndWalkAndAllowsLeaving>d__15.MoveNext () [0x000ff] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\EliasWalkTests.cs:125\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

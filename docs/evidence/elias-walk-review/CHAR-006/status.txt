@@ -1,0 +1,10 @@
+status: completed
+id: 0f322a1a-e2f0-4fee-a45c-e117d7159171
+job_id: 0f322a1a-e2f0-4fee-a45c-e117d7159171
+frame: 4 of 5
+asset_id: 11c742f1-900d-5c92-be57-b882a017e2e3
+asset_type: image
+asset_status: saved
+gallery: saved to your PixelLab gallery (pixellab.ai/create)
+charged: 3 generations
+download: https://api.pixellab.ai/mcp/images/0f322a1a-e2f0-4fee-a45c-e117d7159171/download?index=4

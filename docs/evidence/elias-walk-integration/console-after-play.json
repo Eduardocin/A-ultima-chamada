@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "tail": "30",
+      "level": "error",
+      "since": "75",
+      "since_session": "3e1cd09e16254d22b62b6d09a9faaf88"
+    },
+    "result": {
+      "entries": [],
+      "cursor": 75,
+      "session": "3e1cd09e16254d22b62b6d09a9faaf88",
+      "returned": 0,
+      "dropped": false,
+      "reset": false,
+      "counts": {
+        "error": 16,
+        "warn": 13,
+        "log": 46
+      },
+      "groundTruth": {
+        "sampledUtc": "2026-10-27T23:13:49.2100039Z",
+        "ageMs": 169,
+        "compilationFailed": false,
+        "compiling": false,
+        "consoleErrors": 1,
+        "consoleWarnings": 0,
+        "consoleLogs": 0,
+        "seeded": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

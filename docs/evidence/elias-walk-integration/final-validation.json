@@ -1,0 +1,13 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "playing": false,
+  "dirty": false,
+  "protectedComponentsUnchanged": 1656,
+  "transforms": 536,
+  "samePlayer": true,
+  "sameMaterial": true,
+  "missingScripts": 0,
+  "spriteReferences": 20,
+  "fountain": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+  "runInBackgroundRestored": true
+}
