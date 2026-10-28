@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": {
+      "status": "completed",
+      "duration": 1.52,
+      "summary": {
+        "total": 3,
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.AfterUsesLargeSplashesAndBeforeClearsThem",
+          "Status": "Failed",
+          "Duration": 1.188877,
+          "Message": "  WATER-03: saved scene lacks fountain bindings\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.FountainWaterIntegrationTests.Effect () [0x0000b] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:23\r\nat UltimaChamada.Tests.FountainWaterIntegrationTests+<AfterUsesLargeSplashesAndBeforeClearsThem>d__8.MoveNext () [0x00029] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:51\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.BaseMaterialFootprintAndLocalDepthArePreserved",
+          "Status": "Failed",
+          "Duration": 0.1137766,
+          "Message": "  WATER-03: saved scene lacks fountain bindings\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.FountainWaterIntegrationTests.Effect () [0x0000b] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:23\r\nat UltimaChamada.Tests.FountainWaterIntegrationTests+<BaseMaterialFootprintAndLocalDepthArePreserved>d__9.MoveNext () [0x00021] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:65\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.SavedBeforeHasCompleteIndependentBindings",
+          "Status": "Failed",
+          "Duration": 0.1206751,
+          "Message": "  WATER-03: saved scene lacks fountain bindings\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.FountainWaterIntegrationTests.Effect () [0x0000b] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:23\r\nat UltimaChamada.Tests.FountainWaterIntegrationTests+<SavedBeforeHasCompleteIndependentBindings>d__7.MoveNext () [0x00021] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\FountainWaterIntegrationTests.cs:37\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+{
+  "status": "discardable",
+  "sourceScene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "sourceSceneDirty": true,
+  "protectedFiles": [
+    {
+      "path": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+      "sha256": "659ACAD061D8AC1B3D69E1154A2A4888C0E66F7B27F78B515F2E684DF422BC64"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png",
+      "sha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png.meta",
+      "sha256": "69A4C0B1422967E77EB7A1AC9A2D7B5884AABEFCD6CA53D40F355E5489E1A4CF"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "4442E504EB46DEC8E0B2BE7A2DC602D583CCDE04EB02C00BAC937201262C94A5"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "CA0137D80F07A367EF09E06B240F6E8EF30D23AE59843D77F6AE15E05CD14A7E"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "sha256": "8EA7310582D58FF1F126C99E27EAFD6DD46DA3BAC1A4D2AED264C54D3367244C"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "sha256": "635E85F5E1A81F160A2BDF6A15AEB765DABF1308DBBF03CB02BD527E4448B926"
+    }
+  ],
+  "unsavedSourceBackup": "Assets/_Recovery/BeforeFountainWaterSpike-20261026.unity",
+  "experimentScene": "Assets/Experiments/FountainWaterSpike/FountainWaterSpike.unity",
+  "spritePpu": 74.25,
+  "spriteWorldSize": "(4, 3.90572381, 0.2)",
+  "sourceSceneStillDirty": true
+}

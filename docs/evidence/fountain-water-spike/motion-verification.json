@@ -1,0 +1,36 @@
+{
+  "detailFrames": 72,
+  "dimensions": [
+    960,
+    540
+  ],
+  "leftStaticDifferenceBbox": null,
+  "rightAnimatedDifferenceBbox": [
+    167,
+    224,
+    333,
+    343
+  ],
+  "rightMeanChannelDifference": [
+    0.18187885802469136,
+    0.29359953703703706,
+    0.2375655864197531
+  ],
+  "gifBytes": 6768039,
+  "normal": {
+    "frames": 72,
+    "leftStaticDifferenceBbox": null,
+    "rightAnimatedDifferenceBbox": [
+      98,
+      243,
+      195,
+      312
+    ],
+    "rightMeanChannelDifference": [
+      0.06336805555555555,
+      0.10270447530864198,
+      0.08364583333333334
+    ],
+    "gifBytes": 2742497
+  }
+}

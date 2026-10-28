@@ -1,0 +1,510 @@
+{
+  "status": "completed",
+  "duration": 156.84,
+  "summary": {
+    "total": 71,
+    "passed": 71,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.BranchesAreTwoToFourCellsWide",
+      "Status": "Passed",
+      "Duration": 0.2665672,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.CourtIsACompleteSymmetricDiscWithOneCellRing",
+      "Status": "Passed",
+      "Duration": 0.1302671,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.EntryAxisIsFourToSixCellsWideAndReachesCourt",
+      "Status": "Passed",
+      "Duration": 0.1057461,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.EveryRegionConnectsToCourt",
+      "Status": "Passed",
+      "Duration": 0.1529981,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.GreenCellsStayOutOfPavedFootprints",
+      "Status": "Passed",
+      "Duration": 2.1645097,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.SavedSceneUsesBeforeTintsForEachClass",
+      "Status": "Passed",
+      "Duration": 0.278572,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.SurfaceTiersAreVisuallyDistinct",
+      "Status": "Passed",
+      "Duration": 0.0829059,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.ApprovedRoutesRemainPavedAndTwoUnitsWide",
+      "Status": "Passed",
+      "Duration": 0.0975428,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.FullMapHasSevenConnectedBedsAndPavedFountain",
+      "Status": "Passed",
+      "Duration": 0.3468986,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.OnlyApprovedShrubsAndProtectedPlayerReferencesRemain",
+      "Status": "Passed",
+      "Duration": 0.1723305,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2VisualTests.RestorationChangesFountainAndEveryTree",
+      "Status": "Passed",
+      "Duration": 1.8278719,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2VisualTests.TerrainV2InputProbe",
+      "Status": "Passed",
+      "Duration": 0.6410134,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2VisualTests.TerrainV2LiveWalksRegionsAndCaptures",
+      "Status": "Passed",
+      "Duration": 77.5705746,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+      "Status": "Passed",
+      "Duration": 0.0891338,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+      "Status": "Passed",
+      "Duration": 0.0118981,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+      "Status": "Passed",
+      "Duration": 0.0100021,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+      "Status": "Passed",
+      "Duration": 0.0089412,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0086043,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0099952,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+      "Status": "Passed",
+      "Duration": 0.0112336,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+      "Status": "Passed",
+      "Duration": 0.0093821,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+      "Status": "Passed",
+      "Duration": 0.0097124,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+      "Status": "Passed",
+      "Duration": 0.0105353,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+      "Status": "Passed",
+      "Duration": 0.0091015,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+      "Status": "Passed",
+      "Duration": 0.0091058,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+      "Status": "Passed",
+      "Duration": 0.0098894,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+      "Status": "Passed",
+      "Duration": 0.012377,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+      "Status": "Passed",
+      "Duration": 0.0123233,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.AfterEmitsAndReturningBeforeClearsLivingDrops",
+      "Status": "Passed",
+      "Duration": 0.26515879999999997,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.BeforeKeepsBaseArtAndPhysicsWithoutWater",
+      "Status": "Passed",
+      "Duration": 0.0106489,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.UnknownMissingOrDisabledPresentationFailsClosed",
+      "Status": "Passed",
+      "Duration": 0.1417162,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.WholeFountainTracksSourceDepthWithoutChangingBaseOrder",
+      "Status": "Passed",
+      "Duration": 0.0306338,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.AfterUsesLargeSplashesAndBeforeClearsThem",
+      "Status": "Passed",
+      "Duration": 0.5297879,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.BaseMaterialFootprintAndLocalDepthArePreserved",
+      "Status": "Passed",
+      "Duration": 0.0772117,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.SavedBeforeHasCompleteIndependentBindings",
+      "Status": "Passed",
+      "Duration": 0.2628535,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+      "Status": "Passed",
+      "Duration": 0.0078523,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+      "Status": "Passed",
+      "Duration": 0.0011755,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+      "Status": "Passed",
+      "Duration": 0.0007545,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0070201,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0012071,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0011988,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0045616,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+      "Status": "Passed",
+      "Duration": 0.0050851,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+      "Status": "Passed",
+      "Duration": 0.0009412,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0006964,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+      "Status": "Passed",
+      "Duration": 0.0007275,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+      "Status": "Passed",
+      "Duration": 0.0036833,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+      "Status": "Passed",
+      "Duration": 0.0008533,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+      "Status": "Passed",
+      "Duration": 0.0028337,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.CommercePathReachesMiddleShop",
+      "Status": "Passed",
+      "Duration": 0.0915926,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.ElevenBuildingsInApprovedBands",
+      "Status": "Passed",
+      "Duration": 0.0860354,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.NoOverlapAndInsideMap",
+      "Status": "Passed",
+      "Duration": 0.0781761,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.OnlyBaseCollides",
+      "Status": "Passed",
+      "Duration": 0.0741303,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.ReplacedObjectsAreGone",
+      "Status": "Passed",
+      "Duration": 0.0722258,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.RoofsMeetVisibleFacadeAtModuleCenters",
+      "Status": "Passed",
+      "Duration": 0.2133779,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingsTests.SavedSceneUsesBeforeBuildingSprites",
+      "Status": "Passed",
+      "Duration": 0.0728097,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraIntegrationTests.FollowsTargetKeepsDepthAndRespondsToAspect",
+      "Status": "Passed",
+      "Duration": 0.0151037,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraIntegrationTests.MissingTargetPreservesPosition",
+      "Status": "Passed",
+      "Duration": 0.0070691,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaDressingIntegrationTests.DressedDestinationsKeepTwoUnitRoutes",
+      "Status": "Passed",
+      "Duration": 0.2466869,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaDressingIntegrationTests.DressingContainsRequiredFamiliesAndValidReferences",
+      "Status": "Passed",
+      "Duration": 0.111063,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaDressingIntegrationTests.DressingFootprintsCollideAndPermitRetreat",
+      "Status": "Passed",
+      "Duration": 0.2348012,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaExplorationIntegrationTests.InterruptedMapLoadCanAlwaysBeCleanedUp",
+      "Status": "Passed",
+      "Duration": 0.0748513,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaExplorationIntegrationTests.PrefabMovesFiveUnitsAndReleaseStops(1,0)",
+      "Status": "Passed",
+      "Duration": 0.0147566,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaExplorationIntegrationTests.PrefabMovesFiveUnitsAndReleaseStops(1,1)",
+      "Status": "Passed",
+      "Duration": 0.0107039,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaExplorationIntegrationTests.SavedMapHasClearRoutesAndNoBrokenScripts",
+      "Status": "Passed",
+      "Duration": 0.8331029,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaExplorationIntegrationTests.VirtualKeyboardRoutesToPhysicsAndFocusStops",
+      "Status": "Passed",
+      "Duration": 0.0166039,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaLevelDesignIntegrationTests.RevisedPlazaRoutesAreConnectedAndTwoUnitsWide",
+      "Status": "Passed",
+      "Duration": 0.0780511,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaLevelDesignIntegrationTests.RevisedPlazaSeparatesSurfacesAndKeepsSharedReferences",
+      "Status": "Passed",
+      "Duration": 0.0703012,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaLevelDesignVisualTests.RevisedPlazaInputProbe",
+      "Status": "Passed",
+      "Duration": 0.6359691,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaLevelDesignVisualTests.RevisedPlazaLiveWalksRegionsAndCaptures",
+      "Status": "Passed",
+      "Duration": 68.2265209,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthIntegrationTests.CrossingFeetChangesOcclusionAndNullRendererIsSafe",
+      "Status": "Passed",
+      "Duration": 0.0148401,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}
