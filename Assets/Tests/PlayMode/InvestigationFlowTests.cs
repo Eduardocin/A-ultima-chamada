@@ -24,7 +24,9 @@ namespace UltimaChamada.Tests
         private DialogueController dialogue;
         private InvestigationState state;
         private InvestigationNpc caio;
-        private ClueInteractable bench, photo, letter;
+        private ClueInteractable bench, photo;
+        private MemoryPickup letter;
+        private MemoryData memory;
         private PlayerMovement movement;
         private MemoryGate gate;
 
@@ -40,10 +42,11 @@ namespace UltimaChamada.Tests
             state = One<InvestigationState>();
             caio = One<InvestigationNpc>();
             var clues = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<ClueInteractable>(true)).ToArray();
-            Assert.That(clues.Length, Is.EqualTo(3));
+            Assert.That(clues.Length, Is.EqualTo(2));
             bench = clues.Single(c => c.name == "ClueBench");
             photo = clues.Single(c => c.name == "CluePhoto");
-            letter = clues.Single(c => c.name == "ClueLetter");
+            letter = One<MemoryPickup>();
+            memory = AssetDatabase.LoadAssetAtPath<MemoryData>("Assets/ScriptableObjects/Investigation/Memory_friendship.asset");
             movement = interaction.GetComponent<PlayerMovement>();
             gate = One<MemoryGate>();
             interaction.GetComponent<FoundationInputRouter>().enabled = false;
@@ -107,7 +110,7 @@ namespace UltimaChamada.Tests
         [UnityTest]
         public IEnumerator FullPlazaLoopRecoversTheMemoryAndOpensTheGate()
         {
-            Assert.That(Hud(), Does.Contain("Pistas 0/3").And.Contain("bloqueada").And.Contain("explore a praça"));
+            Assert.That(Hud(), Does.Contain("Pistas 0/2").And.Contain("não descoberta").And.Contain("explore a praça"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"));
             Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Normal"));
 
@@ -123,23 +126,25 @@ namespace UltimaChamada.Tests
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.NoClues));
 
             yield return Talk(letter);
-            Assert.That(state.ClueCount, Is.EqualTo(1));
+            Assert.That(state.IsDiscovered(memory), Is.True);
+            Assert.That(state.IsRecovered(memory), Is.False);
+            Assert.That(state.ClueCount, Is.EqualTo(0));
             Assert.That(Renderer("ClueLetter").enabled, Is.False, "A collected letter disappears.");
-            Assert.That(Notification(), Does.Contain("Pista descoberta: Carta rasgada"));
+            Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
 
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(1));
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(2), "Re-examining must not duplicate the clue.");
+            Assert.That(state.ClueCount, Is.EqualTo(1), "Re-examining must not duplicate the clue.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Partial));
-            Assert.That(Hud(), Does.Contain("(2/3)"));
+            Assert.That(Hud(), Does.Contain("(1/2)"));
 
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(3));
+            Assert.That(state.ClueCount, Is.EqualTo(2));
             yield return GoNextTo(photo);
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(photo), "A collected photo stops being interactable.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
-            Assert.That(Hud(), Does.Contain("Pistas 3/3").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
+            Assert.That(Hud(), Does.Contain("Pistas 2/2").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"), "No transformation before the memory.");
 
             yield return GoNextTo(caio);
@@ -159,6 +164,54 @@ namespace UltimaChamada.Tests
 
             yield return Talk(caio);
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Recovered));
+        }
+
+        [UnityTest]
+        public IEnumerator FragmentAndTwoCluesRecoverOnlyThroughCaio()
+        {
+            Assert.That(memory.RequiredClues.Count, Is.EqualTo(2));
+            Assert.That(state.IsDiscovered(memory), Is.False);
+            yield return Talk(letter);
+            Assert.That(state.IsDiscovered(memory), Is.True);
+            Assert.That(state.IsRecovered(memory), Is.False);
+            Assert.That(state.ClueCount, Is.Zero);
+            Assert.That(gate.IsOpen, Is.False);
+            Assert.That(Renderer("ClueLetter").enabled, Is.False);
+            Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
+            yield return GoNextTo(letter);
+            Assert.That(interaction.CurrentTarget, Is.Not.SameAs(letter));
+            yield return Talk(bench);
+            yield return Talk(photo);
+            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.IsRecovered(memory), Is.False);
+            Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
+            yield return Talk(caio);
+            Assert.That(state.IsRecovered(memory), Is.True);
+            Assert.That(gate.IsOpen, Is.True);
+            yield return WalkThroughGate();
+            Assert.That(body.position.y, Is.LessThan(-5.8f));
+        }
+
+        [UnityTest]
+        public IEnumerator CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery()
+        {
+            yield return Talk(bench);
+            yield return Talk(photo);
+            Assert.That(state.CanReconstruct(memory), Is.False);
+            Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.NoClues));
+            yield return Talk(caio);
+            Assert.That(state.IsRecovered(memory), Is.False);
+            Assert.That(gate.IsOpen, Is.False);
+            yield return Talk(letter);
+            Assert.That(state.CanReconstruct(memory), Is.True);
+            yield return Talk(caio);
+            Assert.That(state.IsRecovered(memory), Is.True);
+            yield return Setup();
+            Assert.That(state.IsDiscovered(memory), Is.False);
+            Assert.That(state.ClueCount, Is.Zero);
+            Assert.That(letter.CanInteract, Is.True);
+            Assert.That(Renderer("ClueLetter").enabled, Is.True);
+            Assert.That(gate.IsOpen, Is.False);
         }
 
         private string Notification() => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true))

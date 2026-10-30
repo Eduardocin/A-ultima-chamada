@@ -5,13 +5,13 @@ namespace UltimaChamada.Tests
 {
     public class Sprint4LogicTests
     {
-        [TestCase(0, 3, false, "explore a praça")]
+        [TestCase(0, 3, false, "continue procurando pistas")]
         [TestCase(2, 3, false, "(2/3)")]
         [TestCase(3, 3, false, "mostre as pistas ao Caio")]
         [TestCase(3, 3, true, "portão ao sul")]
         public void ObjectiveFollowsProgress(int found, int required, bool recovered, string expected)
         {
-            Assert.That(InvestigationObjective.Text(found, required, recovered), Does.Contain(expected));
+            Assert.That(InvestigationObjective.Text(found, required, recovered, true), Does.Contain(expected));
         }
 
         [Test]

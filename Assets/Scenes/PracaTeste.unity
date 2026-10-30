@@ -459,7 +459,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -958,7 +958,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.InvestigationHudView
   state: {fileID: 700380196}
   clues:
-  - {fileID: 11400000, guid: ec9b0aace2a397441bc71ffe4365e1e1, type: 2}
   - {fileID: 11400000, guid: c5477e093201c2449b5a31d30eb70c0a, type: 2}
   - {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
   memory: {fileID: 11400000, guid: 3285a3c2a3d14914db559e09650f2778, type: 2}
@@ -1779,6 +1778,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
+      propertyPath: state
+      value: 
+      objectReference: {fileID: 700380196}
+    - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
+      propertyPath: dialogueController
+      value: 
+      objectReference: {fileID: 11191645}
     - target: {fileID: 1449847610161401528, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
       propertyPath: m_Name
       value: ClueLetter
@@ -1823,22 +1830,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5475034588635712822, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
-      propertyPath: clue
-      value: 
-      objectReference: {fileID: 11400000, guid: ec9b0aace2a397441bc71ffe4365e1e1, type: 2}
-    - target: {fileID: 5475034588635712822, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
-      propertyPath: state
-      value: 
-      objectReference: {fileID: 700380196}
-    - target: {fileID: 5475034588635712822, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
-      propertyPath: examineDialogue
-      value: 
-      objectReference: {fileID: 11400000, guid: 6cf555da26584c44da8c7b8b9ff2a66f, type: 2}
-    - target: {fileID: 5475034588635712822, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
-      propertyPath: dialogueController
-      value: 
-      objectReference: {fileID: 11191645}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1982,7 +1973,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -2164,6 +2155,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Camera.CameraFollow
   target: {fileID: 320791081}
   offset: {x: 0, y: 0}
+  useRoomBounds: 0
+  roomBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
 --- !u!20 &1717553893
 Camera:
   m_ObjectHideFlags: 0

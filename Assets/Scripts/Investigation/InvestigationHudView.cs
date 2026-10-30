@@ -21,10 +21,11 @@ namespace UltimaChamada.Investigation
             if (memory != null)
             {
                 var status = state.IsRecovered(memory) ? "recuperada"
-                    : state.CanReconstruct(memory) ? "pronta para reconstruir" : "bloqueada";
+                    : !state.IsDiscovered(memory) ? "não descoberta"
+                    : state.CanReconstruct(memory) ? "pronta para reconstruir" : "descoberta";
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
                 text.Append("\n\n").Append(InvestigationObjective.Text(
-                    state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory)));
+                    state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory), state.IsDiscovered(memory)));
             }
             return text.ToString();
         }

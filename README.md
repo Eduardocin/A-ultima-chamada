@@ -34,7 +34,7 @@ Complementos FE-03/04/05 implementados na branch `codex/fe-03-04-05`: paredes da
 
 ## Cena de teste PracaTeste
 
-`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: encontre a carta, examine o banco e a fotografia, converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
+`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: colete a carta com `MemoryPickup` para descobrir Amizade, examine o banco e a fotografia (duas pistas), converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
 
 ## Fluxo de desenvolvimento
 
@@ -61,3 +61,7 @@ Triggers seguem a configuração global `Physics2D.queriesHitTriggers`, preserva
 `DialogueData` separa nome/falas do estado runtime. `NpcInteractable` referencia os dados e um `DialogueController`; a view e o roteador devem apontar para esse mesmo controlador antes de habilitar os objetos. `DialogueView` usa contentRoot filho separado e dois TMP_Text (speakerLabel/lineLabel). O E inicial mantém a primeira fala, novos E avançam/encerram e Escape fecha. Durante conversa, movimento/interação/prompt ficam bloqueados; ao fechar, W mantido pode retomar. Desativar controlador/roteador fecha e libera controles; desativar apenas a view esconde o painel e reabilitá-la mostra a fala corrente. A Foundation já inclui os prefabs e referências; o roteiro humano completo continua na tarefa 6.
 
 Os prefabs Player/Caio/InspectableObject guardam referências internas; os slots de sessão/prompt são atribuídos explicitamente nas instâncias da cena. Não aplicar referências de cena de volta ao prefab. Auxiliares FoundationAssetSetup/FoundationSceneSetup em AgentScripts são autoria de Editor, sem dependência runtime. Testes FoundationSceneTests exercitam a cena real com teclado virtual; física/recarga/câmera também foram verificadas em Play Mode.
+
+## S2-FE-01 — Coleta do fragmento
+
+Implementação de `MemoryPickup`: descoberta da memória separada de pistas e recuperação, feedback provisório e migração da carta. Verificação em 2026-10-27 no Unity 6000.5.9f1: 56/56 EditMode e 136/136 PlayMode após restaurar os assets do cache LFS; a falha histórica de sprite nulo não se reproduziu. [Evidências, contrato e limites](docs/sprints/sprint-02-fe-01-progress.md). Aceite manual informado pelo usuário em 2026-10-27; publicação autorizada pelo usuário; revisão do PR e integração da equipe pendentes.

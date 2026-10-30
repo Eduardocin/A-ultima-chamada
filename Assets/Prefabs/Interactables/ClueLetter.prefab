@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5300266438914455458}
   - component: {fileID: 7040173450117943731}
   - component: {fileID: 7529455919998397518}
-  - component: {fileID: 5475034588635712822}
+  - component: {fileID: 130090426295843883}
   m_Layer: 0
   m_Name: ClueLetter
   m_TagString: Untagged
@@ -140,7 +140,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.7, y: 0.5}
   m_EdgeRadius: 0
---- !u!114 &5475034588635712822
+--- !u!114 &130090426295843883
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -149,13 +149,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1449847610161401528}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6981cfc5436b0c4d856b0bfee1ee064, type: 3}
+  m_Script: {fileID: 11500000, guid: ab3092587b8c84a1b9458f5664e9a104, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueInteractable
-  clue: {fileID: 0}
-  examineDialogue: {fileID: 0}
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.MemoryPickup
+  memory: {fileID: 11400000, guid: 3285a3c2a3d14914db559e09650f2778, type: 2}
   state: {fileID: 0}
+  pickupDialogue: {fileID: 11400000, guid: 6cf555da26584c44da8c7b8b9ff2a66f, type: 2}
   dialogueController: {fileID: 0}
   spriteRenderer: {fileID: 7040173450117943731}
-  examinedSprite: {fileID: 0}
-  collectOnExamine: 1
