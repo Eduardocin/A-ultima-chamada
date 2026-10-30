@@ -1,0 +1,589 @@
+fileFormatVersion: 2
+guid: 1d46496d289514d5e9912618a3faa5f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2948144563674531797
+    second: Osvaldo_0
+  - first:
+      213: -5937148218615661680
+    second: Osvaldo_1
+  - first:
+      213: -8262137900168001078
+    second: Osvaldo_2
+  - first:
+      213: 4665020317685277726
+    second: Osvaldo_3
+  - first:
+      213: -5572531988293998819
+    second: Osvaldo_4
+  - first:
+      213: -205216917231730298
+    second: Osvaldo_5
+  - first:
+      213: 2333777431802359492
+    second: Osvaldo_6
+  - first:
+      213: 3092570778835621404
+    second: Osvaldo_7
+  - first:
+      213: -499947265335419734
+    second: Osvaldo_8
+  - first:
+      213: 8503063370554082637
+    second: Osvaldo_9
+  - first:
+      213: 5031542905634679268
+    second: Osvaldo_10
+  - first:
+      213: 2868944939011877406
+    second: Osvaldo_11
+  - first:
+      213: -1277329265473714788
+    second: Osvaldo_12
+  - first:
+      213: -5869541519934247532
+    second: Osvaldo_13
+  - first:
+      213: 6222694325104783777
+    second: Osvaldo_14
+  - first:
+      213: 1944829636607199555
+    second: Osvaldo_15
+  - first:
+      213: 646150945604059435
+    second: Osvaldo_16
+  - first:
+      213: -4103007007669791742
+    second: Osvaldo_17
+  - first:
+      213: 899528438857421469
+    second: Osvaldo_18
+  - first:
+      213: 1416506349789158647
+    second: Osvaldo_19
+  - first:
+      213: 5291040039461332074
+    second: Osvaldo_20
+  - first:
+      213: 6356047151163450014
+    second: Osvaldo_21
+  - first:
+      213: -4563293068319420927
+    second: Osvaldo_22
+  - first:
+      213: -4676757052934402199
+    second: Osvaldo_23
+  - first:
+      213: -5117442014750843786
+    second: Osvaldo_24
+  - first:
+      213: 2837626315483496816
+    second: Osvaldo_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Osvaldo_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff440ea978d94718a366edfd2f779be
+      internalID: 1808676225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63b2ca198a614590aeae2b66a0e3490
+      internalID: -789717851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Down_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4486702b0cbc74ef19a27c462eddaece
+      internalID: 195445331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Down_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be75ed80e30684a7a91bedc403b94ec8
+      internalID: -1276103445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96a9448fce17497c80a69cc1aedec5c
+      internalID: 1894506350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab98de452dbc43c2bcd14cd0aa6295a
+      internalID: -1089979732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Left_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3a75b8b94b24611a4d8f688c976239
+      internalID: 522824761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Left_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8b6805d0025445b8483066032f4c3a
+      internalID: 1971561726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8344169a38264b7b8458dda555946c1
+      internalID: -1009982978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2195b7724b314673be69d40ebc48682
+      internalID: -798125303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Right_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8877f45268d2f46f8b81565faf4b4304
+      internalID: 1970410924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Right_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab06c1f086544d75b3a8c1df3077938
+      internalID: 889574146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa2398fbe5e443cfb52c808117fc521
+      internalID: -1969992611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415bf93bee86d4ea18317adebf0f57b9
+      internalID: -196721028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Up_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fefe53424c24a8b8e71d31cf994beb
+      internalID: -872529002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Osvaldo_Up_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be21931da8c2c4a1f9698ac0842bd1df
+      internalID: -370376722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 510ca4b61999546099036fac335cd392
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Osvaldo_0: 2948144563674531797
+      Osvaldo_1: -5937148218615661680
+      Osvaldo_10: 5031542905634679268
+      Osvaldo_11: 2868944939011877406
+      Osvaldo_12: -1277329265473714788
+      Osvaldo_13: -5869541519934247532
+      Osvaldo_14: 6222694325104783777
+      Osvaldo_15: 1944829636607199555
+      Osvaldo_16: 646150945604059435
+      Osvaldo_17: -4103007007669791742
+      Osvaldo_18: 899528438857421469
+      Osvaldo_19: 1416506349789158647
+      Osvaldo_2: -8262137900168001078
+      Osvaldo_20: 5291040039461332074
+      Osvaldo_21: 6356047151163450014
+      Osvaldo_22: -4563293068319420927
+      Osvaldo_23: -4676757052934402199
+      Osvaldo_24: -5117442014750843786
+      Osvaldo_25: 2837626315483496816
+      Osvaldo_3: 4665020317685277726
+      Osvaldo_4: -5572531988293998819
+      Osvaldo_5: -205216917231730298
+      Osvaldo_6: 2333777431802359492
+      Osvaldo_7: 3092570778835621404
+      Osvaldo_8: -499947265335419734
+      Osvaldo_9: 8503063370554082637
+      Osvaldo_Down_0: 1808676225
+      Osvaldo_Down_1: -789717851
+      Osvaldo_Down_2: 195445331
+      Osvaldo_Down_3: -1276103445
+      Osvaldo_Left_0: 1894506350
+      Osvaldo_Left_1: -1089979732
+      Osvaldo_Left_2: 522824761
+      Osvaldo_Left_3: 1971561726
+      Osvaldo_Right_0: -1009982978
+      Osvaldo_Right_1: -798125303
+      Osvaldo_Right_2: 1970410924
+      Osvaldo_Right_3: 889574146
+      Osvaldo_Up_0: -1969992611
+      Osvaldo_Up_1: -196721028
+      Osvaldo_Up_2: -872529002
+      Osvaldo_Up_3: -370376722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

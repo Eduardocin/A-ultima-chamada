@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: "Voc\xEA"
   lines:
-  - Um banco gasto pelo tempo.
-  - "Sob o assento h\xE1 um bilhete dobrado: \"Aqui, ao p\xF4r do sol.\""
+  - "Duas iniciais riscadas no encosto: C e E. O C ainda est\xE1 firme. O E quase
+    sumiu."
+  - "Sob o assento, um bilhete dobrado: \"Aqui, ao p\xF4r do sol.\""
