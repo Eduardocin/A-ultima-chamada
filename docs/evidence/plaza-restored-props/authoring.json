@@ -1,0 +1,72 @@
+{
+  "instances": [
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_14_11.5",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_14_13",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_28_14",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_27_11.5",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_28_11.5",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_27_12.5",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-2.1",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceAfter.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Exit/Fence_2.1",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceAfter.png"
+    }
+  ],
+  "count": 8,
+  "imports": [
+    {
+      "family": "Props/PlazaWoodenBarrel",
+      "beforeSize": "(0.74, 1.05, 0.2)",
+      "afterSize": "(0.7402041, 1.05273473, 0.2)",
+      "afterPPU": 243.176178,
+      "afterPivot": "(102.282875, 10.4159946)"
+    },
+    {
+      "family": "Props/PlazaWoodenCrate",
+      "beforeSize": "(0.8, 0.810000062, 0.2)",
+      "afterSize": "(0.8292315, 0.7450127, 0.2)",
+      "afterPPU": 308.719574,
+      "afterPivot": "(123.960045, 8.283618)"
+    },
+    {
+      "family": "Structures/PlazaIronFence",
+      "beforeSize": "(2.17333341, 1.06666672, 0.2)",
+      "afterSize": "(2.03789878, 1.00302839, 0.2)",
+      "afterPPU": 125.619583,
+      "afterPivot": "(128.929611, 12.4257736)"
+    }
+  ],
+  "preview": "After",
+  "transformsPreserved": true,
+  "physicsPreserved": true,
+  "userRoofsPreserved": true
+}

@@ -111,6 +111,18 @@
     {
       "before": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
       "after": "Assets/Art/Environment/Plaza/Vegetation/PlazaFlowerPlanterAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceAfter.png"
     }
   ],
   "tints": [
