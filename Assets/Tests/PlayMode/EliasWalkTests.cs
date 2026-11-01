@@ -43,7 +43,7 @@ namespace UltimaChamada.Tests
             movement.GetComponent<PlayerInputReader>().enabled = false;
             body = movement.GetComponent<Rigidbody2D>();
             renderer = movement.GetComponent<SpriteRenderer>();
-            animator = movement.GetComponent("SpriteWalkAnimator");
+            animator = movement.GetComponent("EliasWalkAnimator");
             Assert.That(animator, Is.Not.Null, "ELIAS-06: caminhada ainda não integrada ao player da V2");
             physics = scene.GetPhysicsScene2D();
             var driver = new GameObject("EliasLocalPhysicsDriver");

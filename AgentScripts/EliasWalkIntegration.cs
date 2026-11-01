@@ -72,8 +72,8 @@ public static class EliasWalkIntegration
         var scene = Current();
         var player = scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<PlayerMovement>(true)).Single();
         var renderer = player.GetComponent<SpriteRenderer>();
-        var animator = player.GetComponent<SpriteWalkAnimator>();
-        if (!animator) animator = Undo.AddComponent<SpriteWalkAnimator>(player.gameObject);
+        var animator = player.GetComponent<EliasWalkAnimator>();
+        if (!animator) animator = Undo.AddComponent<EliasWalkAnimator>(player.gameObject);
         Undo.RecordObject(animator, "Configure Elias walk");
         var serialized = new SerializedObject(animator);
         serialized.FindProperty("body").objectReferenceValue = player.GetComponent<Rigidbody2D>();
@@ -112,7 +112,7 @@ public static class EliasWalkIntegration
         var all = new JObject();
         foreach (var c in components)
         {
-            if (c == player.GetComponent<SpriteRenderer>() || c.GetType().Name == "SpriteWalkAnimator") continue;
+            if (c == player.GetComponent<SpriteRenderer>() || c.GetType().Name == "EliasWalkAnimator") continue;
             var json = EditorJsonUtility.ToJson(c);
             // Canonicalize live instance references to stable scene/asset identifiers across reloads.
             json = System.Text.RegularExpressions.Regex.Replace(json, "\\{\\\"instanceID\\\":(-?[0-9]+)\\}", match =>
@@ -141,7 +141,7 @@ public static class EliasWalkIntegration
         int missing = all.Sum(t => GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject));
         if (missing != 0) throw new Exception("Missing scripts: " + missing);
         var player = all.Select(t => t.GetComponent<PlayerMovement>()).Single(c => c);
-        var animator = player.GetComponent<SpriteWalkAnimator>();
+        var animator = player.GetComponent<EliasWalkAnimator>();
         if (!animator) throw new Exception("Animator absent");
         var settings = new SerializedObject(animator);
         if (settings.FindProperty("body").objectReferenceValue != player.GetComponent<Rigidbody2D>()

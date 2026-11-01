@@ -99,6 +99,10 @@
     {
       "before": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png",
       "after": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+      "after": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStallAfter.png"
     }
   ],
   "tints": [

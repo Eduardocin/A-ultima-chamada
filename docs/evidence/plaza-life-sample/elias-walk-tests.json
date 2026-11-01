@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "duration": 5.92,
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.DiagonalTieKeepsPreviousAxisAndReenableResetsSampling",
+      "Status": "Passed",
+      "Duration": 1.449953,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.FourDirectionsCycleAllFramesAndStopFacingLastDirection",
+      "Status": "Passed",
+      "Duration": 2.8153552,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.EliasWalkTests.SolidWallStopsBothMovementAndWalkAndAllowsLeaving",
+      "Status": "Passed",
+      "Duration": 1.5619171,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

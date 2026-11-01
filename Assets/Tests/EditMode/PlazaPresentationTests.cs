@@ -93,7 +93,7 @@ namespace UltimaChamada.Tests
         public void RoundTripPreservesEditedPositionsCustomCellsAndPlayer()
         {
             var player = plaza.GetComponentInChildren<PlayerMovement>();
-            var playerJson = EditorJsonUtility.ToJson(player.GetComponent<SpriteWalkAnimator>());
+            var playerJson = EditorJsonUtility.ToJson(player.GetComponent<EliasWalkAnimator>());
             var moved = plaza.GetComponentsInChildren<SpriteRenderer>(true).First(r => r.name.Contains("Bench")).transform;
             moved.localPosition += new Vector3(.37f, .19f, 0);
             var position = new Vector3Int(-31, -23, 0);
@@ -118,7 +118,7 @@ namespace UltimaChamada.Tests
             Assert.That(Geometry(), Is.EqualTo(geometry));
             Assert.That(Cells(), Is.EqualTo(cells));
             Assert.That(Sprites(), Is.EqualTo(sprites));
-            Assert.That(EditorJsonUtility.ToJson(player.GetComponent<SpriteWalkAnimator>()), Is.EqualTo(playerJson));
+            Assert.That(EditorJsonUtility.ToJson(player.GetComponent<EliasWalkAnimator>()), Is.EqualTo(playerJson));
         }
 
         [Test]

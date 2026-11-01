@@ -5,7 +5,7 @@ namespace UltimaChamada.Player
 {
     /// <summary>Sprite presentation driven by actual physics displacement, without moving the player.</summary>
     [DisallowMultipleComponent]
-    public sealed class SpriteWalkAnimator : MonoBehaviour
+    public sealed class EliasWalkAnimator : MonoBehaviour
     {
         public enum FacingDirection { Down, Left, Right, Up }
 

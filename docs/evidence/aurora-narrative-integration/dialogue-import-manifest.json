@@ -1,0 +1,147 @@
+[
+  {
+    "path": "Assets/Scripts/Dialogue/DialogueData.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "189e4d5526cd355a80e3b004835bea473e17c556632c3cf1cf58041cf9127f07"
+  },
+  {
+    "path": "Assets/Scripts/Dialogue/DialogueData.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "bb926ba09824c0a7ffb4a9370aaed4c6584af03b61cdd002fceeb630d22a7970"
+  },
+  {
+    "path": "Assets/Scripts/Dialogue/DialogueController.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "d2ccceff8a61a9268a80afa0641e1a908b3b31cd64254b4aa67c89dc64580ecd"
+  },
+  {
+    "path": "Assets/Scripts/Dialogue/DialogueController.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "d0d3ccb270aac3d4e17c9850698ad8453d74a4ad58009116223bf27db1b4241d"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/IInteractable.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "7d354f4ab26619b6dcdca9705ac9cdb84049a7919ee8d43b7d7e1437abab4904"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/IInteractable.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "7c0a770979e4063a6c7c6e13f695e207cc1a4eefaac4b8166e4516ec11f24652"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/PlayerInteraction.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "d66a0a4866bc78fb28eac7cb72dd1d52c5410e39556c4dd4ccebc1af526b346d"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/PlayerInteraction.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "5823b426ea499c73f90bfc3a20ddbdc23060c7a129ee1a5342f8d3d0285b59e7"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/InspectableObject.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "25e9e82d2570dabb2e59afc621375ce37b500ca2885edbc76bf5fa946ff6a2df"
+  },
+  {
+    "path": "Assets/Scripts/Interaction/InspectableObject.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "0284a51a619d7c29737d1beaffc58658e7dc674f763a364da9b8d067455d067a"
+  },
+  {
+    "path": "Assets/Scripts/UI/DialogueView.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "f9fcf88f36ab5a909c7d3296111d4d9fbe3a5216bb37b5509ecfa257be052dd2"
+  },
+  {
+    "path": "Assets/Scripts/UI/DialogueView.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "f2c5fbe3a158291bfa54f0d5d320e28551316ed78e77a1cd1f0b3515f0004d14"
+  },
+  {
+    "path": "Assets/Scripts/UI/InteractionPromptView.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "12074cbdaa0eb7353464b8a55d6f56f46490a6cc3913488a4cfe44402c8843b5"
+  },
+  {
+    "path": "Assets/Scripts/UI/InteractionPromptView.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "a2d0ee00151a121c81d154de60d1f13f4dfc086de810393f8cb21210369d9544"
+  },
+  {
+    "path": "Assets/Scripts/NPC/NpcInteractable.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "88ee33949b85a37240d61becae9afe479a13ea16fd3ed68d23ff5770c2bf59f7"
+  },
+  {
+    "path": "Assets/Scripts/NPC/NpcInteractable.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "d9a431345b66c6f35de1b36f090836a488ff98863fa8c3e557d42580db91629a"
+  },
+  {
+    "path": "Assets/Tests/EditMode/DialogueControllerTests.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "829573e818885abbea66223a610246e209272e6bdc27ee9a94b98391b3486a96"
+  },
+  {
+    "path": "Assets/Tests/EditMode/DialogueControllerTests.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "03964a9d797fdbdad88919cb24f5f4144e79ea5c356881a4028d9b432301d034"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/PlayerInteractionTests.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "33dd84581ec979d0d3e5eba7be52797103b3d4243300f17cdeb46767714265be"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/PlayerInteractionTests.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "667c4ee67f9374ab6d6faedf189cdd6e93560cbe2c626910f87816397200952e"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/DialogueInputRoutingTests.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "9784a8b211cb2fc8c871cdbb91708de94896fa9e7766e1cc1c3438fb39ffd325"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/DialogueInputRoutingTests.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "560bf1f1536b745644d52d0866e728f870fd0d0abcfaecde29d0422470a08abf"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/DialoguePresentationTests.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "05afb28f5fa79c510d0993abc19c8dcf893c72e0c14f87d8916e3b02c1cd50cc"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/DialoguePresentationTests.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "809db43ae724e14a963a63c3be72ff4a9088f02782325eac4286d4a02a819454"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/InteractionPresentationTests.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "142c5d65bdf0fc6a8527e8c9d3bd030da5b12a21991fb9e36788475c6d830afd"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/InteractionPresentationTests.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "720d443a13caf70a5eec570ca856296c91c1ab423633fbc942e25a8b0a634afb"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/InteractionTestTarget.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "9f1941e1d26324c437c7e2be8fff42fc6e2cb879c1095376e136be39e05578e9"
+  },
+  {
+    "path": "Assets/Tests/PlayMode/InteractionTestTarget.cs.meta",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "1029fb357418354e8428219b8f0a992c73d304a206bf14b4b85c1f04e0e31e33"
+  },
+  {
+    "path": "Assets/Scripts/Player/FoundationInputRouter.cs",
+    "source": "5cdc0b7a332f7044798100a7617eb6fe6afd3c49",
+    "sha256": "f101c303200557061ac6170ba6bcfbb3ce2e9953e5209089cdade16538cc0b28"
+  }
+]

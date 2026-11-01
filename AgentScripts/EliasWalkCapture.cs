@@ -53,7 +53,7 @@ public static class EliasWalkCapture
         var plaza = scene.GetRootGameObjects().Single(g => g.name == "Plaza");
         var movement = plaza.GetComponentInChildren<PlayerMovement>();
         var body = movement.GetComponent<Rigidbody2D>();
-        var animator = movement.GetComponent<SpriteWalkAnimator>();
+        var animator = movement.GetComponent<EliasWalkAnimator>();
         var sr = movement.GetComponent<SpriteRenderer>();
         var router = movement.GetComponent<FoundationInputRouter>();
         var reader = movement.GetComponent<PlayerInputReader>();

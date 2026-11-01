@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Down-Idle",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Down-Idle.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(96, 5)"
+  },
+  {
+    "name": "Down-01",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Down-01.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35000014,
+    "pivot": "(96, 7)"
+  },
+  {
+    "name": "Down-02",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Down-02.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(96, 10)"
+  },
+  {
+    "name": "Down-03",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Down-03.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35000014,
+    "pivot": "(95.5, 7)"
+  },
+  {
+    "name": "Down-04",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Down-04.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(95.5, 4)"
+  },
+  {
+    "name": "Left-Idle",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Left-Idle.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(92, 5)"
+  },
+  {
+    "name": "Left-01",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Left-01.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(95, 5)"
+  },
+  {
+    "name": "Left-02",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Left-02.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(92.5, 5)"
+  },
+  {
+    "name": "Left-03",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Left-03.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(90.5, 9)"
+  },
+  {
+    "name": "Left-04",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Left-04.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(87, 5)"
+  },
+  {
+    "name": "Right-Idle",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Right-Idle.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(101, 5)"
+  },
+  {
+    "name": "Right-01",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Right-01.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(102.5, 4)"
+  },
+  {
+    "name": "Right-02",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Right-02.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(105.5, 4)"
+  },
+  {
+    "name": "Right-03",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Right-03.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.3499999,
+    "pivot": "(109, 6)"
+  },
+  {
+    "name": "Right-04",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Right-04.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(107.5, 4)"
+  },
+  {
+    "name": "Up-Idle",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Up-Idle.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(96, 5)"
+  },
+  {
+    "name": "Up-01",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Up-01.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.3499999,
+    "pivot": "(97.5, 6)"
+  },
+  {
+    "name": "Up-02",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Up-02.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(100, 10)"
+  },
+  {
+    "name": "Up-03",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Up-03.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.35,
+    "pivot": "(99, 5)"
+  },
+  {
+    "name": "Up-04",
+    "source": "Assets/Art/Characters/Elias/GeneratedWalk/Up-04.png",
+    "sourcePpu": 256.0,
+    "newPpu": 189.629623,
+    "factor": 1.3499999,
+    "pivot": "(98, 6)"
+  }
+]

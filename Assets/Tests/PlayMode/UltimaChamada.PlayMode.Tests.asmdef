@@ -1,6 +1,16 @@
 {
     "name": "UltimaChamada.PlayMode.Tests",
     "rootNamespace": "UltimaChamada.Tests",
-    "references": ["UltimaChamada.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.2D.Runtime"],
-    "optionalUnityReferences": ["TestAssemblies"]
+    "references": [
+        "UltimaChamada.Runtime",
+        "Unity.InputSystem",
+        "Unity.InputSystem.TestFramework",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.TextMeshPro",
+        "Unity.ugui"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
 }

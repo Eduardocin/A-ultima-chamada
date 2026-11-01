@@ -17,3 +17,4 @@ A versão atual do Unity e os pacotes existentes são fatos observados do reposi
 - [ADR-007 — Água animada local da fonte](ADR-007-agua-fonte.md): aceita pela spec WATER e execução nesta sessão; finalização visual/revisão registrada como pendente nas evidências.
 - [ADR-008 — Jardins e luzes locais da vila](ADR-008-jardins-luzes-vila.md): aceita pela spec VILA, com preservação do layout atual, luz real e aceite visual da fonte em 2026-10-27.
 - [ADR-009 — Mobiliário no After](ADR-009-mobiliario-after.md): novos After de banco e mureta aprovados pelo usuário em 2026-10-27, mantendo o layout e física atuais.
+- [ADR-010 — Preservação da V2 e integração narrativa](ADR-010-integracao-narrativa-v2.md): decisões explícitas do usuário em 2026-10-28 sobre portão atual, animação do Elias, novas animações dos NPCs e migração dos diálogos; detalhamento técnico em revisão.

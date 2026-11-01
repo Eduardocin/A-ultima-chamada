@@ -8,6 +8,12 @@ Projeto Unity com URP 2D e `SampleScene`. A spec da sprint 1 foi aprovada e o us
 
 A Praça possui dois protótipos separados: `PlazaArtPrototype` compara os sprites Before/After; `PlazaExplorationPrototype` permite explorar um mapa de 64×48 tiles com cinco regiões, câmera limitada ao mapa, colisões 2D e player provisório a 5 unidades/s. A composição artística acrescenta 11 sprites e 71 objetos: fachadas, canteiros, recipientes, muros, cercas e portão fechado. Comércio e portão são cenário estático. O protótipo não conclui os requisitos de interação, diálogo ou memória. Testes registrados: 17/17 EditMode e 40/40 PlayMode. O aceite com teclado físico permanece pendente; veja as [evidências da composição](docs/plaza-dressing-evidence.md) e a [base explorável](docs/plaza-exploration-evidence.md).
 
+## Praça V2 — narrativa (2026-10-30)
+
+`Assets/Scenes/PlazaTerrainV2Prototype.unity` agora integra Caio estático provisório, carta rasgada, bilhete no banco, fotografia e memória Amizade. E interage/avança e Escape fecha o diálogo; o HUD indica pistas e objetivo. A partida começa Before e a memória aciona After e a abertura do portão norte. A animação atual do Elias e o layout foram preservados.
+
+Verificação técnica final: 7/7 testes curtos, referências válidas e observação Before/After em Play. O percurso completo e o aceite humano ainda estão pendentes; use o [roteiro e as evidências](docs/aurora-narrative-integration-evidence.md). Alterações locais sem commit; Cafeteria, Torre e novas animações não entram nesta integração.
+
 ## Começar
 
 A expansão seletiva Aurora Terrain v2 está na cena separada `Assets/Scenes/PlazaTerrainV2Prototype.unity`: terreno modular nos 64×48 tiles, sete canteiros e somente o par de arbustos aprovado (`Shrub_00`). Os demais arbustos e hedges ficam para revisão futura. A cópia está salva em Before. Após a fase 3a, a comparação After inclui terreno, fonte, 59 árvores restantes e onze prédios com pares existentes. Confira as [capturas, validações e limitações](docs/aurora-terrain-v2-world-evidence.md) e o [desenho de colocação](docs/aurora-terrain-v2-placement.md). A cena original da praça foi preservada. A [amostra inicial](docs/aurora-terrain-v2-evidence.md) permanece documentada como histórico.
