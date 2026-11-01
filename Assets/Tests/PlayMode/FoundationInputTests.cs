@@ -1,6 +1,7 @@
 #if UNITY_EDITOR
 using NUnit.Framework;
 using UltimaChamada.Player;
+using UltimaChamada.Interaction;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -17,6 +18,10 @@ namespace UltimaChamada.Tests
         private InputActionReference interactReference;
         private InputActionReference cancelReference;
         private Keyboard keyboard;
+        private FoundationInputRouter router;
+        private PlayerInteraction interaction;
+        private GameObject interactionObject;
+        private SpriteRenderer interactionRenderer;
 
         [SetUp]
         public override void Setup()
@@ -34,7 +39,25 @@ namespace UltimaChamada.Tests
             player.SetActive(false);
             reader = player.AddComponent<PlayerInputReader>();
             movement = player.AddComponent<PlayerMovement>();
-            var router = player.AddComponent<FoundationInputRouter>();
+            player.transform.position = new Vector3(1000f, 1000f);
+            router = player.AddComponent<FoundationInputRouter>();
+            interaction = player.AddComponent<PlayerInteraction>();
+            Assign(interaction, "interactionPoint", player.transform);
+            var interactionSettings = new SerializedObject(interaction);
+            interactionSettings.FindProperty("interactionLayers").intValue = 1 << 30;
+            interactionSettings.ApplyModifiedPropertiesWithoutUndo();
+            Assign(router, "interaction", interaction);
+            interactionObject = new GameObject("Input interaction target");
+            interactionObject.SetActive(false);
+            interactionObject.layer = 30;
+            interactionObject.transform.position = new Vector3(1001f, 1000f);
+            interactionObject.AddComponent<BoxCollider2D>();
+            interactionRenderer = interactionObject.AddComponent<SpriteRenderer>();
+            interactionRenderer.color = Color.white;
+            var inspected = interactionObject.AddComponent<InspectableObject>();
+            Assign(inspected, "spriteRenderer", interactionRenderer);
+            interactionObject.SetActive(true);
+            Physics2D.SyncTransforms();
             Assign(reader, "moveAction", moveReference);
             Assign(reader, "interactAction", interactReference);
             Assign(reader, "cancelAction", cancelReference);
@@ -55,11 +78,107 @@ namespace UltimaChamada.Tests
         public override void TearDown()
         {
             Object.DestroyImmediate(player);
+            Object.DestroyImmediate(interactionObject);
             Object.DestroyImmediate(moveReference);
             Object.DestroyImmediate(interactReference);
             Object.DestroyImmediate(cancelReference);
             Object.DestroyImmediate(controls);
             base.TearDown();
+        }
+
+        [Test]
+        public void HeldInteractChangesObjectOnlyOnce()
+        {
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
+            for (var i = 0; i < 4; i++) { InputSystem.Update(); interaction.RefreshTarget(); }
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
+            Release(keyboard.eKey);
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+        }
+
+        [Test]
+        public void OutOfRangeInteractDoesNothing()
+        {
+            interactionObject.transform.position += Vector3.right * 10f;
+            Physics2D.SyncTransforms();
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+            interactionObject.transform.position = new Vector3(1001f, 1000f);
+            Physics2D.SyncTransforms();
+            Release(keyboard.eKey);
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
+        }
+
+        [Test]
+        public void RouterReenableDoesNotDuplicateInteraction()
+        {
+            Object.DestroyImmediate(interactionObject.GetComponent<InspectableObject>());
+            var target = interactionObject.AddComponent<InteractionTestTarget>();
+            router.enabled = false;
+            router.enabled = true;
+            router.enabled = false;
+            router.enabled = true;
+            Press(keyboard.eKey);
+            Assert.That(target.Calls, Is.EqualTo(1));
+            Release(keyboard.eKey);
+            Press(keyboard.eKey);
+            Assert.That(target.Calls, Is.EqualTo(2));
+        }
+
+        [Test]
+        public void RouterWithoutMovementStillUnsubscribes()
+        {
+            Assign(router, "movement", null);
+            router.enabled = false;
+            Press(keyboard.eKey);
+            router.HandleInteractPressed();
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+            Release(keyboard.eKey);
+            router.enabled = true;
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
+        }
+
+        [Test]
+        public void MissingRouterDestinationsAreSafe()
+        {
+            player.SetActive(false);
+            Assign(router, "interaction", null);
+            Assign(router, "inputReader", null);
+            player.SetActive(true);
+            Assert.DoesNotThrow(router.HandleInteractPressed);
+            Assert.DoesNotThrow(() => router.SendMessage("Update"));
+            movement.SendMessage("FixedUpdate");
+            Assert.That(player.GetComponent<Rigidbody2D>().linearVelocity, Is.EqualTo(Vector2.zero));
+        }
+
+        [Test]
+        public void BlockedWorldAndCancelDoNotInteract()
+        {
+            interaction.SetInteractionEnabled(false);
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+            Release(keyboard.eKey);
+            interaction.SetInteractionEnabled(true);
+            Press(keyboard.escapeKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
+        }
+
+        [Test]
+        public void FocusLossDoesNotInteractWithWorld()
+        {
+            reader.SendMessage("OnApplicationFocus", false);
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.white));
+            reader.SendMessage("OnApplicationFocus", true);
+            Release(keyboard.eKey);
+            Press(keyboard.eKey);
+            Assert.That(interactionRenderer.color, Is.EqualTo(Color.yellow));
         }
 
         [Test]

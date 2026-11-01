@@ -8,12 +8,25 @@ namespace UltimaChamada.Investigation
     public sealed class InvestigationState : MonoBehaviour
     {
         private readonly HashSet<string> clues = new HashSet<string>();
+        private readonly HashSet<string> discoveredMemories = new HashSet<string>();
         private readonly HashSet<string> memories = new HashSet<string>();
 
         public int ClueCount => clues.Count;
         public event Action Changed;
         public event Action<ClueData> ClueDiscovered;
         public event Action<MemoryData> MemoryRecovered;
+        public event Action<MemoryData> MemoryDiscovered;
+
+        public bool IsDiscovered(MemoryData memory)
+            => memory != null && memory.IsValid && discoveredMemories.Contains(memory.Id);
+
+        public bool DiscoverMemory(MemoryData memory)
+        {
+            if (memory == null || !memory.IsValid || !discoveredMemories.Add(memory.Id)) return false;
+            MemoryDiscovered?.Invoke(memory);
+            Changed?.Invoke();
+            return true;
+        }
 
         public bool HasClue(ClueData clue) => clue != null && clue.IsValid && clues.Contains(clue.Id);
 
@@ -35,7 +48,7 @@ namespace UltimaChamada.Investigation
         }
 
         public bool CanReconstruct(MemoryData memory)
-            => memory != null && memory.IsValid && !IsRecovered(memory) && CountFound(memory) == memory.RequiredClues.Count;
+            => IsDiscovered(memory) && !IsRecovered(memory) && CountFound(memory) == memory.RequiredClues.Count;
 
         public bool IsRecovered(MemoryData memory) => memory != null && memory.IsValid && memories.Contains(memory.Id);
 

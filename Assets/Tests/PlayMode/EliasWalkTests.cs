@@ -18,7 +18,8 @@ namespace UltimaChamada.Tests
     public sealed class EliasLocalPhysicsDriver : MonoBehaviour
     {
         public PhysicsScene2D physics;
-        void FixedUpdate() { if (physics.IsValid()) physics.Simulate(Time.fixedDeltaTime); }
+        public int TickCount { get; private set; }
+        void FixedUpdate() { if (physics.IsValid()) { physics.Simulate(Time.fixedDeltaTime); TickCount++; } }
     }
 
     public class EliasWalkTests
@@ -29,6 +30,7 @@ namespace UltimaChamada.Tests
         SpriteRenderer renderer;
         Component animator;
         PhysicsScene2D physics;
+        EliasLocalPhysicsDriver physicsDriver;
         readonly Vector2 start = new Vector2(0, -14);
 
         [UnitySetUp]
@@ -48,7 +50,8 @@ namespace UltimaChamada.Tests
             physics = scene.GetPhysicsScene2D();
             var driver = new GameObject("EliasLocalPhysicsDriver");
             SceneManager.MoveGameObjectToScene(driver, scene);
-            driver.AddComponent<EliasLocalPhysicsDriver>().physics = physics;
+            physicsDriver = driver.AddComponent<EliasLocalPhysicsDriver>();
+            physicsDriver.physics = physics;
             movement.transform.position = start;
             body.position = start;
             animator.gameObject.SetActive(false);
@@ -84,6 +87,7 @@ namespace UltimaChamada.Tests
                 movement.transform.position = start; body.position = start;
                 animator.gameObject.SetActive(false); animator.gameObject.SetActive(true);
                 var seen = new HashSet<Sprite>();
+                int firstTick = physicsDriver.TickCount;
                 for (int i = 0; i < 14; i++)
                 {
                     yield return Step(pair.Item1);
@@ -94,7 +98,9 @@ namespace UltimaChamada.Tests
                     seen.Add(renderer.sprite);
                 }
                 Assert.That(seen.Count, Is.EqualTo(4), "ELIAS-02: fases ausentes em " + pair.Item2);
-                Assert.That(Vector2.Distance(body.position, start), Is.EqualTo(2.8f).Within(.05f), "ELIAS-06: velocidade alterada");
+                // The final rendered frame may include extra FixedUpdates. Measure actual physics time.
+                float expectedDistance = 5f * Time.fixedDeltaTime * (physicsDriver.TickCount - firstTick);
+                Assert.That(Vector2.Distance(body.position, start), Is.EqualTo(expectedDistance).Within(.05f), "ELIAS-06: velocidade alterada");
                 yield return Step(Vector2.zero);
                 Assert.That(State<bool>("IsWalking"), Is.False);
                 Assert.That(Facing, Is.EqualTo(pair.Item2));

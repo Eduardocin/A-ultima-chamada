@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6996161128743411702}
   - component: {fileID: 4696121649816959166}
   - component: {fileID: 4380651844809769444}
-  - component: {fileID: 4103017986576469814}
+  - component: {fileID: 7985906257089936312}
   m_Layer: 0
   m_Name: CluePhoto
   m_TagString: Untagged
@@ -156,7 +156,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.6, y: 0.6}
   m_EdgeRadius: 0
---- !u!114 &4103017986576469814
+--- !u!114 &7985906257089936312
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -165,12 +165,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 5584623930243360019}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6981cfc5436b0c4d856b0bfee1ee064, type: 3}
+  m_Script: {fileID: 11500000, guid: 45665b36673090725bb5f3f603bd1620, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueInteractable
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueObject
   clue: {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
   examineDialogue: {fileID: 11400000, guid: 3c3b5ed4581e8644cb1c5750c29de28b, type: 2}
-  state: {fileID: 0}
+  clueManager: {fileID: 0}
   dialogueController: {fileID: 0}
   spriteRenderer: {fileID: 6996161128743411702}
   examinedSprite: {fileID: 0}

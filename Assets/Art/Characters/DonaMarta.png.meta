@@ -1,0 +1,934 @@
+fileFormatVersion: 2
+guid: 0257212871f6ceb4093c478048ebe6dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1310750489852212317
+    second: DonaMarta_0
+  - first:
+      213: 5053844545694677892
+    second: DonaMarta_1
+  - first:
+      213: -7726009857981059517
+    second: DonaMarta_2
+  - first:
+      213: 1236850219438820660
+    second: DonaMarta_3
+  - first:
+      213: 518874085524939416
+    second: DonaMarta_4
+  - first:
+      213: 213238156179972211
+    second: DonaMarta_5
+  - first:
+      213: 4273256492245441875
+    second: DonaMarta_6
+  - first:
+      213: -2481332714588857421
+    second: DonaMarta_7
+  - first:
+      213: -3470566372498885044
+    second: DonaMarta_8
+  - first:
+      213: 7927376204339414980
+    second: DonaMarta_9
+  - first:
+      213: 3220308258834770897
+    second: DonaMarta_10
+  - first:
+      213: 2999817318945663263
+    second: DonaMarta_11
+  - first:
+      213: 8557595589414697814
+    second: DonaMarta_12
+  - first:
+      213: -8712586494627481656
+    second: DonaMarta_13
+  - first:
+      213: 6573445637764249282
+    second: DonaMarta_14
+  - first:
+      213: 4939029187433094075
+    second: DonaMarta_15
+  - first:
+      213: 1854647302770232724
+    second: DonaMarta_16
+  - first:
+      213: -668495575679006890
+    second: DonaMarta_17
+  - first:
+      213: -3232065163817905261
+    second: DonaMarta_18
+  - first:
+      213: -2482177787626734148
+    second: DonaMarta_19
+  - first:
+      213: -3512091826472280895
+    second: DonaMarta_20
+  - first:
+      213: 1224387469432689816
+    second: DonaMarta_21
+  - first:
+      213: 3204822109872385036
+    second: DonaMarta_22
+  - first:
+      213: -3134388589404177304
+    second: DonaMarta_23
+  - first:
+      213: -2105925328335589000
+    second: DonaMarta_24
+  - first:
+      213: -3218116648377723711
+    second: DonaMarta_25
+  - first:
+      213: -5459018244857485118
+    second: DonaMarta_26
+  - first:
+      213: 2587690655198098879
+    second: DonaMarta_27
+  - first:
+      213: 8052030766659193459
+    second: DonaMarta_28
+  - first:
+      213: 6344066226331173802
+    second: DonaMarta_29
+  - first:
+      213: -7460592776434831891
+    second: DonaMarta_30
+  - first:
+      213: 1599156997258454768
+    second: DonaMarta_31
+  - first:
+      213: 2384126955969627411
+    second: DonaMarta_32
+  - first:
+      213: -3921169691049026726
+    second: DonaMarta_33
+  - first:
+      213: 8123151095815363029
+    second: DonaMarta_34
+  - first:
+      213: -2253642593117355569
+    second: DonaMarta_35
+  - first:
+      213: -7074847630517953368
+    second: DonaMarta_36
+  - first:
+      213: -4164638655010547021
+    second: DonaMarta_37
+  - first:
+      213: 2819012429799548160
+    second: DonaMarta_38
+  - first:
+      213: -7446696575545918283
+    second: DonaMarta_39
+  - first:
+      213: -8661298238027795394
+    second: DonaMarta_40
+  - first:
+      213: 5313966640966294578
+    second: DonaMarta_41
+  - first:
+      213: 8997331891572704227
+    second: DonaMarta_42
+  - first:
+      213: 5864508639051521834
+    second: DonaMarta_43
+  - first:
+      213: 913392577197427872
+    second: DonaMarta_44
+  - first:
+      213: 8188966078416513008
+    second: DonaMarta_45
+  - first:
+      213: 2540645911602038735
+    second: DonaMarta_46
+  - first:
+      213: -978244553810156553
+    second: DonaMarta_47
+  - first:
+      213: 79829956009684777
+    second: DonaMarta_48
+  - first:
+      213: -5215163821587745752
+    second: DonaMarta_49
+  - first:
+      213: -8385238143155072866
+    second: DonaMarta_50
+  - first:
+      213: 6651373134499148415
+    second: DonaMarta_51
+  - first:
+      213: 3825869021196104253
+    second: DonaMarta_52
+  - first:
+      213: 1149190250266727349
+    second: DonaMarta_53
+  - first:
+      213: 3544795804891628439
+    second: DonaMarta_54
+  - first:
+      213: 5819706274877596557
+    second: DonaMarta_55
+  - first:
+      213: 8836526675856513110
+    second: DonaMarta_56
+  - first:
+      213: -8955437599137112721
+    second: DonaMarta_57
+  - first:
+      213: -3425539719218524416
+    second: DonaMarta_58
+  - first:
+      213: -2719683060901720261
+    second: DonaMarta_59
+  - first:
+      213: 6500341937107973979
+    second: DonaMarta_60
+  - first:
+      213: -4061148472184700577
+    second: DonaMarta_61
+  - first:
+      213: -7879192311445420057
+    second: DonaMarta_62
+  - first:
+      213: 5889068858355819735
+    second: DonaMarta_63
+  - first:
+      213: 2390887908470104112
+    second: DonaMarta_64
+  - first:
+      213: 3359197713471776059
+    second: DonaMarta_65
+  - first:
+      213: 3235421709276708756
+    second: DonaMarta_66
+  - first:
+      213: 6920961006749303497
+    second: DonaMarta_67
+  - first:
+      213: 723474485754415453
+    second: DonaMarta_68
+  - first:
+      213: 4471636300890526817
+    second: DonaMarta_69
+  - first:
+      213: 7072833728201744062
+    second: DonaMarta_70
+  - first:
+      213: 6916007855790075222
+    second: DonaMarta_71
+  - first:
+      213: -3141909584406454528
+    second: DonaMarta_72
+  - first:
+      213: 2536308900567415292
+    second: DonaMarta_73
+  - first:
+      213: -6024281957182776501
+    second: DonaMarta_74
+  - first:
+      213: 693725896018265719
+    second: DonaMarta_75
+  - first:
+      213: -6736442298518003440
+    second: DonaMarta_76
+  - first:
+      213: -7555731496661437803
+    second: DonaMarta_77
+  - first:
+      213: 9120204839382977070
+    second: DonaMarta_78
+  - first:
+      213: 3004960267029665388
+    second: DonaMarta_79
+  - first:
+      213: -7470748314542221946
+    second: DonaMarta_80
+  - first:
+      213: -2016359466062676190
+    second: DonaMarta_81
+  - first:
+      213: -5745313271416003056
+    second: DonaMarta_82
+  - first:
+      213: 1277017961041409558
+    second: DonaMarta_83
+  - first:
+      213: 2920981016134915639
+    second: DonaMarta_84
+  - first:
+      213: -8007125516746996442
+    second: DonaMarta_85
+  - first:
+      213: -3452591545581498139
+    second: DonaMarta_86
+  - first:
+      213: -4368763929019578121
+    second: DonaMarta_87
+  - first:
+      213: 6557343019139426967
+    second: DonaMarta_88
+  - first:
+      213: 4960431287312644947
+    second: DonaMarta_89
+  - first:
+      213: 131374662576855561
+    second: DonaMarta_90
+  - first:
+      213: 6657193390569033410
+    second: DonaMarta_91
+  - first:
+      213: 5571000694012679534
+    second: DonaMarta_92
+  - first:
+      213: -3189622136876528625
+    second: DonaMarta_93
+  - first:
+      213: -8095351651218439088
+    second: DonaMarta_94
+  - first:
+      213: -9050640088919543206
+    second: DonaMarta_95
+  - first:
+      213: 8258934885012975873
+    second: DonaMarta_96
+  - first:
+      213: -3695820890999474885
+    second: DonaMarta_97
+  - first:
+      213: 8052988491284904179
+    second: DonaMarta_98
+  - first:
+      213: -2538665144849118078
+    second: DonaMarta_99
+  - first:
+      213: 8993647501873637688
+    second: DonaMarta_100
+  - first:
+      213: -8239685408297378737
+    second: DonaMarta_101
+  - first:
+      213: -5982412009694708503
+    second: DonaMarta_102
+  - first:
+      213: 652436736220295147
+    second: DonaMarta_103
+  - first:
+      213: 8109029536212924665
+    second: DonaMarta_104
+  - first:
+      213: -6369126906801309517
+    second: DonaMarta_105
+  - first:
+      213: -6630205327915563603
+    second: DonaMarta_106
+  - first:
+      213: -3803853086746244947
+    second: DonaMarta_107
+  - first:
+      213: 3593169065814291921
+    second: DonaMarta_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DonaMarta_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c74ad34232f494ebfc32ad54feb0f7
+      internalID: -1067579618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f977bdc869f34eb4887d75f65fd2de71
+      internalID: -1473016128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Down_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33038d287e3cfc43912f4f84ea81bd1
+      internalID: -1506698936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Down_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b0dddb910e6ee340bf4d44f249124cc
+      internalID: -88430605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581889376dea09d4f851f4c5277a9f7e
+      internalID: -925412570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64868ae2d69201c4fa9ebf47fe08ffff
+      internalID: 1417344103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Left_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4b7d6441e422b4684c4d459d1d3693
+      internalID: 1044525067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Left_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc855d38e03638147a99fec2ad1ba496
+      internalID: -523518228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3f20ad105ccef4d9e372d8a96fbaa6
+      internalID: -1103470239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167126e8c27121540b24511b7415eb3c
+      internalID: 198512798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Right_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4323695a37686a94084517cd1482ef31
+      internalID: -1753440978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Right_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58523b55c9755f42a58376d7464e7b6
+      internalID: 1604878033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75c8a9041487c6840b4c605da22fd7fb
+      internalID: 1969432256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d5346d76a9119e43a951a325d251897
+      internalID: -99321300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Up_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389ded1f71fe3f14eb278c45faf16ffb
+      internalID: 243965401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DonaMarta_Up_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 735957b9cd1f05048aca52346881aab8
+      internalID: -1162368863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c7fd801fbcf360240a8c6c3a1c632496
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DonaMarta_0: -1310750489852212317
+      DonaMarta_1: 5053844545694677892
+      DonaMarta_10: 3220308258834770897
+      DonaMarta_100: 8993647501873637688
+      DonaMarta_101: -8239685408297378737
+      DonaMarta_102: -5982412009694708503
+      DonaMarta_103: 652436736220295147
+      DonaMarta_104: 8109029536212924665
+      DonaMarta_105: -6369126906801309517
+      DonaMarta_106: -6630205327915563603
+      DonaMarta_107: -3803853086746244947
+      DonaMarta_108: 3593169065814291921
+      DonaMarta_11: 2999817318945663263
+      DonaMarta_12: 8557595589414697814
+      DonaMarta_13: -8712586494627481656
+      DonaMarta_14: 6573445637764249282
+      DonaMarta_15: 4939029187433094075
+      DonaMarta_16: 1854647302770232724
+      DonaMarta_17: -668495575679006890
+      DonaMarta_18: -3232065163817905261
+      DonaMarta_19: -2482177787626734148
+      DonaMarta_2: -7726009857981059517
+      DonaMarta_20: -3512091826472280895
+      DonaMarta_21: 1224387469432689816
+      DonaMarta_22: 3204822109872385036
+      DonaMarta_23: -3134388589404177304
+      DonaMarta_24: -2105925328335589000
+      DonaMarta_25: -3218116648377723711
+      DonaMarta_26: -5459018244857485118
+      DonaMarta_27: 2587690655198098879
+      DonaMarta_28: 8052030766659193459
+      DonaMarta_29: 6344066226331173802
+      DonaMarta_3: 1236850219438820660
+      DonaMarta_30: -7460592776434831891
+      DonaMarta_31: 1599156997258454768
+      DonaMarta_32: 2384126955969627411
+      DonaMarta_33: -3921169691049026726
+      DonaMarta_34: 8123151095815363029
+      DonaMarta_35: -2253642593117355569
+      DonaMarta_36: -7074847630517953368
+      DonaMarta_37: -4164638655010547021
+      DonaMarta_38: 2819012429799548160
+      DonaMarta_39: -7446696575545918283
+      DonaMarta_4: 518874085524939416
+      DonaMarta_40: -8661298238027795394
+      DonaMarta_41: 5313966640966294578
+      DonaMarta_42: 8997331891572704227
+      DonaMarta_43: 5864508639051521834
+      DonaMarta_44: 913392577197427872
+      DonaMarta_45: 8188966078416513008
+      DonaMarta_46: 2540645911602038735
+      DonaMarta_47: -978244553810156553
+      DonaMarta_48: 79829956009684777
+      DonaMarta_49: -5215163821587745752
+      DonaMarta_5: 213238156179972211
+      DonaMarta_50: -8385238143155072866
+      DonaMarta_51: 6651373134499148415
+      DonaMarta_52: 3825869021196104253
+      DonaMarta_53: 1149190250266727349
+      DonaMarta_54: 3544795804891628439
+      DonaMarta_55: 5819706274877596557
+      DonaMarta_56: 8836526675856513110
+      DonaMarta_57: -8955437599137112721
+      DonaMarta_58: -3425539719218524416
+      DonaMarta_59: -2719683060901720261
+      DonaMarta_6: 4273256492245441875
+      DonaMarta_60: 6500341937107973979
+      DonaMarta_61: -4061148472184700577
+      DonaMarta_62: -7879192311445420057
+      DonaMarta_63: 5889068858355819735
+      DonaMarta_64: 2390887908470104112
+      DonaMarta_65: 3359197713471776059
+      DonaMarta_66: 3235421709276708756
+      DonaMarta_67: 6920961006749303497
+      DonaMarta_68: 723474485754415453
+      DonaMarta_69: 4471636300890526817
+      DonaMarta_7: -2481332714588857421
+      DonaMarta_70: 7072833728201744062
+      DonaMarta_71: 6916007855790075222
+      DonaMarta_72: -3141909584406454528
+      DonaMarta_73: 2536308900567415292
+      DonaMarta_74: -6024281957182776501
+      DonaMarta_75: 693725896018265719
+      DonaMarta_76: -6736442298518003440
+      DonaMarta_77: -7555731496661437803
+      DonaMarta_78: 9120204839382977070
+      DonaMarta_79: 3004960267029665388
+      DonaMarta_8: -3470566372498885044
+      DonaMarta_80: -7470748314542221946
+      DonaMarta_81: -2016359466062676190
+      DonaMarta_82: -5745313271416003056
+      DonaMarta_83: 1277017961041409558
+      DonaMarta_84: 2920981016134915639
+      DonaMarta_85: -8007125516746996442
+      DonaMarta_86: -3452591545581498139
+      DonaMarta_87: -4368763929019578121
+      DonaMarta_88: 6557343019139426967
+      DonaMarta_89: 4960431287312644947
+      DonaMarta_9: 7927376204339414980
+      DonaMarta_90: 131374662576855561
+      DonaMarta_91: 6657193390569033410
+      DonaMarta_92: 5571000694012679534
+      DonaMarta_93: -3189622136876528625
+      DonaMarta_94: -8095351651218439088
+      DonaMarta_95: -9050640088919543206
+      DonaMarta_96: 8258934885012975873
+      DonaMarta_97: -3695820890999474885
+      DonaMarta_98: 8052988491284904179
+      DonaMarta_99: -2538665144849118078
+      DonaMarta_Down_0: -1067579618
+      DonaMarta_Down_1: -1473016128
+      DonaMarta_Down_2: -1506698936
+      DonaMarta_Down_3: -88430605
+      DonaMarta_Left_0: -925412570
+      DonaMarta_Left_1: 1417344103
+      DonaMarta_Left_2: 1044525067
+      DonaMarta_Left_3: -523518228
+      DonaMarta_Right_0: -1103470239
+      DonaMarta_Right_1: 198512798
+      DonaMarta_Right_2: -1753440978
+      DonaMarta_Right_3: 1604878033
+      DonaMarta_Up_0: 1969432256
+      DonaMarta_Up_1: -99321300
+      DonaMarta_Up_2: 243965401
+      DonaMarta_Up_3: -1162368863
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

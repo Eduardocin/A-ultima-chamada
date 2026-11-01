@@ -174,5 +174,5 @@ MonoBehaviour:
   dialogueController: {fileID: 0}
   noCluesDialogue: {fileID: 11400000, guid: b7669e86cbae3ea4e9a909587771c0ea, type: 2}
   partialDialogue: {fileID: 11400000, guid: 6283d000c1849c841b42455a0a4f7b42, type: 2}
-  readyDialogue: {fileID: 11400000, guid: 2108f6dd4b93eb243983ddf6e36bb3b8, type: 2}
+  readyDialogue: {fileID: 11400000, guid: 40aa1e88a55f9094c93fd16a02334307, type: 2}
   recoveredDialogue: {fileID: 11400000, guid: 150842e71dfb4c14c99c3c32141d65c5, type: 2}

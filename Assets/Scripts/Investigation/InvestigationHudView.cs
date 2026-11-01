@@ -9,8 +9,9 @@ namespace UltimaChamada.Investigation
         [SerializeField] private ClueData[] clues = System.Array.Empty<ClueData>();
         [SerializeField] private MemoryData memory;
         [SerializeField] private TMPro.TMP_Text label;
+        [SerializeField] private string recoveredObjective;
 
-        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory)
+        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory, string recoveredObjective = null)
         {
             var text = new StringBuilder();
             var found = 0;
@@ -21,10 +22,14 @@ namespace UltimaChamada.Investigation
             if (memory != null)
             {
                 var status = state.IsRecovered(memory) ? "recuperada"
-                    : state.CanReconstruct(memory) ? "pronta para reconstruir" : "bloqueada";
+                    : !state.IsDiscovered(memory) ? "não descoberta"
+                    : state.CanReconstruct(memory) ? "pronta para reconstruir" : "descoberta";
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
-                text.Append("\n\n").Append(InvestigationObjective.Text(
-                    state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory)));
+                var objective = state.IsRecovered(memory) && !string.IsNullOrWhiteSpace(recoveredObjective)
+                    ? recoveredObjective
+                    : InvestigationObjective.Text(state.CountFound(memory), memory.RequiredClues.Count,
+                        state.IsRecovered(memory), state.IsDiscovered(memory));
+                text.Append("\n\n").Append(objective);
             }
             return text.ToString();
         }
@@ -42,7 +47,7 @@ namespace UltimaChamada.Investigation
 
         private void Refresh()
         {
-            if (state != null && label != null) label.text = Format(state, clues, memory);
+            if (state != null && label != null) label.text = Format(state, clues, memory, recoveredObjective);
         }
     }
 }

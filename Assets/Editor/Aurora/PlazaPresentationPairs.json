@@ -103,6 +103,14 @@
     {
       "before": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
       "after": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStallAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Vegetation/PlazaFlowerUrnAfter.png"
+    },
+    {
+      "before": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Vegetation/PlazaFlowerPlanterAfter.png"
     }
   ],
   "tints": [

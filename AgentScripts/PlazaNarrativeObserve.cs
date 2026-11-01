@@ -51,6 +51,7 @@ public static class PlazaNarrativeObserve
         var plaza = Plaza();
         var state = plaza.GetComponentInChildren<InvestigationState>();
         var memory = AssetDatabase.LoadAssetAtPath<MemoryData>("Assets/ScriptableObjects/Investigation/Memory_friendship.asset");
+        state.DiscoverMemory(memory);
         foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
         if (!state.TryReconstruct(memory, "caio")) throw new InvalidOperationException("Recovery failed");
         return Snapshot("smoke-after");

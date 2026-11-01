@@ -10,7 +10,7 @@
 
 **Spec:** [S01 — Fundação jogável](../../specs/sprint-01-foundation.md), aprovada pelo usuário em 2026-10-15. Leia também `AGENTS.md` na raiz.
 
-Status do plano: tarefa 1 autorizada pelo usuário em 2026-10-15 e concluída por execução nativa. Tarefas 2 a 6 permanecem pendentes. Caminhos abaixo são relativos à raiz do repositório. Evidências: `docs/sprints/sprint-01-task-01-progress.md`.
+Status do plano: tarefas 1 a 5 autorizadas e implementadas por execução nativa. Foundation integrada e revisão independente sem achados. Regressão final: 17/17 EditMode + 100/100 PlayMode; UI inspecionada nas duas resoluções. Tarefa 6 (roteiro humano e aceite da equipe) permanece pendente. Evidências em `docs/sprints/sprint-01-task-0{1,2,3,4,5}-progress.md`.
 
 ## Global Constraints
 
@@ -40,12 +40,12 @@ Status do plano: tarefa 1 autorizada pelo usuário em 2026-10-15 e concluída po
 - Movimento padrão de 3 unidades/s e alcance padrão de 1,25 unidade, ambos configuráveis. Tolerâncias de teste: velocidade `0,001`, distância de física `0,05` unidade. Estes são valores de partida do plano, não requisitos de balanceamento do produto.
 - Física do player: Rigidbody2D dinâmico, gravidade zero, rotação Z congelada, interpolação e detecção contínua. Atualizar velocidade em FixedUpdate e zerá-la imediatamente ao bloquear controles.
 - Câmera sem suavização nesta sprint: acompanhar XY em LateUpdate com profundidade inicial preservada, alvo interpolado e offset XY configurável.
-- Alcance usa a menor distância entre InteractionPoint e o collider do candidato, incluindo o limite. Deduplicar por componente interativo; em empate manter o alvo atual válido, depois usar InstanceID como desempate estável durante a sessão.
+- Alcance usa a menor distância entre InteractionPoint e o collider do candidato, incluindo o limite. Deduplicar por componente interativo; em empate manter o alvo atual válido, depois usar EntityId como desempate estável durante a sessão (GetInstanceID é obsoleto com erro neste Editor). Triggers seguem queriesHitTriggers, conforme ADR-002 aprovada; a implementação preserva essa configuração.
 - uGUI com Canvas Scaler (referência 1920×1080), texto dinâmico com quebra de linha e painel capaz de acomodar as falas do protótipo. A resolução é uma referência de layout desta cena, não uma definição da plataforma final.
 
 ## Estrutura e contratos
 
-Um assembly runtime `Assets/Scripts/UltimaChamada.Runtime.asmdef` referencia Input System e uGUI. Testes usam `UltimaChamada.EditMode.Tests` e `UltimaChamada.PlayMode.Tests`, com referência ao runtime e Test Framework; os de entrada também referenciam a infraestrutura de testes do Input System disponível no pacote instalado. Não alterar os assemblies do template.
+Um assembly runtime `Assets/Scripts/UltimaChamada.Runtime.asmdef` referencia Input System, uGUI e TextMeshPro já instalado. Testes usam `UltimaChamada.EditMode.Tests` e `UltimaChamada.PlayMode.Tests`, com referência ao runtime e Test Framework; os de entrada também referenciam a infraestrutura de testes do Input System disponível no pacote instalado. Não alterar os assemblies do template.
 
 | Área | Arquivos a criar | Responsabilidade |
 | --- | --- | --- |
@@ -88,17 +88,21 @@ Em cada tarefa de código, escrever os testes antes da implementação, executar
 
 ### Tarefa 2 — Câmera ortográfica (S01-02 / S01-CAM)
 
+Detalhamento autorizado: [plano da tarefa 2](2026-10-15-sprint-01-task-02-camera.md). Implementação validada com seis testes PlayMode; [evidências](../../sprints/sprint-01-task-02-progress.md). Aceite visual na tarefa 5.
+
 **Files:** criar `Assets/Scripts/Camera/CameraFollow.cs` e `Assets/Tests/PlayMode/CameraFollowTests.cs`.
 
 **Interfaces:** consome Transform do player; produz `CameraFollow : MonoBehaviour` com `void SetTarget(Transform target)`, offset XY serializado e acompanhamento em LateUpdate. Captura Z inicial em Awake; alvo ausente não altera posição nem lança exceção.
 
-- [ ] Escrever `FollowsXYAndPreservesInitialZ`: câmera em Z=-10, alvo muda para (4,3); após atualização, XY corresponde ao alvo+offset e Z continua -10. `MissingTargetKeepsCameraPosition` exige posição preservada.
-- [ ] Executar a fixture e confirmar falha antes da implementação.
-- [ ] Implementar CameraFollow sem zoom ou dependência nova.
-- [ ] Executar a fixture e verificar todos os testes aprovados. O julgamento visual de tremor ocorre na tarefa 5.
-- [ ] Revisar e versionar seletivamente os arquivos da tarefa: `feat: add foundation camera follow`.
+- [x] Escrever `FollowsXYAndPreservesInitialZ`: câmera em Z=-10, alvo muda para (4,3); após atualização, XY corresponde ao alvo+offset e Z continua -10. `MissingTargetKeepsCameraPosition` exige posição preservada.
+- [x] Executar a fixture e confirmar falha antes da implementação.
+- [x] Implementar CameraFollow sem zoom ou dependência nova.
+- [x] Executar a fixture e verificar todos os testes aprovados. O julgamento visual de tremor ocorre na tarefa 5.
+- [x] Revisar e versionar seletivamente os arquivos da tarefa: `feat: add foundation camera follow`.
 
 ### Tarefa 3 — Interação comum e prompt (S01-03 / S01-INT)
+
+Detalhamento autorizado: [plano da tarefa 3](2026-10-15-sprint-01-task-03-interaction.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-03-progress.md). Integração NPC/diálogo e Foundation nas tarefas 4/5.
 
 **Files:** criar os arquivos de Interaction e InteractionPromptView da tabela; criar `Assets/Tests/PlayMode/PlayerInteractionTests.cs`; modificar `FoundationInputRouter.cs`.
 
@@ -109,14 +113,16 @@ Em cada tarefa de código, escrever os testes antes da implementação, executar
 - Produz `InspectableObject : MonoBehaviour, IInteractable`, com alternância de cor observável em cada Interact e texto `Examinar objeto`.
 - Roteador consome `PlayerInteraction.TryInteract()` uma vez por evento de E.
 
-- [ ] Escrever `SelectsClosestInRange`, `IncludesRangeBoundary`, `NoTargetDoesNothing`, `EqualDistanceKeepsCurrentTarget` e `MultipleCollidersInteractOnce`: verificar alvo escolhido, retorno e contagem exata de chamadas em dublês de interação.
-- [ ] Escrever `DestroyedOrDisabledTargetIsIgnored` e `PromptTracksAvailability`: remover/desabilitar alvo depois da seleção, pressionar E e exigir zero chamadas, ausência de exceção e prompt oculto; reativar exige redetecção.
-- [ ] Executar os testes e confirmar falha; implementar consulta de colliders 2D, deduplicação, escolha estável, revalidação e prompt. Não impor limite silencioso de candidatos de um buffer fixo.
-- [ ] Conectar roteador à interação e estender FoundationInputTests: manter E não repete a mudança de cor; uma segunda pressão gera a segunda chamada.
-- [ ] Executar PlayerInteractionTests e FoundationInputTests; exigir todos aprovados.
-- [ ] Revisar e versionar seletivamente: `feat: add shared world interaction`.
+- [x] Escrever `SelectsClosestInRange`, `IncludesRangeBoundary`, `NoTargetDoesNothing`, `EqualDistanceKeepsCurrentTarget` e `MultipleCollidersInteractOnce`: verificar alvo escolhido, retorno e contagem exata de chamadas em dublês de interação.
+- [x] Escrever `DestroyedOrDisabledTargetIsIgnored` e `PromptTracksAvailability`: remover/desabilitar alvo depois da seleção, pressionar E e exigir zero chamadas, ausência de exceção e prompt oculto; reativar exige redetecção.
+- [x] Executar os testes e confirmar falha; implementar consulta de colliders 2D, deduplicação, escolha estável, revalidação e prompt. Não impor limite silencioso de candidatos de um buffer fixo.
+- [x] Conectar roteador à interação e estender FoundationInputTests: manter E não repete a mudança de cor; uma segunda pressão gera a segunda chamada.
+- [x] Executar PlayerInteractionTests e FoundationInputTests; exigir todos aprovados.
+- [x] Revisar e versionar seletivamente: `feat: add shared world interaction`.
 
 ### Tarefa 4 — Conversa e controle exclusivo da entrada (S01-04 / S01-DIA)
+
+Detalhamento autorizado: [plano da tarefa 4](2026-10-15-sprint-01-task-04-dialogue.md). Componentes implementados e testados; [evidências](../../sprints/sprint-01-task-04-progress.md). Revisão independente final concluída sem achados; montagem e aceite visual na tarefa 5.
 
 **Files:** criar os arquivos de Dialogue, NPC e DialogueView da tabela; criar `Assets/Tests/EditMode/DialogueControllerTests.cs` e `Assets/Tests/PlayMode/DialogueInputRoutingTests.cs`; modificar `FoundationInputRouter.cs`.
 
@@ -127,26 +133,28 @@ Em cada tarefa de código, escrever os testes antes da implementação, executar
 - Produz `NpcInteractable : MonoBehaviour, IInteractable`: referências a DialogueData e DialogueController; indisponível sem conteúdo/controlador válido ou com sessão já aberta; prompt `Conversar`.
 - Roteador consome IsOpen: se estava aberto no início de E, chama Advance; senão chama TryInteract. Cancel fecha somente a sessão ativa. OpenChanged bloqueia/libera PlayerMovement e PlayerInteraction; ao habilitar o roteador, sincronizar com o estado atual. Ao desabilitar, remover assinaturas e liberar controles.
 
-- [ ] Escrever testes com falas `Primeira`, `Segunda`: abrir mostra Primeira; Advance mostra Segunda; novo Advance fecha; reabrir começa em Primeira. Assert de Speaker, IsOpen, eventos e dados originais inalterados.
-- [ ] Escrever `EmptyDialogueDoesNotLock`, `CloseIsIdempotent`, `DisableReleasesControls`: entradas inválidas retornam false, fechamento repetido não duplica evento e desabilitação restaura movimento/interação.
-- [ ] Escrever testes de integração com teclado virtual: E que abre não avança; E mantido não repete; novo E avança uma fala; movimento/objeto ficam bloqueados; Escape fecha sem interagir; conclusão e cancelamento permitem mover novamente, inclusive com tecla de movimento ainda mantida.
-- [ ] Executar e confirmar falhas; implementar conteúdo, sessão, NPC, view e despacho exclusivo. Encerrar a sessão antes de remover ligações necessárias à liberação de controles.
-- [ ] Executar DialogueControllerTests, DialogueInputRoutingTests e as fixtures de entrada/interação anteriores; exigir aprovação de todos e ausência de exceções.
-- [ ] Revisar e versionar seletivamente: `feat: add basic npc dialogue`.
+- [x] Escrever testes com falas `Primeira`, `Segunda`: abrir mostra Primeira; Advance mostra Segunda; novo Advance fecha; reabrir começa em Primeira. Assert de Speaker, IsOpen, eventos e dados originais inalterados.
+- [x] Escrever `EmptyDialogueDoesNotLock`, `CloseIsIdempotent`, `DisableReleasesControls`: entradas inválidas retornam false, fechamento repetido não duplica evento e desabilitação restaura movimento/interação.
+- [x] Escrever testes de integração com teclado virtual: E que abre não avança; E mantido não repete; novo E avança uma fala; movimento/objeto ficam bloqueados; Escape fecha sem interagir; conclusão e cancelamento permitem mover novamente, inclusive com tecla de movimento ainda mantida.
+- [x] Executar e confirmar falhas; implementar conteúdo, sessão, NPC, view e despacho exclusivo. Encerrar a sessão antes de remover ligações necessárias à liberação de controles.
+- [x] Executar DialogueControllerTests, DialogueInputRoutingTests e as fixtures de entrada/interação anteriores; exigir aprovação de todos e ausência de exceções.
+- [x] Revisar e versionar seletivamente: `feat: add basic npc dialogue`.
 
 ### Tarefa 5 — Cena e prefabs integrados (S01-05 / S01-INTG)
+
+Detalhamento autorizado: [plano da tarefa 5](2026-10-15-sprint-01-task-05-foundation-scene.md). Implementado em 6ff1a9e/f258c6f; [evidências](../../sprints/sprint-01-task-05-progress.md). Revisão independente concluída sem achados; aceite humano na tarefa 6.
 
 **Files:** criar cena, três prefabs e CaioFoundation.asset da tabela; criar `Assets/Tests/PlayMode/FoundationSceneTests.cs`. Criar assets visuais placeholder somente se necessários, em `Assets/Art/Placeholders/`. Modificar README com instruções reais de abertura da cena.
 
 **Interfaces:** consome os componentes anteriores por referências serializadas; produz Foundation aberta diretamente no Editor. Testes carregam a cena pelo caminho com suporte de teste do Editor; não é necessário alterar Build Settings nem criar fluxo de build nesta sprint.
 
-- [ ] Escrever FoundationSceneTests: carregar a cena, localizar um player/câmera, validar referências dos componentes e verificar NPC/objeto e Canvas ativos. Confirmar falha pela ausência da cena antes da montagem.
-- [ ] Criar pelo Editor uma cena com chão, limites e obstáculo central, câmera ortográfica, player, NPC e objeto. Configurar ponto/alcance/layers, input, roteador e ligações de UI; salvar prefabs e instâncias sem referências cruzadas inválidas.
-- [ ] Criar três falas para Caio: `Tenho a sensação de que deveria estar esperando alguém.`, `Esta praça parece guardar uma lembrança.`, `Talvez eu consiga entender isso depois.` Não registrar pistas nem memórias.
-- [ ] Configurar Canvas, prompt e diálogo com nomes/textos em português, instruções `WASD / Setas: mover | E: interagir` e `E: continuar | Esc: fechar` no diálogo. Exibir texto completo sem clipping em 1920×1080 e 1280×720 na Game View.
-- [ ] Adicionar testes `ReloadResetsTransientState` e `EnableDisableDoesNotDuplicateInput`: conversar/alterar objeto, recarregar, exigir diálogo fechado, cor inicial e próxima conversa na primeira fala; alternar habilitação do roteador e exigir uma chamada por E.
-- [ ] Executar FoundationSceneTests e suíte PlayMode; percorrer a cena, observar estabilidade da câmera e verificar referências/Console. Corrigir falhas e repetir somente as verificações afetadas.
-- [ ] Revisar assets e `.meta`, atualizar README e versionar seletivamente: `feat: integrate foundation test scene`.
+- [x] Escrever FoundationSceneTests: carregar a cena, localizar um player/câmera, validar referências dos componentes e verificar NPC/objeto e Canvas ativos. Confirmar falha pela ausência da cena antes da montagem.
+- [x] Criar pelo Editor uma cena com chão, limites e obstáculo central, câmera ortográfica, player, NPC e objeto. Configurar ponto/alcance/layers, input, roteador e ligações de UI; salvar prefabs e instâncias sem referências cruzadas inválidas.
+- [x] Criar três falas para Caio: `Tenho a sensação de que deveria estar esperando alguém.`, `Esta praça parece guardar uma lembrança.`, `Talvez eu consiga entender isso depois.` Não registrar pistas nem memórias.
+- [x] Configurar Canvas, prompt e diálogo com nomes/textos em português, instruções `WASD / Setas: mover | E: interagir` e `E: continuar | Esc: fechar` no diálogo. Exibir texto completo sem clipping em 1920×1080 e 1280×720 na Game View.
+- [x] Adicionar testes `ReloadResetsTransientState` e `EnableDisableDoesNotDuplicateInput`: conversar/alterar objeto, recarregar, exigir diálogo fechado, cor inicial e próxima conversa na primeira fala; alternar habilitação do roteador e exigir uma chamada por E.
+- [x] Executar FoundationSceneTests e suíte PlayMode; percorrer a cena, observar estabilidade da câmera e verificar referências/Console. Corrigir falhas e repetir somente as verificações afetadas.
+- [x] Revisar assets e `.meta`, atualizar README e versionar seletivamente: `feat: integrate foundation test scene`.
 
 ### Tarefa 6 — Aceite e evidências (S01-06 / todos)
 

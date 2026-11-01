@@ -1,0 +1,3081 @@
+{
+  "date": "2026-10-27",
+  "editor": "6000.5.9f1",
+  "branch": "codex/s2-fe-01-memory-pickup",
+  "base": "b0d32e791c68d8616aae36dedaafc4545ed116f4",
+  "revision": "uncommitted working tree",
+  "results": {
+    "baseline_state": {
+      "Summary": {
+        "Total": 6,
+        "Passed": 6,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0162334,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.0042456,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0006333,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0004885,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.000487,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0006261,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 4.71,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: InvestigationStateTests",
+      "success": true,
+      "result": null
+    },
+    "red_state": {
+      "Summary": {
+        "Total": 8,
+        "Passed": 6,
+        "Failed": 2,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.AllCluesWithoutFragmentCannotReconstruct",
+          "Status": "Failed",
+          "Duration": 0.0195228,
+          "Message": "  Expected: False\n  But was:  True\n",
+          "StackTrace": "at UltimaChamada.Tests.InvestigationStateTests.AllCluesWithoutFragmentCannotReconstruct () [0x00024] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/InvestigationStateTests.cs:113\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0052254,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentDiscoveryIsDistinctFromCluesAndRecovery",
+          "Status": "Failed",
+          "Duration": 0.0021696,
+          "Message": "  S2-FE-01 discovery contract is missing.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.InvestigationStateTests.FragmentDiscoveryIsDistinctFromCluesAndRecovery () [0x0001b] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/InvestigationStateTests.cs:98\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.001519,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0003146,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0002698,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.0002076,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0004013,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 3.99,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: InvestigationStateTests",
+      "success": true,
+      "result": null
+    },
+    "red_pickup": {
+      "status": "completed",
+      "duration": 0.07,
+      "summary": {
+        "total": 9,
+        "passed": 0,
+        "failed": 9,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InteractionDiscoversWithoutRecoveringOrAddingClue",
+          "Status": "Failed",
+          "Duration": 0.0048187,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InvalidDialogueOrMemoryDoesNotConsumeFragment",
+          "Status": "Failed",
+          "Duration": 0.0004821,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"memory\")",
+          "Status": "Failed",
+          "Duration": 0.0010521,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"state\")",
+          "Status": "Failed",
+          "Duration": 0.0005134,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"pickupDialogue\")",
+          "Status": "Failed",
+          "Duration": 0.0004784,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"dialogueController\")",
+          "Status": "Failed",
+          "Duration": 0.0003777,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"spriteRenderer\")",
+          "Status": "Failed",
+          "Duration": 0.0003364,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.OpenDialogueDoesNotConsumeFragment",
+          "Status": "Failed",
+          "Duration": 0.0003682,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.ReenabledOrDuplicatePickupCannotCollectAgain",
+          "Status": "Failed",
+          "Duration": 0.0003754,
+          "Message": "SetUp :   S2-FE-01 requires its own MemoryPickup component.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.Setup () [0x00199] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:50\n"
+        }
+      ]
+    },
+    "green_state": {
+      "Summary": {
+        "Total": 9,
+        "Passed": 9,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.AllCluesWithoutFragmentCannotReconstruct",
+          "Status": "Passed",
+          "Duration": 0.0097777,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0037143,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentDiscoveryIsDistinctFromCluesAndRecovery",
+          "Status": "Passed",
+          "Duration": 0.0008712,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.0031736,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0003742,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidMemoriesAreRejectedWithoutEvents",
+          "Status": "Passed",
+          "Duration": 0.0005067,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0002446,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.0002905,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0004021,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 5.26,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: InvestigationStateTests",
+      "success": true,
+      "result": null
+    },
+    "green_pickup": {
+      "status": "completed",
+      "duration": 0.07,
+      "summary": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InteractionDiscoversWithoutRecoveringOrAddingClue",
+          "Status": "Passed",
+          "Duration": 0.0087884,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InvalidDialogueOrMemoryDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0005784,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"memory\")",
+          "Status": "Passed",
+          "Duration": 0.0022386,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"state\")",
+          "Status": "Passed",
+          "Duration": 0.0005026,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"pickupDialogue\")",
+          "Status": "Passed",
+          "Duration": 0.0004079,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0003634,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"spriteRenderer\")",
+          "Status": "Passed",
+          "Duration": 0.0003924,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.OpenDialogueDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0005337,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.ReenabledOrDuplicatePickupCannotCollectAgain",
+          "Status": "Passed",
+          "Duration": 0.0016234,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "red_presentation": {
+      "Summary": {
+        "Total": 11,
+        "Passed": 9,
+        "Failed": 2,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.AllCluesWithoutFragmentCannotReconstruct",
+          "Status": "Passed",
+          "Duration": 0.0192642,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0031907,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentDiscoveryIsDistinctFromCluesAndRecovery",
+          "Status": "Passed",
+          "Duration": 0.0007308,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentFeedbackNamesMemoryAndHudShowsDiscovery",
+          "Status": "Failed",
+          "Duration": 0.0060997,
+          "Message": "  Fragment feedback must be separate from recovery.\n  Expected: not null\n  But was:  null\n",
+          "StackTrace": "at UltimaChamada.Tests.InvestigationStateTests.FragmentFeedbackNamesMemoryAndHudShowsDiscovery () [0x00014] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/InvestigationStateTests.cs:160\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudAndNpcRequireFragmentEvenWhenAllCluesWereFound",
+          "Status": "Failed",
+          "Duration": 0.0029119,
+          "Message": "  Expected: NoClues\n  But was:  Ready\n",
+          "StackTrace": "at UltimaChamada.Tests.InvestigationStateTests.HudAndNpcRequireFragmentEvenWhenAllCluesWereFound () [0x00075] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/EditMode/InvestigationStateTests.cs:147\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.0015,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0003084,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidMemoriesAreRejectedWithoutEvents",
+          "Status": "Passed",
+          "Duration": 0.0002609,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0002076,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.0002381,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0003141,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 4.51,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: InvestigationStateTests",
+      "success": true,
+      "result": null
+    },
+    "red_feedback": {
+      "status": "completed",
+      "duration": 0.06,
+      "summary": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.PickupPublishesVisibleFragmentFeedback",
+          "Status": "Failed",
+          "Duration": 0.0208495,
+          "Message": "  Expected: True\n  But was:  False\n",
+          "StackTrace": "at UltimaChamada.Tests.MemoryPickupTests.PickupPublishesVisibleFragmentFeedback () [0x000d2] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/MemoryPickupTests.cs:113\n"
+        }
+      ]
+    },
+    "green_feedback": {
+      "status": "completed",
+      "duration": 0.08,
+      "summary": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InteractionDiscoversWithoutRecoveringOrAddingClue",
+          "Status": "Passed",
+          "Duration": 0.0104836,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InvalidDialogueOrMemoryDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0006098,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"memory\")",
+          "Status": "Passed",
+          "Duration": 0.001357,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"state\")",
+          "Status": "Passed",
+          "Duration": 0.0004078,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"pickupDialogue\")",
+          "Status": "Passed",
+          "Duration": 0.0003079,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0002938,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"spriteRenderer\")",
+          "Status": "Passed",
+          "Duration": 0.0004153,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.OpenDialogueDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0004822,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.PickupPublishesVisibleFragmentFeedback",
+          "Status": "Passed",
+          "Duration": 0.0032226,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.ReenabledOrDuplicatePickupCannotCollectAgain",
+          "Status": "Passed",
+          "Duration": 0.0012117,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "red_integration": {
+      "status": "completed",
+      "duration": 0.52,
+      "summary": {
+        "total": 1,
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FragmentAndTwoCluesRecoverOnlyThroughCaio",
+          "Status": "Failed",
+          "Duration": 0.4776703,
+          "Message": "SetUp :   Expected: 2\n  But was:  3\n",
+          "StackTrace": "at UltimaChamada.Tests.InvestigationFlowTests+<Setup>d__13.MoveNext () [0x000ed] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/InvestigationFlowTests.cs:45\nat UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/EnumeratorHelper.cs:35\nat UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:155\n"
+        }
+      ]
+    },
+    "integration_before_lfs": {
+      "status": "completed",
+      "duration": 4.49,
+      "summary": {
+        "total": 4,
+        "passed": 3,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.ClueIsNotRegisteredWhileAnotherDialogueIsOpen",
+          "Status": "Passed",
+          "Duration": 0.6155199,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery",
+          "Status": "Passed",
+          "Duration": 1.1138902,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FragmentAndTwoCluesRecoverOnlyThroughCaio",
+          "Status": "Passed",
+          "Duration": 2.2021569,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FullPlazaLoopRecoversTheMemoryAndOpensTheGate",
+          "Status": "Failed",
+          "Duration": 0.4959245,
+          "Message": "System.NullReferenceException : Object reference not set to an instance of an object",
+          "StackTrace": "  at UltimaChamada.Tests.InvestigationFlowTests+<FullPlazaLoopRecoversTheMemoryAndOpensTheGate>d__21.MoveNext () [0x00080] in /home/fmn/cc/2026_1/jogos_digitais/A-ultima-chamada/Assets/Tests/PlayMode/InvestigationFlowTests.cs:114 \n  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@773a3a4953ad/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44 "
+        }
+      ]
+    },
+    "final_edit": {
+      "Summary": {
+        "Total": 56,
+        "Passed": 56,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.OversizedViewportCentersOnlyTheOverflowingAxis",
+          "Status": "Passed",
+          "Duration": 0.0002997,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(-30.0f,0.0f,1.777778f,-2.4f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0002984,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(30.0f,0.0f,1.777778f,2.4f,0.0f)",
+          "Status": "Passed",
+          "Duration": 6.09e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(0.0f,30.0f,1.777778f,0.0f,2.6f)",
+          "Status": "Passed",
+          "Duration": 3.31e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(0.0f,-30.0f,1.777778f,0.0f,-2.6f)",
+          "Status": "Passed",
+          "Duration": 3.22e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(30.0f,30.0f,1.333333f,4.8f,2.6f)",
+          "Status": "Passed",
+          "Duration": 3.25e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(-30.0f,-30.0f,1.333333f,-4.8f,-2.6f)",
+          "Status": "Passed",
+          "Duration": 3.06e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraRoomBoundsTests.ViewportFitsRoom(1.0f,1.0f,1.333333f,1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 2.77e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.CloseIsIdempotentAndClosedAdvanceDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.001235,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(0)",
+          "Status": "Passed",
+          "Duration": 0.0005926,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(1)",
+          "Status": "Passed",
+          "Duration": 0.0001461,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(2)",
+          "Status": "Passed",
+          "Duration": 0.0001333,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(3)",
+          "Status": "Passed",
+          "Duration": 0.000123,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.EmptyDialogueDoesNotLock(4)",
+          "Status": "Passed",
+          "Duration": 0.0001162,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpensAdvancesClosesAndReopens",
+          "Status": "Passed",
+          "Duration": 0.0006702,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.OpenSessionRejectsReplacement",
+          "Status": "Passed",
+          "Duration": 0.0003275,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SessionUsesContentSnapshot",
+          "Status": "Passed",
+          "Duration": 0.0002713,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueControllerTests.SkipsBlankLinesWithoutChangingContent",
+          "Status": "Passed",
+          "Duration": 0.0002948,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.CaioContentPlaysWithoutMutatingAsset",
+          "Status": "Passed",
+          "Duration": 0.0011083,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.FoundationSceneRetainsPrefabSources",
+          "Status": "Passed",
+          "Duration": 0.0084496,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.NpcAndObjectPrefabsKeepReusableContent",
+          "Status": "Passed",
+          "Duration": 0.0010638,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationPrefabTests.PlayerPrefabHasPersistentInputAndInternalReferences",
+          "Status": "Passed",
+          "Duration": 0.0010812,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(0,2,False,NoClues)",
+          "Status": "Passed",
+          "Duration": 0.0004725,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(1,2,False,Partial)",
+          "Status": "Passed",
+          "Duration": 9.2e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(2,2,False,Ready)",
+          "Status": "Passed",
+          "Duration": 5.65e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(0,0,False,Ready)",
+          "Status": "Passed",
+          "Duration": 5.25e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(2,2,True,Recovered)",
+          "Status": "Passed",
+          "Duration": 5.32e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationNpcTests.StageDependsOnlyOnProgress(0,2,True,Recovered)",
+          "Status": "Passed",
+          "Duration": 5.19e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.AllCluesWithoutFragmentCannotReconstruct",
+          "Status": "Passed",
+          "Duration": 0.0009788,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0006731,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentDiscoveryIsDistinctFromCluesAndRecovery",
+          "Status": "Passed",
+          "Duration": 0.0007447,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.FragmentFeedbackNamesMemoryAndHudShowsDiscovery",
+          "Status": "Passed",
+          "Duration": 0.0005076,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudAndNpcRequireFragmentEvenWhenAllCluesWereFound",
+          "Status": "Passed",
+          "Duration": 0.0007738,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.0005337,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0006617,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidMemoriesAreRejectedWithoutEvents",
+          "Status": "Passed",
+          "Duration": 0.0006819,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0005358,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.0005613,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0006876,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+          "Status": "Passed",
+          "Duration": 0.0004222,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+          "Status": "Passed",
+          "Duration": 0.0001879,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+          "Status": "Passed",
+          "Duration": 0.0001525,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.MessagesNameTheClueAndMemory",
+          "Status": "Passed",
+          "Duration": 0.0005962,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.ObjectiveFollowsProgress(0,3,False,\"continue procurando pistas\")",
+          "Status": "Passed",
+          "Duration": 0.0004175,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.ObjectiveFollowsProgress(2,3,False,\"(2/3)\")",
+          "Status": "Passed",
+          "Duration": 6.56e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.ObjectiveFollowsProgress(3,3,False,\"mostre as pistas ao Caio\")",
+          "Status": "Passed",
+          "Duration": 4.57e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.ObjectiveFollowsProgress(3,3,True,\"portão ao sul\")",
+          "Status": "Passed",
+          "Duration": 4.74e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.Sprint4LogicTests.QueueShowsMessagesInOrderAndExpires",
+          "Status": "Passed",
+          "Duration": 0.0003476,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.AxisVelocityPicksMatchingRow(1.0f,0.0f,Right)",
+          "Status": "Passed",
+          "Duration": 0.0004718,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.AxisVelocityPicksMatchingRow(-1.0f,0.0f,Left)",
+          "Status": "Passed",
+          "Duration": 7.13e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.AxisVelocityPicksMatchingRow(0.0f,1.0f,Up)",
+          "Status": "Passed",
+          "Duration": 5.18e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.AxisVelocityPicksMatchingRow(0.0f,-1.0f,Down)",
+          "Status": "Passed",
+          "Duration": 4.83e-05,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.DiagonalKeepsCurrentVerticalFacing",
+          "Status": "Passed",
+          "Duration": 0.0001782,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.FrontAndBackAlternateLegsByMirroringTheStride",
+          "Status": "Passed",
+          "Duration": 0.0016179,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.SideViewsNeverMirrorAndWrapAround",
+          "Status": "Passed",
+          "Duration": 0.000197,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.SpriteWalkAnimatorTests.StoppingKeepsLastFacing",
+          "Status": "Passed",
+          "Duration": 9.95e-05,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 5.7,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": null,
+      "success": true,
+      "result": null
+    },
+    "final_play": {
+      "status": "completed",
+      "duration": 25.49,
+      "summary": {
+        "total": 136,
+        "passed": 136,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.AppliesConfiguredXYOffset",
+          "Status": "Passed",
+          "Duration": 0.0684791,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.DestroyedTargetKeepsLastPosition",
+          "Status": "Passed",
+          "Duration": 0.0834125,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.FollowsXYAndPreservesInitialZ",
+          "Status": "Passed",
+          "Duration": 0.0657118,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.MissingTargetKeepsCameraPosition",
+          "Status": "Passed",
+          "Duration": 0.0663041,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.ReenableResumesWithoutRecapturingDepth",
+          "Status": "Passed",
+          "Duration": 0.0824979,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.RoomLimitsUseLiveViewportAndKeepOffsetAndDepth",
+          "Status": "Passed",
+          "Duration": 0.1011433,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.SwitchingAndClearingTargetPreservesDepth",
+          "Status": "Passed",
+          "Duration": 0.0826073,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(False)",
+          "Status": "Passed",
+          "Duration": 0.007785,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(True)",
+          "Status": "Passed",
+          "Duration": 0.0052535,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.ClosingPressDoesNotReopenOrInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0049714,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(False)",
+          "Status": "Passed",
+          "Duration": 0.004786,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(True)",
+          "Status": "Passed",
+          "Duration": 0.0064639,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DialogueBlocksMovementWorldAndPrompt",
+          "Status": "Passed",
+          "Duration": 0.0042677,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.005177,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0052384,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0043565,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(False)",
+          "Status": "Passed",
+          "Duration": 0.0056892,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(True)",
+          "Status": "Passed",
+          "Duration": 0.0045008,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EmptyDialogueNeverAcquiresControlLock",
+          "Status": "Passed",
+          "Duration": 0.0040998,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EnableRouterSynchronizesAlreadyOpenDialogue",
+          "Status": "Passed",
+          "Duration": 0.0044771,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.FocusLossDuringDialogueIgnoresCommandsUntilRefocused",
+          "Status": "Passed",
+          "Duration": 0.0052377,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"interaction\")",
+          "Status": "Passed",
+          "Duration": 0.004422,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"movement\")",
+          "Status": "Passed",
+          "Duration": 0.0042743,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0049148,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"inputReader\")",
+          "Status": "Passed",
+          "Duration": 0.0040463,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.OpeningPressDoesNotAdvanceFirstLine",
+          "Status": "Passed",
+          "Duration": 0.0039483,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"data\")",
+          "Status": "Passed",
+          "Duration": 0.0014682,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"speaker\")",
+          "Status": "Passed",
+          "Duration": 0.0015262,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller\")",
+          "Status": "Passed",
+          "Duration": 0.0011909,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0011142,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"npc-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0009811,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOpensThroughSharedInteraction",
+          "Status": "Passed",
+          "Duration": 0.0009389,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(False)",
+          "Status": "Passed",
+          "Duration": 0.0011626,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(True)",
+          "Status": "Passed",
+          "Duration": 0.0009811,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewEnableSynchronizesOpenSession",
+          "Status": "Passed",
+          "Duration": 0.0010623,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewPresentsAndHidesCurrentLine",
+          "Status": "Passed",
+          "Duration": 0.0009868,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.BlockedWorldAndCancelDoNotInteract",
+          "Status": "Passed",
+          "Duration": 0.0037401,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+          "Status": "Passed",
+          "Duration": 0.0032018,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+          "Status": "Passed",
+          "Duration": 0.002997,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0049371,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.003261,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0029766,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0027987,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+          "Status": "Passed",
+          "Duration": 0.0037286,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossDoesNotInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0037712,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractChangesObjectOnlyOnce",
+          "Status": "Passed",
+          "Duration": 0.003035,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+          "Status": "Passed",
+          "Duration": 0.0027847,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.MissingRouterDestinationsAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0025157,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+          "Status": "Passed",
+          "Duration": 0.0041387,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+          "Status": "Passed",
+          "Duration": 0.0033086,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+          "Status": "Passed",
+          "Duration": 0.0028065,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+          "Status": "Passed",
+          "Duration": 0.003206,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OutOfRangeInteractDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0041101,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+          "Status": "Passed",
+          "Duration": 0.0030801,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+          "Status": "Passed",
+          "Duration": 0.0027546,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterReenableDoesNotDuplicateInteraction",
+          "Status": "Passed",
+          "Duration": 0.0027666,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterWithoutMovementStillUnsubscribes",
+          "Status": "Passed",
+          "Duration": 0.003078,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+          "Status": "Passed",
+          "Duration": 0.003161,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.FacesCornersAndTileSeamsBlockAndAllowRetreat",
+          "Status": "Passed",
+          "Duration": 8.8616502,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.SavedCameraLimitsContainViewportAtEveryRoomEdge",
+          "Status": "Passed",
+          "Duration": 0.6224285,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.SavedWallsMergeIntoSolidComposite",
+          "Status": "Passed",
+          "Duration": 0.499285,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Passed",
+          "Duration": 1.0966101,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CleanupRestoresOriginalDeviceAvailability",
+          "Status": "Passed",
+          "Duration": 0.5037617,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Passed",
+          "Duration": 0.5262123,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Passed",
+          "Duration": 1.0285541,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Passed",
+          "Duration": 0.4828282,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Passed",
+          "Duration": 0.6734732,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Passed",
+          "Duration": 0.5139726,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Passed",
+          "Duration": 1.4028597,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DialogueFreezesDirectionAndReleasesItOnClose",
+          "Status": "Passed",
+          "Duration": 0.0036266,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(1,0,0.5f,0)",
+          "Status": "Passed",
+          "Duration": 0.0033554,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(-1,0,-0.5f,0)",
+          "Status": "Passed",
+          "Duration": 0.0026577,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(0,1,0,0.5f)",
+          "Status": "Passed",
+          "Duration": 0.0023934,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(0,-1,0,-0.5f)",
+          "Status": "Passed",
+          "Duration": 0.0022423,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(1,1,0.3535534f,0.3535534f)",
+          "Status": "Passed",
+          "Duration": 0.0023136,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(-1,-1,-0.3535534f,-0.3535534f)",
+          "Status": "Passed",
+          "Duration": 0.0024993,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InitialDirectionIsDownAndDistanceIsConfigurable",
+          "Status": "Passed",
+          "Duration": 0.002457,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InteractAndCancelInOneUpdatePreserveEventOrder(False)",
+          "Status": "Passed",
+          "Duration": 0.0033849,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InteractAndCancelInOneUpdatePreserveEventOrder(True)",
+          "Status": "Passed",
+          "Duration": 0.0029157,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.RealWallContactDoesNotPreventTurningFromInput",
+          "Status": "Passed",
+          "Duration": 0.0061263,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SameInputEventFacesBeforeSelectingRegardlessOfActionOrder(False)",
+          "Status": "Passed",
+          "Duration": 0.0035825,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SameInputEventFacesBeforeSelectingRegardlessOfActionOrder(True)",
+          "Status": "Passed",
+          "Duration": 0.002986,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SeparateEventsInOneUpdateUseLatestMovementBeforeInteraction(False)",
+          "Status": "Passed",
+          "Duration": 0.0035541,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SeparateEventsInOneUpdateUseLatestMovementBeforeInteraction(True)",
+          "Status": "Passed",
+          "Duration": 0.003045,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.StationaryBodyStillFacesInputAndSelfPointNeverMovesPlayer",
+          "Status": "Passed",
+          "Duration": 0.0026204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.TwoDistinctInteractPressesInOneUpdateAreBothDelivered",
+          "Status": "Passed",
+          "Duration": 0.0025574,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.BlockedOrDisabledInteractionCannotDispatch",
+          "Status": "Passed",
+          "Duration": 0.0008789,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.InspectableObjectAlternatesColor",
+          "Status": "Passed",
+          "Duration": 0.0006816,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.MissingPresentationReferencesAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0004676,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptTracksAvailability",
+          "Status": "Passed",
+          "Duration": 0.1350575,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptUpdatesForSameTarget",
+          "Status": "Passed",
+          "Duration": 0.001673,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.ClueIsNotRegisteredWhileAnotherDialogueIsOpen",
+          "Status": "Passed",
+          "Duration": 0.6007608,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery",
+          "Status": "Passed",
+          "Duration": 1.1114802,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FragmentAndTwoCluesRecoverOnlyThroughCaio",
+          "Status": "Passed",
+          "Duration": 2.2206224,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FullPlazaLoopRecoversTheMemoryAndOpensTheGate",
+          "Status": "Passed",
+          "Duration": 3.9002206,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InteractionDiscoversWithoutRecoveringOrAddingClue",
+          "Status": "Passed",
+          "Duration": 0.0005925,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InvalidDialogueOrMemoryDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0003422,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"memory\")",
+          "Status": "Passed",
+          "Duration": 0.001255,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"state\")",
+          "Status": "Passed",
+          "Duration": 0.001114,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"pickupDialogue\")",
+          "Status": "Passed",
+          "Duration": 0.0009792,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0009638,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"spriteRenderer\")",
+          "Status": "Passed",
+          "Duration": 0.0010291,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.OpenDialogueDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0009233,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.PickupPublishesVisibleFragmentFeedback",
+          "Status": "Passed",
+          "Duration": 0.0017017,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.ReenabledOrDuplicatePickupCannotCollectAgain",
+          "Status": "Passed",
+          "Duration": 0.0008077,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.CloserTargetOverridesPreviousSelection",
+          "Status": "Passed",
+          "Duration": 0.000408,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DenseCandidatesAreNotTruncated",
+          "Status": "Passed",
+          "Duration": 0.0068487,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0003617,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0002638,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0003229,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"collider\")",
+          "Status": "Passed",
+          "Duration": 0.0002159,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"availability\")",
+          "Status": "Passed",
+          "Duration": 0.0001926,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.EqualDistanceKeepsCurrentTarget",
+          "Status": "Passed",
+          "Duration": 0.0002589,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.IncludesRangeBoundary",
+          "Status": "Passed",
+          "Duration": 0.0001984,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(True)",
+          "Status": "Passed",
+          "Duration": 0.0004408,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(False)",
+          "Status": "Passed",
+          "Duration": 0.0002519,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MissingPointAndOwnCollidersAreIgnored",
+          "Status": "Passed",
+          "Duration": 0.0002632,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MultipleCollidersInteractOnce",
+          "Status": "Passed",
+          "Duration": 0.0002738,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.NoTargetDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0002021,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.SelectsClosestInRange",
+          "Status": "Passed",
+          "Duration": 0.0002258,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.TargetChangedReportsIdentityTransitionsOnce",
+          "Status": "Passed",
+          "Duration": 0.0002363,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.UsesColliderDistanceInsteadOfPivot",
+          "Status": "Passed",
+          "Duration": 0.0001925,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+          "Status": "Passed",
+          "Duration": 0.0174866,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+          "Status": "Passed",
+          "Duration": 0.000493,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+          "Status": "Passed",
+          "Duration": 0.0004302,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0165975,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0167794,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0021044,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0115251,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.017544,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0162428,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0014158,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0011034,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+          "Status": "Passed",
+          "Duration": 0.0168386,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+          "Status": "Passed",
+          "Duration": 0.0162779,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+          "Status": "Passed",
+          "Duration": 0.016652,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "migration": {
+      "diagnostics": [],
+      "compileMs": 1309,
+      "executeMs": 445,
+      "assemblyName": "PipelineRunScript_MemoryPickupSetup_d8c760b8451443818661ebe9cd9da491",
+      "success": true,
+      "result": "S2-FE-01: ClueLetter uses MemoryPickup; Amizade requires fragment discovery and two clues. GUIDs preserved."
+    },
+    "migration_repeat": {
+      "diagnostics": [],
+      "compileMs": 90,
+      "executeMs": 370,
+      "assemblyName": "PipelineRunScript_MemoryPickupSetup_c7052003c4194d118f4ba7c5552acb28",
+      "success": true,
+      "result": "S2-FE-01: ClueLetter uses MemoryPickup; Amizade requires fragment discovery and two clues. GUIDs preserved."
+    },
+    "live_before": {
+      "diagnostics": [],
+      "compileMs": 85,
+      "executeMs": 1244,
+      "assemblyName": "PipelineRunScript_MemoryPickupInspection_68fb031dfda24b029329bb412637aca0",
+      "success": true,
+      "result": "Missing scripts: 0; sprite loaded: True; discovered: False; recovered: False; clues: 0; can interact: True"
+    },
+    "live_after": {
+      "diagnostics": [],
+      "compileMs": 63,
+      "executeMs": 113,
+      "assemblyName": "PipelineRunScript_MemoryPickupInspection_3b446dbdeb16433b8b872ee7c861ea78",
+      "success": true,
+      "result": "Missing scripts: 0; sprite loaded: True; discovered: True; recovered: False; clues: 0; can interact: False"
+    },
+    "live_console": {
+      "entries": [],
+      "cursor": 93,
+      "session": "e2103b8963054caa868b1bc130f39760",
+      "returned": 0,
+      "dropped": false,
+      "reset": false,
+      "counts": {
+        "error": 0,
+        "warn": 0,
+        "log": 0
+      },
+      "groundTruth": {
+        "sampledUtc": "2026-10-27T17:28:41.006426Z",
+        "ageMs": 102,
+        "compilationFailed": false,
+        "compiling": false,
+        "consoleErrors": 0,
+        "consoleWarnings": 0,
+        "consoleLogs": 0,
+        "seeded": true
+      }
+    },
+    "camera_cleanup": {
+      "diagnostics": [],
+      "compileMs": 40,
+      "executeMs": 268,
+      "assemblyName": "PipelineRunScript_S2SceneCleanup_b89f2862d5f6448aa184017f946d8001",
+      "success": true,
+      "result": "Removed Editor-generated AdditionalCameraData; preserved original camera configuration."
+    },
+    "play_before_camera_cleanup": {
+      "status": "completed",
+      "duration": 25.37,
+      "summary": {
+        "total": 136,
+        "passed": 136,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.AppliesConfiguredXYOffset",
+          "Status": "Passed",
+          "Duration": 0.0705751,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.DestroyedTargetKeepsLastPosition",
+          "Status": "Passed",
+          "Duration": 0.0799275,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.FollowsXYAndPreservesInitialZ",
+          "Status": "Passed",
+          "Duration": 0.0674284,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.MissingTargetKeepsCameraPosition",
+          "Status": "Passed",
+          "Duration": 0.0637892,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.ReenableResumesWithoutRecapturingDepth",
+          "Status": "Passed",
+          "Duration": 0.0844881,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.RoomLimitsUseLiveViewportAndKeepOffsetAndDepth",
+          "Status": "Passed",
+          "Duration": 0.0996937,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.CameraFollowTests.SwitchingAndClearingTargetPreservesDepth",
+          "Status": "Passed",
+          "Duration": 0.0833064,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(False)",
+          "Status": "Passed",
+          "Duration": 0.0469413,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CancelWithoutDialogueDoesNotInteract(True)",
+          "Status": "Passed",
+          "Duration": 0.0198887,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.ClosingPressDoesNotReopenOrInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0068152,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(False)",
+          "Status": "Passed",
+          "Duration": 0.0084663,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.CompletionAndEscapeRestoreHeldMovement(True)",
+          "Status": "Passed",
+          "Duration": 0.0044973,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DialogueBlocksMovementWorldAndPrompt",
+          "Status": "Passed",
+          "Duration": 0.0050544,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0056842,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0045474,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableOrDestroyControllerReleasesControls(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0045699,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(False)",
+          "Status": "Passed",
+          "Duration": 0.005548,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.DisableRouterClosesAndReleasesBeforeUnsubscribing(True)",
+          "Status": "Passed",
+          "Duration": 0.0045317,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EmptyDialogueNeverAcquiresControlLock",
+          "Status": "Passed",
+          "Duration": 0.0050084,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.EnableRouterSynchronizesAlreadyOpenDialogue",
+          "Status": "Passed",
+          "Duration": 0.005238,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.FocusLossDuringDialogueIgnoresCommandsUntilRefocused",
+          "Status": "Passed",
+          "Duration": 0.0044529,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"interaction\")",
+          "Status": "Passed",
+          "Duration": 0.0063117,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"movement\")",
+          "Status": "Passed",
+          "Duration": 0.0041242,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0038089,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.MissingReferencesAreSafe(\"inputReader\")",
+          "Status": "Passed",
+          "Duration": 0.0037749,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialogueInputRoutingTests.OpeningPressDoesNotAdvanceFirstLine",
+          "Status": "Passed",
+          "Duration": 0.0043408,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"data\")",
+          "Status": "Passed",
+          "Duration": 0.0022854,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"speaker\")",
+          "Status": "Passed",
+          "Duration": 0.0011238,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller\")",
+          "Status": "Passed",
+          "Duration": 0.0015194,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"controller-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0010529,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.InvalidNpcConfigurationIsSafe(\"npc-disabled\")",
+          "Status": "Passed",
+          "Duration": 0.0010976,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOpensThroughSharedInteraction",
+          "Status": "Passed",
+          "Duration": 0.0012936,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(False)",
+          "Status": "Passed",
+          "Duration": 0.0016141,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.NpcOrDataDestroyedAfterOpenDoesNotBreakSession(True)",
+          "Status": "Passed",
+          "Duration": 0.0010808,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewEnableSynchronizesOpenSession",
+          "Status": "Passed",
+          "Duration": 0.0014875,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.DialoguePresentationTests.ViewPresentsAndHidesCurrentLine",
+          "Status": "Passed",
+          "Duration": 0.0014448,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.BlockedWorldAndCancelDoNotInteract",
+          "Status": "Passed",
+          "Duration": 0.0060312,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.CancelIsPressOnly",
+          "Status": "Passed",
+          "Duration": 0.0034159,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.DisableClearsMovementAndDoesNotDuplicateSubscriptions",
+          "Status": "Passed",
+          "Duration": 0.0034074,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(A,LeftArrow,-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0046883,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(D,RightArrow,1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0034503,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(W,UpArrow,0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0030324,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.EachWasdKeyMatchesItsArrow(S,DownArrow,0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.002883,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossClearsMovementAndIgnoresCommands",
+          "Status": "Passed",
+          "Duration": 0.0037831,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.FocusLossDoesNotInteractWithWorld",
+          "Status": "Passed",
+          "Duration": 0.0035453,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractChangesObjectOnlyOnce",
+          "Status": "Passed",
+          "Duration": 0.0034381,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.HeldInteractEmitsOnlyOncePerPress",
+          "Status": "Passed",
+          "Duration": 0.0032245,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.MissingRouterDestinationsAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0029443,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(A,RightArrow)",
+          "Status": "Passed",
+          "Duration": 0.0041795,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(D,LeftArrow)",
+          "Status": "Passed",
+          "Duration": 0.0032954,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(W,DownArrow)",
+          "Status": "Passed",
+          "Duration": 0.00291,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OppositeKeysAcrossWasdAndArrowsCancel(S,UpArrow)",
+          "Status": "Passed",
+          "Duration": 0.0028099,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.OutOfRangeInteractDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0033741,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.ReleaseAndOppositeKeysStopMovement",
+          "Status": "Passed",
+          "Duration": 0.0034835,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterFeedsMovementAndStopsWhenDisabled",
+          "Status": "Passed",
+          "Duration": 0.0039915,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterReenableDoesNotDuplicateInteraction",
+          "Status": "Passed",
+          "Duration": 0.0031572,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.RouterWithoutMovementStillUnsubscribes",
+          "Status": "Passed",
+          "Duration": 0.0029799,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationInputTests.WasdAndArrowsProduceSameMovement",
+          "Status": "Passed",
+          "Duration": 0.0032749,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.FacesCornersAndTileSeamsBlockAndAllowRetreat",
+          "Status": "Passed",
+          "Duration": 8.8197349,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.SavedCameraLimitsContainViewportAtEveryRoomEdge",
+          "Status": "Passed",
+          "Duration": 0.597858,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationRoomTests.SavedWallsMergeIntoSolidComposite",
+          "Status": "Passed",
+          "Duration": 0.5147197,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth",
+          "Status": "Passed",
+          "Duration": 1.1325489,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.CleanupRestoresOriginalDeviceAvailability",
+          "Status": "Passed",
+          "Duration": 0.4940344,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.EnableDisableDoesNotDuplicateInput",
+          "Status": "Passed",
+          "Duration": 0.4730518,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.ReloadResetsTransientState",
+          "Status": "Passed",
+          "Duration": 0.9499432,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneHasCompletePersistentWiring",
+          "Status": "Passed",
+          "Duration": 0.495948,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneKeyboardOpensAdvancesCancelsAndRestoresMovement",
+          "Status": "Passed",
+          "Duration": 0.6521651,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObjectAndDialogueUseExclusiveInteraction",
+          "Status": "Passed",
+          "Duration": 0.4882559,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.FoundationSceneTests.SceneObstacleStopsAndAllowsRetreat",
+          "Status": "Passed",
+          "Duration": 1.3773705,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DialogueFreezesDirectionAndReleasesItOnClose",
+          "Status": "Passed",
+          "Duration": 0.0078199,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(1,0,0.5f,0)",
+          "Status": "Passed",
+          "Duration": 0.0036643,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(-1,0,-0.5f,0)",
+          "Status": "Passed",
+          "Duration": 0.0027971,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(0,1,0,0.5f)",
+          "Status": "Passed",
+          "Duration": 0.0024607,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(0,-1,0,-0.5f)",
+          "Status": "Passed",
+          "Duration": 0.0023937,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(1,1,0.3535534f,0.3535534f)",
+          "Status": "Passed",
+          "Duration": 0.0024958,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.DirectionOffsetsAndStoppingKeepsLastDirection(-1,-1,-0.3535534f,-0.3535534f)",
+          "Status": "Passed",
+          "Duration": 0.0028345,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InitialDirectionIsDownAndDistanceIsConfigurable",
+          "Status": "Passed",
+          "Duration": 0.0030596,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InteractAndCancelInOneUpdatePreserveEventOrder(False)",
+          "Status": "Passed",
+          "Duration": 0.0047231,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.InteractAndCancelInOneUpdatePreserveEventOrder(True)",
+          "Status": "Passed",
+          "Duration": 0.0033915,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.RealWallContactDoesNotPreventTurningFromInput",
+          "Status": "Passed",
+          "Duration": 0.0069209,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SameInputEventFacesBeforeSelectingRegardlessOfActionOrder(False)",
+          "Status": "Passed",
+          "Duration": 0.0040748,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SameInputEventFacesBeforeSelectingRegardlessOfActionOrder(True)",
+          "Status": "Passed",
+          "Duration": 0.0032365,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SeparateEventsInOneUpdateUseLatestMovementBeforeInteraction(False)",
+          "Status": "Passed",
+          "Duration": 0.0042774,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.SeparateEventsInOneUpdateUseLatestMovementBeforeInteraction(True)",
+          "Status": "Passed",
+          "Duration": 0.0030967,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.StationaryBodyStillFacesInputAndSelfPointNeverMovesPlayer",
+          "Status": "Passed",
+          "Duration": 0.0035931,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionDirectionTests.TwoDistinctInteractPressesInOneUpdateAreBothDelivered",
+          "Status": "Passed",
+          "Duration": 0.0031508,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.BlockedOrDisabledInteractionCannotDispatch",
+          "Status": "Passed",
+          "Duration": 0.0032557,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.InspectableObjectAlternatesColor",
+          "Status": "Passed",
+          "Duration": 0.0014841,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.MissingPresentationReferencesAreSafe",
+          "Status": "Passed",
+          "Duration": 0.0008427,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptTracksAvailability",
+          "Status": "Passed",
+          "Duration": 0.1296891,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InteractionPresentationTests.PromptUpdatesForSameTarget",
+          "Status": "Passed",
+          "Duration": 0.0034117,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.ClueIsNotRegisteredWhileAnotherDialogueIsOpen",
+          "Status": "Passed",
+          "Duration": 0.5821878,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery",
+          "Status": "Passed",
+          "Duration": 1.1367782,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FragmentAndTwoCluesRecoverOnlyThroughCaio",
+          "Status": "Passed",
+          "Duration": 2.1951732,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationFlowTests.FullPlazaLoopRecoversTheMemoryAndOpensTheGate",
+          "Status": "Passed",
+          "Duration": 3.9517902,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InteractionDiscoversWithoutRecoveringOrAddingClue",
+          "Status": "Passed",
+          "Duration": 0.0021338,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.InvalidDialogueOrMemoryDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.000542,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"memory\")",
+          "Status": "Passed",
+          "Duration": 0.001145,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"state\")",
+          "Status": "Passed",
+          "Duration": 0.0004774,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"pickupDialogue\")",
+          "Status": "Passed",
+          "Duration": 0.0005387,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"dialogueController\")",
+          "Status": "Passed",
+          "Duration": 0.0005337,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.MissingReferenceDoesNotConsumeFragment(\"spriteRenderer\")",
+          "Status": "Passed",
+          "Duration": 0.0005549,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.OpenDialogueDoesNotConsumeFragment",
+          "Status": "Passed",
+          "Duration": 0.0005594,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.PickupPublishesVisibleFragmentFeedback",
+          "Status": "Passed",
+          "Duration": 0.0019518,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.MemoryPickupTests.ReenabledOrDuplicatePickupCannotCollectAgain",
+          "Status": "Passed",
+          "Duration": 0.0013992,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.CloserTargetOverridesPreviousSelection",
+          "Status": "Passed",
+          "Duration": 0.0022145,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DenseCandidatesAreNotTruncated",
+          "Status": "Passed",
+          "Duration": 0.0125239,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"destroy\")",
+          "Status": "Passed",
+          "Duration": 0.0015116,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"component\")",
+          "Status": "Passed",
+          "Duration": 0.0005799,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"object\")",
+          "Status": "Passed",
+          "Duration": 0.0004297,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"collider\")",
+          "Status": "Passed",
+          "Duration": 0.0004116,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.DestroyedOrDisabledTargetIsIgnored(\"availability\")",
+          "Status": "Passed",
+          "Duration": 0.0003204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.EqualDistanceKeepsCurrentTarget",
+          "Status": "Passed",
+          "Duration": 0.0008612,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.IncludesRangeBoundary",
+          "Status": "Passed",
+          "Duration": 0.0006516,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(True)",
+          "Status": "Passed",
+          "Duration": 0.001521,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.LayerAndTriggerFiltering(False)",
+          "Status": "Passed",
+          "Duration": 0.0004628,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MissingPointAndOwnCollidersAreIgnored",
+          "Status": "Passed",
+          "Duration": 0.0009279,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.MultipleCollidersInteractOnce",
+          "Status": "Passed",
+          "Duration": 0.001264,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.NoTargetDoesNothing",
+          "Status": "Passed",
+          "Duration": 0.0006087,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.SelectsClosestInRange",
+          "Status": "Passed",
+          "Duration": 0.0007506,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.TargetChangedReportsIdentityTransitionsOnce",
+          "Status": "Passed",
+          "Duration": 0.0010394,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerInteractionTests.UsesColliderDistanceInsteadOfPivot",
+          "Status": "Passed",
+          "Duration": 0.0006881,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisabledControlsStopImmediately",
+          "Status": "Passed",
+          "Duration": 0.0157326,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.DisablingComponentStopsAndClearsMovement",
+          "Status": "Passed",
+          "Duration": 0.0008591,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.ReleaseHasNoDriftOrGravity",
+          "Status": "Passed",
+          "Duration": 0.0151845,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0177707,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0157138,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0142872,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidCornersBlockAndAllowRetreat(-1.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.019597,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.018916,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(-1.0f,0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0020648,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0136423,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SolidFacesBlockAndAllowRetreat(0.0f,-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0018319,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(30)",
+          "Status": "Passed",
+          "Duration": 0.0169938,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(60)",
+          "Status": "Passed",
+          "Duration": 0.0015737,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.PlayerMovementPhysicsTests.SpeedDoesNotDependOnRenderRate(144)",
+          "Status": "Passed",
+          "Duration": 0.0146087,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    }
+  },
+  "screenshots": {
+    "before": "docs/sprints/evidence/s2-fe-01/before.png",
+    "after": "docs/sprints/evidence/s2-fe-01/after.png",
+    "dimensions": "760x576 (actual Game View)"
+  },
+  "limitations": [
+    "No standalone build; human manual flow accepted by user report, input device and resolution unspecified",
+    "Complete five-state memory model outside S2-FE-01",
+    "Static reviewer P3: duplicate pickup test could explicitly count events and notifications; state event deduplication is covered independently."
+  ],
+  "environment": [
+    "18 LFS pointers restored from verified local cache,27 total checkout objects; no art content edits",
+    "Git LFS 3.0.2 placed in ~/.local/bin; filters configured locally without replacing hooks",
+    "Preserve unrelated local .vscode/Packages/ProjectSettings changes and LocalWorkspace scene"
+  ],
+  "verification_notes": [
+    "git diff --check on C# and Markdown passed; Unity-generated empty value fields retain native trailing spaces in serialized scene.",
+    "Editor-generated UniversalAdditionalCameraData was removed through Editor to preserve original rendering scope; final PlayMode repeated after cleanup."
+  ],
+  "human_acceptance": {
+    "date": "2026-10-27",
+    "source": "user report in current conversation",
+    "statement": "testei manualmente. tudo certo.",
+    "scope": "S2-FE-01 manual flow after the proposed collection/investigation/Caio/reload and clues-before-fragment checklist",
+    "observed_by_agent": false,
+    "resolution": null,
+    "input_device": null,
+    "integration_status": "commit and PR authorized; team review and integration pending"
+  },
+  "pre_publication_validation": {
+    "date": "2026-10-27",
+    "editmode": {
+      "Total": 56,
+      "Passed": 56,
+      "Failed": 0,
+      "Skipped": 0,
+      "Inconclusive": 0
+    },
+    "playmode": {
+      "total": 136,
+      "passed": 136,
+      "failed": 0,
+      "skipped": 0,
+      "inconclusive": 0
+    },
+    "authorization": "user explicitly requested commit and PR after manual acceptance",
+    "scope": "31 task files; unrelated local changes excluded"
+  }
+}

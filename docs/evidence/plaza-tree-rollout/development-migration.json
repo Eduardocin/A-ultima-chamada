@@ -1,0 +1,12 @@
+{
+  "pickups": 1,
+  "clues": 2,
+  "legacyClues": 0,
+  "requiredClues": [
+    "note",
+    "photo"
+  ],
+  "playerAnimator": true,
+  "treeEffects": 62,
+  "sceneDirty": false
+}

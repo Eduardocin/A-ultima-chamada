@@ -146,7 +146,7 @@ public static class PlazaLifeSample
     {
         Require(Application.isPlaying,"Play Mode required");
         var state=Plaza().GetComponentInChildren<InvestigationState>();var memory=AssetDatabase.LoadAssetAtPath<MemoryData>("Assets/ScriptableObjects/Investigation/Memory_friendship.asset");
-        foreach(var clue in memory.RequiredClues)state.DiscoverClue(clue);Require(state.TryReconstruct(memory,"caio"),"Memory recovery failed");
+        state.DiscoverMemory(memory);foreach(var clue in memory.RequiredClues)state.DiscoverClue(clue);Require(state.TryReconstruct(memory,"caio"),"Memory recovery failed");
         var effect=Tree().GetComponent<TreeBreezeEffect>();effect.RefreshPresentation();var particles=Tree().transform.Find("SamplePetals").GetComponent<ParticleSystem>();Require(particles.isPlaying,"After emitter not playing");
         // Runtime staging only, restored by leaving Play. The saved player and camera never move.
         var player=Player();var body=player.GetComponent<Rigidbody2D>();player.GetComponent<FoundationInputRouter>().enabled=false;player.GetComponent<PlayerInputReader>().enabled=false;
