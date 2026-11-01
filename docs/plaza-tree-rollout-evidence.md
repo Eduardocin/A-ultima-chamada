@@ -13,4 +13,6 @@ Revisão final somente leitura não encontrou problema importante nos efeitos, c
 
 O PR #5 da FE-02 havia sido mergeado numa branch já integrada. Foi reapresentado corretamente no [PR #7](https://github.com/Eduardocin/A-ultima-chamada/pull/7), para development, sem reimplementar a FE-02 e sem merge remoto. O PR da Praça deve entrar após o #7. A revisão do #6 está em `pr-06-narrative-review.md`.
 
+Praça publicada no [PR #8](https://github.com/Eduardocin/A-ultima-chamada/pull/8), base development. Inclui o histórico acumulado do mapa grande (não apenas os últimos efeitos). Snapshot e integração locais preservam os contratos atuais da equipe; nenhum PR foi mergeado. Revisão visual posterior dos 36 objetos está em `plaza-pair-audit-evidence.md`.
+
 Telhados: o usuário retirou a correção do escopo após ajustá-los. A autoria de borboletas/vasos preservou o estado encontrado, incluindo seus telhados. Não retomar o helper experimental de telhados sem nova solicitação. Configurações locais, backups e caches permanecem fora dos commits.

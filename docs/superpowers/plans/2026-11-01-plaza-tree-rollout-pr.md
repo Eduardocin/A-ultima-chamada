@@ -12,8 +12,8 @@
 - [x] `Assets/Scripts/World/TreeBreezeEffect.cs`: fase/velocidade e câmera explícitas, cache do renderer de partículas; limpeza fora da câmera e no Before/disable.
 - [x] `AgentScripts/PlazaTreeRollout.cs`: inventário/baseline/backup, autoria apenas dos pares de árvores, emissores leves e materiais locais, salvar V2; observação final e relatório em `docs/evidence/plaza-tree-rollout/`.
 - [x] `docs/plaza-tree-rollout-evidence.md`: contagens reais, resultados, limites e estado de entrega. Atualizar README e histórico da amostra sem apagar evidências anteriores.
-- [ ] Auditar arquivos do commit e base remota, excluir .vscode/ProjectSettings/cache/_Recovery e manter alterações do usuário. Incluir assets necessários com metas.
-- [ ] Preparar encaminhamento da FE-02 e PR da Praça para a base confirmada, resolver conflitos necessários preservando contratos aprovados e registrar checagem afetada. Push normal, sem força e sem merge de PR.
+- [x] Auditar arquivos do commit e base remota, excluir .vscode/ProjectSettings/cache/_Recovery e manter alterações do usuário. Incluir assets necessários com metas.
+- [x] Preparar encaminhamento da FE-02 e PR da Praça para a base confirmada, resolver conflitos necessários preservando contratos aprovados e registrar checagem afetada. Push normal, sem força e sem merge de PR.
 
 ## Revisão final
 
@@ -26,3 +26,5 @@ PR #6 revisado antes da publicação; compatibilidade registrada em `docs/pr-06-
 Verificação dirigida concluída: 1/1 conteúdo V2, 3/3 caminhada (medição de passos do teste corrigida), fluxo de interação e observação de árvores/borboletas/vasos. Revisão final focada não encontrou problemas importantes. Sem repetição das suítes gerais.
 
 Pedido posterior: completar os pares de objetos duplicados. Plano `docs/specs/plaza-pair-audit.md` executado; 36 referências corrigidas e comparação visual Before/After sem problemas entre pares disponíveis. Não houve novo teste automatizado nem percurso em Play após esse pedido, conforme instrução do usuário.
+
+Publicação: [FE-02 #7](https://github.com/Eduardocin/A-ultima-chamada/pull/7) e [Praça V2 #8](https://github.com/Eduardocin/A-ultima-chamada/pull/8), ambos para development. Snapshot do trabalho anterior em 800001d; integração de contratos/efeitos em 0ee2a05; base development registrada sem mudanças de conteúdo em 27911fd. Push normal realizado; nenhum merge remoto.
