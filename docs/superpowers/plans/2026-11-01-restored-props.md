@@ -9,4 +9,6 @@
 - [x] Gerar `Props/PlazaWoodenBarrelAfter.png`, `Props/PlazaWoodenCrateAfter.png` e `Structures/PlazaIronFenceAfter.png`, sem substituir os originais.
 - [x] `AgentScripts/PlazaRestoredProps.cs`: preservar cena aberta em backup, importar com PPU/pivô proporcionais ao apoio e largura das peças, acrescentar pares à configuração e à apresentação da V2. Preservar alterações locais e stage do usuário.
 - [x] Comparar visualmente Before/After dos três tipos; inspecionar todas as instâncias, referências e preservação física. Registrar capturas/limites em `docs/plaza-restored-props-evidence.md`; não executar testes ou percursos.
-- [ ] Atualizar documentação e PR #8 com os arquivos desta alteração e a cena aberta preservada, após conferir o diff. Não fazer merge remoto.
+- [x] Atualizar documentação e PR #8 com os arquivos desta alteração e a cena aberta preservada, após conferir o diff. Não fazer merge remoto.
+
+Evidência: oito instâncias pareadas nos dois estados, imagens de contexto e peças isoladas visualizadas, zero transforms/colisores/telhados alterados pela autoria. Commit de arte `27a2329`; envio para a branch do PR #8. Sem testes automatizados ou Play Mode nesta revisão.
