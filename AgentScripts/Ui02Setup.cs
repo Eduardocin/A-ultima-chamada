@@ -1,0 +1,101 @@
+using System;
+using UltimaChamada.Audio;
+using UltimaChamada.Investigation;
+using UltimaChamada.UI;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using Object = UnityEngine.Object;
+
+// Editor authoring only (UI02): scene wiring and build for the S1/S2 leftovers.
+// Batch: copy to Assets/Editor/_AgentTemp/, run
+//   Unity -batchmode -projectPath . -executeMethod Ui02Setup.ConfigureScenes -quit
+//   Unity -batchmode -projectPath . -executeMethod Ui02Setup.ConfigureBuild -quit
+//   Unity -batchmode -projectPath . -executeMethod Ui02Setup.BuildMac -quit
+//   Unity -batchmode -projectPath . -executeMethod Ui02Setup.BuildWindows -quit
+// then delete Assets/Editor/_AgentTemp.
+public static class Ui02Setup
+{
+    private const string Plaza = "Assets/Scenes/PracaTeste.unity";
+    private const string Foundation = "Assets/Scenes/Foundation.unity";
+    private const string Sfx = "Assets/Audio/SFX/";
+
+    public static void ConfigureScenes()
+    {
+        if (EditorApplication.isPlaying) throw new InvalidOperationException("Stop Play Mode first.");
+
+        // UI02-TYPE: Foundation stays the instant sprint-1 reference; PracaTeste reveals at the default speed.
+        SetRevealSpeed(Foundation, 0f);
+        SetRevealSpeed(Plaza, 40f);
+
+        // UI02-SFX: provisional investigation sounds in PracaTeste.
+        var scene = EditorSceneManager.OpenScene(Plaza, OpenSceneMode.Single);
+        var old = GameObject.Find("InvestigationAudio");
+        if (old != null) Object.DestroyImmediate(old);
+        var host = new GameObject("InvestigationAudio");
+        host.SetActive(false);
+        var source = host.AddComponent<AudioSource>();
+        source.playOnAwake = false;
+        source.spatialBlend = 0f;
+        var sfx = host.AddComponent<InvestigationSfx>();
+        sfx.Configure(Object.FindAnyObjectByType<InvestigationState>(), source,
+            Clip("SFX_clue"), Clip("SFX_memory_found"), Clip("SFX_memory_recovered"));
+        EditorUtility.SetDirty(sfx);
+        host.SetActive(true);
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        Debug.Log("UI02 scenes configured.");
+    }
+
+    // UI02-BUILD: only the playable slice goes into the build.
+    public static void ConfigureBuild()
+    {
+        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(Plaza, true) };
+        PlayerSettings.productName = "Última Chamada";
+        AssetDatabase.SaveAssets();
+        Debug.Log("UI02 build settings configured.");
+    }
+
+    public static void BuildMac()
+    {
+        UnityEditor.OSXStandalone.UserBuildSettings.architecture = UnityEditor.Build.OSArchitecture.x64ARM64;
+        Build(BuildTarget.StandaloneOSX, "Builds/macOS/UltimaChamada.app");
+    }
+
+    public static void BuildWindows() => Build(BuildTarget.StandaloneWindows64, "Builds/Windows/UltimaChamada.exe");
+
+    private static void Build(BuildTarget target, string path)
+    {
+        var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
+        {
+            scenes = new[] { Plaza },
+            locationPathName = path,
+            target = target,
+            options = BuildOptions.None
+        });
+        Debug.Log($"UI02 build {target}: {report.summary.result}, {report.summary.totalErrors} errors, {report.summary.totalSize} bytes -> {path}");
+        if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            throw new InvalidOperationException("Build failed: " + target);
+    }
+
+    private static void SetRevealSpeed(string scenePath, float speed)
+    {
+        var scene = EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
+        foreach (var view in Object.FindObjectsByType<DialogueView>(FindObjectsInactive.Include))
+        {
+            var so = new SerializedObject(view);
+            so.FindProperty("charactersPerSecond").floatValue = speed;
+            so.ApplyModifiedPropertiesWithoutUndo();
+            if (PrefabUtility.IsPartOfPrefabInstance(view)) PrefabUtility.RecordPrefabInstancePropertyModifications(view);
+        }
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+    }
+
+    private static AudioClip Clip(string name)
+    {
+        var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(Sfx + name + ".wav");
+        if (clip == null) throw new InvalidOperationException("Missing clip " + name);
+        return clip;
+    }
+}
