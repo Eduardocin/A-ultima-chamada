@@ -47,6 +47,9 @@ namespace UltimaChamada.Tests
             Assign(View, "contentRoot", Panel);
             Assign(View, "speakerLabel", SpeakerLabel);
             Assign(View, "lineLabel", LineLabel);
+            var instant = new SerializedObject(View); // UI02-TYPE: instant here; reveal has its own tests
+            instant.FindProperty("charactersPerSecond").floatValue = 0f;
+            instant.ApplyModifiedPropertiesWithoutUndo();
             PromptPanel = Content("Interaction prompt", new Vector2(400f, 60f));
             var prompt = CanvasObject.AddComponent<InteractionPromptView>();
             Assign(prompt, "contentRoot", PromptPanel);

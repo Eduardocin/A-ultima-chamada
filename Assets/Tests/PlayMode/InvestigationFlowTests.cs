@@ -250,6 +250,15 @@ namespace UltimaChamada.Tests
             bench.Interact();
             Assert.That(state.ClueCount, Is.EqualTo(0));
         }
+
+        // UI02-SFX: sounds are only audible with exactly one active listener in the plaza.
+        [Test]
+        public void SceneHasExactlyOneActiveAudioListener()
+        {
+            var listeners = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<AudioListener>(true))
+                .Where(l => l.isActiveAndEnabled).ToArray();
+            Assert.That(listeners.Length, Is.EqualTo(1));
+        }
     }
 }
 #endif
