@@ -7,12 +7,12 @@ Data: 2026-11-02. Unity 6000.5.9f1. Spec: [UI02](../specs/ui-02-s1-s2-pendencias
 | UI02-PR | S1-MA-01, S1-MA-02 | [`docs/process/git-e-prs.md`](../process/git-e-prs.md) e `.github/pull_request_template.md` | Os arquivos existem; o template aparece no próximo PR |
 | UI02-TYPE | S1-MA-03 | `DialogueReveal` (função pura); `DialogueView` revela a 40 caracteres/s; `DialogueController.TryCompletePresentation` faz o E completar a fala antes de avançar | EditMode `DialogueRevealTests`; PlayMode `DialogueRevealPresentationTests` (revelação, E completa e depois avança, fechamento pelo controller durante a revelação, view desabilitada não bloqueia) e `DialogueInputRoutingTests.KeyboardCompletesRevealBeforeAdvancingAndEscCloses` (teclado real: E completa, E avança, Esc fecha, nenhum E chega ao mundo) |
 | UI02-SFX | S2-MA-03 | `InvestigationSfx` com 3 sons sintetizados em `Assets/Audio/SFX/`, gerados por `AgentScripts/generate_placeholder_sfx.py`, ligados na `PracaTeste`, que ganhou um `AudioListener` na câmera (a cena não tinha nenhum) | PlayMode `InvestigationSfxTests` (um som por evento, pista repetida em silêncio, componente desabilitado, clipe ausente) e `InvestigationFlowTests.SceneHasExactlyOneActiveAudioListener`. **Falta ouvir os sons no playtest do Marcos** |
-| UI02-BUILD | S1-MA-06, S2-MA-05 | Build Settings só com a `PracaTeste`; `productName` "Última Chamada"; builds macOS (universal) e Windows x64 em `Builds/`, fora do Git | Os dois builds terminaram com `Result: Success`. O app de macOS abriu e o `Player.log` registra o carregamento da cena, sem erros nem avisos (conferido de novo depois de entrar o listener) |
+| UI02-BUILD | S1-MA-06, S2-MA-05 | Build Settings só com a `PracaTeste`; `productName` "Última Chamada"; builds macOS (universal) e Windows x64 em `Builds/`, fora do Git | Os dois builds terminaram com `Result: Success`. O app de macOS abriu e o `Player.log` registra o carregamento da cena, sem erros e sem aviso de áudio; o único aviso é `TouchGestureResponder`, do próprio macOS (conferido de novo depois de entrar o listener; os dois builds foram refeitos) |
 
 ## Resultados
 
 - **EditMode:** 76/76.
-- **PlayMode:** 157 de 158 testes executáveis (`MemoryCardCaptures` é explícito).
+- **PlayMode:** 159 de 160 testes executáveis depois da revisão (`MemoryCardCaptures` é explícito).
   - A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`, que já falhava na `development` antes desta branch (ver [ui-01-progress](ui-01-progress.md)).
 - **Tamanho dos builds:** cerca de 160 MB cada.
 
