@@ -1,0 +1,25 @@
+# UI02 — Pendências de S1/S2: execução e evidências
+
+Data: 2026-11-02. Unity 6000.5.9f1. Spec: [UI02](../specs/ui-02-s1-s2-pendencias.md). Plano: [2026-11-02-ui-02-s1-s2-pendencias](../superpowers/plans/2026-11-02-ui-02-s1-s2-pendencias.md). Branch `feature/ui-s1-s2-pendencias`.
+
+| Requisito | Tarefa | Entrega | Verificação |
+| --- | --- | --- | --- |
+| UI02-PR | S1-MA-01, S1-MA-02 | [`docs/process/git-e-prs.md`](../process/git-e-prs.md) e `.github/pull_request_template.md` | Os arquivos existem; o template aparece no próximo PR |
+| UI02-TYPE | S1-MA-03 | `DialogueReveal` (função pura); `DialogueView` revela a 40 caracteres/s; `DialogueController.TryCompletePresentation` faz o E completar a fala antes de avançar | EditMode `DialogueRevealTests`; PlayMode `DialogueRevealPresentationTests` (revelação, E completa e depois avança, Esc durante a revelação, view desabilitada não bloqueia) |
+| UI02-SFX | S2-MA-03 | `InvestigationSfx` com 3 sons sintetizados em `Assets/Audio/SFX/`, gerados por `AgentScripts/generate_placeholder_sfx.py`, ligados na `PracaTeste` | PlayMode `InvestigationSfxTests` (um som por evento, pista repetida em silêncio, componente desabilitado, clipe ausente) |
+| UI02-BUILD | S1-MA-06, S2-MA-05 | Build Settings só com a `PracaTeste`; `productName` "Última Chamada"; builds macOS (universal) e Windows x64 em `Builds/`, fora do Git | Os dois builds terminaram com `Result: Success`. O app de macOS abriu e o `Player.log` não tem erros e registra o carregamento da cena |
+
+## Resultados
+
+- **EditMode:** 76/76.
+- **PlayMode:** 157 de 158 testes executáveis (`MemoryCardCaptures` é explícito).
+  - A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`, que já falhava na `development` antes desta branch (ver [ui-01-progress](ui-01-progress.md)).
+- **Tamanho dos builds:** cerca de 160 MB cada.
+
+## Decisões e limitações
+
+- **Diálogo instantâneo onde já era:** a `Foundation` e a cena temporária `DialogueTestScene` dos testes ficam com `charactersPerSecond = 0`, para não mudar o comportamento de referência da Sprint 1. A revelação vale na `PracaTeste`, que é a cena do build.
+- **Sons provisórios:** são sintetizados e serão trocados na Sprint 6. Sem licença envolvida.
+- **Efeitos colaterais do build:** o build reescreve a pré-filtragem de shaders do URP (`Assets/Settings/UniversalRP.asset`, `UniversalRenderPipelineGlobalSettings.asset`, `DefaultVolumeProfile.asset`) e acrescenta `com.unity.dt.app-ui` ao `EditorBuildSettings`. Essas mudanças foram descartadas. Depois de cada build, confira o `git status` antes de commitar.
+- **Distribuição:** o build de Windows não foi aberto aqui, porque esta máquina é macOS. A distribuição para o grupo, por Drive ou outro meio, fica a cargo do Marcos.
+- **Mensagem de erro inofensiva no log do build:** "Unable to upload symbols to Unity Cloud Diagnostics" é só o envio opcional de símbolos e não afeta o jogo.
