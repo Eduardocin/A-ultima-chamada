@@ -85,6 +85,28 @@ namespace UltimaChamada.Tests
             Assert.That(states, Is.EqualTo(new[] { true, false }));
         }
 
+        // UI02-TYPE through the keyboard: E completes the reveal, the next E advances, Esc closes mid-reveal.
+        [Test]
+        public void KeyboardCompletesRevealBeforeAdvancingAndEscCloses()
+        {
+            var view = new SerializedObject(scene.View);
+            view.FindProperty("charactersPerSecond").floatValue = 4f;
+            view.ApplyModifiedPropertiesWithoutUndo();
+            E();
+            Assert.That(scene.Controller.CurrentLine, Is.EqualTo("Primeira"));
+            Assert.That(scene.View.IsRevealing, Is.True);
+            BringWorldCloser();
+            E();
+            Assert.That(scene.Controller.CurrentLine, Is.EqualTo("Primeira"), "First E completes the line.");
+            Assert.That(scene.View.IsRevealing, Is.False);
+            E();
+            Assert.That(scene.Controller.CurrentLine, Is.EqualTo("Segunda"));
+            Assert.That(scene.View.IsRevealing, Is.True);
+            Release(keyboard.escapeKey); Press(keyboard.escapeKey);
+            Assert.That(scene.Controller.IsOpen, Is.False);
+            Assert.That(world.Calls, Is.Zero, "No E during the dialogue reaches the world.");
+        }
+
         [Test]
         public void ClosingPressDoesNotReopenOrInteractWithWorld()
         {

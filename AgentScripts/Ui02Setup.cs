@@ -30,6 +30,10 @@ public static class Ui02Setup
 
         // UI02-SFX: provisional investigation sounds in PracaTeste.
         var scene = EditorSceneManager.OpenScene(Plaza, OpenSceneMode.Single);
+        // Without a listener nothing is audible; the scene camera hears the plaza (2D, non-spatial sounds).
+        var camera = Camera.main != null ? Camera.main : Object.FindAnyObjectByType<Camera>();
+        if (Object.FindObjectsByType<AudioListener>(FindObjectsInactive.Include).Length == 0)
+            camera.gameObject.AddComponent<AudioListener>();
         var old = GameObject.Find("InvestigationAudio");
         if (old != null) Object.DestroyImmediate(old);
         var host = new GameObject("InvestigationAudio");
