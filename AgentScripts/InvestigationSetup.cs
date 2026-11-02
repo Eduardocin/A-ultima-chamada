@@ -93,52 +93,13 @@ public static class InvestigationSetup
         Set(npc, "readyDialogue", Load<DialogueData>("CaioReady"));
         Set(npc, "recoveredDialogue", Load<DialogueData>("CaioRecovered"));
 
-        BuildHud(state, new[] { note, photo }, memory);
+        // UI01: the checklist HUD was replaced by the memory card; run MemoryCardSetup.BuildScene afterwards.
         var dona = GameObject.Find("DonaMarta");
         if (dona != null) dona.transform.localPosition = new Vector2(-8.5f, 1.5f);
 
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene);
         return "PracaTeste wired.";
-    }
-
-    private static void BuildHud(InvestigationState state, ClueData[] clues, MemoryData memory)
-    {
-        var ui = GameObject.Find("FoundationUI");
-        var existing = ui.transform.Find("InvestigationHud");
-        if (existing != null) Object.DestroyImmediate(existing.gameObject);
-        var root = new GameObject("InvestigationHud", typeof(RectTransform), typeof(UnityEngine.UI.Image));
-        root.transform.SetParent(ui.transform, false);
-        root.GetComponent<UnityEngine.UI.Image>().color = new Color(0.015f, 0.025f, 0.035f, 0.8f);
-        root.GetComponent<UnityEngine.UI.Image>().raycastTarget = false;
-        var rect = (RectTransform)root.transform;
-        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(1, 1);
-        rect.anchoredPosition = new Vector2(-24, -24);
-        rect.sizeDelta = new Vector2(520, 170);
-        var labelObject = new GameObject("Label", typeof(RectTransform));
-        labelObject.transform.SetParent(root.transform, false);
-        var label = labelObject.AddComponent<TextMeshProUGUI>();
-        label.font = TMP_Settings.defaultFontAsset;
-        label.fontSize = 28;
-        label.color = Color.white;
-        label.alignment = TextAlignmentOptions.TopLeft;
-        label.raycastTarget = false;
-        var labelRect = (RectTransform)labelObject.transform;
-        labelRect.anchorMin = Vector2.zero;
-        labelRect.anchorMax = Vector2.one;
-        labelRect.offsetMin = new Vector2(16, 12);
-        labelRect.offsetMax = new Vector2(-16, -12);
-        var hud = root.AddComponent<InvestigationHudView>();
-        Set(hud, "state", state);
-        Set(hud, "memory", memory);
-        Set(hud, "label", label);
-        var so = new SerializedObject(hud);
-        var prop = so.FindProperty("clues");
-        prop.arraySize = clues.Length;
-        for (var i = 0; i < clues.Length; i++) prop.GetArrayElementAtIndex(i).objectReferenceValue = clues[i];
-        so.ApplyModifiedPropertiesWithoutUndo();
-        root.SetActive(false);
-        root.SetActive(true);
     }
 
     private static T Load<T>(string name) where T : Object

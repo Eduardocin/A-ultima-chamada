@@ -18,3 +18,6 @@ MonoBehaviour:
   requiredClues:
   - {fileID: 11400000, guid: c5477e093201c2449b5a31d30eb70c0a, type: 2}
   - {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
+  reconstructedText: "Uma pra\xE7a. Duas pessoas. Algu\xE9m que sempre esperava pelo
+    outro."
+  openingFragment: "Uma pra\xE7a"

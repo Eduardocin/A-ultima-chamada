@@ -33,6 +33,8 @@ Aceite: teste PlayMode de examinar, repetir e coletar; inspeção visual na Prac
 
 ### S02-HUD — Progresso visível
 
+> Substituído por [UI01](ui-01-memory-card.md) em 2026-10-17 (ADR-005). Mantido abaixo como histórico.
+
 - Um painel fixo mostra "Pistas x/y" e a lista (título se descoberta, "???" se não).
 - Atualiza ao descobrir pistas.
 
