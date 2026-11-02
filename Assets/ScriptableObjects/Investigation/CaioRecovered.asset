@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Caio
   lines:
-  - Obrigado por me ajudar a lembrar.
-  - "A pra\xE7a parece mais viva agora."
+  - "Tenho a impress\xE3o de que fiquei esperando voc\xEA num lugar bem mais alto
+    que esta pra\xE7a."
+  - Obrigado por ter vindo me achar.

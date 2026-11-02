@@ -15,3 +15,4 @@ MonoBehaviour:
   id: fragment
   title: Carta rasgada
   description: "Um peda\xE7o de carta: '...nos vemos na pra\xE7a quando o sino tocar...'"
+  memoryFragment: "Uma pra\xE7a e um sino"

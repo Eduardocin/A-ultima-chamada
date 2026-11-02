@@ -16,5 +16,8 @@ MonoBehaviour:
   title: Amizade
   associatedNpcId: caio
   requiredClues:
+  - {fileID: 11400000, guid: ec9b0aace2a397441bc71ffe4365e1e1, type: 2}
   - {fileID: 11400000, guid: c5477e093201c2449b5a31d30eb70c0a, type: 2}
   - {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
+  reconstructedText: "Uma pra\xE7a e um sino. Dois amigos se encontravam ao p\xF4r
+    do sol, e um sempre chegava atrasado."

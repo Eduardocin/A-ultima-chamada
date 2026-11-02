@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 391444802639406498}
   - component: {fileID: 70534368439585309}
   - component: {fileID: 1717515733512565656}
+  - component: {fileID: 3724463697712447530}
   m_Layer: 0
   m_Name: CaioNarrative
   m_TagString: Untagged
@@ -84,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1656
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1684255622, guid: f059e3ba7e60ac54e9d620c956dced80, type: 3}
+  m_Sprite: {fileID: -4210294955125678025, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -132,8 +133,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0.18}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.12}
-    oldSize: {x: 1.2226562, y: 1.2226562}
+    pivot: {x: 0.5, y: 0.1}
+    oldSize: {x: 1.5083333, y: 2.011111}
     newSize: {x: 1.2226562, y: 1.2226562}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -176,3 +177,25 @@ MonoBehaviour:
   partialDialogue: {fileID: 11400000, guid: 6283d000c1849c841b42455a0a4f7b42, type: 2}
   readyDialogue: {fileID: 11400000, guid: 40aa1e88a55f9094c93fd16a02334307, type: 2}
   recoveredDialogue: {fileID: 11400000, guid: 150842e71dfb4c14c99c3c32141d65c5, type: 2}
+--- !u!114 &3724463697712447530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997000964148260718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 433d4774bcf28fe458f62c0fba3c2b0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.NPC.CaioIdleAnimator
+  targetRenderer: {fileID: 2535295869481678141}
+  idleFrames:
+  - {fileID: -4210294955125678025, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  - {fileID: 6670897669684934611, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  - {fileID: -3403851599268113453, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  - {fileID: 6670897669684934611, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  - {fileID: -3403851599268113453, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  - {fileID: -7733343116805864269, guid: f66eefca149530d4e9d14be25a140fca, type: 3}
+  framesPerSecond: 5
+  restSeconds: 2.6

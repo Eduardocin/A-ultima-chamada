@@ -1,0 +1,34 @@
+[
+  {
+    "frame": "Caio_Wave_0",
+    "feetPixels": "(310, 67)",
+    "pivotBefore": "(0.5, 0.1)",
+    "pivotAfter": "(0.5, 0.1)",
+    "worldFootOffset": "(0.106944442, -0.0150000043)",
+    "spriteId": "7306d10ab070295c0800000000000000"
+  },
+  {
+    "frame": "Caio_Wave_1",
+    "feetPixels": "(297, 67)",
+    "pivotBefore": "(0.5, 0.1)",
+    "pivotAfter": "(0.47605893, 0.1)",
+    "worldFootOffset": "(0.106944442, -0.0150000043)",
+    "spriteId": "3d73d8e261ac39c50800000000000000"
+  },
+  {
+    "frame": "Caio_Wave_2",
+    "feetPixels": "(264.5, 67)",
+    "pivotBefore": "(0.5, 0.1)",
+    "pivotAfter": "(0.41620627, 0.1)",
+    "worldFootOffset": "(0.106944442, -0.0150000043)",
+    "spriteId": "3d39a7d310713c0d0800000000000000"
+  },
+  {
+    "frame": "Caio_Wave_3",
+    "feetPixels": "(219, 67)",
+    "pivotBefore": "(0.5, 0.1)",
+    "pivotAfter": "(0.3324125, 0.1)",
+    "worldFootOffset": "(0.106944442, -0.0150000043)",
+    "spriteId": "3b403948865ada490800000000000000"
+  }
+]

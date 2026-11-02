@@ -5,15 +5,15 @@ Fonte: [visão do produto](../product/vision.md), sprint 4 — "Core loop comple
 
 ## Intenção e sucesso
 
-Na cena `PracaTeste`, o jogador cumpre o ciclo completo sem ajuda externa: encontra o fragmento inicial, investiga o banco e a fotografia, reconstrói a memória com o Caio, vê a praça se transformar e passa pelo portão que leva à Cafeteria.
+Na cena `PracaTeste`, o jogador cumpre o ciclo completo sem ajuda externa: encontra a Carta rasgada, investiga o banco e a fotografia, reconstrói a memória com o Caio, vê a praça se transformar e passa pelo portão sul que leva à Cafeteria.
 
 ## Requisitos e critérios de aceite
 
 ### S04-FRAG — Fragmento inicial
 
-- A “Carta rasgada” é o fragmento coletável perto do ponto de partida, implementado com `MemoryPickup`. Coletá-la descobre Amizade; banco e fotografia são as duas pistas exigidas. Este ajuste aprovado em 2026-10-27 (S2-FE-01 / ADR-006) substitui a carta como terceira pista.
+- A “Carta rasgada” é o fragmento coletável perto do ponto de partida, implementado com `MemoryPickup`. Nas cenas da Praça, coletá-la descobre Amizade e registra a pista `fragment`; banco e fotografia registram `note` e `photo`. As três pistas são exigidas para reconstruir Amizade. Ajuste aprovado em 2026-11-01 conforme os documentos corretos da Sprint 2; ver o adendo da ADR-006.
 
-Aceite: PlayMode — descoberta da memória e duas pistas necessárias; a carta desaparece ao ser coletada, não aumenta a contagem de pistas e não recupera a memória. Obter as pistas antes da carta não libera reconstrução.
+Aceite: três pistas (`fragment`, `note`, `photo`) atualizam o HUD para 3/3; a carta desaparece ao ser coletada, descobre Amizade e conta uma vez como `fragment`, sem recuperar a memória. A reconstrução ocorre apenas na conversa pronta com Caio.
 
 ### S04-OBJ — Próximo passo claro
 
@@ -35,13 +35,17 @@ Aceite: PlayMode antes/depois; captura de tela.
 
 ### S04-GATE — Desbloqueio
 
-- Um portão bloqueia a saída sul. Trancado: colisor ativo e examinar mostra uma fala de pista ("trancado"). Ao recuperar a memória: sprite aberto, colisor desativado, deixa de ser interativo.
+- Um portão bloqueia a saída sul. Trancado: colisor ativo e examinar mostra uma fala de pista ("trancado"). Ao recuperar a memória: sprite aberto, colisor desativado, deixa de ser interativo. Na V2, o portão permanece no norte, conforme decisão do usuário; a borda sul permanece fechada e a fala de Caio adapta apenas a direção da saída.
 
 Aceite: PlayMode — jogador não passa antes, passa depois; examinar abre o diálogo trancado.
 
 ### S04-LOOP — Ciclo completo
 
 - Teste de ponta a ponta: fragmento → banco → fotografia → Caio → transformação → portão aberto, com o objetivo atualizando em cada etapa.
+
+## Ajuste de conteúdo aprovado — 2026-11-01
+
+O diálogo de Caio, os textos de banco e fotografia, a carta como pista `fragment` seguem `Última Chamada Tasks da Sprint 2.docx`. A V2 adapta a direção da saída para norte por decisão do usuário; `PracaTeste` conserva sua saída sul. Os cinco estados de Caio continuam dependentes da descoberta da memória e da contagem das três pistas. A Dona Marta permanece na Cafeteria; não é uma NPC final da Praça.
 
 ## Fora desta sprint
 

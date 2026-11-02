@@ -958,10 +958,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.InvestigationHudView
   state: {fileID: 700380196}
   clues:
+  - {fileID: 11400000, guid: ec9b0aace2a397441bc71ffe4365e1e1, type: 2}
   - {fileID: 11400000, guid: c5477e093201c2449b5a31d30eb70c0a, type: 2}
   - {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
   memory: {fileID: 11400000, guid: 3285a3c2a3d14914db559e09650f2778, type: 2}
   label: {fileID: 157441873}
+  recoveredObjective: 
 --- !u!114 &401765898
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1468,6 +1470,8 @@ MonoBehaviour:
   spriteRenderer: {fileID: 824289961}
   openSprite: {fileID: 21300000, guid: ad3294548de41cb4a873cbba1f5e5c14, type: 3}
   blocker: {fileID: 824289960}
+  openVisuals: {fileID: 0}
+  closedSprite: {fileID: 0}
 --- !u!61 &824289960
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1793,9 +1797,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
+      propertyPath: clue
+      value: 
+      objectReference: {fileID: 11400000, guid: ec9b0aace2a397441bc71ffe4365e1e1, type: 2}
+    - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
       propertyPath: state
       value: 
       objectReference: {fileID: 700380196}
+    - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
+      propertyPath: clueManager
+      value: 
+      objectReference: {fileID: 700380198}
     - target: {fileID: 130090426295843883, guid: a8e4fd27eef05f543b4e5634a6b5623d, type: 3}
       propertyPath: dialogueController
       value: 
@@ -3255,7 +3267,7 @@ PrefabInstance:
     - target: {fileID: 6315222797410957658, guid: deb9e7972e1ce990094634fa40637327, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1684255622, guid: f059e3ba7e60ac54e9d620c956dced80, type: 3}
+      objectReference: {fileID: -898248097545974892, guid: beada94a8f0392e478bb91cd2413ddaa, type: 3}
     - target: {fileID: 6315222797410957658, guid: deb9e7972e1ce990094634fa40637327, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -3280,6 +3292,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5120867755844561669, guid: deb9e7972e1ce990094634fa40637327, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2012164258}
+    - targetCorrespondingSourceObject: {fileID: 7231212857783693346, guid: deb9e7972e1ce990094634fa40637327, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2012164261}
     - targetCorrespondingSourceObject: {fileID: 5934805528006890873, guid: deb9e7972e1ce990094634fa40637327, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
@@ -3309,6 +3324,35 @@ MonoBehaviour:
   partialDialogue: {fileID: 11400000, guid: 6283d000c1849c841b42455a0a4f7b42, type: 2}
   readyDialogue: {fileID: 11400000, guid: 2108f6dd4b93eb243983ddf6e36bb3b8, type: 2}
   recoveredDialogue: {fileID: 11400000, guid: 150842e71dfb4c14c99c3c32141d65c5, type: 2}
+--- !u!1 &2012164259 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7231212857783693346, guid: deb9e7972e1ce990094634fa40637327, type: 3}
+  m_PrefabInstance: {fileID: 2012164256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &2012164260 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6315222797410957658, guid: deb9e7972e1ce990094634fa40637327, type: 3}
+  m_PrefabInstance: {fileID: 2012164256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2012164261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2012164259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 433d4774bcf28fe458f62c0fba3c2b0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.NPC.CaioIdleAnimator
+  targetRenderer: {fileID: 2012164260}
+  idleFrames:
+  - {fileID: -898248097545974892, guid: beada94a8f0392e478bb91cd2413ddaa, type: 3}
+  - {fileID: -6719829005479275223, guid: beada94a8f0392e478bb91cd2413ddaa, type: 3}
+  - {fileID: 5993691534208936252, guid: beada94a8f0392e478bb91cd2413ddaa, type: 3}
+  - {fileID: 3330658169091256801, guid: beada94a8f0392e478bb91cd2413ddaa, type: 3}
+  framesPerSecond: 2.5
 --- !u!1 &2021782597
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,0 +1,4 @@
+frame=8021 time=25,94184 index=0 sprite=Caio_Idle_0
+frame=8023 time=25,98426 index=1 sprite=Caio_Idle_1
+frame=8149 time=26,38064 index=2 sprite=Caio_Idle_2
+frame=8271 time=26,78093 index=3 sprite=Caio_Idle_3

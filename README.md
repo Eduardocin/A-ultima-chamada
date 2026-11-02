@@ -12,13 +12,15 @@ A Praça possui dois protótipos separados: `PlazaArtPrototype` compara os sprit
 
 ## Praça V2 — narrativa e vida no mapa (2026-11-01)
 
-`Assets/Scenes/PlazaTerrainV2Prototype.unity` integra Caio estático provisório, carta como fragmento (`MemoryPickup`), banco/fotografia como duas pistas (`ClueObject`) e memória Amizade, seguindo os contratos de `development`/FE-02. E interage/avança e Escape fecha o diálogo. A partida começa Before; recuperar a memória apresenta After e abre o portão norte. O Elias conserva a caminhada, com apresentação ampliada em 1,35× e animador próprio `EliasWalkAnimator`; o animador legado da equipe permanece disponível.
+`Assets/Scenes/PlazaTerrainV2Prototype.unity` integra a narrativa da Praça: carta (`fragment`), bilhete no banco (`note`) e fotografia (`photo`) são três pistas obrigatórias para Amizade; a carta também descobre a memória. Caio acena parado, com descanso entre ciclos, e usa o diálogo da Sprint 2. Ao recuperar Amizade, a Praça muda para After e abre o portão norte. E interage/avança e Escape fecha o diálogo. O Elias conserva a caminhada, com apresentação ampliada em 1,35× e animador próprio `EliasWalkAnimator`; o animador legado da equipe permanece disponível.
 
-As 62 árvores têm vento na copa, fases diferentes e pétalas leves no After perto da câmera. Doze borboletas azuis voam em quatro grupos somente no After; nove vasos receberam pares restaurados. Dois jardins e a construção do terraço também acompanham a transformação. Os telhados ajustados pelo usuário foram preservados nesta última alteração.
+As 62 árvores têm vento na copa, fases diferentes e pétalas leves no After perto da câmera. 32 borboletas azuis voam em oito grupos somente após recuperar Amizade; nove vasos receberam pares restaurados. Dois jardins e a construção do terraço também acompanham a transformação. Os telhados ajustados pelo usuário foram preservados nesta última alteração.
 
 A [revisão visual dos pares](docs/plaza-pair-audit-evidence.md) completou as ligações de 36 objetos duplicados e cinco luzes de postes. Before e After foram comparados por capturas, sem nova execução de testes ou percurso no jogo. Árvores e borboletas só animam no Play; a prévia do Editor é estática. As [variantes restauradas de barris, caixas e cercas](docs/plaza-restored-props-evidence.md) agora completam os oito objetos dessas famílias, mantendo os originais no Before.
 
 Verificação dirigida: 1/1 teste do conteúdo V2, 3/3 testes da caminhada e fluxo de interação real com reposicionamento entre alvos, além de frames reais das árvores/borboletas e Before/After dos vasos. Percurso físico completo, aceite humano e build standalone permanecem pendentes. [Evidências atuais](docs/plaza-tree-rollout-evidence.md), [borboletas e vasos](docs/plaza-restored-fauna-evidence.md) e [revisão do PR narrativo #6](docs/pr-06-narrative-review.md). Cafeteria e Torre continuam fora desta entrega.
+
+As pistas agora estão distribuídas entre entrada, banco inferior e fonte; halos indicam o que ainda falta descobrir. [Mudanças e checagem dirigida](docs/plaza-investigation-polish-evidence.md).
 
 ## Começar
 
@@ -56,7 +58,7 @@ Para experimentar a praça, abra `Assets/Scenes/PlazaExplorationPrototype.unity`
 
 ## Cena de teste PracaTeste
 
-`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra as sprints 2 e 3: colete a carta com `MemoryPickup` para descobrir Amizade, examine o banco e a fotografia (duas pistas), converse com o Caio para recuperar a memória Amizade e atravesse o portão que se abre ao sul (sprint 4). Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md).
+`Assets/Scenes/PracaTeste.unity` usa a arte importada (mapa da praça, folhas dos personagens, banco e fotografia) e demonstra o fluxo atualizado: colete a carta (`fragment`), examine o banco (`note`) e a fotografia (`photo`), converse com o Caio para recuperar Amizade e atravesse o portão sul. A carta descobre a memória e conta uma vez como pista. Foundation continua sendo a cena de referência da sprint 1. Detalhes em [docs/sprints/sprint-02-03-progress.md](docs/sprints/sprint-02-03-progress.md) e [docs/plaza-narrative-assets-evidence.md](docs/plaza-narrative-assets-evidence.md).
 
 ## Fluxo de desenvolvimento
 

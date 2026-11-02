@@ -115,7 +115,7 @@ namespace UltimaChamada.Tests
         [UnityTest]
         public IEnumerator FullPlazaLoopRecoversTheMemoryAndOpensTheGate()
         {
-            Assert.That(Hud(), Does.Contain("Pistas 0/2").And.Contain("não descoberta").And.Contain("explore a praça"));
+            Assert.That(Hud(), Does.Contain("Pistas 0/3").And.Contain("não descoberta").And.Contain("explore a praça"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"));
             Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Normal"));
 
@@ -133,23 +133,23 @@ namespace UltimaChamada.Tests
             yield return Talk(letter);
             Assert.That(state.IsDiscovered(memory), Is.True);
             Assert.That(state.IsRecovered(memory), Is.False);
-            Assert.That(state.ClueCount, Is.EqualTo(0));
+            Assert.That(state.ClueCount, Is.EqualTo(1));
             Assert.That(Renderer("ClueLetter").enabled, Is.False, "A collected letter disappears.");
             Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
 
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(1));
+            Assert.That(state.ClueCount, Is.EqualTo(2));
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(1), "Re-examining must not duplicate the clue.");
+            Assert.That(state.ClueCount, Is.EqualTo(2), "Re-examining must not duplicate the clue.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Partial));
-            Assert.That(Hud(), Does.Contain("(1/2)"));
+            Assert.That(Hud(), Does.Contain("(2/3)"));
 
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(3));
             yield return GoNextTo(photo);
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(photo), "A collected photo stops being interactable.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
-            Assert.That(Hud(), Does.Contain("Pistas 2/2").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
+            Assert.That(Hud(), Does.Contain("Pistas 3/3").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"), "No transformation before the memory.");
 
             yield return GoNextTo(caio);
@@ -172,14 +172,14 @@ namespace UltimaChamada.Tests
         }
 
         [UnityTest]
-        public IEnumerator FragmentAndTwoCluesRecoverOnlyThroughCaio()
+        public IEnumerator ThreeCluesIncludingLetterRecoverOnlyThroughCaio()
         {
-            Assert.That(memory.RequiredClues.Count, Is.EqualTo(2));
+            Assert.That(memory.RequiredClues.Count, Is.EqualTo(3));
             Assert.That(state.IsDiscovered(memory), Is.False);
             yield return Talk(letter);
             Assert.That(state.IsDiscovered(memory), Is.True);
             Assert.That(state.IsRecovered(memory), Is.False);
-            Assert.That(state.ClueCount, Is.Zero);
+            Assert.That(state.ClueCount, Is.EqualTo(1));
             Assert.That(gate.IsOpen, Is.False);
             Assert.That(Renderer("ClueLetter").enabled, Is.False);
             Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
@@ -187,7 +187,7 @@ namespace UltimaChamada.Tests
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(letter));
             yield return Talk(bench);
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(3));
             Assert.That(state.IsRecovered(memory), Is.False);
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
             yield return Talk(caio);

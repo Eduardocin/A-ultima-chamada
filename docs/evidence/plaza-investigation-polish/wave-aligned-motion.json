@@ -1,0 +1,42 @@
+[
+  {
+    "frame": 646,
+    "time": 2.456411,
+    "sprite": "Caio_Wave_0",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "feetWorld": "(-20.5830555, 4.125, 0)",
+    "spritePivot": "(271.5, 72.4)",
+    "butterflyPosition": "(-1.04884827, -0.436386764, 0)",
+    "wing": 0.9
+  },
+  {
+    "frame": 672,
+    "time": 2.78110123,
+    "sprite": "Caio_Wave_1",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "feetWorld": "(-20.5830555, 4.125, 0)",
+    "spritePivot": "(258.5, 72.4)",
+    "butterflyPosition": "(-1.04884827, -0.436386764, 0)",
+    "wing": 0.9
+  },
+  {
+    "frame": 727,
+    "time": 2.98147631,
+    "sprite": "Caio_Wave_2",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "feetWorld": "(-20.5830555, 4.125, 0)",
+    "spritePivot": "(226, 72.4)",
+    "butterflyPosition": "(-1.04884827, -0.436386764, 0)",
+    "wing": 0.9
+  },
+  {
+    "frame": 879,
+    "time": 3.58229685,
+    "sprite": "Caio_Wave_3",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "feetWorld": "(-20.5830555, 4.125, 0)",
+    "spritePivot": "(180.5, 72.4)",
+    "butterflyPosition": "(-1.04884827, -0.436386764, 0)",
+    "wing": 0.9
+  }
+]

@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: beada94a8f0392e478bb91cd2413ddaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -898248097545974892
+    second: Caio_Idle_0
+  - first:
+      213: -6719829005479275223
+    second: Caio_Idle_1
+  - first:
+      213: 5993691534208936252
+    second: Caio_Idle_2
+  - first:
+      213: 3330658169091256801
+    second: Caio_Idle_3
+  - first:
+      213: 5880018776222833674
+    second: Caio_Idle_4
+  - first:
+      213: 5650633814714572137
+    second: Caio_Idle_5
+  - first:
+      213: -2049361872480783814
+    second: Caio_Idle_6
+  - first:
+      213: -2824950361647646013
+    second: Caio_Idle_7
+  - first:
+      213: 8057663142366467627
+    second: Caio_Idle_8
+  - first:
+      213: 7829061107365843084
+    second: Caio_Idle_9
+  - first:
+      213: -5675348361977432554
+    second: Caio_Idle_10
+  - first:
+      213: 8867276093703844705
+    second: Caio_Idle_11
+  - first:
+      213: 5023654798390355317
+    second: Caio_Idle_12
+  - first:
+      213: 6654852406511774618
+    second: Caio_Idle_13
+  - first:
+      213: -3781316280796533384
+    second: Caio_Idle_14
+  - first:
+      213: -636244841645698028
+    second: Caio_Idle_15
+  - first:
+      213: -2705320305004967966
+    second: Caio_Idle_16
+  - first:
+      213: 9221577568920829787
+    second: Caio_Idle_17
+  - first:
+      213: -4976995980713299151
+    second: Caio_Idle_18
+  - first:
+      213: -1975813724306832214
+    second: Caio_Idle_19
+  - first:
+      213: 66327721844776881
+    second: Caio_Idle_20
+  - first:
+      213: 3597484058755683291
+    second: Caio_Idle_21
+  - first:
+      213: 8913115571348466270
+    second: Caio_Idle_22
+  - first:
+      213: 6983979567823063341
+    second: Caio_Idle_23
+  - first:
+      213: -9020737802211409420
+    second: Caio_Idle_24
+  - first:
+      213: 9121263135408441069
+    second: Caio_Idle_25
+  - first:
+      213: 8602501427933838766
+    second: Caio_Idle_26
+  - first:
+      213: 5853084571601209871
+    second: Caio_Idle_27
+  - first:
+      213: 1659801702459270148
+    second: Caio_Idle_28
+  - first:
+      213: -8261032989331219955
+    second: Caio_Idle_29
+  - first:
+      213: -2874950646688601296
+    second: Caio_Idle_30
+  - first:
+      213: 4142818180750668054
+    second: Caio_Idle_31
+  - first:
+      213: -6334907036283336374
+    second: Caio_Idle_32
+  - first:
+      213: -6465071132016144336
+    second: Caio_Idle_33
+  - first:
+      213: -9017703944341519277
+    second: Caio_Idle_34
+  - first:
+      213: -3469576559679611861
+    second: Caio_Idle_35
+  - first:
+      213: -1460843813877644488
+    second: Caio_Idle_36
+  - first:
+      213: -4500188826710176707
+    second: Caio_Idle_37
+  - first:
+      213: -8348830931585930925
+    second: Caio_Idle_38
+  - first:
+      213: -6490818340844886798
+    second: Caio_Idle_39
+  - first:
+      213: 6581710517242839828
+    second: Caio_Idle_40
+  - first:
+      213: -8782556421349003503
+    second: Caio_Idle_41
+  - first:
+      213: -6785133413544676439
+    second: Caio_Idle_42
+  - first:
+      213: -8703410127165316806
+    second: Caio_Idle_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 360
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caio_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3380c6f86b0f63b4593c29e2ef7c9ee7
+      internalID: -898248097545974892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee3a81f75ac00a41a4b6653a9f2b64b
+      internalID: -6719829005479275223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1be122c7d993614448d3c95ce979ada5
+      internalID: 5993691534208936252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6bb063c49e36e479779b95a79d533b
+      internalID: 3330658169091256801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e5cdb90942907de49869bb45c66e6770
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Caio_Idle_0: -898248097545974892
+      Caio_Idle_1: -6719829005479275223
+      Caio_Idle_10: -5675348361977432554
+      Caio_Idle_11: 8867276093703844705
+      Caio_Idle_12: 5023654798390355317
+      Caio_Idle_13: 6654852406511774618
+      Caio_Idle_14: -3781316280796533384
+      Caio_Idle_15: -636244841645698028
+      Caio_Idle_16: -2705320305004967966
+      Caio_Idle_17: 9221577568920829787
+      Caio_Idle_18: -4976995980713299151
+      Caio_Idle_19: -1975813724306832214
+      Caio_Idle_2: 5993691534208936252
+      Caio_Idle_20: 66327721844776881
+      Caio_Idle_21: 3597484058755683291
+      Caio_Idle_22: 8913115571348466270
+      Caio_Idle_23: 6983979567823063341
+      Caio_Idle_24: -9020737802211409420
+      Caio_Idle_25: 9121263135408441069
+      Caio_Idle_26: 8602501427933838766
+      Caio_Idle_27: 5853084571601209871
+      Caio_Idle_28: 1659801702459270148
+      Caio_Idle_29: -8261032989331219955
+      Caio_Idle_3: 3330658169091256801
+      Caio_Idle_30: -2874950646688601296
+      Caio_Idle_31: 4142818180750668054
+      Caio_Idle_32: -6334907036283336374
+      Caio_Idle_33: -6465071132016144336
+      Caio_Idle_34: -9017703944341519277
+      Caio_Idle_35: -3469576559679611861
+      Caio_Idle_36: -1460843813877644488
+      Caio_Idle_37: -4500188826710176707
+      Caio_Idle_38: -8348830931585930925
+      Caio_Idle_39: -6490818340844886798
+      Caio_Idle_4: 5880018776222833674
+      Caio_Idle_40: 6581710517242839828
+      Caio_Idle_41: -8782556421349003503
+      Caio_Idle_42: -6785133413544676439
+      Caio_Idle_43: -8703410127165316806
+      Caio_Idle_5: 5650633814714572137
+      Caio_Idle_6: -2049361872480783814
+      Caio_Idle_7: -2824950361647646013
+      Caio_Idle_8: 8057663142366467627
+      Caio_Idle_9: 7829061107365843084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

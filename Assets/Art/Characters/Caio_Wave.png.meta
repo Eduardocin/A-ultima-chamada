@@ -1,0 +1,322 @@
+fileFormatVersion: 2
+guid: f66eefca149530d4e9d14be25a140fca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4210294955125678025
+    second: Caio_Wave_0
+  - first:
+      213: 6670897669684934611
+    second: Caio_Wave_1
+  - first:
+      213: -3403851599268113453
+    second: Caio_Wave_2
+  - first:
+      213: -7733343116805864269
+    second: Caio_Wave_3
+  - first:
+      213: 8017777563387480758
+    second: Caio_Wave_4
+  - first:
+      213: -3482877961307869517
+    second: Caio_Wave_5
+  - first:
+      213: -5794044998539306038
+    second: Caio_Wave_6
+  - first:
+      213: 7413242620955046959
+    second: Caio_Wave_7
+  - first:
+      213: 1293455241771496599
+    second: Caio_Wave_8
+  - first:
+      213: -6091018823068223815
+    second: Caio_Wave_9
+  - first:
+      213: 4258339294702347871
+    second: Caio_Wave_10
+  - first:
+      213: 1409341249386236687
+    second: Caio_Wave_11
+  - first:
+      213: 8886999206149203443
+    second: Caio_Wave_12
+  - first:
+      213: 8372812480134493355
+    second: Caio_Wave_13
+  - first:
+      213: -8251413988672739920
+    second: Caio_Wave_14
+  - first:
+      213: -5256750365881447611
+    second: Caio_Wave_15
+  - first:
+      213: -1902118007451983504
+    second: Caio_Wave_16
+  - first:
+      213: 1267808467081558076
+    second: Caio_Wave_17
+  - first:
+      213: -9008547056171108971
+    second: Caio_Wave_18
+  - first:
+      213: 6653326505449266506
+    second: Caio_Wave_19
+  - first:
+      213: -7346013866420065863
+    second: Caio_Wave_20
+  - first:
+      213: -50311158649161450
+    second: Caio_Wave_21
+  - first:
+      213: -242678193779485618
+    second: Caio_Wave_22
+  - first:
+      213: 5726526842001320470
+    second: Caio_Wave_23
+  - first:
+      213: 6315846167161710167
+    second: Caio_Wave_24
+  - first:
+      213: -79299330604333519
+    second: Caio_Wave_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 360
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caio_Wave_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7306d10ab070295c0800000000000000
+      internalID: -4210294955125678025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Wave_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.47605893, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d73d8e261ac39c50800000000000000
+      internalID: 6670897669684934611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Wave_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.41620627, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d39a7d310713c0d0800000000000000
+      internalID: -3403851599268113453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caio_Wave_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 9
+      pivot: {x: 0.3324125, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b403948865ada490800000000000000
+      internalID: -7733343116805864269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: abee4e113e6df5f4f8791358b13cde15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Caio_Wave_0: -4210294955125678025
+      Caio_Wave_1: 6670897669684934611
+      Caio_Wave_10: 4258339294702347871
+      Caio_Wave_11: 1409341249386236687
+      Caio_Wave_12: 8886999206149203443
+      Caio_Wave_13: 8372812480134493355
+      Caio_Wave_14: -8251413988672739920
+      Caio_Wave_15: -5256750365881447611
+      Caio_Wave_16: -1902118007451983504
+      Caio_Wave_17: 1267808467081558076
+      Caio_Wave_18: -9008547056171108971
+      Caio_Wave_19: 6653326505449266506
+      Caio_Wave_2: -3403851599268113453
+      Caio_Wave_20: -7346013866420065863
+      Caio_Wave_21: -50311158649161450
+      Caio_Wave_22: -242678193779485618
+      Caio_Wave_23: 5726526842001320470
+      Caio_Wave_24: 6315846167161710167
+      Caio_Wave_25: -79299330604333519
+      Caio_Wave_3: -7733343116805864269
+      Caio_Wave_4: 8017777563387480758
+      Caio_Wave_5: -3482877961307869517
+      Caio_Wave_6: -5794044998539306038
+      Caio_Wave_7: 7413242620955046959
+      Caio_Wave_8: 1293455241771496599
+      Caio_Wave_9: -6091018823068223815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

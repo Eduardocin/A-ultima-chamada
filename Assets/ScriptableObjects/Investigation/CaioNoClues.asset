@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Caio
   lines:
-  - "Esta pra\xE7a guarda algo que eu n\xE3o consigo nomear."
-  - "Procure pelos cantos. Algu\xE9m deixou coisas por aqui."
+  - "Fico olhando o port\xE3o da pra\xE7a como se algu\xE9m fosse chegar. S\xF3 n\xE3o
+    sei quem."
+  - "Se voc\xEA ver algu\xE9m com cara de atrasado, avisa que eu ainda estou aqui."

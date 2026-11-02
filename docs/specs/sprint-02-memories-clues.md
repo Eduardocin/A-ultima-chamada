@@ -66,3 +66,7 @@ Contrato detalhado e aceite: [spec da S2-FE-02](../superpowers/specs/2026-10-27-
 ## Fora desta sprint
 
 Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
+
+## Ajuste aprovado para a narrativa da Praça — 2026-11-01
+
+Os documentos corretos da Sprint 2 definem `fragment`, `note` e `photo` como as três pistas obrigatórias de Amizade. Nas cenas da Praça, coletar a Carta rasgada continua descobrindo Amizade e também registra a pista `fragment`; banco e fotografia registram `note` e `photo`. Assim, a conversa pronta com Caio exige 3/3. O ajuste substitui, para estas cenas, a regra anterior de carta separada + duas pistas. O `MemoryPickup` mantém configuração opcional para preservar outras cenas que ainda usem o contrato anterior.

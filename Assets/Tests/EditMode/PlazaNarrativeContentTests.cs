@@ -10,7 +10,7 @@ namespace UltimaChamada.Tests
     public class PlazaNarrativeContentTests
     {
         [Test]
-        public void SavedV2ContainsMemoryFragmentTwoCluesAndCaioBoundToFriendship()
+        public void SavedV2CountsLetterNoteAndPhotoAsThreeFriendshipClues()
         {
             var scene = EditorSceneManager.OpenPreviewScene("Assets/Scenes/PlazaTerrainV2Prototype.unity");
             try
@@ -30,7 +30,12 @@ namespace UltimaChamada.Tests
                 }).OrderBy(id => id).ToArray();
                 Assert.That(ids, Is.EqualTo(new[] { "note", "photo" }));
                 var pickup = components.Single(c => c.GetType().FullName == "UltimaChamada.Interaction.MemoryPickup");
-                Assert.That(new SerializedObject(pickup).FindProperty("state").objectReferenceValue, Is.SameAs(states[0]));
+                var letter = new SerializedObject(pickup);
+                Assert.That(letter.FindProperty("state").objectReferenceValue, Is.SameAs(states[0]));
+                var letterClue = letter.FindProperty("clue").objectReferenceValue;
+                Assert.That(letterClue, Is.Not.Null, "The letter also registers the fragment clue.");
+                Assert.That(new SerializedObject(letterClue).FindProperty("id").stringValue, Is.EqualTo("fragment"));
+                Assert.That(new SerializedObject(letter.FindProperty("clueManager").objectReferenceValue).FindProperty("state").objectReferenceValue, Is.SameAs(states[0]));
                 var caio = components.Single(c => c.GetType().FullName == "UltimaChamada.Investigation.InvestigationNpc");
                 var npc = new SerializedObject(caio);
                 Assert.That(npc.FindProperty("npcId").stringValue, Is.EqualTo("caio"));
@@ -38,7 +43,11 @@ namespace UltimaChamada.Tests
                 Assert.That(memory, Is.Not.Null);
                 var content = new SerializedObject(memory);
                 Assert.That(content.FindProperty("id").stringValue, Is.EqualTo("friendship"));
-                Assert.That(content.FindProperty("requiredClues").arraySize, Is.EqualTo(2));
+                var required = content.FindProperty("requiredClues");
+                Assert.That(required.arraySize, Is.EqualTo(3));
+                var requiredIds = Enumerable.Range(0, required.arraySize).Select(i =>
+                    new SerializedObject(required.GetArrayElementAtIndex(i).objectReferenceValue).FindProperty("id").stringValue).OrderBy(id => id).ToArray();
+                Assert.That(requiredIds, Is.EqualTo(new[] { "fragment", "note", "photo" }));
                 Assert.That(caio.GetComponent("SpriteWalkAnimator"), Is.Null, "NAR-02: old NPC walk cycle must not be imported");
             }
             finally { EditorSceneManager.ClosePreviewScene(scene); }
