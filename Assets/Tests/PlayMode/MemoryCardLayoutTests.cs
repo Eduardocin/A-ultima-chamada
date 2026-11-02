@@ -28,7 +28,7 @@ namespace UltimaChamada.Tests
             var card = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<MemoryCardView>(true)).Single();
             var content = card.transform.Find("Content");
             var phrase = content.Find("Phrase").GetComponent<TMPro.TMP_Text>();
-            var pieces = Enumerable.Range(0, 3).Select(i => content.Find("Piece" + i).GetComponent<Image>()).ToArray();
+            var pieces = content.GetComponentsInChildren<Image>(true).Where(i => i.name.StartsWith("Piece")).ToArray();
             var real = Resources.FindObjectsOfTypeAll<MemoryData>().Single(m => m.Id == "friendship");
 
             var memory = ScriptableObject.CreateInstance<MemoryData>();
@@ -37,6 +37,7 @@ namespace UltimaChamada.Tests
             card.Configure(state, memory, null, content.gameObject, card.GetComponent<Image>(),
                 content.Find("Kicker").GetComponent<TMPro.TMP_Text>(), phrase, pieces);
             card.gameObject.SetActive(true);
+            state.DiscoverMemory(memory);
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             Assert.That(card.CurrentMode, Is.EqualTo(MemoryCardView.Mode.Expanded));
 

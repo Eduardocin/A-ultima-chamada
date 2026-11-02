@@ -34,6 +34,7 @@ namespace UltimaChamada.UI
         private InvestigationState subscribedState;
         private DialogueController subscribedDialogue;
         private ClueData highlight;
+        private bool highlightOpening;
         private float timer;
         private bool waitingForDialogue;
 
@@ -43,9 +44,16 @@ namespace UltimaChamada.UI
         public int FilledPieces => CurrentMode == Mode.Hidden ? 0 : pieces.Count(p => p != null && p.enabled && p.color.a >= 1f);
         public bool IsGolden => CurrentMode != Mode.Hidden && Stage >= InvestigationNpc.Stage.Ready;
 
-        private InvestigationNpc.Stage Stage => state == null || memory == null
-            ? InvestigationNpc.Stage.NoClues
-            : InvestigationNpc.SelectStage(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
+        // Adendo UI01 (ADR-006): hidden until the memory is discovered; once discovered it is at least "fragmentada".
+        private InvestigationNpc.Stage Stage
+        {
+            get
+            {
+                if (state == null || memory == null || !state.IsDiscovered(memory)) return InvestigationNpc.Stage.NoClues;
+                var stage = InvestigationNpc.SelectStage(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
+                return stage == InvestigationNpc.Stage.NoClues ? InvestigationNpc.Stage.Partial : stage;
+            }
+        }
 
         public void Configure(InvestigationState state, MemoryData memory, DialogueController dialogue, GameObject contentRoot,
             Image frame, TMPro.TMP_Text kicker, TMPro.TMP_Text phrase, Image[] pieces)
@@ -66,6 +74,7 @@ namespace UltimaChamada.UI
             subscribedDialogue = dialogueController;
             if (subscribedState != null)
             {
+                subscribedState.MemoryDiscovered += OnMemoryDiscovered;
                 subscribedState.ClueDiscovered += OnClueDiscovered;
                 subscribedState.MemoryRecovered += OnMemoryRecovered;
                 subscribedState.Changed += Render;
@@ -73,6 +82,7 @@ namespace UltimaChamada.UI
             if (subscribedDialogue != null) subscribedDialogue.OpenChanged += OnDialogueOpenChanged;
 
             highlight = null;
+            highlightOpening = false;
             waitingForDialogue = false;
             var stage = Stage;
             CurrentMode = stage == InvestigationNpc.Stage.NoClues || stage == InvestigationNpc.Stage.Recovered ? Mode.Hidden : Mode.Compact;
@@ -83,6 +93,7 @@ namespace UltimaChamada.UI
         {
             if (subscribedState != null)
             {
+                subscribedState.MemoryDiscovered -= OnMemoryDiscovered;
                 subscribedState.ClueDiscovered -= OnClueDiscovered;
                 subscribedState.MemoryRecovered -= OnMemoryRecovered;
                 subscribedState.Changed -= Render;
@@ -101,6 +112,7 @@ namespace UltimaChamada.UI
                 timer -= unscaledDelta;
                 if (timer > 0f) return;
                 highlight = null;
+                highlightOpening = false;
                 CurrentMode = Mode.Compact;
                 Render();
             }
@@ -113,9 +125,20 @@ namespace UltimaChamada.UI
             }
         }
 
+        private void OnMemoryDiscovered(MemoryData discovered)
+        {
+            if (discovered != memory || state.IsRecovered(memory)) return;
+            highlight = null;
+            highlightOpening = Stage == InvestigationNpc.Stage.Partial;
+            timer = expandSeconds;
+            CurrentMode = Mode.Expanded;
+            Render();
+        }
+
         private void OnClueDiscovered(ClueData clue)
         {
-            if (memory == null || !memory.RequiredClues.Contains(clue) || state.IsRecovered(memory)) return;
+            if (memory == null || !memory.RequiredClues.Contains(clue) || !state.IsDiscovered(memory) || state.IsRecovered(memory)) return;
+            highlightOpening = false;
             highlight = Stage == InvestigationNpc.Stage.Ready ? null : clue;
             timer = expandSeconds;
             CurrentMode = Mode.Expanded;
@@ -126,6 +149,7 @@ namespace UltimaChamada.UI
         {
             if (recovered != memory) return;
             highlight = null;
+            highlightOpening = false;
             timer = recoverSeconds;
             waitingForDialogue = subscribedDialogue != null && subscribedDialogue.IsOpen;
             CurrentMode = Mode.Recovering;
@@ -152,7 +176,7 @@ namespace UltimaChamada.UI
             if (phraseLabel != null)
             {
                 var compact = CurrentMode == Mode.Compact;
-                phraseLabel.text = MemoryCardText.Phrase(stage, memory, state.HasClue, highlight);
+                phraseLabel.text = MemoryCardText.Phrase(stage, memory, state.HasClue, highlight, highlightOpening);
                 phraseLabel.textWrappingMode = compact ? TMPro.TextWrappingModes.NoWrap : TMPro.TextWrappingModes.Normal;
                 phraseLabel.overflowMode = TMPro.TextOverflowModes.Ellipsis;
                 phraseLabel.maxVisibleLines = compact ? 1 : 3;

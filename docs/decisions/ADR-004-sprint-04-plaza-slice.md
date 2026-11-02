@@ -17,3 +17,7 @@ Sistema de missões/objetivos com dados; animações de transformação; troca d
 ## Consequências
 
 A arte "antes/depois" é recorte provisório da folha de referência (sprint 7). Requisitos afetados: S04-*; S03 passa a exigir três pistas no conteúdo da cena de teste.
+
+## Ajuste posterior — 2026-10-27
+
+A escolha da carta como terceira pista foi substituída pela [ADR-006](ADR-006-memory-pickup-discovery.md), aprovada pelo usuário: a carta descobre a memória com MemoryPickup; banco e fotografia permanecem como duas pistas. As evidências históricas acima continuam descrevendo a versão original.

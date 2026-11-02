@@ -31,3 +31,7 @@ O HUD da investigação (S02-HUD) mostra "Pistas x/y", "[ ] ???" e o estado "blo
 - Os testes que conferiam "Pistas x/y" são reescritos.
 
 Requisitos afetados: S02-HUD, S04-OBJ, UI01-*.
+
+## Atualização 2026-11-02
+
+Com a ADR-006, a memória passa a ser descoberta pela carta antes das pistas. O cartão fica oculto até a descoberta, abre com um `openingFragment` próprio da `MemoryData` e mostra um pedaço por pista exigida. Detalhes no adendo da [spec UI01](../specs/ui-01-memory-card.md).

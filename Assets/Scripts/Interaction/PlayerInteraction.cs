@@ -7,6 +7,8 @@ namespace UltimaChamada.Interaction
     public sealed class PlayerInteraction : MonoBehaviour
     {
         [SerializeField] private Transform interactionPoint;
+        [SerializeField, Min(0f)] private float facingDistance = 0.5f;
+        private Vector2 facing = Vector2.down;
         [SerializeField, Min(0f)] private float range = 1.25f;
         [SerializeField] private LayerMask interactionLayers = ~0;
         [SerializeField] private UltimaChamada.UI.InteractionPromptView promptView;
@@ -19,7 +21,17 @@ namespace UltimaChamada.Interaction
         public IInteractable CurrentTarget => current != null ? (IInteractable)current : null;
         public event Action<IInteractable> TargetChanged;
 
+        private void OnEnable() => UpdatePoint();
         private void Update() => RefreshTarget();
+
+        private void UpdatePoint()
+        {
+            // A root or unrelated reference must never move the player/world.
+            if (interactionPoint == null || interactionPoint == transform || !interactionPoint.IsChildOf(transform)) return;
+            var position = transform.position;
+            var offset = facing * Mathf.Max(0f, facingDistance);
+            interactionPoint.position = new Vector3(position.x + offset.x, position.y + offset.y, interactionPoint.position.z);
+        }
 
         public void RefreshTarget()
         {
@@ -29,6 +41,7 @@ namespace UltimaChamada.Interaction
                 return;
             }
 
+            UpdatePoint();
             var point = (Vector2)interactionPoint.position;
             var radius = Mathf.Max(0f, range);
             var filter = new ContactFilter2D { useTriggers = true };
@@ -73,6 +86,13 @@ namespace UltimaChamada.Interaction
                     if (component is IInteractable) return component;
             }
             return null;
+        }
+
+        public void SetFacingInput(Vector2 input)
+        {
+            if (!isActiveAndEnabled || !interactionEnabled) return;
+            if (input.sqrMagnitude > 0f) facing = input.normalized;
+            UpdatePoint();
         }
 
         public bool TryInteract()

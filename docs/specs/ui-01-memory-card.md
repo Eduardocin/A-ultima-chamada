@@ -1,7 +1,21 @@
 # UI01 — Cartão de memória
 
-Status: aprovada pelo Marcos (UI / Áudio / Integração) em 2026-10-17; decisões em [ADR-005](../decisions/ADR-005-ui-01-memory-card.md).
+Status: aprovada pelo Marcos (UI / Áudio / Integração) em 2026-10-17, com adendo aprovado em 2026-11-02 (modelo de descoberta); decisões em [ADR-005](../decisions/ADR-005-ui-01-memory-card.md).
 Fonte: GDD, seção "Investigação na interface" ("transmitir reconstrução de memória, não checklist") e tarefa S2-MA-01 do controle interno ("MemoryPanel … em tom de recordação, sem checklist 2/3"). Depende de [S02](sprint-02-memories-clues.md), [S03](sprint-03-investigation.md) e [S04](sprint-04-plaza-vertical-slice.md). Substitui [S02-HUD](sprint-02-memories-clues.md#s02-hud--progresso-visível) e altera a parte de contagem de [S04-OBJ](sprint-04-plaza-vertical-slice.md#s04-obj--próximo-passo-claro).
+
+## Adendo 2026-11-02 — modelo de descoberta (ADR-006)
+
+Aprovado pelo Marcos em 2026-11-02 ("Sim, pode seguir"). A [ADR-006](../decisions/ADR-006-memory-pickup-discovery.md), integrada na `development` pelo PR #4, separa **descobrir** a memória (a carta, via `MemoryPickup` e `InvestigationState.DiscoverMemory`) de **encontrar pistas** (banco e fotografia). A carta deixou de ser pista. Este adendo prevalece sobre os requisitos abaixo onde houver conflito.
+
+- **UI01-DATA:** `MemoryData` ganha `openingFragment` (TextArea, sem pontuação final, até 30 caracteres): o trecho que aparece quando a memória é descoberta. Conteúdo provisório da Amizade: "Uma praça". O `memoryFragment` de `Clue_fragment` fica sem uso, como o próprio asset (legado na ADR-006).
+- **UI01-TEXT:** o cartão usa o seu próprio estágio:
+  - **Oculto:** memória não descoberta.
+  - **Fragmentada:** memória descoberta, ainda sem todas as pistas, inclusive sem nenhuma pista. A frase começa pelo `openingFragment` seguido de "…" e depois traz os fragmentos das pistas encontradas, na ordem de `RequiredClues`. Exemplo com o banco: "Uma praça… duas pessoas…". Com `openingFragment` vazio, a frase começa direto pelas pistas e, se não houver nenhuma, mostra "…".
+  - **Reconstruída** e **Recuperada:** inalteradas.
+  - O fallback de `reconstructedText` vazio passa a incluir o `openingFragment` como primeiro trecho.
+- **UI01-PIECES:** um pedaço por pista exigida. Na Amizade são 2 (banco e fotografia). A descoberta não acrescenta pedaço.
+- **UI01-EXPAND:** a descoberta da memória também expande o cartão por `expandSeconds`, com o `openingFragment` destacado. Pistas encontradas antes da descoberta não expandem nem mostram o cartão, porque ele continua oculto até a descoberta.
+- **UI01-OBJ:** vale o `InvestigationObjective.Text(found, required, recovered, discovered)` da `development`, com os textos desta spec. Antes da descoberta: "Objetivo: explore a praça e procure fragmentos."; depois, até ficar pronta: "Objetivo: continue procurando pistas.".
 
 ## Intenção e sucesso
 

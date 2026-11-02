@@ -34,7 +34,7 @@ namespace UltimaChamada.UI
         private void Refresh()
         {
             if (state == null || memory == null || label == null) return;
-            label.text = InvestigationObjective.Text(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
+            label.text = InvestigationObjective.Text(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory), state.IsDiscovered(memory));
         }
     }
 }

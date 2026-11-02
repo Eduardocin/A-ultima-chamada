@@ -16,28 +16,36 @@ namespace UltimaChamada.UI
             return string.IsNullOrEmpty(fragment) ? clue.Title?.Trim() ?? "" : fragment;
         }
 
+        public static string Opening(MemoryData memory) => memory?.OpeningFragment?.Trim() ?? "";
+
         public static string Reconstructed(MemoryData memory)
         {
             if (memory == null) return "";
             var text = memory.ReconstructedText?.Trim();
             if (!string.IsNullOrEmpty(text)) return text;
-            return string.Join(", ", memory.RequiredClues.Select(Fragment)) + ".";
+            var parts = new[] { Opening(memory) }.Concat(memory.RequiredClues.Select(Fragment)).Where(p => p.Length > 0);
+            return string.Join(", ", parts) + ".";
         }
 
-        // Partial: found fragments in RequiredClues order, each followed by "…", separated by " ".
-        // The fragment equal to `highlight` is wrapped in <color=Gold>…</color> (ellipsis included).
-        public static string Phrase(InvestigationNpc.Stage stage, MemoryData memory, Func<ClueData, bool> isFound, ClueData highlight = null)
+        // Partial: the opening fragment (adendo ADR-006) and then the found clue fragments in RequiredClues order,
+        // each followed by "…" and separated by " ". The highlighted part is wrapped in <color=Gold>…</color>.
+        // With nothing to show yet, the phrase is a lone "…".
+        public static string Phrase(InvestigationNpc.Stage stage, MemoryData memory, Func<ClueData, bool> isFound,
+            ClueData highlight = null, bool highlightOpening = false)
         {
             if (memory == null || stage == InvestigationNpc.Stage.NoClues) return "";
             if (stage != InvestigationNpc.Stage.Partial) return Reconstructed(memory);
 
             var pieces = memory.RequiredClues
                 .Where(clue => clue != null && isFound(clue))
-                .Select(clue => clue == highlight
-                    ? $"<color={Gold}>{Fragment(clue)}…</color>"
-                    : Fragment(clue) + "…");
-            return string.Join(" ", pieces);
+                .Select(clue => Piece(Fragment(clue), clue == highlight))
+                .ToList();
+            var opening = Opening(memory);
+            if (opening.Length > 0) pieces.Insert(0, Piece(opening, highlightOpening));
+            return pieces.Count == 0 ? "…" : string.Join(" ", pieces);
         }
+
+        private static string Piece(string text, bool highlighted) => highlighted ? $"<color={Gold}>{text}…</color>" : text + "…";
 
         public static string Kicker(InvestigationNpc.Stage stage, MemoryData memory) => stage switch
         {

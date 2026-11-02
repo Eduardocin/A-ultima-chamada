@@ -79,6 +79,33 @@ namespace UltimaChamada.Tests
         }
 
         [UnityTest]
+        public IEnumerator RoomLimitsUseLiveViewportAndKeepOffsetAndDepth()
+        {
+            CreateCamera(new Vector3(0, 0, -10));
+            var camera = cameraTransform.GetComponent<UnityEngine.Camera>();
+            camera.orthographicSize = 5.4f;
+            camera.aspect = 16f / 9f;
+            typeof(CameraFollow).GetField("offset", BindingFlags.Instance | BindingFlags.NonPublic)
+                .SetValue(follow, new Vector2(1, 1));
+            var target = CreateObject("Room target", new Vector3(30,30,7));
+            follow.SetTarget(target);
+            follow.SetRoomBounds(new Rect(-12,-8,24,16));
+            yield return new WaitForEndOfFrame();
+            AssertPosition(new Vector3(2.4f,2.6f,-10));
+            camera.aspect = 4f / 3f;
+            target.position = new Vector3(-30,-30,7);
+            yield return new WaitForEndOfFrame();
+            AssertPosition(new Vector3(-4.8f,-2.6f,-10));
+            target.position = Vector3.zero;
+            yield return new WaitForEndOfFrame();
+            AssertPosition(new Vector3(1,1,-10));
+            follow.ClearRoomBounds();
+            target.position = new Vector3(30,30,7);
+            yield return new WaitForEndOfFrame();
+            AssertPosition(new Vector3(31,31,-10));
+        }
+
+        [UnityTest]
         public IEnumerator MissingTargetKeepsCameraPosition()
         {
             CreateCamera(new Vector3(2f, 3f, -8f));

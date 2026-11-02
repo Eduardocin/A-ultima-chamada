@@ -46,6 +46,16 @@ Aceite: teste PlayMode do texto antes/depois; captura da tela.
 
 Aceite: testes EditMode da seleção; integração na sprint 3.
 
+## S2-FE-01 — Descoberta do fragmento (ajuste aprovado em 2026-10-27)
+
+Contrato detalhado e aceite: [spec da S2-FE-01](../superpowers/specs/2026-10-27-s2-fe-01-memory-pickup-design.md); decisão [ADR-006](../decisions/ADR-006-memory-pickup-discovery.md).
+
+- `MemoryPickup` implementa `IInteractable` e descobre a memória associada, sem cadastrar pista nem recuperá-la.
+- `InvestigationState.DiscoverMemory` registra uma vez e publica `MemoryDiscovered`; `IsDiscovered` consulta o estado separado dos assets.
+- Coleta abre o texto provisório, oculta o sprite, remove elegibilidade de interação e mostra “Fragmento encontrado: <título>”.
+- Conteúdo/referências inválidos ou diálogo ocupado impedem consumo. Repetição, segundo pickup da mesma memória e reativação não duplicam descoberta.
+- Testes isolados de Gameplay cobrem o contrato sem depender da cena de Mundo.
+
 ## Fora desta sprint
 
-Memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
+Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.

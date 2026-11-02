@@ -43,3 +43,16 @@ Data: 2026-10-17. Unity 6000.5.9f1. Spec: [UI01](../specs/ui-01-memory-card.md).
   - na Scene view aparece um cartão vazio;
   - o layout usa uma linha para ícone e rótulo e outra para a frase.
 - **Roteiro humano:** o Marcos jogou a `PracaTeste` com teclado real em 2026-10-17 e aprovou o cartão.
+
+## Atualização 2026-11-02 — mesclagem com a `development` (PRs #3 e #4)
+
+- **Modelo novo:** a ADR-006 trouxe a descoberta de memória pela carta. O cartão foi adaptado conforme o adendo da spec UI01:
+  - fica oculto até a descoberta;
+  - abre com o `openingFragment` "Uma praça" em destaque;
+  - tem 2 pedaços (banco e fotografia).
+- **Conflitos resolvidos:** o objetivo combina os textos sem contagem com o parâmetro `discovered`. O `InvestigationHudView` continua removido, e os testes da `development` que usavam o HUD passaram a conferir o objetivo. A `PracaTeste` veio da `development` e o cartão foi recolocado pelo `MemoryCardSetup`.
+- **Resultados:**
+  - EditMode: 70/70.
+  - PlayMode: 149 de 150 testes executáveis, com o teste explícito de capturas pulado.
+  - A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`. Ela aparece igual na `development` pura, testada numa cópia separada (câmera em -1,387 contra cerca de -3,26 esperado). Vem do PR #3 e fica com o eixo Gameplay.
+- **Capturas:** regeneradas em `evidence/ui-01/`.

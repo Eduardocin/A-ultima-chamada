@@ -4,6 +4,7 @@ using System.Linq;
 using TMPro;
 using UltimaChamada.Dialogue;
 using UltimaChamada.Investigation;
+using UltimaChamada.Interaction;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -34,9 +35,8 @@ public static class PlazaSetup
             importer.SaveAndReimport();
         }
 
-        var fragment = Clue("fragment", "Carta rasgada", "Um pedaço de carta: '...nos vemos na praça quando o sino tocar...'");
         var memory = Load<MemoryData>("Memory_friendship");
-        memory.Initialize("friendship", "Amizade", "caio", new[] { fragment, Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") },
+        memory.Initialize("friendship", "Amizade", "caio", new[] { Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") },
             memory.ReconstructedText); // keep the UI01 text written by Narrativa
         EditorUtility.SetDirty(memory);
 
@@ -53,11 +53,10 @@ public static class PlazaSetup
             renderer.sharedMaterial = AssetDatabase.LoadAssetAtPath<Material>("Assets/Art/Placeholders/FoundationSprite.mat");
             renderer.sortingOrder = 5;
             root.AddComponent<BoxCollider2D>().size = new Vector2(0.7f, 0.5f);
-            var clue = root.AddComponent<ClueInteractable>();
+            var clue = root.AddComponent<MemoryPickup>();
             Set(clue, "spriteRenderer", renderer);
-            var so = new SerializedObject(clue);
-            so.FindProperty("collectOnExamine").boolValue = true;
-            so.ApplyModifiedPropertiesWithoutUndo();
+            Set(clue, "memory", memory);
+            Set(clue, "pickupDialogue", Load<DialogueData>("LetterExamine"));
             PrefabUtility.SaveAsPrefabAsset(root, path);
             Object.DestroyImmediate(root);
         }
@@ -83,9 +82,9 @@ public static class PlazaSetup
 
         var letter = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Prefabs + "ClueLetter.prefab"));
         letter.transform.position = new Vector2(-1.8f, -3.2f);
-        var letterClue = letter.GetComponent<ClueInteractable>();
-        Set(letterClue, "clue", Load<ClueData>("Clue_fragment"));
-        Set(letterClue, "examineDialogue", Load<DialogueData>("LetterExamine"));
+        var letterClue = letter.GetComponent<MemoryPickup>();
+        Set(letterClue, "memory", memory);
+        Set(letterClue, "pickupDialogue", Load<DialogueData>("LetterExamine"));
         Set(letterClue, "state", state);
         Set(letterClue, "dialogueController", controller);
 

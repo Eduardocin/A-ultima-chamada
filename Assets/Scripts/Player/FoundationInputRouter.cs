@@ -27,7 +27,16 @@ namespace UltimaChamada.Player
 
         private void Update()
         {
-            if (movement != null) movement.SetMoveInput(inputReader != null ? inputReader.Move : Vector2.zero);
+            var input = inputReader != null ? inputReader.Move : Vector2.zero;
+            if (movement != null) movement.SetMoveInput(input);
+            UpdateFacing(input);
+        }
+
+        private void UpdateFacing(Vector2 input)
+        {
+            if (subscribedController != null && subscribedController.IsOpen) return;
+            if (movement != null && !movement.ControlEnabled) return;
+            if (interaction != null) interaction.SetFacingInput(input);
         }
 
         private void OnDisable()
@@ -59,6 +68,7 @@ namespace UltimaChamada.Player
                 subscribedController.Advance();
                 return;
             }
+            UpdateFacing(inputReader != null ? inputReader.Move : Vector2.zero);
             if (interaction != null) interaction.TryInteract();
         }
 

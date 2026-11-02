@@ -28,7 +28,8 @@ public static class MemoryCardSetup
     // Provisional texts based on the GDD; Theo (Narrativa) owns the final wording.
     public static void CreateContent()
     {
-        SetText(Data + "Clue_fragment.asset", "memoryFragment", "Uma praça");
+        // Adendo UI01 (ADR-006): the letter discovers the memory, so "Uma praça" is the memory's opening fragment.
+        SetText(Data + "Memory_friendship.asset", "openingFragment", "Uma praça");
         SetText(Data + "Clue_note.asset", "memoryFragment", "duas pessoas");
         SetText(Data + "Clue_photo.asset", "memoryFragment", "alguém esperando");
         SetText(Data + "Memory_friendship.asset", "reconstructedText", "Uma praça. Duas pessoas. Alguém que sempre esperava pelo outro.");

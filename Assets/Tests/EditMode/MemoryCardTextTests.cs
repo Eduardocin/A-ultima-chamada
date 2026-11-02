@@ -114,5 +114,43 @@ namespace UltimaChamada.Tests
             Assert.That(MemoryCardText.Kicker(Stage.Ready, memory), Does.Not.Contain("Amizade"));
             Assert.That(MemoryCardText.Kicker(Stage.Recovered, memory), Is.EqualTo("Memória recuperada · Amizade"));
         }
+
+        // Adendo UI01 (ADR-006): opening fragment shown once the memory is discovered.
+        [Test]
+        public void PartialStartsWithOpeningFragment()
+        {
+            memory.Initialize("friendship", "Amizade", "caio", new[] { a, b, c }, "", " Era fim de tarde ");
+            found.Add(b);
+            Assert.That(Phrase(Stage.Partial), Is.EqualTo("Era fim de tarde… duas pessoas…"));
+        }
+
+        [Test]
+        public void DiscoveredWithoutCluesShowsOnlyOpening()
+        {
+            memory.Initialize("friendship", "Amizade", "caio", new[] { a, b, c }, "", "Era fim de tarde");
+            Assert.That(Phrase(Stage.Partial), Is.EqualTo("Era fim de tarde…"));
+        }
+
+        [Test]
+        public void PartialWithoutOpeningOrCluesIsEllipsis()
+        {
+            Assert.That(Phrase(Stage.Partial), Is.EqualTo("…"));
+        }
+
+        [Test]
+        public void HighlightOpeningWrapsOnlyTheOpening()
+        {
+            memory.Initialize("friendship", "Amizade", "caio", new[] { a, b, c }, "", "Era fim de tarde");
+            found.Add(a);
+            Assert.That(MemoryCardText.Phrase(Stage.Partial, memory, found.Contains, null, highlightOpening: true),
+                Is.EqualTo("<color=#E0B45A>Era fim de tarde…</color> Uma praça…"));
+        }
+
+        [Test]
+        public void EmptyReconstructedStartsWithOpening()
+        {
+            memory.Initialize("friendship", "Amizade", "caio", new[] { a, b }, "", "Era fim de tarde");
+            Assert.That(MemoryCardText.Reconstructed(memory), Is.EqualTo("Era fim de tarde, Uma praça, duas pessoas."));
+        }
     }
 }

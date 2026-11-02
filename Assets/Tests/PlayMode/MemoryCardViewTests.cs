@@ -97,8 +97,16 @@ namespace UltimaChamada.Tests
             objective.gameObject.SetActive(true);
         }
 
+        // Adendo UI01 (ADR-006): the card only reacts after the memory is discovered.
+        private void Discover()
+        {
+            Assert.That(state.DiscoverMemory(memory), Is.True);
+            card.Tick(5f);
+        }
+
         private void Recover()
         {
+            state.DiscoverMemory(memory);
             state.DiscoverClue(a);
             state.DiscoverClue(b);
             state.DiscoverClue(c);
@@ -106,11 +114,31 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
-        public void HiddenUntilFirstRequiredClue()
+        public void HiddenUntilMemoryIsDiscovered()
         {
+            memory.Initialize("friendship", "Amizade", "caio", new[] { a, b, c }, "", "Era fim de tarde");
             BuildCard(dialogue);
             Show();
             Assert.That(card.CurrentMode, Is.EqualTo(Mode.Hidden));
+            state.DiscoverClue(b);
+            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Hidden), "Clues before the fragment keep the card hidden.");
+            Assert.That(card.FilledPieces, Is.EqualTo(0));
+            state.DiscoverMemory(memory);
+            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Expanded));
+            Assert.That(card.Phrase, Is.EqualTo("<color=#E0B45A>Era fim de tarde…</color> duas pessoas…"));
+            Assert.That(card.FilledPieces, Is.EqualTo(1), "A clue found earlier still fills its piece.");
+            card.Tick(4.01f);
+            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Compact));
+        }
+
+        [Test]
+        public void DiscoveredWithoutCluesOrOpeningShowsEllipsis()
+        {
+            BuildCard(dialogue);
+            Show();
+            Discover();
+            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Compact));
+            Assert.That(card.Phrase, Is.EqualTo("…"));
             Assert.That(card.FilledPieces, Is.EqualTo(0));
         }
 
@@ -119,6 +147,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             Assert.That(card.CurrentMode, Is.EqualTo(Mode.Expanded));
             Assert.That(card.Phrase, Does.Contain("<color=#E0B45A>Uma praça…</color>"));
@@ -132,6 +161,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             card.Tick(3f);
             state.DiscoverClue(b);
@@ -148,6 +178,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             Assert.That(dialogue.TryOpen(line), Is.True);
             state.DiscoverClue(a);
             Assert.That(card.CurrentMode, Is.EqualTo(Mode.Expanded));
@@ -158,8 +189,9 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(stranger);
-            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Hidden));
+            Assert.That(card.CurrentMode, Is.EqualTo(Mode.Compact));
             Assert.That(card.FilledPieces, Is.EqualTo(0));
         }
 
@@ -168,6 +200,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             state.DiscoverClue(b);
             Assert.That(card.IsGolden, Is.False);
@@ -184,6 +217,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             var lilacPiece = PieceColors()[0];
             state.DiscoverClue(b);
@@ -201,6 +235,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             state.DiscoverClue(b);
             state.DiscoverClue(c);
@@ -246,6 +281,7 @@ namespace UltimaChamada.Tests
         {
             BuildCard(dialogue);
             Show();
+            Discover();
             state.DiscoverClue(a);
             cardObject.SetActive(false);
             cardObject.SetActive(true);
@@ -259,6 +295,8 @@ namespace UltimaChamada.Tests
             BuildCard(dialogue);
             Show();
             Assert.That(objectiveLabel.text, Is.EqualTo("Objetivo: explore a praça e procure fragmentos."));
+            state.DiscoverMemory(memory);
+            Assert.That(objectiveLabel.text, Is.EqualTo("Objetivo: continue procurando pistas."));
             state.DiscoverClue(a);
             Assert.That(objectiveLabel.text, Is.EqualTo("Objetivo: continue procurando pistas."));
             state.DiscoverClue(b);

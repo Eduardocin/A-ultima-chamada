@@ -37,14 +37,14 @@ namespace UltimaChamada.Tests
             canvas.worldCamera = camera;
             canvas.planeDistance = 1f;
 
-            state.DiscoverClue(clues[0]);
+            state.DiscoverMemory(memory);
             card.Tick(5f);
             yield return Capture(camera, "1-compacto");
 
-            state.DiscoverClue(clues[1]);
+            state.DiscoverClue(clues[0]);
             yield return Capture(camera, "2-expandido");
 
-            state.DiscoverClue(clues[2]);
+            state.DiscoverClue(clues[1]);
             yield return Capture(camera, "3-reconstruida");
 
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
