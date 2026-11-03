@@ -9,16 +9,17 @@ Data: 2026-11-02. Unity 6000.5.9f1. Spec: [UI03](../specs/ui-03-s3.md). Plano: [
 | UI03-SFX | S3-MA-04 (restante) | `FootstepCadence` + `FootstepSfx` (velocidade do `Rigidbody2D`), `InteractionSfx` (ação Interact + alvo do `PlayerInteraction`), `GateSfx` (transição do `MemoryGate.IsOpen`); `SFX_step_1/2`, `SFX_interact`, `SFX_gate_open`. O `InvestigationSfx` passou a tocar no canal de efeitos | EditMode `Ui03AudioLogicTests` (cadência); PlayMode `WorldSfxTests` (4), `InteractionSfxTests` (3, teclado simulado com reader e router reais) |
 | UI03-PAUSE | S3-MA-03 | `PauseMenu` (Continuar, Sair) no `PauseCanvas`; `EventSystem` com `InputSystemUIInputModule` na `PracaTeste` | PlayMode `PauseMenuTests` (8, teclado simulado) e `PlazaAudioSceneTests` |
 | UI03-PLAYTEST | S3-MA-06 (preparação) | [Roteiro](s3-playtest-roteiro.md) e builds novos | Ver "Builds" |
+| UI03-ALIGN | Adendo (textos do Theo, S2-TH-02) | Textos do cartão do Theo; ambiente com a fonte (`AMB_plaza_recovered`) em crossfade no lugar; badalada (`SFX_bell_toll`) como som de memória recuperada; rangido do portão 1,5 s depois | PlayMode `AudioManagerTests.AmbienceCrossfadesInPlace`, `PlazaMusicTests`, `WorldSfxTests.GateCreaksOnceShortlyAfterItOpens`, `PlazaAudioSceneTests`, `InvestigationFlowTests` (cartão) |
 
 Cabeamento: `AgentScripts/Ui03Setup.cs` (`ConfigureScene`), idempotente, executado depois do `Ui02Setup.ConfigureScenes`.
 
 ## Resultados
 
 - **EditMode:** 87/87.
-- **PlayMode:** 192 de 193 testes executáveis (`MemoryCardCaptures` é explícito). A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`, que já falhava na `development` (ver [ui-01-progress](ui-01-progress.md)).
+- **PlayMode:** 193 de 194 testes executáveis depois do adendo UI03-ALIGN (antes dele, 192 de 193) (`MemoryCardCaptures` é explícito). A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`, que já falhava na `development` (ver [ui-01-progress](ui-01-progress.md)).
   - Em uma das rodadas, cinco outros testes da `FoundationSceneTests` (cena `Foundation`, que esta branch não altera) falharam por entrada não recebida. Na rodada seguinte, sem nenhuma mudança de código, passaram. Indica instabilidade de foco da janela durante o PlayMode, e não regressão.
-- **Builds:** macOS universal (172 MB) e Windows x64 (170 MB), ambos com `Result: Succeeded` e 0 erros. O app de macOS abriu e o `Player.log` não tem erro, exceção nem aviso. O de Windows não foi aberto (máquina macOS).
-- **Playtest:** o Marcos jogou o build de macOS em 2026-11-02 e confirmou: música e vento, passos, clique, pausa (inclusive o ESC com diálogo aberto), a camada de sinos entrando e o rangido do portão. Esse playtest foi feito **antes** das correções da revisão. Depois dele, a música passou a ser importada sem normalização e o volume padrão do canal subiu de 0,5 para 0,7. O nível percebido deve ficar parecido, mas não foi reouvido.
+- **Builds:** refeitos depois do adendo, macOS universal (174 MB) e Windows x64 (172 MB), ambos com `Result: Succeeded` e 0 erros. O app de macOS abriu e o `Player.log` não tem erro, exceção nem aviso. O de Windows não foi aberto (máquina macOS).
+- **Playtest:** o Marcos jogou o build de macOS em 2026-11-02 e confirmou: música e vento, passos, clique, pausa (inclusive o ESC com diálogo aberto), a camada de sinos entrando e o rangido do portão. Esse playtest foi feito **antes** das correções da revisão. Depois dele, a música passou a ser importada sem normalização e o volume padrão do canal subiu de 0,5 para 0,7. O nível percebido deve ficar parecido, mas não foi reouvido. A sequência do adendo UI03-ALIGN (sino, fonte e rangido atrasado) também ainda não foi ouvida pelo Marcos.
 
 ## Decisões e limitações
 
@@ -44,4 +45,6 @@ Um revisor independente leu a branch inteira, sem achados críticos. A ordem de 
   - o comentário do `InteractionSfx` foi corrigido;
   - a spec foi ajustada quanto ao pitch.
 - **Aceito:** o `InteractionSfx` lê o alvo do frame anterior. Virar e apertar E no mesmo frame pode dar clique sem interação, ou o contrário. É raro e aceitável para um som provisório.
+- **Adendo UI03-ALIGN:** feito depois da revisão independente e não passou por ela. A mudança mais sensível é a refatoração do `AudioManager` para um `Channel` reaproveitado por música e ambiente, coberta pelos testes de crossfade dos dois canais.
+- **Theo (Narrativa):** os textos do cartão vêm do documento dele, aplicados pelo `MemoryCardSetup`, que é do eixo UI. Os assets `Clue_*` e `Memory_friendship` não estão no PR #6 dele.
 - **Outros eixos:** este PR altera a `PracaTeste` (objetos `AudioManager`, `PlazaAudio`, `PauseCanvas`, `EventSystem` e `InvestigationAudio` sem `AudioSource` próprio), cena do eixo Mundo. É preciso avisar o Eduardo. O `PauseMenu` desabilita o `FoundationInputRouter` e o `PlayerInteraction` (eixo Gameplay, da Fernanda) durante a pausa, sem alterar o código deles.

@@ -22,6 +22,8 @@ Anote o momento (minuto) de cada item:
 - **Primeiros 30 segundos:** a pessoa entende como andar e interagir? Lê o objetivo na tela?
 - **Pistas e memória:** acha a carta? Acha as duas pistas? Entende o cartão de memória quando ele se expande?
 - **Caio:** volta para falar com ele depois de juntar as pistas, sem ajuda?
+- **Cartão de memória:** lê os trechos ("Uma praça e um sino…")? Comenta a frase completa quando ela aparece?
+- **Recuperação:** percebe a praça mudando (a fonte voltando a correr, os postes acesos, o sino e a música)?
 - **Portão:** percebe que ele abriu? Vai até ele?
 - **Onde trava:** lugares em que anda em círculos, falas que pula sem ler, objetos em que tenta interagir e não consegue.
 - **Pausa:** usa o ESC? A pausa abre e fecha sem atrapalhar o diálogo?
@@ -34,7 +36,7 @@ Faça as perguntas nesta ordem, sem sugerir respostas:
 
 1. Em uma frase, o que você fez no jogo?
 2. **Você sabia o que precisava fazer?** Em algum momento ficou perdido? Onde?
-3. **Você quer descobrir o que aconteceu?** O que você acha que aconteceu na praça?
+3. **Você quer descobrir o que aconteceu?** O que você acha que aconteceu na praça? E com o rapaz do banco e o amigo que sempre chegava atrasado?
 4. Teve algum momento de que você gostou mais? E algum chato ou confuso?
 5. O que achou da música e dos sons? Percebeu alguma mudança na música?
 6. De 1 a 5, quanto você jogaria a próxima parte?
@@ -51,6 +53,8 @@ Faça as perguntas nesta ordem, sem sugerir respostas:
 | Voltou ao Caio sem ajuda? | | |
 | Usou a pausa? | | |
 | Percebeu a música mudar? | | |
+| Percebeu a fonte e o sino? | | |
+| Leu a frase do cartão? | | |
 | "Sei o que preciso fazer?" (resposta) | | |
 | "Quero descobrir o que aconteceu?" (resposta) | | |
 | Nota de 1 a 5 | | |
