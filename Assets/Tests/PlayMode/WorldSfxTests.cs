@@ -105,17 +105,21 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
-        public void GateCreaksOnceWhenItOpens()
+        public void GateCreaksOnceShortlyAfterItOpens()
         {
             var gate = Gate();
             gate.gameObject.SetActive(true);
             var sfx = Creak(gate);
-            sfx.Tick();
+            sfx.Tick(0.1f);
             Assert.That(audio.SfxPlayCount, Is.Zero);
             Recover();
             Assert.That(gate.IsOpen, Is.True);
-            sfx.Tick();
-            sfx.Tick();
+            sfx.Tick(0.1f);
+            Assert.That(audio.SfxPlayCount, Is.Zero, "The bell rings first.");
+            sfx.Tick(1.0f);
+            Assert.That(audio.SfxPlayCount, Is.Zero);
+            sfx.Tick(0.5f);
+            sfx.Tick(5f);
             Assert.That(audio.SfxPlayCount, Is.EqualTo(1));
             Assert.That(audio.LastSfx, Is.SameAs(creak));
         }
@@ -127,8 +131,8 @@ namespace UltimaChamada.Tests
             var sfx = Creak(gate);
             Recover();
             gate.gameObject.SetActive(true); // opens in OnEnable, possibly after the sfx was enabled
-            sfx.Tick();
-            sfx.Tick();
+            sfx.Tick(1f);
+            sfx.Tick(5f);
             Assert.That(audio.SfxPlayCount, Is.Zero);
         }
     }

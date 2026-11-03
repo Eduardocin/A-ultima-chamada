@@ -89,6 +89,56 @@ def gate_creak():
     return out
 
 
+def bell_toll():
+    """UI03-ALIGN: one distant bell toll on A ("quando o sino tocar"), long inharmonic decay."""
+    n = int(RATE * 4.5)
+    # (ratio, amplitude, decay) partials of a church-like bell: hum, prime, minor third, fifth, nominal.
+    partials = [(0.5, 0.5, 0.9), (1.0, 1.0, 1.3), (1.19, 0.45, 1.8), (1.5, 0.3, 2.4), (2.0, 0.35, 2.0), (2.66, 0.15, 3.5)]
+    base = 220.0
+    out = []
+    for i in range(n):
+        t = i / RATE
+        strike = min(1.0, t / 0.004)
+        value = sum(a * math.exp(-d * t) * math.sin(2 * math.pi * base * r * t) for r, a, d in partials)
+        out.append(0.3 * strike * value)
+    return lowpass(out, 3000)  # distance
+
+
+def loop_noise(seed, length, fade, make):
+    """Renders length+fade samples with make(rng, count) and crossfades the tail into the head (seamless loop)."""
+    raw = make(random.Random(seed), length + fade)
+    out = raw[:length]
+    for i in range(fade):
+        k = i / fade
+        out[i] = out[i] * k + raw[length + i] * (1 - k)
+    return out
+
+
+def fountain_raw(rng, count):
+    """Running water: band-limited noise with a trembling level, plus sparse small bubbles."""
+    white = [rng.uniform(-1, 1) for _ in range(count)]
+    low = lowpass(white, 900)
+    band = lowpass([w - l for w, l in zip(white, low)], 4500)
+    out, level = [], 0.6
+    for i in range(count):
+        level += 0.002 * (rng.uniform(0.35, 1.0) - level)
+        out.append(band[i] * level)
+    for _ in range(int(count / RATE * 9)):
+        start, freq = rng.randrange(count), rng.uniform(500, 1400)
+        for j in range(int(RATE * 0.03)):
+            if start + j >= count:
+                break
+            t = j / RATE
+            out[start + j] += 0.25 * math.exp(-120 * t) * math.sin(2 * math.pi * freq * (1 + 6 * t) * t)
+    return out
+
+
+def fountain():
+    out = loop_noise(5, int(RATE * 12), int(RATE * 1.5), fountain_raw)
+    peak = max(abs(v) for v in out)
+    return [0.35 * v / peak for v in out]
+
+
 # UI03-MUSIC: 8 bars at 72 BPM in A minor (about 26.7 s), looped.
 BPM = 72.0
 BEAT = 60.0 / BPM
@@ -186,3 +236,8 @@ if __name__ == "__main__":
     write("MUS_plaza_base.wav", [gain * v for v in base], MUSIC)
     write("MUS_plaza_recovered.wav", [gain * v for v in full], MUSIC)
     write("AMB_plaza.wav", wind(), AMBIENCE)
+
+    # UI03-ALIGN (Narrativa S2): "a fonte voltou a correr" and "quando o sino tocar". The recovered
+    # ambience is the same wind, sample for sample, plus the fountain, so it crossfades in place.
+    write("AMB_plaza_recovered.wav", [w + f for w, f in zip(wind(), fountain())], AMBIENCE)
+    write("SFX_bell_toll.wav", bell_toll())

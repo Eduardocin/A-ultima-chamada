@@ -16,7 +16,7 @@ namespace UltimaChamada.Tests
         private InvestigationState state;
         private MemoryData memory;
         private ClueData photo;
-        private AudioClip baseClip, layered, wind;
+        private AudioClip baseClip, layered, wind, fountain;
         private GameObject host;
         private PlazaMusic music;
 
@@ -27,6 +27,7 @@ namespace UltimaChamada.Tests
             baseClip = AudioManagerTests.Clip(owned, "base");
             layered = AudioManagerTests.Clip(owned, "layered");
             wind = AudioManagerTests.Clip(owned, "wind");
+            fountain = AudioManagerTests.Clip(owned, "fountain");
             var stateObject = new GameObject("State");
             owned.Add(stateObject);
             state = stateObject.AddComponent<InvestigationState>();
@@ -40,7 +41,7 @@ namespace UltimaChamada.Tests
             owned.Add(host);
             host.SetActive(false);
             music = host.AddComponent<PlazaMusic>();
-            music.Configure(state, memory, audio, baseClip, layered, wind, 3f);
+            music.Configure(state, memory, audio, baseClip, layered, wind, fountain, 3f);
         }
 
         [TearDown]
@@ -77,6 +78,7 @@ namespace UltimaChamada.Tests
             Assert.That(audio.CurrentMusic, Is.SameAs(layered));
             Assert.That(audio.IsFading, Is.True);
             Assert.That(audio.CurrentMusicSource.timeSamples, Is.InRange(44100, 44100 + 4410));
+            Assert.That(audio.AmbienceSource.clip, Is.SameAs(fountain), "The fountain runs again.");
         }
 
         [UnityTest]
@@ -87,6 +89,7 @@ namespace UltimaChamada.Tests
             yield return null;
             Assert.That(audio.CurrentMusic, Is.SameAs(layered));
             Assert.That(audio.IsFading, Is.False);
+            Assert.That(audio.AmbienceSource.clip, Is.SameAs(fountain));
         }
 
         [UnityTest]

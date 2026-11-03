@@ -2,45 +2,52 @@ using UnityEngine;
 
 namespace UltimaChamada.Audio
 {
-    // UI03-AUDIO (S4-MA-01): music, ambience and effects channels with a linear music crossfade.
-    // A scene component referenced explicitly by its users; fades run on unscaled time so they survive the pause.
+    // UI03-AUDIO (S4-MA-01): music, ambience and effects channels. Music and ambience each crossfade linearly
+    // between two sources. A scene component referenced explicitly by its users; fades run on unscaled time
+    // so they survive the pause.
     public sealed class AudioManager : MonoBehaviour
     {
         [SerializeField] private AudioSource musicA;
         [SerializeField] private AudioSource musicB;
-        [SerializeField] private AudioSource ambience;
+        [SerializeField] private AudioSource ambienceA;
+        [SerializeField] private AudioSource ambienceB;
         [SerializeField] private AudioSource sfx;
         [SerializeField, Range(0f, 1f)] private float musicVolume = 0.7f;
         [SerializeField, Range(0f, 1f)] private float ambienceVolume = 0.25f;
         [SerializeField, Range(0f, 1f)] private float sfxVolume = 1f;
 
-        private AudioSource currentMusic, previousMusic;
-        private float musicElapsed, musicDuration;
-        private float ambienceElapsed, ambienceDuration;
+        private Channel music, ambience;
 
         public float MusicVolume { get => musicVolume; set => musicVolume = Mathf.Clamp01(value); }
         public float AmbienceVolume { get => ambienceVolume; set => ambienceVolume = Mathf.Clamp01(value); }
         public float SfxVolume { get => sfxVolume; set => sfxVolume = Mathf.Clamp01(value); }
         // Multiplier over music and ambience (the pause menu lowers it).
         public float MusicDuck { get; set; } = 1f;
-        public AudioClip CurrentMusic => currentMusic != null ? currentMusic.clip : null;
-        public AudioSource CurrentMusicSource => currentMusic != null ? currentMusic : musicA;
-        public AudioSource AmbienceSource => ambience;
+        public AudioClip CurrentMusic => Music.Current != null ? Music.Current.clip : null;
+        public AudioSource CurrentMusicSource => Music.Primary;
+        public AudioSource AmbienceSource => Ambience.Primary;
         public AudioSource SfxSource => sfx;
-        public bool IsFading => previousMusic != null;
+        public bool IsFading => Music.IsFading;
+        public bool IsAmbienceFading => Ambience.IsFading;
         public AudioClip LastSfx { get; private set; }
         public int SfxPlayCount { get; private set; }
+
+        private Channel Music => music ??= new Channel(musicA, musicB);
+        private Channel Ambience => ambience ??= new Channel(ambienceA, ambienceB);
 
         // Linear: two sample-aligned copies of the same material sum to a constant level.
         public static float FadeProgress(float elapsed, float duration)
             => duration <= 0f ? 1f : Mathf.Clamp01(elapsed / duration);
 
-        public void Configure(AudioSource musicA, AudioSource musicB, AudioSource ambience, AudioSource sfx)
+        public void Configure(AudioSource musicA, AudioSource musicB, AudioSource ambienceA, AudioSource ambienceB,
+            AudioSource sfx)
         {
             this.musicA = musicA;
             this.musicB = musicB;
-            this.ambience = ambience;
+            this.ambienceA = ambienceA;
+            this.ambienceB = ambienceB;
             this.sfx = sfx;
+            music = ambience = null;
             PrepareSources();
         }
 
@@ -48,7 +55,7 @@ namespace UltimaChamada.Audio
 
         private void PrepareSources()
         {
-            foreach (var source in new[] { musicA, musicB, ambience })
+            foreach (var source in new[] { musicA, musicB, ambienceA, ambienceB })
             {
                 if (source == null) continue;
                 source.playOnAwake = false;
@@ -63,35 +70,16 @@ namespace UltimaChamada.Audio
             sfx.ignoreListenerPause = false;
         }
 
+        // The first track starts at full volume; later ones crossfade.
         public void PlayMusic(AudioClip clip, float fadeSeconds, bool keepPosition = false)
         {
-            if (clip == null || musicA == null || musicB == null) return;
-            if (currentMusic != null && currentMusic.clip == clip && currentMusic.isPlaying) return;
-            if (previousMusic != null) previousMusic.Stop();
-            var outgoing = currentMusic != null && currentMusic.isPlaying ? currentMusic : null;
-            var incoming = currentMusic == musicA ? musicB : musicA;
-            incoming.clip = clip;
-            incoming.volume = 0f;
-            incoming.Play();
-            if (keepPosition && outgoing != null && outgoing.clip != null)
-                incoming.timeSamples = outgoing.timeSamples % clip.samples;
-            currentMusic = incoming;
-            previousMusic = outgoing;
-            musicElapsed = 0f;
-            musicDuration = outgoing != null ? Mathf.Max(0f, fadeSeconds) : 0f;
-            Tick(0f);
+            if (Music.Play(clip, fadeSeconds, keepPosition, fadeInFromSilence: false)) Tick(0f);
         }
 
-        public void PlayAmbience(AudioClip clip, float fadeSeconds)
+        // The first bed fades in from silence; later ones crossfade.
+        public void PlayAmbience(AudioClip clip, float fadeSeconds, bool keepPosition = false)
         {
-            if (clip == null || ambience == null) return;
-            if (ambience.clip == clip && ambience.isPlaying) return;
-            ambience.clip = clip;
-            ambience.volume = 0f;
-            ambience.Play();
-            ambienceElapsed = 0f;
-            ambienceDuration = Mathf.Max(0f, fadeSeconds);
-            Tick(0f);
+            if (Ambience.Play(clip, fadeSeconds, keepPosition, fadeInFromSilence: true)) Tick(0f);
         }
 
         public void PlaySfx(AudioClip clip, float volumeScale = 1f)
@@ -110,22 +98,58 @@ namespace UltimaChamada.Audio
         public void Tick(float deltaTime)
         {
             var duck = Mathf.Clamp01(MusicDuck);
-            musicElapsed += deltaTime;
-            var progress = FadeProgress(musicElapsed, musicDuration);
-            if (currentMusic != null) currentMusic.volume = musicVolume * duck * progress;
-            if (previousMusic != null)
-            {
-                previousMusic.volume = musicVolume * duck * (1f - progress);
-                if (progress >= 1f)
-                {
-                    previousMusic.Stop();
-                    previousMusic = null;
-                }
-            }
-            ambienceElapsed += deltaTime;
-            if (ambience != null && ambience.isPlaying)
-                ambience.volume = ambienceVolume * duck * FadeProgress(ambienceElapsed, ambienceDuration);
+            Music.Tick(deltaTime, musicVolume * duck);
+            Ambience.Tick(deltaTime, ambienceVolume * duck);
             if (sfx != null) sfx.volume = sfxVolume;
+        }
+
+        // Two looping sources; Play swaps which one is current and fades between them.
+        private sealed class Channel
+        {
+            private readonly AudioSource a, b;
+            private AudioSource previous;
+            private float elapsed, duration;
+
+            public Channel(AudioSource a, AudioSource b)
+            {
+                this.a = a;
+                this.b = b;
+            }
+
+            public AudioSource Current { get; private set; }
+            public AudioSource Primary => Current != null ? Current : a;
+            public bool IsFading => previous != null;
+
+            public bool Play(AudioClip clip, float fadeSeconds, bool keepPosition, bool fadeInFromSilence)
+            {
+                if (clip == null || a == null || b == null) return false;
+                if (Current != null && Current.clip == clip && Current.isPlaying) return false;
+                if (previous != null) previous.Stop();
+                var outgoing = Current != null && Current.isPlaying ? Current : null;
+                var incoming = Current == a ? b : a;
+                incoming.clip = clip;
+                incoming.volume = 0f;
+                incoming.Play();
+                if (keepPosition && outgoing != null && outgoing.clip != null)
+                    incoming.timeSamples = outgoing.timeSamples % clip.samples;
+                Current = incoming;
+                previous = outgoing;
+                elapsed = 0f;
+                duration = outgoing != null || fadeInFromSilence ? Mathf.Max(0f, fadeSeconds) : 0f;
+                return true;
+            }
+
+            public void Tick(float deltaTime, float volume)
+            {
+                elapsed += deltaTime;
+                var progress = FadeProgress(elapsed, duration);
+                if (Current != null && Current.isPlaying) Current.volume = volume * progress;
+                if (previous == null) return;
+                previous.volume = volume * (1f - progress);
+                if (progress < 1f) return;
+                previous.Stop();
+                previous = null;
+            }
         }
     }
 }

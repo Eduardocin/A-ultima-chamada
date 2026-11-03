@@ -4,7 +4,8 @@ using UnityEngine;
 namespace UltimaChamada.Audio
 {
     // UI03-MUSIC (S3-MA-05): plaza music; recovering the memory crossfades, in place, to the same
-    // track with an extra layer, so the layer is heard entering over an unbroken base.
+    // track with an extra layer, so the layer is heard entering over an unbroken base. The ambience does
+    // the same: the wind gains the fountain running again (UI03-ALIGN).
     public sealed class PlazaMusic : MonoBehaviour
     {
         [SerializeField] private InvestigationState state;
@@ -13,13 +14,15 @@ namespace UltimaChamada.Audio
         [SerializeField] private AudioClip baseTrack;
         [SerializeField] private AudioClip recoveredTrack;
         [SerializeField] private AudioClip ambienceClip;
+        [SerializeField] private AudioClip recoveredAmbienceClip;
         [SerializeField, Min(0f)] private float layerFadeSeconds = 3f;
         [SerializeField, Min(0f)] private float ambienceFadeSeconds = 2f;
         private InvestigationState subscribedState;
         private bool started;
 
         public void Configure(InvestigationState state, MemoryData memory, AudioManager audioManager,
-            AudioClip baseTrack, AudioClip recoveredTrack, AudioClip ambienceClip, float layerFadeSeconds)
+            AudioClip baseTrack, AudioClip recoveredTrack, AudioClip ambienceClip, AudioClip recoveredAmbienceClip,
+            float layerFadeSeconds)
         {
             this.state = state;
             this.memory = memory;
@@ -27,6 +30,7 @@ namespace UltimaChamada.Audio
             this.baseTrack = baseTrack;
             this.recoveredTrack = recoveredTrack;
             this.ambienceClip = ambienceClip;
+            this.recoveredAmbienceClip = recoveredAmbienceClip;
             this.layerFadeSeconds = layerFadeSeconds;
         }
 
@@ -51,13 +55,14 @@ namespace UltimaChamada.Audio
             if (audioManager == null) return;
             var recovered = state != null && state.IsRecovered(memory);
             audioManager.PlayMusic(recovered ? recoveredTrack : baseTrack, 0f);
-            audioManager.PlayAmbience(ambienceClip, ambienceFadeSeconds);
+            audioManager.PlayAmbience(recovered ? recoveredAmbienceClip : ambienceClip, ambienceFadeSeconds);
         }
 
         private void OnRecovered(MemoryData recovered)
         {
-            if (recovered == memory && audioManager != null)
-                audioManager.PlayMusic(recoveredTrack, layerFadeSeconds, keepPosition: true);
+            if (recovered != memory || audioManager == null) return;
+            audioManager.PlayMusic(recoveredTrack, layerFadeSeconds, keepPosition: true);
+            audioManager.PlayAmbience(recoveredAmbienceClip, layerFadeSeconds, keepPosition: true);
         }
     }
 }

@@ -24,7 +24,7 @@ namespace UltimaChamada.Tests
                 child.transform.SetParent(root.transform);
                 return child.AddComponent<AudioSource>();
             }
-            manager.Configure(Source("MusicA"), Source("MusicB"), Source("Ambience"), Source("Sfx"));
+            manager.Configure(Source("MusicA"), Source("MusicB"), Source("AmbienceA"), Source("AmbienceB"), Source("Sfx"));
             root.SetActive(true);
             return manager;
         }
@@ -136,6 +136,23 @@ namespace UltimaChamada.Tests
             Assert.That(audio.AmbienceSource.loop, Is.True);
             audio.Tick(1f);
             Assert.That(audio.AmbienceSource.volume, Is.EqualTo(audio.AmbienceVolume * 0.5f).Within(1e-4f));
+        }
+
+        [Test]
+        public void AmbienceCrossfadesInPlace()
+        {
+            audio.PlayAmbience(amb, 0f);
+            var first = audio.AmbienceSource;
+            first.timeSamples = 44100;
+            audio.PlayAmbience(b, 2f, keepPosition: true);
+            Assert.That(audio.AmbienceSource, Is.Not.SameAs(first));
+            Assert.That(audio.AmbienceSource.timeSamples, Is.InRange(44100, 44100 + 4410));
+            audio.Tick(1f);
+            Assert.That(first.volume, Is.EqualTo(audio.AmbienceVolume * 0.5f).Within(1e-4f));
+            audio.Tick(1.1f);
+            Assert.That(audio.IsAmbienceFading, Is.False);
+            Assert.That(first.isPlaying, Is.False);
+            Assert.That(audio.AmbienceSource.clip, Is.SameAs(b));
         }
 
         [Test]

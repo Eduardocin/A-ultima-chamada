@@ -67,6 +67,7 @@ namespace UltimaChamada.Tests
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_plaza_base"));
             Assert.That(audio.CurrentMusicSource.isPlaying, Is.True);
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_plaza"));
+            Assert.That(((AudioClip)Field(One<InvestigationSfx>(), "memoryRecoveredClip")).name, Is.EqualTo("SFX_bell_toll"));
             Assert.That(audio.AmbienceSource.isPlaying, Is.True);
         }
 
@@ -102,7 +103,7 @@ namespace UltimaChamada.Tests
         }
 
         [UnityTest]
-        public IEnumerator RecoveringTheMemoryAddsTheLayerAndCreaksTheGate()
+        public IEnumerator RecoveringTheMemoryAddsLayerFountainBellAndThenTheCreak()
         {
             var state = One<InvestigationState>();
             var memory = (MemoryData)Field(One<MemoryGate>(), "memory");
@@ -111,7 +112,10 @@ namespace UltimaChamada.Tests
             var before = audio.SfxPlayCount;
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_plaza_recovered"));
+            Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_plaza_recovered"));
             yield return null;
+            Assert.That(audio.SfxPlayCount, Is.EqualTo(before), "The creak waits for the bell.");
+            yield return new WaitForSeconds(1.7f);
             Assert.That(audio.LastSfx.name, Is.EqualTo("SFX_gate_open"));
             Assert.That(audio.SfxPlayCount, Is.EqualTo(before + 1));
         }

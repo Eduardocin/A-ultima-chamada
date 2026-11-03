@@ -31,7 +31,7 @@ public static class Ui03Setup
     {
         if (EditorApplication.isPlaying) throw new InvalidOperationException("Stop Play Mode first.");
         var scene = EditorSceneManager.OpenScene(Plaza, OpenSceneMode.Single);
-        ConfigureMusicImport();
+        ConfigureLoopImport();
         foreach (var name in new[] { "AudioManager", "PlazaAudio", "PauseCanvas" })
         {
             var old = GameObject.Find(name);
@@ -53,7 +53,7 @@ public static class Ui03Setup
         managerObject.SetActive(false);
         var manager = managerObject.AddComponent<AudioManager>();
         manager.Configure(Source(managerObject, "MusicA"), Source(managerObject, "MusicB"),
-            Source(managerObject, "Ambience"), Source(managerObject, "Sfx"));
+            Source(managerObject, "AmbienceA"), Source(managerObject, "AmbienceB"), Source(managerObject, "Sfx"));
         EditorUtility.SetDirty(manager);
         managerObject.SetActive(true);
 
@@ -62,6 +62,8 @@ public static class Ui03Setup
         var sfxSettings = new SerializedObject(investigationSfx);
         var ownSource = sfxSettings.FindProperty("source").objectReferenceValue as AudioSource;
         sfxSettings.FindProperty("source").objectReferenceValue = manager.SfxSource;
+        // UI03-ALIGN: the recovery is announced by a bell ("quando o sino tocar").
+        sfxSettings.FindProperty("memoryRecoveredClip").objectReferenceValue = Clip("SFX/SFX_bell_toll");
         sfxSettings.ApplyModifiedPropertiesWithoutUndo();
         if (ownSource != null && ownSource != manager.SfxSource) Object.DestroyImmediate(ownSource);
 
@@ -70,7 +72,7 @@ public static class Ui03Setup
         plazaAudio.SetActive(false);
         var music = plazaAudio.AddComponent<PlazaMusic>();
         music.Configure(state, memory, manager, Clip("Music/MUS_plaza_base"), Clip("Music/MUS_plaza_recovered"),
-            Clip("Ambience/AMB_plaza"), 3f);
+            Clip("Ambience/AMB_plaza"), Clip("Ambience/AMB_plaza_recovered"), 3f);
         var steps = plazaAudio.AddComponent<FootstepSfx>();
         steps.Configure(body, manager, new[] { Clip("SFX/SFX_step_1"), Clip("SFX/SFX_step_2") });
         var click = plazaAudio.AddComponent<InteractionSfx>();
@@ -99,13 +101,14 @@ public static class Ui03Setup
         Debug.Log("UI03 scene configured.");
     }
 
-    // Music is preloaded, unnormalized PCM: no decode hitch when the recovered track first plays, and
-    // both tracks keep the sample-identical base the in-place crossfade relies on.
-    private static void ConfigureMusicImport()
+    // Music and ambience loops are preloaded, unnormalized PCM: no decode hitch when the recovered pair
+    // first plays, and each pair keeps the sample-identical base the in-place crossfade relies on.
+    private static void ConfigureLoopImport()
     {
-        foreach (var name in new[] { "MUS_plaza_base", "MUS_plaza_recovered" })
+        foreach (var name in new[] { "Music/MUS_plaza_base", "Music/MUS_plaza_recovered",
+                     "Ambience/AMB_plaza", "Ambience/AMB_plaza_recovered" })
         {
-            var importer = (AudioImporter)AssetImporter.GetAtPath(Audio + "Music/" + name + ".wav");
+            var importer = (AudioImporter)AssetImporter.GetAtPath(Audio + name + ".wav");
             var settings = importer.defaultSampleSettings;
             settings.compressionFormat = AudioCompressionFormat.PCM;
             settings.loadType = AudioClipLoadType.DecompressOnLoad;
