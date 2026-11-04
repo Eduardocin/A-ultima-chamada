@@ -29,6 +29,10 @@ Cabeamento: `AgentScripts/Ui03Setup.cs` (`ConfigureScene`), idempotente, executa
 - **Builds:** refeitos depois do adendo, macOS universal (174 MB) e Windows x64 (172 MB), ambos com `Result: Succeeded` e 0 erros. O app de macOS abriu e o `Player.log` não tem erro, exceção nem aviso. O de Windows não foi aberto (máquina macOS).
 - **Playtest:** o Marcos jogou o build de macOS em 2026-11-02 e confirmou: música e vento, passos, clique, pausa (inclusive o ESC com diálogo aberto), a camada de sinos entrando e o rangido do portão. Esse playtest foi feito **antes** das correções da revisão. Depois dele, a música passou a ser importada sem normalização e o volume padrão do canal subiu de 0,5 para 0,7. O nível percebido deve ficar parecido, mas não foi reouvido. Depois do adendo UI03-ALIGN, o Marcos jogou o build refeito em 2026-11-02 e aprovou a sequência nova (sino, fonte e rangido atrasado) e o nível da música ("Soou bem").
 
+- **Merge da `development` (2026-11-04), depois do PR #7 da Fernanda (S2-FE-02):**
+  - o conflito foi só na `PracaTeste`. A cena da `development` foi mantida e o `Ui03Setup.ConfigureScene` rodou de novo por cima, sem edição manual de YAML. As referências ao `ClueManager` continuam na cena;
+  - EditMode 89/89 e PlayMode 213 de 214 executáveis. A única falha continua sendo a `CameraFollowsScenePlayerAndKeepsDepth`.
+
 ## Decisões e limitações
 
 - **Decisões do Marcos na aprovação:** música e ambiente seguem a 50% na pausa e os efeitos param; Sair fecha o jogo; vento sintetizado incluído.

@@ -12,6 +12,8 @@ A visão do produto descreve apenas o foco das sprints 2 e 3. Não havia spec, e
 - HUD fixo no lugar de diário navegável: evita nova ação de entrada e alteração do asset de controles.
 - Reconstrução ocorre conversando com o NPC associado quando as pistas estão completas, em vez de uma tela de associação: o MVP não tem inventário complexo.
 - Novos componentes (`ClueInteractable`, `InvestigationNpc`) implementam `IInteractable` e reaproveitam `DialogueController`; `NpcInteractable` e `InspectableObject` ficam intactos.
+
+Nota de 2026-10-27: a [ADR-007](ADR-007-clue-manager-objects.md) substitui apenas a escolha de manter `InspectableObject` sempre sem pista e introduz `ClueObject` para banco/fotografia. `ClueInteractable` permanece como componente legado; as demais escolhas desta ADR continuam válidas.
 - Primeiro conteúdo: memória "Amizade" com as pistas Bilhete no banco e Fotografia da fonte, NPC Caio, na cena de teste `PracaTeste`.
 
 ## Alternativas
