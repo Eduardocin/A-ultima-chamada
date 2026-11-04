@@ -9,6 +9,7 @@ Data: 2026-11-02. Unity 6000.5.9f1. Spec: [UI03](../specs/ui-03-s3.md). Plano: [
 | UI03-SFX | S3-MA-04 (restante) | `FootstepCadence` + `FootstepSfx` (velocidade do `Rigidbody2D`), `InteractionSfx` (ação Interact + alvo do `PlayerInteraction`), `GateSfx` (transição do `MemoryGate.IsOpen`); `SFX_step_1/2`, `SFX_interact`, `SFX_gate_open`. O `InvestigationSfx` passou a tocar no canal de efeitos | EditMode `Ui03AudioLogicTests` (cadência); PlayMode `WorldSfxTests` (4), `InteractionSfxTests` (3, teclado simulado com reader e router reais) |
 | UI03-PAUSE | S3-MA-03 | `PauseMenu` (Continuar, Sair) no `PauseCanvas`; `EventSystem` com `InputSystemUIInputModule` na `PracaTeste` | PlayMode `PauseMenuTests` (8, teclado simulado) e `PlazaAudioSceneTests` |
 | UI03-PLAYTEST | S3-MA-06 (preparação) | [Roteiro](s3-playtest-roteiro.md) e builds novos | Ver "Builds" |
+| UI03-SILENCE | Adendo (ponto 2 combinado com o Theo) | A praça começa só com o vento (ambiente a 0,35); na recuperação, `MUS_plaza_recovered` entra do silêncio em 4 s, junto com a fonte. `PlazaMusic.baseTrack` virou opcional e o `AudioManager` passa a fazer fade de entrada também na primeira música | PlayMode `AudioManagerTests.FirstMusicWithAFadeEntersFromSilence`, `PlazaMusicTests.WithoutABaseTrack*` (2), `PlazaAudioSceneTests.OnlyTheWindPlaysFromTheStart` |
 | UI03-ALIGN | Adendo (textos do Theo, S2-TH-02) | Textos do cartão do Theo; ambiente com a fonte (`AMB_plaza_recovered`) em crossfade no lugar; badalada (`SFX_bell_toll`) como som de memória recuperada; rangido do portão 1,5 s depois | PlayMode `AudioManagerTests.AmbienceCrossfadesInPlace`, `PlazaMusicTests`, `WorldSfxTests.GateCreaksOnceShortlyAfterItOpens`, `PlazaAudioSceneTests`, `InvestigationFlowTests` (cartão) |
 
 Cabeamento: `AgentScripts/Ui03Setup.cs` (`ConfigureScene`), idempotente, executado depois do `Ui02Setup.ConfigureScenes`.
@@ -18,6 +19,13 @@ Cabeamento: `AgentScripts/Ui03Setup.cs` (`ConfigureScene`), idempotente, executa
 - **EditMode:** 87/87.
 - **PlayMode:** 193 de 194 testes executáveis depois do adendo UI03-ALIGN (antes dele, 192 de 193) (`MemoryCardCaptures` é explícito). A única falha é `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth`, que já falhava na `development` (ver [ui-01-progress](ui-01-progress.md)).
   - Em uma das rodadas, cinco outros testes da `FoundationSceneTests` (cena `Foundation`, que esta branch não altera) falharam por entrada não recebida. Na rodada seguinte, sem nenhuma mudança de código, passaram. Indica instabilidade de foco da janela durante o PlayMode, e não regressão.
+- **Adendo UI03-SILENCE (2026-11-04):**
+  - EditMode 87/87;
+  - PlayMode 196 de 197 executáveis; a única falha continua sendo a `CameraFollowsScenePlayerAndKeepsDepth`;
+  - builds de macOS (164 MB) e Windows (162 MB) com `Result: Success`. Ficaram cerca de 10 MB menores porque o `MUS_plaza_base` saiu do build;
+  - o app de macOS abriu e o `Player.log` não tem erro nem exceção;
+  - ainda não foi ouvido pelo Marcos.
+  - **TDD:** os testes foram escritos antes do código, mas rodaram pela primeira vez já com a implementação, então o vermelho não foi observado.
 - **Builds:** refeitos depois do adendo, macOS universal (174 MB) e Windows x64 (172 MB), ambos com `Result: Succeeded` e 0 erros. O app de macOS abriu e o `Player.log` não tem erro, exceção nem aviso. O de Windows não foi aberto (máquina macOS).
 - **Playtest:** o Marcos jogou o build de macOS em 2026-11-02 e confirmou: música e vento, passos, clique, pausa (inclusive o ESC com diálogo aberto), a camada de sinos entrando e o rangido do portão. Esse playtest foi feito **antes** das correções da revisão. Depois dele, a música passou a ser importada sem normalização e o volume padrão do canal subiu de 0,5 para 0,7. O nível percebido deve ficar parecido, mas não foi reouvido. Depois do adendo UI03-ALIGN, o Marcos jogou o build refeito em 2026-11-02 e aprovou a sequência nova (sino, fonte e rangido atrasado) e o nível da música ("Soou bem").
 

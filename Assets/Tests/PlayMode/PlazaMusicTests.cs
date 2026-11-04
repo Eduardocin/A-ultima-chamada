@@ -9,6 +9,7 @@ using UnityEngine.TestTools;
 namespace UltimaChamada.Tests
 {
     // UI03-MUSIC: plaza music gains the memory layer when the memory is recovered.
+    // UI03-SILENCE: without a base track the plaza starts with the wind alone.
     public class PlazaMusicTests
     {
         private readonly List<Object> owned = new List<Object>();
@@ -79,6 +80,33 @@ namespace UltimaChamada.Tests
             Assert.That(audio.IsFading, Is.True);
             Assert.That(audio.CurrentMusicSource.timeSamples, Is.InRange(44100, 44100 + 4410));
             Assert.That(audio.AmbienceSource.clip, Is.SameAs(fountain), "The fountain runs again.");
+        }
+
+        [UnityTest]
+        public IEnumerator WithoutABaseTrackStartsWithTheWindAlone()
+        {
+            music.Configure(state, memory, audio, null, layered, wind, fountain, 4f);
+            host.SetActive(true);
+            yield return null;
+            Assert.That(audio.CurrentMusic, Is.Null);
+            Assert.That(audio.CurrentMusicSource.isPlaying, Is.False);
+            Assert.That(audio.AmbienceSource.clip, Is.SameAs(wind));
+            Assert.That(audio.AmbienceSource.isPlaying, Is.True);
+        }
+
+        [UnityTest]
+        public IEnumerator WithoutABaseTrackRecoveringFadesTheMusicInFromTheTop()
+        {
+            music.Configure(state, memory, audio, null, layered, wind, fountain, 4f);
+            host.SetActive(true);
+            yield return null;
+            Recover();
+            Assert.That(audio.CurrentMusic, Is.SameAs(layered));
+            Assert.That(audio.CurrentMusicSource.timeSamples, Is.LessThan(4410));
+            Assert.That(audio.CurrentMusicSource.volume, Is.LessThan(audio.MusicVolume * 0.1f));
+            audio.Tick(2f);
+            Assert.That(audio.CurrentMusicSource.volume, Is.EqualTo(audio.MusicVolume * 0.5f).Within(0.05f));
+            Assert.That(audio.AmbienceSource.clip, Is.SameAs(fountain));
         }
 
         [UnityTest]

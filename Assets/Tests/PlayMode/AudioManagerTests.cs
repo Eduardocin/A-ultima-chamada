@@ -128,6 +128,19 @@ namespace UltimaChamada.Tests
             Assert.That(audio.CurrentMusicSource.volume, Is.EqualTo(audio.MusicVolume).Within(1e-4f));
         }
 
+        // UI03-SILENCE: the plaza's music enters from silence on the recovery.
+        [Test]
+        public void FirstMusicWithAFadeEntersFromSilence()
+        {
+            audio.PlayMusic(a, 2f);
+            Assert.That(audio.CurrentMusicSource.isPlaying, Is.True);
+            Assert.That(audio.CurrentMusicSource.volume, Is.EqualTo(0f).Within(1e-4f));
+            audio.Tick(1f);
+            Assert.That(audio.CurrentMusicSource.volume, Is.EqualTo(audio.MusicVolume * 0.5f).Within(1e-4f));
+            audio.Tick(1.1f);
+            Assert.That(audio.CurrentMusicSource.volume, Is.EqualTo(audio.MusicVolume).Within(1e-4f));
+        }
+
         [Test]
         public void AmbienceFadesIn()
         {

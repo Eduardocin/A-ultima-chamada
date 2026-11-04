@@ -70,16 +70,15 @@ namespace UltimaChamada.Audio
             sfx.ignoreListenerPause = false;
         }
 
-        // The first track starts at full volume; later ones crossfade.
+        // Over silence the track fades in (instantly with no fade); otherwise it crossfades.
         public void PlayMusic(AudioClip clip, float fadeSeconds, bool keepPosition = false)
         {
-            if (Music.Play(clip, fadeSeconds, keepPosition, fadeInFromSilence: false)) Tick(0f);
+            if (Music.Play(clip, fadeSeconds, keepPosition)) Tick(0f);
         }
 
-        // The first bed fades in from silence; later ones crossfade.
         public void PlayAmbience(AudioClip clip, float fadeSeconds, bool keepPosition = false)
         {
-            if (Ambience.Play(clip, fadeSeconds, keepPosition, fadeInFromSilence: true)) Tick(0f);
+            if (Ambience.Play(clip, fadeSeconds, keepPosition)) Tick(0f);
         }
 
         public void PlaySfx(AudioClip clip, float volumeScale = 1f)
@@ -120,7 +119,7 @@ namespace UltimaChamada.Audio
             public AudioSource Primary => Current != null ? Current : a;
             public bool IsFading => previous != null;
 
-            public bool Play(AudioClip clip, float fadeSeconds, bool keepPosition, bool fadeInFromSilence)
+            public bool Play(AudioClip clip, float fadeSeconds, bool keepPosition)
             {
                 if (clip == null || a == null || b == null) return false;
                 if (Current != null && Current.clip == clip && Current.isPlaying) return false;
@@ -135,7 +134,7 @@ namespace UltimaChamada.Audio
                 Current = incoming;
                 previous = outgoing;
                 elapsed = 0f;
-                duration = outgoing != null || fadeInFromSilence ? Mathf.Max(0f, fadeSeconds) : 0f;
+                duration = Mathf.Max(0f, fadeSeconds);
                 return true;
             }
 

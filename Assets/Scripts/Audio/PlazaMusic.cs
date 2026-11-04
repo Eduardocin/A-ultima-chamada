@@ -5,13 +5,14 @@ namespace UltimaChamada.Audio
 {
     // UI03-MUSIC (S3-MA-05): plaza music; recovering the memory crossfades, in place, to the same
     // track with an extra layer, so the layer is heard entering over an unbroken base. The ambience does
-    // the same: the wind gains the fountain running again (UI03-ALIGN).
+    // the same: the wind gains the fountain running again (UI03-ALIGN). Without a base track the plaza
+    // starts with the wind alone and the music fades in on the recovery (UI03-SILENCE).
     public sealed class PlazaMusic : MonoBehaviour
     {
         [SerializeField] private InvestigationState state;
         [SerializeField] private MemoryData memory;
         [SerializeField] private AudioManager audioManager;
-        [SerializeField] private AudioClip baseTrack;
+        [SerializeField] private AudioClip baseTrack; // optional
         [SerializeField] private AudioClip recoveredTrack;
         [SerializeField] private AudioClip ambienceClip;
         [SerializeField] private AudioClip recoveredAmbienceClip;
@@ -54,7 +55,7 @@ namespace UltimaChamada.Audio
             started = true;
             if (audioManager == null) return;
             var recovered = state != null && state.IsRecovered(memory);
-            audioManager.PlayMusic(recovered ? recoveredTrack : baseTrack, 0f);
+            audioManager.PlayMusic(recovered ? recoveredTrack : baseTrack, 0f); // a null base leaves only the wind
             audioManager.PlayAmbience(recovered ? recoveredAmbienceClip : ambienceClip, ambienceFadeSeconds);
         }
 

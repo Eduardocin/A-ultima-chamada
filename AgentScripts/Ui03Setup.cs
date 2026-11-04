@@ -54,6 +54,7 @@ public static class Ui03Setup
         var manager = managerObject.AddComponent<AudioManager>();
         manager.Configure(Source(managerObject, "MusicA"), Source(managerObject, "MusicB"),
             Source(managerObject, "AmbienceA"), Source(managerObject, "AmbienceB"), Source(managerObject, "Sfx"));
+        manager.AmbienceVolume = 0.35f; // UI03-SILENCE: the wind carries the plaza alone
         EditorUtility.SetDirty(manager);
         managerObject.SetActive(true);
 
@@ -71,8 +72,9 @@ public static class Ui03Setup
         var plazaAudio = new GameObject("PlazaAudio");
         plazaAudio.SetActive(false);
         var music = plazaAudio.AddComponent<PlazaMusic>();
-        music.Configure(state, memory, manager, Clip("Music/MUS_plaza_base"), Clip("Music/MUS_plaza_recovered"),
-            Clip("Ambience/AMB_plaza"), Clip("Ambience/AMB_plaza_recovered"), 3f);
+        // UI03-SILENCE: no base track, so the music only enters with the memory.
+        music.Configure(state, memory, manager, null, Clip("Music/MUS_plaza_recovered"),
+            Clip("Ambience/AMB_plaza"), Clip("Ambience/AMB_plaza_recovered"), 4f);
         var steps = plazaAudio.AddComponent<FootstepSfx>();
         steps.Configure(body, manager, new[] { Clip("SFX/SFX_step_1"), Clip("SFX/SFX_step_2") });
         var click = plazaAudio.AddComponent<InteractionSfx>();

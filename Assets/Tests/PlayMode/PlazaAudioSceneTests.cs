@@ -62,10 +62,12 @@ namespace UltimaChamada.Tests
             => ((InputActionReference)Field(component, name)).action;
 
         [Test]
-        public void MusicAndWindPlayFromTheStart()
+        public void OnlyTheWindPlaysFromTheStart()
         {
-            Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_plaza_base"));
-            Assert.That(audio.CurrentMusicSource.isPlaying, Is.True);
+            // UI03-SILENCE: no music until the memory comes back.
+            Assert.That(audio.CurrentMusic, Is.Null);
+            Assert.That(audio.CurrentMusicSource.isPlaying, Is.False);
+            Assert.That(audio.AmbienceVolume, Is.EqualTo(0.35f).Within(1e-4f));
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_plaza"));
             Assert.That(((AudioClip)Field(One<InvestigationSfx>(), "memoryRecoveredClip")).name, Is.EqualTo("SFX_bell_toll"));
             Assert.That(audio.AmbienceSource.isPlaying, Is.True);

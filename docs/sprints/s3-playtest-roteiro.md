@@ -27,7 +27,7 @@ Anote o momento (minuto) de cada item:
 - **Portão:** percebe que ele abriu? Vai até ele?
 - **Onde trava:** lugares em que anda em círculos, falas que pula sem ler, objetos em que tenta interagir e não consegue.
 - **Pausa:** usa o ESC? A pausa abre e fecha sem atrapalhar o diálogo?
-- **Som:** comenta a música, os passos ou os sons de pista? Percebe a música mudando quando a memória volta?
+- **Som:** comenta a música, os passos ou os sons de pista? Percebe que a praça começa só com vento e que a música entra quando a memória volta?
 - **Bugs:** qualquer travamento, personagem preso, texto cortado ou som estranho.
 
 ## Perguntas depois de jogar
@@ -38,7 +38,7 @@ Faça as perguntas nesta ordem, sem sugerir respostas:
 2. **Você sabia o que precisava fazer?** Em algum momento ficou perdido? Onde?
 3. **Você quer descobrir o que aconteceu?** O que você acha que aconteceu na praça? E com o rapaz do banco e o amigo que sempre chegava atrasado?
 4. Teve algum momento de que você gostou mais? E algum chato ou confuso?
-5. O que achou da música e dos sons? Percebeu alguma mudança na música?
+5. O que achou da música e dos sons? Percebeu quando a música começou?
 6. De 1 a 5, quanto você jogaria a próxima parte?
 
 ## Anotações
@@ -52,7 +52,7 @@ Faça as perguntas nesta ordem, sem sugerir respostas:
 | Achou as duas pistas sozinho? | | |
 | Voltou ao Caio sem ajuda? | | |
 | Usou a pausa? | | |
-| Percebeu a música mudar? | | |
+| Percebeu a música entrar? | | |
 | Percebeu a fonte e o sino? | | |
 | Leu a frase do cartão? | | |
 | "Sei o que preciso fazer?" (resposta) | | |
