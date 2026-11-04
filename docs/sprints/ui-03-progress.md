@@ -24,7 +24,7 @@ Cabeamento: `AgentScripts/Ui03Setup.cs` (`ConfigureScene`), idempotente, executa
   - PlayMode 196 de 197 executáveis; a única falha continua sendo a `CameraFollowsScenePlayerAndKeepsDepth`;
   - builds de macOS (164 MB) e Windows (162 MB) com `Result: Success`. Ficaram cerca de 10 MB menores porque o `MUS_plaza_base` saiu do build;
   - o app de macOS abriu e o `Player.log` não tem erro nem exceção;
-  - ainda não foi ouvido pelo Marcos.
+  - o Marcos jogou o build novo em 2026-11-04 e aprovou a praça só com vento e a música entrando na recuperação ("Soou bem").
   - **TDD:** os testes foram escritos antes do código, mas rodaram pela primeira vez já com a implementação, então o vermelho não foi observado.
 - **Builds:** refeitos depois do adendo, macOS universal (174 MB) e Windows x64 (172 MB), ambos com `Result: Succeeded` e 0 erros. O app de macOS abriu e o `Player.log` não tem erro, exceção nem aviso. O de Windows não foi aberto (máquina macOS).
 - **Playtest:** o Marcos jogou o build de macOS em 2026-11-02 e confirmou: música e vento, passos, clique, pausa (inclusive o ESC com diálogo aberto), a camada de sinos entrando e o rangido do portão. Esse playtest foi feito **antes** das correções da revisão. Depois dele, a música passou a ser importada sem normalização e o volume padrão do canal subiu de 0,5 para 0,7. O nível percebido deve ficar parecido, mas não foi reouvido. Depois do adendo UI03-ALIGN, o Marcos jogou o build refeito em 2026-11-02 e aprovou a sequência nova (sino, fonte e rangido atrasado) e o nível da música ("Soou bem").
