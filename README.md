@@ -93,3 +93,7 @@ Implementação de `MemoryPickup`: descoberta da memória separada de pistas e r
 ## S2-FE-02 — Objetos de pista
 
 `ClueObject` registra banco e fotografia por `ClueManager`, que encaminha ao estado da investigação. `InspectableObject` aceita uma pista opcional; sem ela preserva o comportamento da Foundation. Validação em Unity 6000.5.9f1: 58/58 EditMode e 153/153 PlayMode, além de inspeção visual na Praça e Console sem erros/avisos. [Evidências e limites](docs/sprints/sprint-02-fe-02-progress.md). A integração na `development` permanece com a equipe.
+
+## Resolução local do PR 8
+
+A decisão de 2026-11-03 mantém o HUD do PR 8 e três pistas nas duas Praças, conciliando os contratos e mudanças compatíveis de development. [ADR-011](docs/decisions/ADR-011-pr8-conflict-resolution.md). O usuário informou sucesso no playtest anterior à integração; a resolução ainda exige sua validação no Unity. Sem testes ou build executados pelo agente.

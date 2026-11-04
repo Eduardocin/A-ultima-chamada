@@ -13,6 +13,8 @@ namespace UltimaChamada.Dialogue
         public string CurrentLine => IsOpen ? sessionLines[lineIndex] : "";
         public event Action<bool> OpenChanged;
         public event Action<string, string> LineChanged;
+        // UI02-TYPE: the presentation may consume an Advance to finish revealing the current line.
+        public Func<bool> TryCompletePresentation { get; set; }
         public bool TryOpen(DialogueData data)
         {
             if (!isActiveAndEnabled || IsOpen || data == null || !data.IsValid) return false;
@@ -30,6 +32,7 @@ namespace UltimaChamada.Dialogue
         public void Advance()
         {
             if (!IsOpen) return;
+            if (TryCompletePresentation != null && TryCompletePresentation()) return;
             if (lineIndex + 1 >= sessionLines.Count) Close();
             else
             {

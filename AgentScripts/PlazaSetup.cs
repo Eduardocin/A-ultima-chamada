@@ -143,7 +143,7 @@ public static class PlazaSetup
             var old = ui.Find(name);
             if (old != null) Object.DestroyImmediate(old.gameObject);
         }
-        var clues = new[] { Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") };
+        var clues = new[] { Load<ClueData>("Clue_fragment"), Load<ClueData>("Clue_note"), Load<ClueData>("Clue_photo") };
 
         var hudRoot = Panel(ui, "InvestigationHud", new Vector2(1, 1), new Vector2(-24, -24), new Vector2(580, 330), 0.8f);
         var hudLabel = Label(hudRoot.transform, 26, TextAlignmentOptions.TopLeft);

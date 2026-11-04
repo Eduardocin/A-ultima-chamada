@@ -1,5 +1,9 @@
 # NAR — Integração narrativa da Praça V2
 
+## Conciliação aprovada do PR 8 — 2026-11-03
+
+Na resolução dos conflitos, o usuário escolheu manter a interface atual do PR 8: HUD de checklist nas duas Praças, carta + bilhete + fotografia como três pistas, saída norte na V2 e sul na PracaTeste. Esta decisão prevalece sobre a substituição pelo cartão e as menções a duas pistas abaixo, para essas cenas. Componentes do cartão permanecem disponíveis para uso opt-in. Ver [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md). Não houve teste pós-integração pelo agente.
+
 Data: 2026-10-28.
 Status: spec/plano aprovados em 2026-10-28; implementação retomada e realizada em 2026-10-30. Verificação técnica final: 7/7 testes curtos passaram; aceite manual pendente. [Evidências e roteiro](../aurora-narrative-integration-evidence.md).
 

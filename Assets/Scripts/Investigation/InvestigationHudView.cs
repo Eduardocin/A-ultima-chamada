@@ -27,11 +27,22 @@ namespace UltimaChamada.Investigation
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
                 var objective = state.IsRecovered(memory) && !string.IsNullOrWhiteSpace(recoveredObjective)
                     ? recoveredObjective
-                    : InvestigationObjective.Text(state.CountFound(memory), memory.RequiredClues.Count,
+                    : HudObjective(state.CountFound(memory), memory.RequiredClues.Count,
                         state.IsRecovered(memory), state.IsDiscovered(memory));
                 text.Append("\n\n").Append(objective);
             }
             return text.ToString();
+        }
+
+        // Preserve the PR 8 checklist copy; ObjectiveView keeps the UI01 wording independently.
+        private static string HudObjective(int found, int required, bool recovered, bool discovered)
+        {
+            if (discovered && !recovered)
+            {
+                if (found >= required) return "Objetivo: mostre as pistas ao Caio.";
+                if (found > 0) return $"Objetivo: continue procurando pistas ({found}/{required}).";
+            }
+            return InvestigationObjective.Text(found, required, recovered, discovered);
         }
 
         private void OnEnable()

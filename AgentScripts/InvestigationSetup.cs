@@ -95,7 +95,7 @@ public static class InvestigationSetup
         Set(npc, "readyDialogue", Load<DialogueData>("CaioReady"));
         Set(npc, "recoveredDialogue", Load<DialogueData>("CaioRecovered"));
 
-        BuildHud(state, new[] { note, photo }, memory);
+        BuildHud(state, new[] { Load<ClueData>("Clue_fragment"), note, photo }, memory);
         var dona = GameObject.Find("DonaMarta");
         if (dona != null) dona.transform.localPosition = new Vector2(-8.5f, 1.5f);
 

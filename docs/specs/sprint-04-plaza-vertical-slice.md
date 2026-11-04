@@ -1,5 +1,9 @@
 # S04 — Vertical slice da Praça
 
+## Conciliação aprovada do PR 8 — 2026-11-03
+
+Na resolução dos conflitos, o usuário escolheu manter a interface atual do PR 8: HUD de checklist nas duas Praças, carta + bilhete + fotografia como três pistas, saída norte na V2 e sul na PracaTeste. Esta decisão prevalece sobre a substituição pelo cartão e as menções a duas pistas abaixo, para essas cenas. Componentes do cartão permanecem disponíveis para uso opt-in. Ver [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md). Não houve teste pós-integração pelo agente.
+
 Status: autorizada pelo usuário em 2026-10-16 ("FAÇA" após a proposta de escopo); decisões em [ADR-004](../decisions/ADR-004-sprint-04-plaza-slice.md).
 Fonte: [visão do produto](../product/vision.md), sprint 4 — "Core loop completo em uma área". Depende de [S02](sprint-02-memories-clues.md) e [S03](sprint-03-investigation.md).
 
@@ -17,7 +21,8 @@ Aceite: três pistas (`fragment`, `note`, `photo`) atualizam o HUD para 3/3; a c
 
 ### S04-OBJ — Próximo passo claro
 
-- O HUD mostra uma linha "Objetivo:" derivada só do progresso (função pura): antes de descobrir o fragmento, investigar após descoberta (com contagem quando parcial), pronto (mostrar ao Caio), recuperada (atravessar o portão).
+- O HUD mostra uma linha "Objetivo:" derivada só do progresso (função pura): antes de descobrir o fragmento, investigar após descoberta, pronto, recuperada (atravessar o portão).
+- Alterado por [UI01-OBJ](ui-01-memory-card.md#ui01-obj--objetivo-sem-contagem) em 2026-10-17 e pelo adendo de 2026-11-02: sem contagem no estágio parcial e sem citar o Caio no estágio pronto.
 
 Aceite: EditMode da função; PlayMode do texto em cada estágio.
 

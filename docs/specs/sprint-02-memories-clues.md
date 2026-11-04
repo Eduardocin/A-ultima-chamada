@@ -1,5 +1,9 @@
 # S02 — Memórias e pistas
 
+## Conciliação aprovada do PR 8 — 2026-11-03
+
+Na resolução dos conflitos, o usuário escolheu manter a interface atual do PR 8: HUD de checklist nas duas Praças, carta + bilhete + fotografia como três pistas, saída norte na V2 e sul na PracaTeste. Esta decisão prevalece sobre a substituição pelo cartão e as menções a duas pistas abaixo, para essas cenas. Componentes do cartão permanecem disponíveis para uso opt-in. Ver [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md). Não houve teste pós-integração pelo agente.
+
 Status: autorizada pelo usuário em 2026-10-16 ("planejar e executar as próximas duas sprints"); decisões de detalhe registradas em [ADR-003](../decisions/ADR-003-sprint-02-03-investigation.md).
 Fonte: [visão do produto](../product/vision.md), sprint 2 — "Descoberta e atualização do estado da investigação".
 
@@ -32,6 +36,8 @@ Aceite: testes EditMode de descoberta, repetição, entrada inválida e evento.
 Aceite: teste PlayMode de examinar, repetir e coletar; inspeção visual na PracaTeste.
 
 ### S02-HUD — Progresso visível
+
+> Substituído por [UI01](ui-01-memory-card.md) em 2026-10-17 (ADR-005). Mantido abaixo como histórico.
 
 - Um painel fixo mostra "Pistas x/y" e a lista (título se descoberta, "???" se não).
 - Atualiza ao descobrir pistas.

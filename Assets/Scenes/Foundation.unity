@@ -364,6 +364,7 @@ MonoBehaviour:
   contentRoot: {fileID: 443710239}
   speakerLabel: {fileID: 2050800304}
   lineLabel: {fileID: 1921349459}
+  charactersPerSecond: 0
 --- !u!114 &384751623
 MonoBehaviour:
   m_ObjectHideFlags: 0
