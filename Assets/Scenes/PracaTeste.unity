@@ -1441,6 +1441,7 @@ GameObject:
   m_Component:
   - component: {fileID: 700380197}
   - component: {fileID: 700380196}
+  - component: {fileID: 700380198}
   m_Layer: 0
   m_Name: InvestigationState
   m_TagString: Untagged
@@ -1475,6 +1476,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &700380198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 700380195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa6ee70d6c827ed95b5d157b9d0ef910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueManager
+  state: {fileID: 700380196}
 --- !u!1 &824289957
 GameObject:
   m_ObjectHideFlags: 0
@@ -1642,19 +1656,19 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4032706322151345257, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
+    - target: {fileID: 4348784681420664919, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
       propertyPath: clue
       value: 
       objectReference: {fileID: 11400000, guid: 23a4854ce343e604f9686907769c9b3f, type: 2}
-    - target: {fileID: 4032706322151345257, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
-      propertyPath: state
+    - target: {fileID: 4348784681420664919, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
+      propertyPath: clueManager
       value: 
-      objectReference: {fileID: 700380196}
-    - target: {fileID: 4032706322151345257, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
+      objectReference: {fileID: 700380198}
+    - target: {fileID: 4348784681420664919, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
       propertyPath: examineDialogue
       value: 
       objectReference: {fileID: 11400000, guid: 3c3b5ed4581e8644cb1c5750c29de28b, type: 2}
-    - target: {fileID: 4032706322151345257, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
+    - target: {fileID: 4348784681420664919, guid: 002bc8353242c67439b51e1615b1e072, type: 3}
       propertyPath: dialogueController
       value: 
       objectReference: {fileID: 11191645}
@@ -2532,19 +2546,19 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1996787176980057341, guid: babc6f09c95ded8489de024886e768b9, type: 3}
+    - target: {fileID: 2772769606751382297, guid: babc6f09c95ded8489de024886e768b9, type: 3}
       propertyPath: clue
       value: 
       objectReference: {fileID: 11400000, guid: c5477e093201c2449b5a31d30eb70c0a, type: 2}
-    - target: {fileID: 1996787176980057341, guid: babc6f09c95ded8489de024886e768b9, type: 3}
-      propertyPath: state
+    - target: {fileID: 2772769606751382297, guid: babc6f09c95ded8489de024886e768b9, type: 3}
+      propertyPath: clueManager
       value: 
-      objectReference: {fileID: 700380196}
-    - target: {fileID: 1996787176980057341, guid: babc6f09c95ded8489de024886e768b9, type: 3}
+      objectReference: {fileID: 700380198}
+    - target: {fileID: 2772769606751382297, guid: babc6f09c95ded8489de024886e768b9, type: 3}
       propertyPath: examineDialogue
       value: 
       objectReference: {fileID: 11400000, guid: 6fadfae17aa962b4896a34ec08e02e63, type: 2}
-    - target: {fileID: 1996787176980057341, guid: babc6f09c95ded8489de024886e768b9, type: 3}
+    - target: {fileID: 2772769606751382297, guid: babc6f09c95ded8489de024886e768b9, type: 3}
       propertyPath: dialogueController
       value: 
       objectReference: {fileID: 11191645}

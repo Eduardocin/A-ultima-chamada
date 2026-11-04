@@ -65,3 +65,7 @@ Os prefabs Player/Caio/InspectableObject guardam referências internas; os slots
 ## S2-FE-01 — Coleta do fragmento
 
 Implementação de `MemoryPickup`: descoberta da memória separada de pistas e recuperação, feedback provisório e migração da carta. Verificação em 2026-10-27 no Unity 6000.5.9f1: 56/56 EditMode e 136/136 PlayMode após restaurar os assets do cache LFS; a falha histórica de sprite nulo não se reproduziu. [Evidências, contrato e limites](docs/sprints/sprint-02-fe-01-progress.md). Aceite manual informado pelo usuário em 2026-10-27; publicação autorizada pelo usuário; revisão do PR e integração da equipe pendentes.
+
+## S2-FE-02 — Objetos de pista
+
+`ClueObject` registra banco e fotografia por `ClueManager`, que encaminha ao estado da investigação. `InspectableObject` aceita uma pista opcional; sem ela preserva o comportamento da Foundation. Validação em Unity 6000.5.9f1: 58/58 EditMode e 153/153 PlayMode, além de inspeção visual na Praça e Console sem erros/avisos. [Evidências e limites](docs/sprints/sprint-02-fe-02-progress.md). A integração na `development` permanece com a equipe.
