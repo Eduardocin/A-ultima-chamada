@@ -15,4 +15,4 @@ MonoBehaviour:
   id: note
   title: Bilhete no banco
   description: "Um bilhete dobrado: 'Aqui, ao p\xF4r do sol.'"
-  memoryFragment: duas pessoas
+  memoryFragment: "um encontro ao p\xF4r do sol"

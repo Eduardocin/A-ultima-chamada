@@ -1,15 +1,19 @@
-"""UI02-SFX: synthesizes the provisional investigation sounds (no external assets, no license).
+"""UI02-SFX / UI03: synthesizes the provisional sounds and music (no external assets, no license).
 
 Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py
-Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/SFX/. Final sounds replace these in Sprint 6.
+Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/{SFX,Music,Ambience}/. Final audio replaces these in Sprint 6.
+Deterministic (fixed seeds), so rerunning produces identical files.
 """
 import math
 import os
+import random
 import struct
 import wave
 
 RATE = 44100
 OUT = os.path.join("Assets", "Audio", "SFX")
+MUSIC = os.path.join("Assets", "Audio", "Music")
+AMBIENCE = os.path.join("Assets", "Audio", "Ambience")
 
 
 def tone(freqs, duration, volume=0.35, attack=0.01, decay=6.0):
@@ -30,14 +34,181 @@ def sequence(notes):
     return out
 
 
-def write(name, samples):
-    path = os.path.join(OUT, name)
+def write(name, samples, folder=OUT):
+    path = os.path.join(folder, name)
     with wave.open(path, "wb") as wav:
         wav.setnchannels(1)
         wav.setsampwidth(2)
         wav.setframerate(RATE)
         wav.writeframes(b"".join(struct.pack("<h", int(max(-1, min(1, s)) * 32767)) for s in samples))
     print("wrote", path)
+
+
+def lowpass(samples, cutoff):
+    """One-pole low-pass filter."""
+    a = 1.0 - math.exp(-2 * math.pi * cutoff / RATE)
+    out, y = [], 0.0
+    for x in samples:
+        y += a * (x - y)
+        out.append(y)
+    return out
+
+
+def footstep(seed, thump_hz, cutoff):
+    """UI03-SFX: muffled step, a filtered noise scuff over a short low thump."""
+    rng = random.Random(seed)
+    n = int(RATE * 0.14)
+    noise = lowpass([rng.uniform(-1, 1) for _ in range(n)], cutoff)
+    out = []
+    for i in range(n):
+        t = i / RATE
+        env = min(1.0, t / 0.004) * math.exp(-38 * t)
+        out.append(0.45 * env * (1.6 * noise[i] + 0.5 * math.sin(2 * math.pi * thump_hz * t)))
+    return out
+
+
+def gate_creak():
+    """UI03-SFX: low creak (bowed, wobbling pitch) ending with a soft thunk."""
+    rng = random.Random(7)
+    n = int(RATE * 1.3)
+    out, phase = [], 0.0
+    for i in range(n):
+        t = i / RATE
+        freq = 150 - 30 * t / 1.3 + 9 * math.sin(2 * math.pi * 5.5 * t)
+        phase += 2 * math.pi * freq / RATE
+        saw = sum(math.sin(k * phase) / k for k in range(1, 7))
+        grain = 0.6 + 0.4 * rng.random()
+        env = min(1.0, t / 0.08) * (1.0 if t < 1.0 else math.exp(-12 * (t - 1.0)))
+        out.append(0.22 * env * grain * saw)
+    out = lowpass(out, 1800)
+    thunk = tone([70.0, 140.0], 0.35, volume=0.5, attack=0.003, decay=14.0)
+    start = int(RATE * 1.05)
+    for i, v in enumerate(thunk):
+        if start + i < len(out):
+            out[start + i] += v
+    return out
+
+
+def bell_toll():
+    """UI03-ALIGN: one distant bell toll on A ("quando o sino tocar"), long inharmonic decay."""
+    n = int(RATE * 4.5)
+    # (ratio, amplitude, decay) partials of a church-like bell: hum, prime, minor third, fifth, nominal.
+    partials = [(0.5, 0.5, 0.9), (1.0, 1.0, 1.3), (1.19, 0.45, 1.8), (1.5, 0.3, 2.4), (2.0, 0.35, 2.0), (2.66, 0.15, 3.5)]
+    base = 220.0
+    out = []
+    for i in range(n):
+        t = i / RATE
+        strike = min(1.0, t / 0.004)
+        value = sum(a * math.exp(-d * t) * math.sin(2 * math.pi * base * r * t) for r, a, d in partials)
+        out.append(0.3 * strike * value)
+    return lowpass(out, 3000)  # distance
+
+
+def loop_noise(seed, length, fade, make):
+    """Renders length+fade samples with make(rng, count) and crossfades the tail into the head (seamless loop)."""
+    raw = make(random.Random(seed), length + fade)
+    out = raw[:length]
+    for i in range(fade):
+        k = i / fade
+        out[i] = out[i] * k + raw[length + i] * (1 - k)
+    return out
+
+
+def fountain_raw(rng, count):
+    """Running water: band-limited noise with a trembling level, plus sparse small bubbles."""
+    white = [rng.uniform(-1, 1) for _ in range(count)]
+    low = lowpass(white, 900)
+    band = lowpass([w - l for w, l in zip(white, low)], 4500)
+    out, level = [], 0.6
+    for i in range(count):
+        level += 0.002 * (rng.uniform(0.35, 1.0) - level)
+        out.append(band[i] * level)
+    for _ in range(int(count / RATE * 9)):
+        start, freq = rng.randrange(count), rng.uniform(500, 1400)
+        for j in range(int(RATE * 0.03)):
+            if start + j >= count:
+                break
+            t = j / RATE
+            out[start + j] += 0.25 * math.exp(-120 * t) * math.sin(2 * math.pi * freq * (1 + 6 * t) * t)
+    return out
+
+
+def fountain():
+    out = loop_noise(5, int(RATE * 12), int(RATE * 1.5), fountain_raw)
+    peak = max(abs(v) for v in out)
+    return [0.35 * v / peak for v in out]
+
+
+# UI03-MUSIC: 8 bars at 72 BPM in A minor (about 26.7 s), looped.
+BPM = 72.0
+BEAT = 60.0 / BPM
+BAR = 4 * BEAT
+CHORDS = [  # (bass root, pad notes) in Hz
+    (110.00, [220.00, 261.63, 329.63]),  # Am
+    (87.31, [174.61, 220.00, 261.63]),   # F
+    (130.81, [196.00, 261.63, 329.63]),  # C
+    (98.00, [196.00, 246.94, 293.66]),   # G
+    (110.00, [220.00, 261.63, 329.63]),  # Am
+    (87.31, [174.61, 220.00, 261.63]),   # F
+    (73.42, [174.61, 220.00, 293.66]),   # Dm
+    (82.41, [207.65, 246.94, 329.63]),   # E
+]
+LOOP = int(RATE * BAR * len(CHORDS))
+
+
+def add_note(buffer, start, duration, freq, volume, attack, release, partials):
+    """Adds a note into a looping buffer; the tail past the end wraps to the start (seamless loop)."""
+    total = int(RATE * (duration + release))
+    begin = int(RATE * start)
+    for i in range(total):
+        t = i / RATE
+        if t < attack:
+            env = t / attack
+        elif t < duration:
+            env = 1.0
+        else:
+            env = math.exp(-5.0 * (t - duration) / release)
+        value = sum(a * math.sin(2 * math.pi * freq * r * t) for r, a in partials)
+        buffer[(begin + i) % LOOP] += volume * env * value
+
+
+def music_layers():
+    base = [0.0] * LOOP
+    layer = [0.0] * LOOP
+    pad = [(1.0, 1.0), (2.0, 0.18), (3.0, 0.06)]
+    bass = [(1.0, 1.0), (2.0, 0.3)]
+    bell = [(1.0, 1.0), (2.76, 0.25), (5.4, 0.08)]
+    for bar, (root, notes) in enumerate(CHORDS):
+        start = bar * BAR
+        for note in notes:
+            add_note(base, start, BAR * 0.9, note, 0.09, 0.9, 1.4, pad)
+        for beat in (0, 2):
+            add_note(base, start + beat * BEAT, BEAT * 1.6, root, 0.16, 0.03, 0.5, bass)
+        # Recovered layer: upper-octave arpeggio in eighth notes, like distant bells.
+        arpeggio = [notes[0] * 2, notes[1] * 2, notes[2] * 2, notes[1] * 4]
+        for step in range(8):
+            freq = arpeggio[step % 4] if step < 4 else arpeggio[(7 - step) % 4]
+            add_note(layer, start + step * BEAT / 2, 0.05, freq, 0.16, 0.005, 1.1, bell)
+    return base, layer
+
+
+def wind():
+    """UI03-MUSIC: soft wind bed, brown noise with slow swells, 12 s loop (ends crossfaded)."""
+    rng = random.Random(3)
+    length, fade = int(RATE * 12), int(RATE * 1.5)
+    raw, y = [], 0.0
+    for i in range(length + fade):
+        y = 0.995 * y + 0.06 * rng.uniform(-1, 1)
+        t = i / RATE
+        swell = 0.55 + 0.25 * math.sin(2 * math.pi * t / 6.0) + 0.2 * math.sin(2 * math.pi * t / 4.0)
+        raw.append(y * swell)
+    raw = lowpass(raw, 700)
+    out = raw[:length]
+    for i in range(fade):
+        k = i / fade
+        out[i] = out[i] * k + raw[length + i] * (1 - k)
+    peak = max(abs(v) for v in out)
+    return [0.5 * v / peak for v in out]
 
 
 if __name__ == "__main__":
@@ -49,3 +220,24 @@ if __name__ == "__main__":
                                             ([659.3, 1318.5], 0.14), ([880.0, 1760.0], 0.6)]))
     # Memory recovered: warm major chord swell (A3 + C#4 + E4 + A4), longer tail.
     write("SFX_memory_recovered.wav", tone([220.0, 277.2, 329.6, 440.0, 554.4], 1.6, volume=0.45, attack=0.15, decay=2.2))
+    # UI03-SFX: steps (pitch variation baked into each file), interaction click, gate creak.
+    write("SFX_step_1.wav", footstep(11, 95.0, 1400))
+    write("SFX_step_2.wav", footstep(12, 110.0, 1700))
+    write("SFX_interact.wav", tone([1180.0, 2360.0], 0.09, volume=0.5, attack=0.002, decay=45.0))
+    write("SFX_gate_open.wav", gate_creak())
+
+    # UI03-MUSIC: same gain for both tracks, so the base is sample-identical in each and a linear
+    # crossfade keeps it constant while only the bell layer fades in.
+    os.makedirs(MUSIC, exist_ok=True)
+    os.makedirs(AMBIENCE, exist_ok=True)
+    base, layer = music_layers()
+    full = [b + l for b, l in zip(base, layer)]
+    gain = 0.85 / max(max(abs(v) for v in full), max(abs(v) for v in base))
+    write("MUS_plaza_base.wav", [gain * v for v in base], MUSIC)
+    write("MUS_plaza_recovered.wav", [gain * v for v in full], MUSIC)
+    write("AMB_plaza.wav", wind(), AMBIENCE)
+
+    # UI03-ALIGN (Narrativa S2): "a fonte voltou a correr" and "quando o sino tocar". The recovered
+    # ambience is the same wind, sample for sample, plus the fountain, so it crossfades in place.
+    write("AMB_plaza_recovered.wav", [w + f for w, f in zip(wind(), fountain())], AMBIENCE)
+    write("SFX_bell_toll.wav", bell_toll())

@@ -150,7 +150,7 @@ namespace UltimaChamada.Tests
             Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
             Assert.That(Card().CurrentMode, Is.EqualTo(MemoryCardView.Mode.Expanded), "Discovering the memory opens the card.");
             Assert.That(Card().FilledPieces, Is.EqualTo(0), "Discovery adds no piece; pieces are clues.");
-            Assert.That(Card().Phrase, Does.Contain("Uma praça…"));
+            Assert.That(Card().Phrase, Does.Contain("Uma praça e um sino…"));
             Assert.That(Objective(), Is.EqualTo("Objetivo: continue procurando pistas."));
 
             yield return Talk(bench);
