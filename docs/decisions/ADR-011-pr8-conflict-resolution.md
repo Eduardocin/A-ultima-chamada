@@ -19,3 +19,9 @@ As mudanças compatíveis de UI02 são preservadas: revelação do diálogo, áu
 ## Validação e limites
 
 A resolução recebe apenas conferência estática. Nenhum Test Runner, Play Mode, build ou playtest foi executado nesta integração. O playtest informado pelo usuário não é evidência pós-integração. Commit, push e merge remoto não fazem parte desta execução. O achado de apresentação Before/After da revisão anterior não está sendo corrigido neste escopo.
+
+## Adendo — integração de UI03 (2026-11-04)
+
+A development avançou até `db6869e` com o PR #10. A decisão de interface para a PracaTeste e a V2 continua: HUD de checklist do PR #8 e três pistas para Amizade. A UI03 aprovada acrescenta à PracaTeste música que entra apenas após a recuperação, vento e fonte, efeitos de passos/interação/portão, sino e menu de pausa. O usuário escolheu aplicar também os textos novos de UI03 às três pistas. A fotografia usa “Dois rapazes rindo diante da fonte”; a memória preserva os três `requiredClues` e recebe `openingFragment` “Uma praça e um sino”. O cartão de memória permanece opt-in, fora das duas cenas do PR #8.
+
+A cena e os assets foram conciliados pelo Editor no checkout isolado. A V2 não foi alterada nesta integração. O agente não executou Test Runner, Play Mode ou build, conforme a preferência expressa do usuário; a validação jogável dos novos sons e da pausa permanece com ele.

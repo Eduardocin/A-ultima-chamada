@@ -51,3 +51,11 @@ O usuário informou nesta sessão: “unity validado.” Registrado como aceite 
 ## Conclusão do merge local — 2026-11-03
 
 Após informar “unity validado”, o usuário autorizou concluir o merge com “faça isso”. A resolução e o aceite manual são registrados no commit local de integração de development na branch codex/aurora-large-map. Alterações locais não staged de configuração permanecem fora do commit; as versões de ProjectSettings já recebidas de development permanecem no índice da integração. Push e merge remoto não foram solicitados. Nenhum teste adicional foi executado.
+
+## Nova conciliação com UI03 — 2026-11-04
+
+A development em `db6869e` trouxe o PR #10 (áudio e pausa). Quatro conflitos diretos: PracaTeste, Clue_photo, Memory_friendship e InvestigationFlowTests. No checkout isolado do PR #8, foram mantidos a cena, o teste do HUD e os três requisitos de Amizade. O texto da fotografia veio de UI03; o Editor aplicou `openingFragment` e os demais textos novos, por escolha do usuário.
+
+`Ui03Setup.ConfigureScene` foi executado no Editor Unity 6000.5.9f1 do checkout isolado, com diagnostics vazio: criou AudioManager, PlazaAudio, EventSystem e PauseCanvas, ligou o sino à recuperação e preservou o HUD. Os sprites LFS foram hidratados após a primeira gravação; uma auditoria no Editor encontrou 12 SpriteRenderers e zero sem sprite. As referências foram reafirmadas pelo Editor e a cena foi salva novamente. O `AssetDatabase.Refresh` excedeu o limite interno de 5 s, mas o Editor permaneceu pronto; a auditoria posterior comprovou as referências de sprite. Conferências estáticas e decisão: [plano](../superpowers/plans/2026-11-04-pr8-ui03-conflicts.md) e [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md).
+
+Sem Test Runner, Play Mode ou build por preferência do usuário. Falta validação manual da sequência carta → bilhete → fotografia → Caio, HUD 3/3, música/fonte/sino/portão e pausa com ESC. A V2 não foi alterada.

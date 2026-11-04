@@ -25,14 +25,17 @@ public static class MemoryCardSetup
     private static readonly Color RestBorder = new Color32(0x6D, 0x5F, 0x8A, 0xFF);
     private static readonly Color Lilac = new Color32(0x9D, 0x8F, 0xC4, 0xFF);
 
-    // Provisional texts based on the GDD; Theo (Narrativa) owns the final wording.
+    // Texts from Theo (Narrativa), S2-TH-02 "cartão de memória da Amizade" (UI03-ALIGN).
     public static void CreateContent()
     {
-        // Adendo UI01 (ADR-006): the letter discovers the memory, so "Uma praça" is the memory's opening fragment.
-        SetText(Data + "Memory_friendship.asset", "openingFragment", "Uma praça");
-        SetText(Data + "Clue_note.asset", "memoryFragment", "duas pessoas");
-        SetText(Data + "Clue_photo.asset", "memoryFragment", "alguém esperando");
-        SetText(Data + "Memory_friendship.asset", "reconstructedText", "Uma praça. Duas pessoas. Alguém que sempre esperava pelo outro.");
+        // Adendo UI01 (ADR-006): the letter discovers the memory, so the letter's fragment opens the card.
+        SetText(Data + "Memory_friendship.asset", "openingFragment", "Uma praça e um sino");
+        SetText(Data + "Clue_fragment.asset", "memoryFragment", "Uma praça e um sino");
+        SetText(Data + "Clue_note.asset", "memoryFragment", "um encontro ao pôr do sol");
+        SetText(Data + "Clue_photo.asset", "memoryFragment", "dois rapazes rindo");
+        SetText(Data + "Clue_photo.asset", "description", "Dois rapazes rindo diante da fonte.");
+        SetText(Data + "Memory_friendship.asset", "reconstructedText",
+            "Uma praça e um sino. Dois amigos se encontravam ao pôr do sol, e um sempre chegava atrasado.");
         AssetDatabase.SaveAssets();
         Debug.Log("UI01 content created.");
     }

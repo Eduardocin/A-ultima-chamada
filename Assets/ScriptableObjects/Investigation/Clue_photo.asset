@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: photo
   title: Fotografia da fonte
-  description: Dois rapazes rindo perto da fonte. Um deles veste uma jaqueta azul-marinho.
+  description: Dois rapazes rindo diante da fonte.
   memoryFragment: dois rapazes rindo
