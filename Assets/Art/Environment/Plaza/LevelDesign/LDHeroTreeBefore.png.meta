@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: ef61185c9314ccc4abb582874e8bd0be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5397655248372281962
+    second: LDHeroTreeBefore_0
+  - first:
+      213: -1140014804169167290
+    second: LDHeroTreeBefore_1
+  - first:
+      213: -2548990897473221995
+    second: LDHeroTreeBefore_2
+  - first:
+      213: -2507592665646272981
+    second: LDHeroTreeBefore_3
+  - first:
+      213: -6706713678442055761
+    second: LDHeroTreeBefore_4
+  - first:
+      213: 4002434769515268012
+    second: LDHeroTreeBefore_5
+  - first:
+      213: 5881956704295996061
+    second: LDHeroTreeBefore_6
+  - first:
+      213: -6107396664534087851
+    second: LDHeroTreeBefore_7
+  - first:
+      213: 6826230084354728542
+    second: LDHeroTreeBefore_8
+  - first:
+      213: 2439015132080362764
+    second: LDHeroTreeBefore_9
+  - first:
+      213: -6875283841933847137
+    second: LDHeroTreeBefore_10
+  - first:
+      213: 1725023378612514520
+    second: LDHeroTreeBefore_11
+  - first:
+      213: -3109828618870492112
+    second: LDHeroTreeBefore_12
+  - first:
+      213: 5706773345116579217
+    second: LDHeroTreeBefore_13
+  - first:
+      213: -3107583728078290265
+    second: LDHeroTreeBefore_14
+  - first:
+      213: -4344034284223208523
+    second: LDHeroTreeBefore_15
+  - first:
+      213: -8347714997794998855
+    second: LDHeroTreeBefore_16
+  - first:
+      213: -2304073047809526380
+    second: LDHeroTreeBefore_17
+  - first:
+      213: 5677346734912474345
+    second: LDHeroTreeBefore_18
+  - first:
+      213: -263853105726676668
+    second: LDHeroTreeBefore_19
+  - first:
+      213: 8063485745987215099
+    second: LDHeroTreeBefore_20
+  - first:
+      213: -9101567970401849943
+    second: LDHeroTreeBefore_21
+  - first:
+      213: 3676163384958488169
+    second: LDHeroTreeBefore_22
+  - first:
+      213: -1412120044076385757
+    second: LDHeroTreeBefore_23
+  - first:
+      213: 6258645241519290728
+    second: LDHeroTreeBefore_24
+  - first:
+      213: 1263733607094101891
+    second: LDHeroTreeBefore_25
+  - first:
+      213: 7856449661672992315
+    second: LDHeroTreeBefore_26
+  - first:
+      213: -4083780964864217502
+    second: LDHeroTreeBefore_27
+  - first:
+      213: 3219036486360063595
+    second: LDHeroTreeBefore_28
+  - first:
+      213: 1827221082731276598
+    second: LDHeroTreeBefore_29
+  - first:
+      213: 2131777212141447823
+    second: LDHeroTreeBefore_30
+  - first:
+      213: 2948127352000894182
+    second: LDHeroTreeBefore_31
+  - first:
+      213: 3254731331988740871
+    second: LDHeroTreeBefore_32
+  - first:
+      213: 3904058670812031721
+    second: LDHeroTreeBefore_33
+  - first:
+      213: 5872644449277079671
+    second: LDHeroTreeBefore_34
+  - first:
+      213: -4797329163541994679
+    second: LDHeroTreeBefore_35
+  - first:
+      213: -5425959833949914462
+    second: LDHeroTreeBefore_36
+  - first:
+      213: 6500129026579199532
+    second: LDHeroTreeBefore_37
+  - first:
+      213: 563483294913218594
+    second: LDHeroTreeBefore_38
+  - first:
+      213: 2017526464119159241
+    second: LDHeroTreeBefore_39
+  - first:
+      213: -4510824585534920009
+    second: LDHeroTreeBefore_40
+  - first:
+      213: 408466869839598291
+    second: LDHeroTreeBefore_41
+  - first:
+      213: -5383788538545628372
+    second: LDHeroTreeBefore_42
+  - first:
+      213: 9038616285046420141
+    second: LDHeroTreeBefore_43
+  - first:
+      213: -6613837654696283863
+    second: LDHeroTreeBefore_44
+  - first:
+      213: 7062623497311482397
+    second: LDHeroTreeBefore_45
+  - first:
+      213: 5819303691245243283
+    second: LDHeroTreeBefore_46
+  - first:
+      213: -1073891630451528519
+    second: LDHeroTreeBefore_47
+  - first:
+      213: 7298530120829099286
+    second: LDHeroTreeBefore_48
+  - first:
+      213: 4525070303832681924
+    second: LDHeroTreeBefore_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 235
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_0
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1279
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d4fbc462da715b0800000000000000
+      internalID: -5397655248372281962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_1
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1275
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e6fce539add20f0800000000000000
+      internalID: -1140014804169167290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_2
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1277
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a876ca84a20acd0800000000000000
+      internalID: -2548990897473221995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1214
+        height: 1274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e67c2a1cd333dd0800000000000000
+      internalID: -2507592665646272981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_4
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1259
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa735327177fce2a0800000000000000
+      internalID: -6706713678442055761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_5
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1227
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca741a197318b8730800000000000000
+      internalID: 4002434769515268012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_6
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1253
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a4ac76578e0a150800000000000000
+      internalID: 5881956704295996061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_7
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1257
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5574a0c871b2e3ba0800000000000000
+      internalID: -6107396664534087851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1241
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e526c054814abbe50800000000000000
+      internalID: 6826230084354728542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_9
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1239
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05d375175f19d120800000000000000
+      internalID: 2439015132080362764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_10
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1239
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95dc87c5c51690a0800000000000000
+      internalID: -6875283841933847137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1227
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de617f8f9380f710800000000000000
+      internalID: 1725023378612514520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_12
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1224
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03471e3095ba7d4d0800000000000000
+      internalID: -3109828618870492112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1220
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19567512f18823f40800000000000000
+      internalID: 5706773345116579217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_14
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1227
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a20c126015afd4d0800000000000000
+      internalID: -3107583728078290265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_15
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1217
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3e1cc85d3e6b3c0800000000000000
+      internalID: -4344034284223208523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1112
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b57a360075f62c80800000000000000
+      internalID: -8347714997794998855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1031
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495f2c045c94600e0800000000000000
+      internalID: -2304073047809526380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_18
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1063
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec8e2986ccf9ce40800000000000000
+      internalID: 5677346734912474345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_19
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 966
+        width: 68
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44127409ffa965cf0800000000000000
+      internalID: -263853105726676668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_20
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 997
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe5ef4509147ef60800000000000000
+      internalID: 8063485745987215099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_21
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 934
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adef11372cb0b180800000000000000
+      internalID: -9101567970401849943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_22
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 821
+        width: 35
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e8fb81f1b540330800000000000000
+      internalID: 3676163384958488169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_23
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 908
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a3e983d44276ce0800000000000000
+      internalID: -1412120044076385757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 878
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86932fbffac2bd650800000000000000
+      internalID: 6258645241519290728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_25
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 827
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3872195250fa98110800000000000000
+      internalID: 1263733607094101891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 824
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ea1cf8757b70d60800000000000000
+      internalID: 7856449661672992315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_27
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 820
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e24c869de7357c0800000000000000
+      internalID: -4083780964864217502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_28
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 803
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e538011a05cac20800000000000000
+      internalID: 3219036486360063595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_29
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 798
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6396d4ac4e79b5910800000000000000
+      internalID: 1827221082731276598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_30
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 688
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8aa6fd6418959d10800000000000000
+      internalID: 2131777212141447823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_31
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 682
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e450a0f43ad9e820800000000000000
+      internalID: 2948127352000894182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_32
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 668
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bd582f6e02b2d20800000000000000
+      internalID: 3254731331988740871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_33
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 640
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eae8003da00e2630800000000000000
+      internalID: 3904058670812031721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_34
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 620
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77074531303df7150800000000000000
+      internalID: 5872644449277079671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_35
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 519
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94325780b867c6db0800000000000000
+      internalID: -4797329163541994679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_36
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 507
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aab0eb674e13b4b0800000000000000
+      internalID: -5425959833949914462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_37
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 489
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26757719e8153a50800000000000000
+      internalID: 6500129026579199532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_38
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 470
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2284b2e3215e1d700800000000000000
+      internalID: 563483294913218594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_39
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 452
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9b5ca31a1bffb10800000000000000
+      internalID: 2017526464119159241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_40
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 355
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baa71750f45661c0800000000000000
+      internalID: -4510824585534920009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 334
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d21e47347a2ba500800000000000000
+      internalID: 408466869839598291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_42
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 119
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b1b2649d0f845b0800000000000000
+      internalID: -5383788538545628372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_43
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 35
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2b0436f9d9f6d70800000000000000
+      internalID: 9038616285046420141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_44
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 33
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921b9b5d1bde634a0800000000000000
+      internalID: -6613837654696283863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_45
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 31
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12f393c6aa730260800000000000000
+      internalID: 7062623497311482397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_46
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 39
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bcacc00e152c050800000000000000
+      internalID: 5819303691245243283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_47
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 33
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bceba77045c811f0800000000000000
+      internalID: -1073891630451528519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_48
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 38
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd182c976994560800000000000000
+      internalID: 7298530120829099286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDHeroTreeBefore_49
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 17
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdad9b67774cce30800000000000000
+      internalID: 4525070303832681924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LDHeroTreeBefore_0: -5397655248372281962
+      LDHeroTreeBefore_1: -1140014804169167290
+      LDHeroTreeBefore_10: -6875283841933847137
+      LDHeroTreeBefore_11: 1725023378612514520
+      LDHeroTreeBefore_12: -3109828618870492112
+      LDHeroTreeBefore_13: 5706773345116579217
+      LDHeroTreeBefore_14: -3107583728078290265
+      LDHeroTreeBefore_15: -4344034284223208523
+      LDHeroTreeBefore_16: -8347714997794998855
+      LDHeroTreeBefore_17: -2304073047809526380
+      LDHeroTreeBefore_18: 5677346734912474345
+      LDHeroTreeBefore_19: -263853105726676668
+      LDHeroTreeBefore_2: -2548990897473221995
+      LDHeroTreeBefore_20: 8063485745987215099
+      LDHeroTreeBefore_21: -9101567970401849943
+      LDHeroTreeBefore_22: 3676163384958488169
+      LDHeroTreeBefore_23: -1412120044076385757
+      LDHeroTreeBefore_24: 6258645241519290728
+      LDHeroTreeBefore_25: 1263733607094101891
+      LDHeroTreeBefore_26: 7856449661672992315
+      LDHeroTreeBefore_27: -4083780964864217502
+      LDHeroTreeBefore_28: 3219036486360063595
+      LDHeroTreeBefore_29: 1827221082731276598
+      LDHeroTreeBefore_3: -2507592665646272981
+      LDHeroTreeBefore_30: 2131777212141447823
+      LDHeroTreeBefore_31: 2948127352000894182
+      LDHeroTreeBefore_32: 3254731331988740871
+      LDHeroTreeBefore_33: 3904058670812031721
+      LDHeroTreeBefore_34: 5872644449277079671
+      LDHeroTreeBefore_35: -4797329163541994679
+      LDHeroTreeBefore_36: -5425959833949914462
+      LDHeroTreeBefore_37: 6500129026579199532
+      LDHeroTreeBefore_38: 563483294913218594
+      LDHeroTreeBefore_39: 2017526464119159241
+      LDHeroTreeBefore_4: -6706713678442055761
+      LDHeroTreeBefore_40: -4510824585534920009
+      LDHeroTreeBefore_41: 408466869839598291
+      LDHeroTreeBefore_42: -5383788538545628372
+      LDHeroTreeBefore_43: 9038616285046420141
+      LDHeroTreeBefore_44: -6613837654696283863
+      LDHeroTreeBefore_45: 7062623497311482397
+      LDHeroTreeBefore_46: 5819303691245243283
+      LDHeroTreeBefore_47: -1073891630451528519
+      LDHeroTreeBefore_48: 7298530120829099286
+      LDHeroTreeBefore_49: 4525070303832681924
+      LDHeroTreeBefore_5: 4002434769515268012
+      LDHeroTreeBefore_6: 5881956704295996061
+      LDHeroTreeBefore_7: -6107396664534087851
+      LDHeroTreeBefore_8: 6826230084354728542
+      LDHeroTreeBefore_9: 2439015132080362764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

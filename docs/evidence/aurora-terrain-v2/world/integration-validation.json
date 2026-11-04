@@ -1,0 +1,12 @@
+{
+  "dirtySceneRefused": "Dirty scene preserved",
+  "divergentManifestRefused": "Manifest diverged; preserved",
+  "divergentObjectBindingsRefused": "Object-state bindings diverged; preserved",
+  "divergentSceneRefused": "Saved scene diverged; preserved",
+  "reapplicationUnchanged": true,
+  "spritePairs": 73,
+  "retainedEnvironmentObjects": 224,
+  "retainedEnvironmentEqual": true,
+  "removedVegetationCollidersAbsent": true,
+  "status": "passed"
+}

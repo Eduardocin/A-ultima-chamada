@@ -1,0 +1,2 @@
+scene=Assets/Scenes/PlazaTerrainV2Prototype.unity dirty=False play=True paused=False frame=14920 time=47,92821 scale=1
+Caio active=True enabled=True index=3 renderer=Caio (UnityEngine.SpriteRenderer) frames=Caio_Idle_0,Caio_Idle_1,Caio_Idle_2,Caio_Idle_3 sprite=Caio_Idle_3

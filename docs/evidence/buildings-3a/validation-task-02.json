@@ -1,0 +1,526 @@
+{
+  "date": "2026-10-26",
+  "unity": "6000.5.9f1",
+  "cli": "1.0.0-beta.14",
+  "execution": "Pipeline run_tests on existing windowed Editor",
+  "red": {
+    "total": 4,
+    "passed": 1,
+    "failed": 3,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "pairRegressionRed": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "editMode": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "tests": [
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+      "Status": "Passed",
+      "Duration": 0.0023996
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+      "Status": "Passed",
+      "Duration": 0.001947
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+      "Status": "Passed",
+      "Duration": 0.001263
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingAssetsTests.AcceptedSlicesExistWithImportSettings",
+      "Status": "Passed",
+      "Duration": 0.0412979
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingAssetsTests.ApprovedSelectionIncludesActualPartners",
+      "Status": "Passed",
+      "Duration": 0.0037217
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingAssetsTests.FringeThresholdIsRecordedAndRespected",
+      "Status": "Passed",
+      "Duration": 0.1312535
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingAssetsTests.PairsShareWidthAndPivot",
+      "Status": "Passed",
+      "Duration": 0.0033326
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaBuildingAssetsTests.SourceSheetIsUnchanged",
+      "Status": "Passed",
+      "Duration": 0.0949877
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.CenterIsUnchangedAndDepthPreserved",
+      "Status": "Passed",
+      "Duration": 0.0048882
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 0.003469
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 0.000249
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,-1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 0.0001706
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,-1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 0.0001456
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 0.0001362
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 0.0003829
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,-1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 0.0001278
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,-1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 0.0001275
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.OversizedViewportCentersOnlyAffectedAxis",
+      "Status": "Passed",
+      "Duration": 0.0011305
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.EqualFeetUseStablePriority",
+      "Status": "Passed",
+      "Duration": 0.0050186
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.MapExtremesFitRendererRange(-24)",
+      "Status": "Passed",
+      "Duration": 0.0044719
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.MapExtremesFitRendererRange(24)",
+      "Status": "Passed",
+      "Duration": 0.0002427
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.SouthernFeetRenderInFront",
+      "Status": "Passed",
+      "Duration": 0.0018976
+    }
+  ],
+  "source": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_41 PM-1.png",
+  "sourceSha256": "040EC8B70561349C6215246EDCA71B0714F9406A280762FB1F904FFD8DAF4193",
+  "acceptedSlices": 42,
+  "acceptedPairs": 21,
+  "fringe": [
+    {
+      "id": "storefront00Before",
+      "role": "storefront",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 1084,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1766,
+      "derivedSha256": "B1F05B885DC96D54087973D7387C62F724168CB482DE6CEF9E536C353FA23A85"
+    },
+    {
+      "id": "storefront01Before",
+      "role": "storefront",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 1389,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 2212,
+      "derivedSha256": "2F6121AB59AFBF47A092BC8D972A56CDFB9BF0C6A1A2F3DCADD489ED287882A6"
+    },
+    {
+      "id": "storefront02Before",
+      "role": "storefront",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 965,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 3022,
+      "derivedSha256": "BE2D01C4F432AD708EFB88748CD954B253DA0BC9B53C0AEF940C5C7CCF412781"
+    },
+    {
+      "id": "storefront03Before",
+      "role": "storefront",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 1162,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1628,
+      "derivedSha256": "F554A0762FD0E125985B9E9831C172E3304048BBD461060552FC8854B1B953FB"
+    },
+    {
+      "id": "storefront04Before",
+      "role": "storefront",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 912,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1662,
+      "derivedSha256": "048C4E06D0B6B37E847A7FAE5A50A03D00CB7B1450E5D423ACFB51245961237C"
+    },
+    {
+      "id": "storefront00After",
+      "role": "storefront",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1467,
+      "fringeResidualReddish": 64,
+      "fragmentPixelsRemoved": 3951,
+      "derivedSha256": "4E2EA6B45FCC733914989488AF31A24BA6C497D2A0BC407F17D62FC5AAFBF1AE"
+    },
+    {
+      "id": "storefront01After",
+      "role": "storefront",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1673,
+      "fringeResidualReddish": 80,
+      "fragmentPixelsRemoved": 2206,
+      "derivedSha256": "4C182420268C41ABB8367CB923583BC3E3EE246EEA24D19BE09215F9D12AAC1C"
+    },
+    {
+      "id": "storefront02After",
+      "role": "storefront",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1080,
+      "fringeResidualReddish": 14,
+      "fragmentPixelsRemoved": 3663,
+      "derivedSha256": "560FCD357175E432EDEE41A30FF547D63E451A7353D87D06A0585CDDE2A7C714"
+    },
+    {
+      "id": "storefront03After",
+      "role": "storefront",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1463,
+      "fringeResidualReddish": 63,
+      "fragmentPixelsRemoved": 2465,
+      "derivedSha256": "C8B00E4D879BD6A668634BB805BF41BBBA9D1937C299995DC250059945C3C2FC"
+    },
+    {
+      "id": "storefront04After",
+      "role": "storefront",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1249,
+      "fringeResidualReddish": 81,
+      "fragmentPixelsRemoved": 1845,
+      "derivedSha256": "BD47861165F6A36082AE73D4006D6CEC6E7B8DD7D784E36E097185C220B19192"
+    },
+    {
+      "id": "roof01Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 745,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 2006,
+      "derivedSha256": "35951D7420819D6BC775FA1404EBF7FC1D8D623DB5E9335E905F1580E43344BE"
+    },
+    {
+      "id": "roof03Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 427,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 771,
+      "derivedSha256": "D59ED91573F2797DD1E2D5062B4143B698D1262F73E78CB267C6ECC74363ED67"
+    },
+    {
+      "id": "roof05Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 726,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1570,
+      "derivedSha256": "DC52A6C49AD4203C52B107E3DE6B4C6C4ABCBF447C376E14A2B8DEF58A1E4F97"
+    },
+    {
+      "id": "roof08Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 762,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1421,
+      "derivedSha256": "3DC5FF4EB90BB114CD95A092610EEA7F4260D9C3D90F175B9F7CBFB50C4417A7"
+    },
+    {
+      "id": "roof10Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 546,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 453,
+      "derivedSha256": "83F3E3B5E3A3B7D6F7587B9FE322A1DD46C5BEB91A735936581B4F4240A5450B"
+    },
+    {
+      "id": "roof11Before",
+      "role": "chimney",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 310,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 517,
+      "derivedSha256": "F1C85D182E9C1C162C06C69F357931481E0B08324B2CB6633050BFAEA915B709"
+    },
+    {
+      "id": "roof12Before",
+      "role": "chimney",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 359,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 391,
+      "derivedSha256": "2C18AE36C19E3597C7805DAEEAACF516752CD13DDF36F32C491BE6BD07D16392"
+    },
+    {
+      "id": "roof13Before",
+      "role": "roof",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 351,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 222,
+      "derivedSha256": "437B1F3523947B336416FD5A43EB934AA9418629F6F35989B7756C3CAC722615"
+    },
+    {
+      "id": "roof15Before",
+      "role": "chimney",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 508,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1164,
+      "derivedSha256": "1E068F9BA6E7D33143730C1C2DE60E95F98CFE2F12CCA6EBD84CAC62E4E1EC37"
+    },
+    {
+      "id": "roof01After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 959,
+      "fringeResidualReddish": 5,
+      "fragmentPixelsRemoved": 1866,
+      "derivedSha256": "E61BD4E0E60341CD77675B1673F09CD86E40215BEE3C35DC8FCA17C0E0480876"
+    },
+    {
+      "id": "roof03After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 764,
+      "fringeResidualReddish": 3,
+      "fragmentPixelsRemoved": 906,
+      "derivedSha256": "C5AE7ED7E5054B9F2F595B8F6293AEA6D4501A42088F766CB9E4036A50F5A7D4"
+    },
+    {
+      "id": "roof06After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 949,
+      "fringeResidualReddish": 21,
+      "fragmentPixelsRemoved": 1872,
+      "derivedSha256": "13A2ADE5EA0C7CD5369316A1585947FD3FFDC56FF910E78D2EBBC11DCFCFCFFD"
+    },
+    {
+      "id": "roof08After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 987,
+      "fringeResidualReddish": 28,
+      "fragmentPixelsRemoved": 1960,
+      "derivedSha256": "778FC4BCCDA8293EDADA2661B3D1F7EE538188F1449C32C77F052466C3363E32"
+    },
+    {
+      "id": "roof10After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 690,
+      "fringeResidualReddish": 9,
+      "fragmentPixelsRemoved": 858,
+      "derivedSha256": "0A757E920B038F5E5AA868FD90BD0050DDE5970B86F411AF634AD1DF6B67829B"
+    },
+    {
+      "id": "roof11After",
+      "role": "chimney",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 466,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 520,
+      "derivedSha256": "A907BBC99FAEEFB4141DD15EBD0EBC92367BD3B99846529B513EDF1C2114856C"
+    },
+    {
+      "id": "roof12After",
+      "role": "chimney",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 456,
+      "fringeResidualReddish": 2,
+      "fragmentPixelsRemoved": 397,
+      "derivedSha256": "D3E3A8C8E22F998D8559713C24451110344FAE1FA4C5C626598130A84DC77186"
+    },
+    {
+      "id": "roof13After",
+      "role": "roof",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 595,
+      "fringeResidualReddish": 10,
+      "fragmentPixelsRemoved": 337,
+      "derivedSha256": "8D835D3994AAE438A9D9C1A84B272DEA84C3995533717EBFA8C3085DA9B56B44"
+    },
+    {
+      "id": "roof15After",
+      "role": "chimney",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 622,
+      "fringeResidualReddish": 2,
+      "fragmentPixelsRemoved": 1142,
+      "derivedSha256": "B820A7EDA84DE86B1AADB27A0C2F7C3BC06FD1944CBD282306FCAEB9557D88CD"
+    },
+    {
+      "id": "extra00Before",
+      "role": "banner",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 801,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1850,
+      "derivedSha256": "18064091683EBE0528FDDFA2A42FA50F96177881C3E59FEED5C445FDDCC1917D"
+    },
+    {
+      "id": "extra02Before",
+      "role": "banner",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 820,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 3630,
+      "derivedSha256": "83D4657F8F54DE239460260F6DBA040492345CE7784DE3581D83290CC8F4DE48"
+    },
+    {
+      "id": "extra04Before",
+      "role": "sign",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 643,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1591,
+      "derivedSha256": "348A7C7B94E03E8E576D0CB207F31FA23D414EEBBE87DBF0D9931A072701F856"
+    },
+    {
+      "id": "extra07Before",
+      "role": "lantern",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 361,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1419,
+      "derivedSha256": "A0DE66CDABC4299BB790BADCBA7A19E32A3B867BBB1C14B11BDA64E717E69098"
+    },
+    {
+      "id": "extra08Before",
+      "role": "lantern",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 307,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 875,
+      "derivedSha256": "57912E0E2CA8EDF737A3283039BC31517BA5C46B23F09BC9F37BDA1EB3142659"
+    },
+    {
+      "id": "extra09Before",
+      "role": "banner",
+      "fringeThreshold": 16,
+      "fringePixelsCleared": 645,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 2085,
+      "derivedSha256": "1557E07CD9547CCC6B31B389C9B5AB7CE9ADF6D8CC294A25FF230D8ABDBBEBA1"
+    },
+    {
+      "id": "extra11Before",
+      "role": "lantern",
+      "fringeThreshold": 32,
+      "fringePixelsCleared": 535,
+      "fringeResidualReddish": 0,
+      "fragmentPixelsRemoved": 1020,
+      "derivedSha256": "BF9AF48E8B06BF1DBB9CB7D765EE34B30058C6D0390F2F3E736E44B6D36F6BA7"
+    },
+    {
+      "id": "extra00After",
+      "role": "banner",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 976,
+      "fringeResidualReddish": 16,
+      "fragmentPixelsRemoved": 1911,
+      "derivedSha256": "584E70AD410040B05C2243B43AD3DB8ADA54114D1EA508474847E17F561A0922"
+    },
+    {
+      "id": "extra04After",
+      "role": "banner",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1403,
+      "fringeResidualReddish": 50,
+      "fragmentPixelsRemoved": 3594,
+      "derivedSha256": "14B1C30511B0FFF56F06F004CF763C0841A4BE46D9A52B6C4DACF2A385CB6836"
+    },
+    {
+      "id": "extra06After",
+      "role": "sign",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 1099,
+      "fringeResidualReddish": 55,
+      "fragmentPixelsRemoved": 2251,
+      "derivedSha256": "63CC991B742DC83E42B891C481E75DD9D65CD4FECE78175DEBAFB1C0DDDEFE9B"
+    },
+    {
+      "id": "extra09After",
+      "role": "lantern",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 459,
+      "fringeResidualReddish": 81,
+      "fragmentPixelsRemoved": 1112,
+      "derivedSha256": "76286A6FF10EAA18388D72B16FA98C74DDD0F9DDF0CD69D04D47F92415C6F40F"
+    },
+    {
+      "id": "extra10After",
+      "role": "lantern",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 405,
+      "fringeResidualReddish": 44,
+      "fragmentPixelsRemoved": 900,
+      "derivedSha256": "8221210260528168D7C0741D324CF0CC4776402B577C30F7BCB58A197E37423F"
+    },
+    {
+      "id": "extra12After",
+      "role": "banner",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 799,
+      "fringeResidualReddish": 72,
+      "fragmentPixelsRemoved": 2518,
+      "derivedSha256": "0BD1DD4FDFFADC4EB3A9FB68B0DFB7C7ED8F457DC609F79B4A471E9A4533DBA2"
+    },
+    {
+      "id": "extra14After",
+      "role": "lantern",
+      "fringeThreshold": 64,
+      "fringePixelsCleared": 600,
+      "fringeResidualReddish": 151,
+      "fragmentPixelsRemoved": 1209,
+      "derivedSha256": "052079D97D0615A4B5F74EBF299513747010B07454164BDFB3BE60AFAD598F42"
+    }
+  ],
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "sceneSha256": "A2C062E44811239C698DE9604822597B1F5427BCD75848A996CB99E9547DE8E4",
+  "playMode": "not run: scene placement has not started"
+}

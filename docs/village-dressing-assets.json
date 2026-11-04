@@ -1,0 +1,65 @@
+{
+  "status": "integrated-reviewed-in-current-V2",
+  "families": 2,
+  "pixellabGenerations": 1,
+  "assets": [
+    {
+      "id": "FloweringShrub",
+      "state": "Before",
+      "source": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png",
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "treatment": "Copy of accepted derivative; original unchanged",
+      "sha256": "83210B76B3F5D477758A721F85CC450585F5A484AF9BA859E3EC35B29CA0724C",
+      "decision": "accepted-and-integrated"
+    },
+    {
+      "id": "FloweringShrub",
+      "state": "After",
+      "source": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png",
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "treatment": "Copy of accepted derivative; original unchanged",
+      "sha256": "874BF0FCED5B03A5AFFD50534E57F983C76086087DDEB3E7D024DF351ADE1AA5",
+      "decision": "accepted-and-integrated"
+    },
+    {
+      "id": "FlowerPlanter",
+      "state": "Before",
+      "source": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "treatment": "Copy of accepted derivative; original unchanged",
+      "sha256": "653015EC34E7B3BE398C59B7993EBCA205C985BDBA4A1CD423D5C0A5692C9A10",
+      "decision": "accepted-and-integrated"
+    },
+    {
+      "id": "FlowerPlanter",
+      "state": "After",
+      "source": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "sourceSha256": "653015EC34E7B3BE398C59B7993EBCA205C985BDBA4A1CD423D5C0A5692C9A10",
+      "width": 128,
+      "height": 96,
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "treatment": "PixelLab edit_image_pixen; restored foliage and flowers, masonry/support retained; no postprocessing",
+      "sha256": "593690CB4A3A583E470ED88E85198E1497B555D4D172783DB388C84A80AAC30E",
+      "decision": "accepted-and-integrated",
+      "jobId": "cba51820-7a0a-42e5-b2f6-da7bcba21aee",
+      "generations": 1
+    },
+    {
+      "id": "FlowerBedBase",
+      "state": "Before",
+      "source": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerBedBase.png",
+      "treatment": "Lower128x48 crop of own accepted planter masonry; coherent low support under floral arcs",
+      "decision": "accepted-and-integrated"
+    },
+    {
+      "id": "FlowerBedBase",
+      "state": "After",
+      "source": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "destination": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerBedBase.png",
+      "treatment": "Lower128x48 crop of own accepted planter masonry; coherent low support under floral arcs",
+      "decision": "accepted-and-integrated"
+    }
+  ],
+  "visualAcceptance": "Fonte aprovada pelo usuário em 2026-10-27; jardim e visão geral inspecionados pelo agente."
+}

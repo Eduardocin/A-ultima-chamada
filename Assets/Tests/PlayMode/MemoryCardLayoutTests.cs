@@ -13,6 +13,7 @@ using UnityEngine.UI;
 namespace UltimaChamada.Tests
 {
     // UI01-DATA limit vs UI01-EXPAND layout: the longest allowed text (100 chars) fits the expanded card in 3 lines.
+    [Explicit("UI01 opt-in: author the memory-card fixture with MemoryCardSetup.BuildScene first; the approved PR 8 scenes use InvestigationHudView.")]
     public class MemoryCardLayoutTests
     {
         private const string ScenePath = "Assets/Scenes/PracaTeste.unity";

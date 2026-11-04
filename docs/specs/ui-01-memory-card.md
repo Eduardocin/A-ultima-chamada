@@ -1,5 +1,9 @@
 # UI01 — Cartão de memória
 
+## Conciliação aprovada do PR 8 — 2026-11-03
+
+Na resolução dos conflitos, o usuário escolheu manter a interface atual do PR 8: HUD de checklist nas duas Praças, carta + bilhete + fotografia como três pistas, saída norte na V2 e sul na PracaTeste. Esta decisão prevalece sobre a substituição pelo cartão e as menções a duas pistas abaixo, para essas cenas. Componentes do cartão permanecem disponíveis para uso opt-in. Ver [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md). Não houve teste pós-integração pelo agente.
+
 Status: aprovada pelo Marcos (UI / Áudio / Integração) em 2026-10-17, com adendo aprovado em 2026-11-02 (modelo de descoberta); decisões em [ADR-005](../decisions/ADR-005-ui-01-memory-card.md).
 Fonte: GDD, seção "Investigação na interface" ("transmitir reconstrução de memória, não checklist") e tarefa S2-MA-01 do controle interno ("MemoryPanel … em tom de recordação, sem checklist 2/3"). Depende de [S02](sprint-02-memories-clues.md), [S03](sprint-03-investigation.md) e [S04](sprint-04-plaza-vertical-slice.md). Substitui [S02-HUD](sprint-02-memories-clues.md#s02-hud--progresso-visível) e altera a parte de contagem de [S04-OBJ](sprint-04-plaza-vertical-slice.md#s04-obj--próximo-passo-claro).
 

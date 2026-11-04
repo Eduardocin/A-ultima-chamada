@@ -1,0 +1,12 @@
+# Borboletas, vasos e vento perceptível — 2026-11-01
+
+FAU-01, VAS-01 e ARV-05 em `specs/plaza-restored-fauna.md`. Autoria pela API do Unity Editor; nenhum YAML de cena/prefab foi escrito manualmente.
+
+- Quatro grupos de três borboletas azuis junto aos jardins/fonte. Malhas locais coloridas, bater de asas e voo curto com fases distintas. Sem física ou interação. O sprite After da fonte controla a presença; Before e disable ocultam, e a câmera limita a renderização no Play.
+- Quatro vasos redondos e cinco retangulares antes sem variante receberam pares reversíveis. Urna florida gerada com imagegen a partir do sprite seco; fundo transparente, importação Point, PPU/pivô ajustados à largura da planta e ao apoio original. Retangular reutiliza o asset florido já aceito numa cópia com GUID próprio, evitando ambiguidade na troca reversa de pares.
+- 62 árvores com amplitudes 0,06/0,09 unidade (Before/After). O vento usa UV somente na copa, sem alterar transform/colisão. A investigação também mostrou Play parado no frame 2 com o Editor sem foco; habilitar execução em segundo plano somente durante a observação permitiu frames reais avançarem. Não houve alteração de Player Settings para isso.
+- `evidence/plaza-restored-fauna/authoring.json`: transforms anteriores, física e renderers dos telhados preservados. O cache de tiling dos BoxCollider2D muda automaticamente com o sprite; compararam-se todos os campos físicos, ignorando somente esse cache quando Auto Tiling está desativado.
+- `editor-states.json`: Before→After→Before, nove vasos trocando, 0→36→0 renderers das doze borboletas. `urn-before.png`/`urn-after.png` mostram a escala corrigida. A primeira importação duplicou o ajuste de PPU aplicado pelo Unity ao reduzir a textura; corrigido no importador e capturas refeitas.
+- `motion.json`: oito amostras reais, voo e escala das asas variaram; 360.084 pixels diferentes acumulados na copa isolada entre as amostras, zero na faixa inferior de 35%. Before/disable ocultaram as borboletas. `garden-motion.gif` e `tree-motion.gif` são montagens dos PNGs capturados no Editor.
+
+Os dois estados e o movimento foram observados no Editor; não houve build ou teste de desempenho. O acabamento das borboletas é geometria colorida, sem spritesheet externo. Prévia salva After; a partida começa Before e as borboletas aparecem após recuperar Amizade com Caio. Telhados ajustados pelo usuário preservados e fora do escopo desta revisão.

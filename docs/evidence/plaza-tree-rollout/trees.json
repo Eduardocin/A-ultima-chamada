@@ -1,0 +1,436 @@
+[
+  {
+    "path": "Plaza/Environment/GardenTree-17_12",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 0.0,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/GardenTree-23_12",
+    "before": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+    "after": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+    "phase": 2.399963,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/GardenTree-23_6",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 4.799926,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/BedTree44",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 7.19988871,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/BedTree48",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 9.599852,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/BedTree52",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 11.999815,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/BedTree60",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 14.3997774,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree25",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 16.79974,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree27",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 19.1997032,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree29",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 21.5996666,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree31",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 23.99963,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree33",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 26.3995914,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree35",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 28.7995548,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree37",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 31.1995182,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/EastTree39",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 33.59948,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree0",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 35.9994431,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree1",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 38.3994064,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree11",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 40.79937,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree12",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 43.1993332,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree13",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 45.5992966,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree2",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 47.99926,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree22",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 50.39922,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree23",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 52.7991829,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree24",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 55.1991463,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree33",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 57.59911,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree33 (1)",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 59.999073,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree34",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 62.3990364,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/IslandTree35",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 64.798996,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree0",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 67.19896,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree16",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 69.59892,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree18",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 71.9988861,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree2",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 74.39885,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree20",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 76.79881,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree22",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 79.19878,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree4",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 81.59874,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/NorthTree6",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 83.9987,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree1",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 86.39867,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree11",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 88.79863,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree13",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 91.19859,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree15",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 93.59856,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree17",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 95.99852,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree19",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 98.3984756,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree21",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 100.798439,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree23",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 103.1984,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree3",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 105.598366,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree5",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 107.998329,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree7",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 110.398293,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/SouthTree9",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 112.798256,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree24",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 115.198219,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree26",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 117.598183,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree28",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 119.998146,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree30",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 122.398109,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree32",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 124.798073,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree34",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 127.198036,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree34 (1)",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 129.597992,
+    "speed": 1.08
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree36",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 131.997955,
+    "speed": 1.12
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree38",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 134.397919,
+    "speed": 0.88
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree40",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 136.797882,
+    "speed": 0.92
+  },
+  {
+    "path": "Plaza/Environment/Landscape/WestTree42",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 139.197845,
+    "speed": 0.96
+  },
+  {
+    "path": "Plaza/Environment/VillageDressing/FloralBorders/BedTree60",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 141.597809,
+    "speed": 1.0
+  },
+  {
+    "path": "Plaza/Grid/GardenTree-23_12",
+    "before": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+    "after": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+    "phase": 143.997772,
+    "speed": 1.04
+  },
+  {
+    "path": "Plaza/Grid/IslandTree11",
+    "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+    "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+    "phase": 146.397736,
+    "speed": 1.08
+  }
+]

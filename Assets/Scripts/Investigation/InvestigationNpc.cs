@@ -26,7 +26,7 @@ namespace UltimaChamada.Investigation
 
         public Stage CurrentStage => !state.IsDiscovered(memory) ? Stage.NoClues
             : SelectStage(state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory));
-        public string Prompt => HasReferences && CurrentStage == Stage.Ready ? "Mostrar pistas" : "Conversar";
+        public string Prompt => HasReferences && memory.AssociatedNpcId == npcId && CurrentStage == Stage.Ready ? "Mostrar pistas" : "Conversar";
         private bool HasReferences => state != null && memory != null && dialogueController != null;
 
         public bool CanInteract => isActiveAndEnabled && HasReferences && dialogueController.isActiveAndEnabled
@@ -45,7 +45,7 @@ namespace UltimaChamada.Investigation
             if (!CanInteract) return;
             var stage = CurrentStage;
             if (!dialogueController.TryOpen(Dialogue(stage))) return;
-            if (stage == Stage.Ready) state.TryReconstruct(memory, npcId);
+            if (stage == Stage.Ready && memory.AssociatedNpcId == npcId) state.TryReconstruct(memory, npcId);
         }
     }
 }

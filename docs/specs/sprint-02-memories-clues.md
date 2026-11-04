@@ -1,5 +1,9 @@
 # S02 — Memórias e pistas
 
+## Conciliação aprovada do PR 8 — 2026-11-03
+
+Na resolução dos conflitos, o usuário escolheu manter a interface atual do PR 8: HUD de checklist nas duas Praças, carta + bilhete + fotografia como três pistas, saída norte na V2 e sul na PracaTeste. Esta decisão prevalece sobre a substituição pelo cartão e as menções a duas pistas abaixo, para essas cenas. Componentes do cartão permanecem disponíveis para uso opt-in. Ver [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md). Não houve teste pós-integração pelo agente.
+
 Status: autorizada pelo usuário em 2026-10-16 ("planejar e executar as próximas duas sprints"); decisões de detalhe registradas em [ADR-003](../decisions/ADR-003-sprint-02-03-investigation.md).
 Fonte: [visão do produto](../product/vision.md), sprint 2 — "Descoberta e atualização do estado da investigação".
 
@@ -68,3 +72,7 @@ Contrato detalhado e aceite: [spec da S2-FE-02](../superpowers/specs/2026-10-27-
 ## Fora desta sprint
 
 Recuperação de memórias, reconstrução, transformação da praça, persistência, áudio, arte final.
+
+## Ajuste aprovado para a narrativa da Praça — 2026-11-01
+
+Os documentos corretos da Sprint 2 definem `fragment`, `note` e `photo` como as três pistas obrigatórias de Amizade. Nas cenas da Praça, coletar a Carta rasgada continua descobrindo Amizade e também registra a pista `fragment`; banco e fotografia registram `note` e `photo`. Assim, a conversa pronta com Caio exige 3/3. O ajuste substitui, para estas cenas, a regra anterior de carta separada + duas pistas. O `MemoryPickup` mantém configuração opcional para preservar outras cenas que ainda usem o contrato anterior.

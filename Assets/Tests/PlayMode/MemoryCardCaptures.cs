@@ -44,7 +44,7 @@ namespace UltimaChamada.Tests
             state.DiscoverClue(clues[0]);
             yield return Capture(camera, "2-expandido");
 
-            state.DiscoverClue(clues[1]);
+            foreach (var clue in clues.Skip(1)) state.DiscoverClue(clue);
             yield return Capture(camera, "3-reconstruida");
 
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);

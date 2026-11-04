@@ -1,0 +1,162 @@
+[
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-Idle.png",
+    "guid": "231d576f68739c442a7b8cc4dc960fa2",
+    "pivotX": 96.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-01.png",
+    "guid": "d182671240ae1c045bb213978e84d0c2",
+    "pivotX": 96.0,
+    "pivotY": 7.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-02.png",
+    "guid": "1b083ba48865757469a0929f029c6357",
+    "pivotX": 96.0,
+    "pivotY": 10.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-03.png",
+    "guid": "c5e95254c6d06894f9db4870e5191b9e",
+    "pivotX": 95.5,
+    "pivotY": 7.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-04.png",
+    "guid": "67440ebc597006b4e85b149fa760ebef",
+    "pivotX": 95.5,
+    "pivotY": 4.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-Idle.png",
+    "guid": "05163fd11cfbc57479beb9de069c7a5d",
+    "pivotX": 92.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-01.png",
+    "guid": "8672cec150195f54bbe0ede9e9a98712",
+    "pivotX": 95.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-02.png",
+    "guid": "ef27c800ac820f641a7fa13600565b4e",
+    "pivotX": 92.5,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-03.png",
+    "guid": "92d498abb6f5e9c43881613016f18838",
+    "pivotX": 90.5,
+    "pivotY": 9.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-04.png",
+    "guid": "bd5a8cfb640240c4f9e10a129f765348",
+    "pivotX": 87.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-Idle.png",
+    "guid": "4fb9a1fc48769044f82046a80df7d5c6",
+    "pivotX": 101.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-01.png",
+    "guid": "e8e78196f30cbd148bcd7751cb0aa357",
+    "pivotX": 102.5,
+    "pivotY": 4.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-02.png",
+    "guid": "40f7360bd32857741bd4c5f4ad3c8a04",
+    "pivotX": 105.5,
+    "pivotY": 4.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-03.png",
+    "guid": "bf3802ec0e76f4e4096730bd01c7cc9a",
+    "pivotX": 109.0,
+    "pivotY": 6.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-04.png",
+    "guid": "6530b9d0279794a40b8bd12bef2d5645",
+    "pivotX": 107.5,
+    "pivotY": 4.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-Idle.png",
+    "guid": "a7485aa877c1f8e4c8acb202881fa612",
+    "pivotX": 96.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-01.png",
+    "guid": "b8967e9e786f47643acc3146dae999b9",
+    "pivotX": 97.5,
+    "pivotY": 6.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-02.png",
+    "guid": "793c91d26f094a34a9dd18bb8789cbb0",
+    "pivotX": 100.0,
+    "pivotY": 10.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-03.png",
+    "guid": "c6790abafc37db54c9e3a8474499f717",
+    "pivotX": 99.0,
+    "pivotY": 5.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  },
+  {
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-04.png",
+    "guid": "6bd7704d02b6cbd43825dfe15a49c40f",
+    "pivotX": 98.0,
+    "pivotY": 6.0,
+    "ppu": 256.0,
+    "editPivotCapability": true
+  }
+]

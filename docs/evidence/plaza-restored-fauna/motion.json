@@ -1,0 +1,79 @@
+{
+  "samples": [
+    {
+      "frame": 2363,
+      "time": 15.4339495,
+      "windTime": 146.266663,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.33807945, -0.193838522, 0)",
+      "wingScale": 0.2997568,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2377,
+      "time": 15.6218185,
+      "windTime": 146.469559,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.34881854, -0.100588806, 0)",
+      "wingScale": 0.8845577,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2392,
+      "time": 15.80591,
+      "windTime": 146.668381,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.34847283, -0.001992258, 0)",
+      "wingScale": 0.9367225,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2405,
+      "time": 15.9917336,
+      "windTime": 146.869064,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.33721852, 0.0949791446, 0)",
+      "wingScale": 0.393697649,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2419,
+      "time": 16.1747551,
+      "windTime": 147.066727,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.31560791, 0.179225013, 0)",
+      "wingScale": 0.6966829,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2432,
+      "time": 16.357481,
+      "windTime": 147.264069,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.28396606, 0.245802328, 0)",
+      "wingScale": 0.998535454,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2439,
+      "time": 16.5414371,
+      "windTime": 147.462738,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.242475, 0.2919228, 0)",
+      "wingScale": 0.627262354,
+      "visibleRenderers": 9
+    },
+    {
+      "frame": 2447,
+      "time": 16.7256775,
+      "windTime": 147.661728,
+      "windUv": 0.0265791658,
+      "butterflyPosition": "(-1.19191682, 0.317246169, 0)",
+      "wingScale": 0.464101225,
+      "visibleRenderers": 9
+    }
+  ],
+  "treeChangedPixelsAcrossSamples": 360084,
+  "lowerTreeChangedPixels": 0,
+  "beforeAndDisableHide": true
+}

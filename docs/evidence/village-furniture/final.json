@@ -1,0 +1,9 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "state": "Before",
+  "playing": false,
+  "dirty": false,
+  "validation": "PASS:45 saved furniture pairs, original transforms/materials/colliders/order and references preserved",
+  "sceneSha256": "d290cf0281f9ffe16ca25d0b88e2fcb3bf5f64c7ad543fbbd59eef37061437c2",
+  "originalContentVerification": "PASS:290 original objects and550 protected file hashes"
+}

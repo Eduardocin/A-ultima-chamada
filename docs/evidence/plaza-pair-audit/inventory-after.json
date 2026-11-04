@@ -1,0 +1,429 @@
+{
+  "preview": "After",
+  "runtimeBindings": 147,
+  "decorBindings": 263,
+  "families": [
+    {
+      "asset": "Assets/Art/Characters/Caio.png",
+      "sprite": "Caio_Down_0",
+      "count": 1,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Narrative/ActorsAndClues/Caio"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Characters/Elias/Presentation/EliasVisual135.asset",
+      "sprite": "Down-Idle",
+      "count": 1,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/PlazaPlayer"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/AuroraTerrainV2/After/Shrubs/Shrub_00.png",
+      "sprite": "Shrub_00",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra00.png",
+      "sprite": "Extra00",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra00.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra02.png",
+      "sprite": "Extra02",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra02.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra04.png",
+      "sprite": "Extra04",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra04.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra07.png",
+      "sprite": "Extra07",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra07.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra08.png",
+      "sprite": "Extra08",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra08.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra09.png",
+      "sprite": "Extra09",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra09.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Extra11.png",
+      "sprite": "Extra11",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Extra11.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof01.png",
+      "sprite": "Roof01",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof01.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof03.png",
+      "sprite": "Roof03",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof03.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof05.png",
+      "sprite": "Roof05",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof05.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof08.png",
+      "sprite": "Roof08",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof08.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof10.png",
+      "sprite": "Roof10",
+      "count": 1,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof10.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof12.png",
+      "sprite": "Roof12",
+      "count": 4,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof12.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Roof15.png",
+      "sprite": "Roof15",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Roof15.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Storefront00.png",
+      "sprite": "Storefront00",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront00.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Storefront01.png",
+      "sprite": "Storefront01",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront01.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Storefront02.png",
+      "sprite": "Storefront02",
+      "count": 3,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront02.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Storefront03.png",
+      "sprite": "Storefront03",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront03.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Buildings/After/Storefront04.png",
+      "sprite": "Storefront04",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Buildings/Before/Storefront04.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png",
+      "sprite": "LDFountainAfter",
+      "count": 3,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+      "sprite": "LDHeroTreeAfter",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStallAfter.png",
+      "sprite": "LDMarketStallAfter",
+      "count": 2,
+      "pairs": 1,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "sprite": "PlazaWoodenBarrelBefore",
+      "count": 3,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Environment/Dressing/Commerce/Barrel_14_11.5",
+        "Plaza/Environment/Dressing/Commerce/Barrel_14_13",
+        "Plaza/Environment/Dressing/Commerce/Barrel_28_14"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "sprite": "PlazaWoodenCrateBefore",
+      "count": 3,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Environment/Dressing/Commerce/Crate_27_11.5",
+        "Plaza/Environment/Dressing/Commerce/Crate_28_11.5",
+        "Plaza/Environment/Dressing/Commerce/Crate_27_12.5"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "sprite": "StreetLampAfter",
+      "count": 19,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Structures/PlazaClosedGateBefore.png",
+      "sprite": "PlazaClosedGateBefore",
+      "count": 1,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Environment/Dressing/Exit/ClosedGate"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "sprite": "PlazaIronFenceBefore",
+      "count": 2,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Environment/Dressing/Exit/Fence_-2.1",
+        "Plaza/Environment/Dressing/Exit/Fence_2.1"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "sprite": "CherryTreeAfterRestored",
+      "count": 60,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Vegetation/PlazaFlowerPlanterAfter.png",
+      "sprite": "PlazaFlowerPlanterAfter",
+      "count": 4,
+      "pairs": 1,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/Vegetation/PlazaFlowerUrnAfter.png",
+      "sprite": "PlazaFlowerUrnAfter",
+      "count": 5,
+      "pairs": 1,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerBedBase.png",
+      "sprite": "FlowerBedBase",
+      "count": 60,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerBedBase.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "sprite": "FloweringShrub",
+      "count": 115,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "sprite": "FlowerPlanter",
+      "count": 40,
+      "pairs": 1,
+      "counterpartExists": true,
+      "counterpart": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "sprite": "BenchAfter",
+      "count": 16,
+      "pairs": 1,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Environment/Plaza/VillageFurniture/After/WallAfter.png",
+      "sprite": "WallAfter",
+      "count": 41,
+      "pairs": 1,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Items/Carta_Normal.png",
+      "sprite": "Carta_Normal",
+      "count": 1,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Narrative/ActorsAndClues/ClueLetter"
+      ],
+      "wrongState": []
+    },
+    {
+      "asset": "Assets/Art/Items/Foto_Normal.png",
+      "sprite": "Foto_Normal",
+      "count": 1,
+      "pairs": 0,
+      "counterpartExists": false,
+      "counterpart": null,
+      "runtimeUnbound": [
+        "Plaza/Narrative/ActorsAndClues/CluePhoto"
+      ],
+      "wrongState": []
+    }
+  ],
+  "tileProblems": []
+}

@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: 3211356aa1eec554cb77012093005ea5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2862959921535758414
+    second: LDMarketStallAfter_0
+  - first:
+      213: -7705404352856488456
+    second: LDMarketStallAfter_1
+  - first:
+      213: 3292517436812556060
+    second: LDMarketStallAfter_2
+  - first:
+      213: -5212250623371985328
+    second: LDMarketStallAfter_3
+  - first:
+      213: 8120546237163707178
+    second: LDMarketStallAfter_4
+  - first:
+      213: -4901051399769604016
+    second: LDMarketStallAfter_5
+  - first:
+      213: -5577216674638603445
+    second: LDMarketStallAfter_6
+  - first:
+      213: -2926130891489119171
+    second: LDMarketStallAfter_7
+  - first:
+      213: -3478025948576427902
+    second: LDMarketStallAfter_8
+  - first:
+      213: 7948029512779489762
+    second: LDMarketStallAfter_9
+  - first:
+      213: 1661710241872251174
+    second: LDMarketStallAfter_10
+  - first:
+      213: 8175108836298320837
+    second: LDMarketStallAfter_11
+  - first:
+      213: 8466099044658278143
+    second: LDMarketStallAfter_12
+  - first:
+      213: 7195547700138359890
+    second: LDMarketStallAfter_13
+  - first:
+      213: -1785061925432452087
+    second: LDMarketStallAfter_14
+  - first:
+      213: -1840317573261193835
+    second: LDMarketStallAfter_15
+  - first:
+      213: -4260163483957347519
+    second: LDMarketStallAfter_16
+  - first:
+      213: 6924950378644168921
+    second: LDMarketStallAfter_17
+  - first:
+      213: 2228441675569594589
+    second: LDMarketStallAfter_18
+  - first:
+      213: 98697470386501372
+    second: LDMarketStallAfter_19
+  - first:
+      213: -177505810397053941
+    second: LDMarketStallAfter_20
+  - first:
+      213: -3789953337795098385
+    second: LDMarketStallAfter_21
+  - first:
+      213: -2399473393175127588
+    second: LDMarketStallAfter_22
+  - first:
+      213: -2059628282964529441
+    second: LDMarketStallAfter_23
+  - first:
+      213: 3539472129279469004
+    second: LDMarketStallAfter_24
+  - first:
+      213: 6582859603862661710
+    second: LDMarketStallAfter_25
+  - first:
+      213: 7249419453390789459
+    second: LDMarketStallAfter_26
+  - first:
+      213: -7270800923252908160
+    second: LDMarketStallAfter_27
+  - first:
+      213: -7331294612553065746
+    second: LDMarketStallAfter_28
+  - first:
+      213: -389010325739435236
+    second: LDMarketStallAfter_29
+  - first:
+      213: 4578125863347291623
+    second: LDMarketStallAfter_30
+  - first:
+      213: -4157652668004440335
+    second: LDMarketStallAfter_31
+  - first:
+      213: -6403824078628249151
+    second: LDMarketStallAfter_32
+  - first:
+      213: -7171474422955595238
+    second: LDMarketStallAfter_33
+  - first:
+      213: -142418778834856619
+    second: LDMarketStallAfter_34
+  - first:
+      213: 7037454619930374863
+    second: LDMarketStallAfter_35
+  - first:
+      213: 244379680233995650
+    second: LDMarketStallAfter_36
+  - first:
+      213: 7124548752012997259
+    second: LDMarketStallAfter_37
+  - first:
+      213: 1213640282692016658
+    second: LDMarketStallAfter_38
+  - first:
+      213: -4476197108397807437
+    second: LDMarketStallAfter_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 358.4903
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LDMarketStallAfter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1486
+        height: 1058
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40b15941e64bb720800000000000000
+      internalID: 2862959921535758414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1009
+        width: 50
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f58d39e097e01590800000000000000
+      internalID: -7705404352856488456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1027
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17fdfd0a2f51bd20800000000000000
+      internalID: 3292517436812556060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1031
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05eba997cad5aa7b0800000000000000
+      internalID: -5212250623371985328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 921
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b174837c9f1b070800000000000000
+      internalID: 8120546237163707178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 876
+        width: 21
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0504dc208b7fbfbb0800000000000000
+      internalID: -4901051399769604016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 897
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bd7c8dbfeb992b0800000000000000
+      internalID: -5577216674638603445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 861
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d347e7e157b4467d0800000000000000
+      internalID: -2926130891489119171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 843
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280d28fb3d19bbfc0800000000000000
+      internalID: -3478025948576427902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_9
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 871
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1ea8d3bb21d4e60800000000000000
+      internalID: 7948029512779489762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 859
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6298c6e29a49f0710800000000000000
+      internalID: 1661710241872251174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 774
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbe7bb4c22d37170800000000000000
+      internalID: 8175108836298320837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 787
+        width: 24
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe612ec930ad7570800000000000000
+      internalID: 8466099044658278143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 815
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c30277288bbd360800000000000000
+      internalID: 7195547700138359890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 832
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c1680f2af2a37e0800000000000000
+      internalID: -1785061925432452087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 719
+        width: 5
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d8bd3eae0e576e0800000000000000
+      internalID: -1840317573261193835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 722
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bb1a5f1ebd0e4c0800000000000000
+      internalID: -4260163483957347519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 730
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0ea4eedad5a1060800000000000000
+      internalID: 6924950378644168921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 744
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0800ba5e30dee10800000000000000
+      internalID: 2228441675569594589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 728
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6fd9e83d4ae5100800000000000000
+      internalID: 98697470386501372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 567
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c37b9e76f598df0800000000000000
+      internalID: -177505810397053941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 311
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8ca61f481676bc0800000000000000
+      internalID: -3789953337795098385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_22
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 279
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd99bcf69ab53bed0800000000000000
+      internalID: -2399473393175127588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_23
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 286
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde2d803dfaba63e0800000000000000
+      internalID: -2059628282964529441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_24
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 256
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5291e062bbe1130800000000000000
+      internalID: 3539472129279469004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_25
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 223
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4aa086aee30b5b50800000000000000
+      internalID: 6582859603862661710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b1a23759c1b9460800000000000000
+      internalID: 7249419453390789459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_27
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 155
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f9de8251de81b90800000000000000
+      internalID: -7270800923252908160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_28
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 161
+        width: 24
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea1a0b8462024a90800000000000000
+      internalID: -7331294612553065746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 135
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b87587b25f99af0800000000000000
+      internalID: -389010325739435236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_30
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 129
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e508dd7735c88f30800000000000000
+      internalID: 4578125863347291623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_31
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 133
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6e3283dec0d46c0800000000000000
+      internalID: -4157652668004440335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_32
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 95
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1254dedeb0127a0800000000000000
+      internalID: -6403824078628249151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_33
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 101
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aaee7220ec97c90800000000000000
+      internalID: -7171474422955595238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_34
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 97
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555143e00e6060ef0800000000000000
+      internalID: -142418778834856619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2b1e7d0bf0aa160800000000000000
+      internalID: 7037454619930374863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_36
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 35
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dbbae3606346300800000000000000
+      internalID: 244379680233995650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 15
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82ffaca75b7fd260800000000000000
+      internalID: 7124548752012997259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_38
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 13
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a56fe2867b7d010800000000000000
+      internalID: 1213640282692016658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LDMarketStallAfter_39
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 13
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b86151227a51e1c0800000000000000
+      internalID: -4476197108397807437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LDMarketStallAfter_0: 2862959921535758414
+      LDMarketStallAfter_1: -7705404352856488456
+      LDMarketStallAfter_10: 1661710241872251174
+      LDMarketStallAfter_11: 8175108836298320837
+      LDMarketStallAfter_12: 8466099044658278143
+      LDMarketStallAfter_13: 7195547700138359890
+      LDMarketStallAfter_14: -1785061925432452087
+      LDMarketStallAfter_15: -1840317573261193835
+      LDMarketStallAfter_16: -4260163483957347519
+      LDMarketStallAfter_17: 6924950378644168921
+      LDMarketStallAfter_18: 2228441675569594589
+      LDMarketStallAfter_19: 98697470386501372
+      LDMarketStallAfter_2: 3292517436812556060
+      LDMarketStallAfter_20: -177505810397053941
+      LDMarketStallAfter_21: -3789953337795098385
+      LDMarketStallAfter_22: -2399473393175127588
+      LDMarketStallAfter_23: -2059628282964529441
+      LDMarketStallAfter_24: 3539472129279469004
+      LDMarketStallAfter_25: 6582859603862661710
+      LDMarketStallAfter_26: 7249419453390789459
+      LDMarketStallAfter_27: -7270800923252908160
+      LDMarketStallAfter_28: -7331294612553065746
+      LDMarketStallAfter_29: -389010325739435236
+      LDMarketStallAfter_3: -5212250623371985328
+      LDMarketStallAfter_30: 4578125863347291623
+      LDMarketStallAfter_31: -4157652668004440335
+      LDMarketStallAfter_32: -6403824078628249151
+      LDMarketStallAfter_33: -7171474422955595238
+      LDMarketStallAfter_34: -142418778834856619
+      LDMarketStallAfter_35: 7037454619930374863
+      LDMarketStallAfter_36: 244379680233995650
+      LDMarketStallAfter_37: 7124548752012997259
+      LDMarketStallAfter_38: 1213640282692016658
+      LDMarketStallAfter_39: -4476197108397807437
+      LDMarketStallAfter_4: 8120546237163707178
+      LDMarketStallAfter_5: -4901051399769604016
+      LDMarketStallAfter_6: -5577216674638603445
+      LDMarketStallAfter_7: -2926130891489119171
+      LDMarketStallAfter_8: -3478025948576427902
+      LDMarketStallAfter_9: 7948029512779489762
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

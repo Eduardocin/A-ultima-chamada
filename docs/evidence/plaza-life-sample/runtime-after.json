@@ -1,0 +1,343 @@
+{
+  "samples": [
+    {
+      "frame": 1323,
+      "time": 8.575431,
+      "windTime": 8.575431,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1324,
+      "time": 8.908764,
+      "windTime": 8.908764,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1329,
+      "time": 9.043268,
+      "windTime": 9.043268,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1341,
+      "time": 9.164296,
+      "windTime": 9.164296,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1352,
+      "time": 9.286072,
+      "windTime": 9.286072,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1364,
+      "time": 9.411865,
+      "windTime": 9.411865,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1374,
+      "time": 9.534057,
+      "windTime": 9.534057,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1386,
+      "time": 9.656961,
+      "windTime": 9.656961,
+      "windUv": 0.0132895829,
+      "petals": 0
+    },
+    {
+      "frame": 1393,
+      "time": 9.78101349,
+      "windTime": 9.78101349,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1404,
+      "time": 9.900805,
+      "windTime": 9.900805,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1412,
+      "time": 10.02367,
+      "windTime": 10.02367,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1421,
+      "time": 10.1442041,
+      "windTime": 10.1442041,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1430,
+      "time": 10.2667665,
+      "windTime": 10.2667665,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1438,
+      "time": 10.3873081,
+      "windTime": 10.3873081,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1445,
+      "time": 10.5076389,
+      "windTime": 10.5076389,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1455,
+      "time": 10.6336966,
+      "windTime": 10.6336966,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1464,
+      "time": 10.75693,
+      "windTime": 10.75693,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1473,
+      "time": 10.8815842,
+      "windTime": 10.8815842,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1483,
+      "time": 11.003973,
+      "windTime": 11.003973,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1494,
+      "time": 11.1333218,
+      "windTime": 11.1333218,
+      "windUv": 0.0132895829,
+      "petals": 1
+    },
+    {
+      "frame": 1504,
+      "time": 11.2538643,
+      "windTime": 11.2538643,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1514,
+      "time": 11.3792305,
+      "windTime": 11.3792305,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1525,
+      "time": 11.5037146,
+      "windTime": 11.5037146,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1534,
+      "time": 11.6271057,
+      "windTime": 11.6271057,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1546,
+      "time": 11.7475443,
+      "windTime": 11.7475443,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1557,
+      "time": 11.8684893,
+      "windTime": 11.8684893,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1570,
+      "time": 11.9914026,
+      "windTime": 11.9914026,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1582,
+      "time": 12.1139555,
+      "windTime": 12.1139555,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1595,
+      "time": 12.2354164,
+      "windTime": 12.2354164,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1604,
+      "time": 12.3558779,
+      "windTime": 12.3558779,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1616,
+      "time": 12.4778824,
+      "windTime": 12.4778824,
+      "windUv": 0.0132895829,
+      "petals": 2
+    },
+    {
+      "frame": 1628,
+      "time": 12.6011829,
+      "windTime": 12.6011829,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1640,
+      "time": 12.7230959,
+      "windTime": 12.7230959,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1651,
+      "time": 12.845643,
+      "windTime": 12.845643,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1665,
+      "time": 12.96921,
+      "windTime": 12.96921,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1675,
+      "time": 13.0891151,
+      "windTime": 13.0891151,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1687,
+      "time": 13.2131548,
+      "windTime": 13.2131548,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1697,
+      "time": 13.3336668,
+      "windTime": 13.3336668,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1709,
+      "time": 13.45532,
+      "windTime": 13.45532,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1718,
+      "time": 13.578145,
+      "windTime": 13.578145,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1729,
+      "time": 13.7018766,
+      "windTime": 13.7018766,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1739,
+      "time": 13.8261948,
+      "windTime": 13.8261948,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1750,
+      "time": 13.9480324,
+      "windTime": 13.9480324,
+      "windUv": 0.0132895829,
+      "petals": 3
+    },
+    {
+      "frame": 1760,
+      "time": 14.0661383,
+      "windTime": 14.0661383,
+      "windUv": 0.0132895829,
+      "petals": 4
+    },
+    {
+      "frame": 1770,
+      "time": 14.18965,
+      "windTime": 14.18965,
+      "windUv": 0.0132895829,
+      "petals": 4
+    },
+    {
+      "frame": 1781,
+      "time": 14.3124971,
+      "windTime": 14.3124971,
+      "windUv": 0.0132895829,
+      "petals": 4
+    },
+    {
+      "frame": 1794,
+      "time": 14.4368906,
+      "windTime": 14.4368906,
+      "windUv": 0.0132895829,
+      "petals": 4
+    },
+    {
+      "frame": 1807,
+      "time": 14.557416,
+      "windTime": 14.557416,
+      "windUv": 0.0132895829,
+      "petals": 4
+    }
+  ],
+  "beforeCleanupPassed": true,
+  "disableCleanupPassed": true,
+  "recording": "Temporary-camera render; runtime staging only; no physical route tested"
+}

@@ -1,0 +1,115 @@
+{
+  "status": "decision-required",
+  "northBaseY": 19.5,
+  "mapTopY": 24,
+  "availableHeight": 4.5,
+  "minimumStackHeight": 6.2474227,
+  "maximumStackHeight": 7.072165,
+  "pieces": [
+    {
+      "id": "storefront00Before",
+      "role": "storefront",
+      "maxPairHeight": 4.16494846
+    },
+    {
+      "id": "storefront01Before",
+      "role": "storefront",
+      "maxPairHeight": 4.185567
+    },
+    {
+      "id": "storefront02Before",
+      "role": "storefront",
+      "maxPairHeight": 4.20618534
+    },
+    {
+      "id": "storefront03Before",
+      "role": "storefront",
+      "maxPairHeight": 4.2474227
+    },
+    {
+      "id": "storefront04Before",
+      "role": "storefront",
+      "maxPairHeight": 4.14433
+    },
+    {
+      "id": "roof01Before",
+      "role": "roof",
+      "maxPairHeight": 2.80412364
+    },
+    {
+      "id": "roof03Before",
+      "role": "roof",
+      "maxPairHeight": 2.226804
+    },
+    {
+      "id": "roof05Before",
+      "role": "roof",
+      "maxPairHeight": 2.82474232
+    },
+    {
+      "id": "roof08Before",
+      "role": "roof",
+      "maxPairHeight": 2.82474232
+    },
+    {
+      "id": "roof10Before",
+      "role": "roof",
+      "maxPairHeight": 2.226804
+    },
+    {
+      "id": "roof11Before",
+      "role": "chimney",
+      "maxPairHeight": 1.79381442
+    },
+    {
+      "id": "roof12Before",
+      "role": "chimney",
+      "maxPairHeight": 1.79381442
+    },
+    {
+      "id": "roof13Before",
+      "role": "roof",
+      "maxPairHeight": 2.10309267
+    },
+    {
+      "id": "roof15Before",
+      "role": "chimney",
+      "maxPairHeight": 2.39175248
+    },
+    {
+      "id": "extra00Before",
+      "role": "banner",
+      "maxPairHeight": 2.72164941
+    },
+    {
+      "id": "extra02Before",
+      "role": "banner",
+      "maxPairHeight": 3.257732
+    },
+    {
+      "id": "extra04Before",
+      "role": "sign",
+      "maxPairHeight": 2.0
+    },
+    {
+      "id": "extra07Before",
+      "role": "lantern",
+      "maxPairHeight": 1.67010307
+    },
+    {
+      "id": "extra08Before",
+      "role": "lantern",
+      "maxPairHeight": 1.42268038
+    },
+    {
+      "id": "extra09Before",
+      "role": "banner",
+      "maxPairHeight": 2.65979385
+    },
+    {
+      "id": "extra11Before",
+      "role": "lantern",
+      "maxPairHeight": 2.06185555
+    }
+  ]
+}

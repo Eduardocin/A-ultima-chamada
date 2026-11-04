@@ -1,0 +1,18 @@
+{
+  "Before": {
+    "house": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+    "gardenTiles": 59,
+    "originalLayoutAndCollidersPreserved": true
+  },
+  "After": {
+    "house": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStallAfter.png",
+    "gardenTiles": 59,
+    "originalLayoutAndCollidersPreserved": true
+  },
+  "outsideTilesChanged": 0,
+  "missingScripts": 0,
+  "newColliders": 0,
+  "runtimeTilePairsValid": true,
+  "savedPreview": "After",
+  "sceneDirty": false
+}

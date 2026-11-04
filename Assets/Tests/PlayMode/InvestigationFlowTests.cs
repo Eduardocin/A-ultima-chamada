@@ -6,7 +6,6 @@ using UltimaChamada.Dialogue;
 using UltimaChamada.Interaction;
 using UltimaChamada.Investigation;
 using UltimaChamada.Player;
-using UltimaChamada.UI;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -15,7 +14,7 @@ using UnityEngine.TestTools;
 
 namespace UltimaChamada.Tests
 {
-    // S02-CLUE, UI01 (memory card + objective), S03-REC, S03-NPC, S03-INTG on the real PracaTeste scene (interaction through PlayerInteraction).
+    // S02-CLUE, S02-HUD, S03-REC, S03-NPC, S03-INTG on the real PracaTeste scene (interaction through PlayerInteraction).
     public class InvestigationFlowTests
     {
         private const string Path = "Assets/Scenes/PracaTeste.unity";
@@ -97,17 +96,8 @@ namespace UltimaChamada.Tests
             while (dialogue.IsOpen) dialogue.Advance();
         }
 
-        private MemoryCardView Card() => One<MemoryCardView>();
-
-        private string Objective() => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true))
-            .Single(t => t.transform.parent.name == "Objective").text;
-
-        // UI01 anti-goal: no clue counts or "???" anywhere on screen.
-        private void AssertNoChecklist()
-        {
-            foreach (var text in scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true)))
-                Assert.That(text.text, Does.Not.Match(@"Pistas \d|\?\?\?|\(\d+/\d+\)"), text.name);
-        }
+        private string Hud() => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<TMPro.TMP_Text>(true))
+            .Single(t => t.transform.parent.name == "InvestigationHud").text;
 
         private SpriteRenderer Renderer(string name) => scene.GetRootGameObjects()
             .SelectMany(r => r.GetComponentsInChildren<SpriteRenderer>(true)).Single(r => r.name == name);
@@ -125,9 +115,7 @@ namespace UltimaChamada.Tests
         [UnityTest]
         public IEnumerator FullPlazaLoopRecoversTheMemoryAndOpensTheGate()
         {
-            Assert.That(Card().CurrentMode, Is.EqualTo(MemoryCardView.Mode.Hidden));
-            Assert.That(Objective(), Is.EqualTo("Objetivo: explore a praça e procure fragmentos."));
-            AssertNoChecklist();
+            Assert.That(Hud(), Does.Contain("Pistas 0/3").And.Contain("não descoberta").And.Contain("explore a praça"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"));
             Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Normal"));
 
@@ -145,32 +133,23 @@ namespace UltimaChamada.Tests
             yield return Talk(letter);
             Assert.That(state.IsDiscovered(memory), Is.True);
             Assert.That(state.IsRecovered(memory), Is.False);
-            Assert.That(state.ClueCount, Is.EqualTo(0));
+            Assert.That(state.ClueCount, Is.EqualTo(1));
             Assert.That(Renderer("ClueLetter").enabled, Is.False, "A collected letter disappears.");
             Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
-            Assert.That(Card().CurrentMode, Is.EqualTo(MemoryCardView.Mode.Expanded), "Discovering the memory opens the card.");
-            Assert.That(Card().FilledPieces, Is.EqualTo(0), "Discovery adds no piece; pieces are clues.");
-            Assert.That(Card().Phrase, Does.Contain("Uma praça e um sino…"));
-            Assert.That(Objective(), Is.EqualTo("Objetivo: continue procurando pistas."));
 
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(1));
+            Assert.That(state.ClueCount, Is.EqualTo(2));
             yield return Talk(bench);
-            Assert.That(state.ClueCount, Is.EqualTo(1), "Re-examining must not duplicate the clue.");
+            Assert.That(state.ClueCount, Is.EqualTo(2), "Re-examining must not duplicate the clue.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Partial));
-            Assert.That(Card().FilledPieces, Is.EqualTo(1));
-            Assert.That(Objective(), Is.EqualTo("Objetivo: continue procurando pistas."));
-            AssertNoChecklist();
+            Assert.That(Hud(), Does.Contain("(2/3)"));
 
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(3));
             yield return GoNextTo(photo);
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(photo), "A collected photo stops being interactable.");
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
-            Assert.That(Card().IsGolden, Is.True);
-            Assert.That(Card().FilledPieces, Is.EqualTo(2));
-            Assert.That(Objective(), Is.EqualTo("Objetivo: descubra a quem pertence esta memória."));
-            AssertNoChecklist();
+            Assert.That(Hud(), Does.Contain("Pistas 3/3").And.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Normal"), "No transformation before the memory.");
 
             yield return GoNextTo(caio);
@@ -179,9 +158,7 @@ namespace UltimaChamada.Tests
             Assert.That(dialogue.IsOpen, Is.True);
             while (dialogue.IsOpen) dialogue.Advance();
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Recovered));
-            Card().Tick(3.01f);
-            Assert.That(Card().CurrentMode, Is.EqualTo(MemoryCardView.Mode.Hidden));
-            Assert.That(Objective(), Does.Contain("portão ao sul"));
+            Assert.That(Hud(), Does.Contain("recuperada").And.Contain("portão ao sul"));
             Assert.That(Renderer("PlazaFountain").sprite.name, Is.EqualTo("Fonte_Restaurada"));
             Assert.That(Renderer("PlazaLampWest").sprite.name, Is.EqualTo("Poste_Aceso"));
             Assert.That(Renderer("PlazaLampEast").sprite.name, Is.EqualTo("Poste_Aceso"));
@@ -195,14 +172,14 @@ namespace UltimaChamada.Tests
         }
 
         [UnityTest]
-        public IEnumerator FragmentAndTwoCluesRecoverOnlyThroughCaio()
+        public IEnumerator ThreeCluesIncludingLetterRecoverOnlyThroughCaio()
         {
-            Assert.That(memory.RequiredClues.Count, Is.EqualTo(2));
+            Assert.That(memory.RequiredClues.Count, Is.EqualTo(3));
             Assert.That(state.IsDiscovered(memory), Is.False);
             yield return Talk(letter);
             Assert.That(state.IsDiscovered(memory), Is.True);
             Assert.That(state.IsRecovered(memory), Is.False);
-            Assert.That(state.ClueCount, Is.Zero);
+            Assert.That(state.ClueCount, Is.EqualTo(1));
             Assert.That(gate.IsOpen, Is.False);
             Assert.That(Renderer("ClueLetter").enabled, Is.False);
             Assert.That(Notification(), Does.Contain("Fragmento encontrado: Amizade"));
@@ -210,7 +187,7 @@ namespace UltimaChamada.Tests
             Assert.That(interaction.CurrentTarget, Is.Not.SameAs(letter));
             yield return Talk(bench);
             yield return Talk(photo);
-            Assert.That(state.ClueCount, Is.EqualTo(2));
+            Assert.That(state.ClueCount, Is.EqualTo(3));
             Assert.That(state.IsRecovered(memory), Is.False);
             Assert.That(caio.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
             yield return Talk(caio);
@@ -254,15 +231,6 @@ namespace UltimaChamada.Tests
             Assert.That(bench.CanInteract, Is.False);
             bench.Interact();
             Assert.That(state.ClueCount, Is.EqualTo(0));
-        }
-
-        // UI02-SFX: sounds are only audible with exactly one active listener in the plaza.
-        [Test]
-        public void SceneHasExactlyOneActiveAudioListener()
-        {
-            var listeners = scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<AudioListener>(true))
-                .Where(l => l.isActiveAndEnabled).ToArray();
-            Assert.That(listeners.Length, Is.EqualTo(1));
         }
     }
 }

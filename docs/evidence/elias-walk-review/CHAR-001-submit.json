@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "id: fe87ddff-f465-42f3-a7ff-d0669aaa0a9a\njob_id: fe87ddff-f465-42f3-a7ff-d0669aaa0a9a\ndescription: A seamless full walking cycle in place, fixed camera and fixed body center. Keep facing south throughout. Left and right legs take opposite alternating steps, each foot plants and passes naturally; opposite arms swing gently. Both legs take a full turn. Subtle scarf follow-through, steady head and torso, no whole-body mirroring, turning, sliding, jumping, zooming or camera motion. Finish in the starting neutral pose for a smooth loop. Preserve the exact character identity, costume asymmetry, palette and pixel-art texture.\nframes: 8\nsize: 256x256px\ntransparent: True\nlast_frame: yes (animating toward it)\nseed: 271029\ncost: 1 generation\nstatus: processing (~1-5 min)\n\nhint: get_image(job_id=\"fe87ddff-f465-42f3-a7ff-d0669aaa0a9a\")\nasset_id: 6fa61c70-084b-5bf5-879b-fb292d302c4d\nasset_status: pending (saved to your gallery when generation completes)"
+    }
+  ],
+  "isError": false
+}

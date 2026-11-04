@@ -1,0 +1,6 @@
+Applied through Unity Editor APIs on 2026-11-01 19:21:12Z.
+Memory Amizade: required clue IDs fragment, note, photo; reconstructed text stored.
+Both Plaza scenes: letter pickup discovers Amizade and registers fragment; HUD lists 3 clues.
+V2: gate moved south and the south boundary collider leaves a 2-unit passage.
+Caio: four-frame idle attached to the visible renderer at 2.5 frames/second.
+No automated tests or gameplay route were run.

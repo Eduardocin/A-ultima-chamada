@@ -14,7 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Caio
   lines:
-  - "Essa carta, esse bilhete, essa fotografia... \xE9ramos n\xF3s dois, aqui, ao
-    p\xF4r do sol."
-  - "Eu me lembro. Toc\xE1vamos juntos at\xE9 o sino bater."
-  - "Mem\xF3ria recuperada: Amizade."
+  - Esse bilhete, essa carta, essa foto... Espera.
+  - Elias.
+  - "Era voc\xEA. Voc\xEA sempre chegava atrasado e eu sempre fingia que n\xE3o me
+    importava."
+  - "A gente se encontrava aqui antes de ir \xE0 cafeteria. Toda tarde. Como pude
+    esquecer?"
+  - "A Dona Marta guardava a mesa do canto pra n\xF3s dois. Vai pelo port\xE3o ao
+    sul, ela vai querer te ver."

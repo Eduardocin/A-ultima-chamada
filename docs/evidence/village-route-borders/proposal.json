@@ -1,0 +1,731 @@
+{
+  "status": "central-only schematic, awaiting design approval",
+  "supersedes": "Withdraws the previous all-route enclosure and250-cell access expansion",
+  "floorChanges": [],
+  "scope": "Selected central north/south/east/west path borders only; wide side openings; gardens and peripheral paths stay open",
+  "edges": [
+    {
+      "a": [
+        -15,
+        -2
+      ],
+      "b": [
+        -14,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -14,
+        -2
+      ],
+      "b": [
+        -13,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -13,
+        -2
+      ],
+      "b": [
+        -12,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -13,
+        2
+      ],
+      "b": [
+        -12,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        -12,
+        2
+      ],
+      "b": [
+        -11,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        -11,
+        2
+      ],
+      "b": [
+        -10,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        -10,
+        -2
+      ],
+      "b": [
+        -9,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -9,
+        -2
+      ],
+      "b": [
+        -8,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -9,
+        2
+      ],
+      "b": [
+        -8,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        -8,
+        -2
+      ],
+      "b": [
+        -7,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        -8,
+        2
+      ],
+      "b": [
+        -7,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        -3,
+        -16
+      ],
+      "b": [
+        -3,
+        -15
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        -15
+      ],
+      "b": [
+        -3,
+        -14
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        -14
+      ],
+      "b": [
+        -3,
+        -13
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        -10
+      ],
+      "b": [
+        -3,
+        -9
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        -9
+      ],
+      "b": [
+        -3,
+        -8
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        8
+      ],
+      "b": [
+        -3,
+        9
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        9
+      ],
+      "b": [
+        -3,
+        10
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        12
+      ],
+      "b": [
+        -3,
+        13
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -3,
+        13
+      ],
+      "b": [
+        -3,
+        14
+      ],
+      "outward": [
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        -15
+      ],
+      "b": [
+        3,
+        -14
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        -14
+      ],
+      "b": [
+        3,
+        -13
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        -13
+      ],
+      "b": [
+        3,
+        -12
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        -10
+      ],
+      "b": [
+        3,
+        -9
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        -9
+      ],
+      "b": [
+        3,
+        -8
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        9
+      ],
+      "b": [
+        3,
+        10
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        10
+      ],
+      "b": [
+        3,
+        11
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        13
+      ],
+      "b": [
+        3,
+        14
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        3,
+        14
+      ],
+      "b": [
+        3,
+        15
+      ],
+      "outward": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": [
+        8,
+        -2
+      ],
+      "b": [
+        9,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        8,
+        2
+      ],
+      "b": [
+        9,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        9,
+        -2
+      ],
+      "b": [
+        10,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        9,
+        2
+      ],
+      "b": [
+        10,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        10,
+        2
+      ],
+      "b": [
+        11,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        12,
+        -2
+      ],
+      "b": [
+        13,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        13,
+        -2
+      ],
+      "b": [
+        14,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        14,
+        -2
+      ],
+      "b": [
+        15,
+        -2
+      ],
+      "outward": [
+        0,
+        -1
+      ]
+    },
+    {
+      "a": [
+        14,
+        2
+      ],
+      "b": [
+        15,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        15,
+        2
+      ],
+      "b": [
+        16,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": [
+        16,
+        2
+      ],
+      "b": [
+        17,
+        2
+      ],
+      "outward": [
+        0,
+        1
+      ]
+    }
+  ],
+  "note": "Exact footprints/plant groups require Editor validation; this image marks zones, not final object counts.",
+  "runs": [
+    {
+      "vertical": false,
+      "constant": -2,
+      "normal": [
+        0,
+        -1
+      ],
+      "start": -15,
+      "end": -12
+    },
+    {
+      "vertical": false,
+      "constant": -2,
+      "normal": [
+        0,
+        -1
+      ],
+      "start": -10,
+      "end": -7
+    },
+    {
+      "vertical": false,
+      "constant": -2,
+      "normal": [
+        0,
+        -1
+      ],
+      "start": 8,
+      "end": 10
+    },
+    {
+      "vertical": false,
+      "constant": -2,
+      "normal": [
+        0,
+        -1
+      ],
+      "start": 12,
+      "end": 15
+    },
+    {
+      "vertical": false,
+      "constant": 2,
+      "normal": [
+        0,
+        1
+      ],
+      "start": -13,
+      "end": -10
+    },
+    {
+      "vertical": false,
+      "constant": 2,
+      "normal": [
+        0,
+        1
+      ],
+      "start": -9,
+      "end": -7
+    },
+    {
+      "vertical": false,
+      "constant": 2,
+      "normal": [
+        0,
+        1
+      ],
+      "start": 8,
+      "end": 11
+    },
+    {
+      "vertical": false,
+      "constant": 2,
+      "normal": [
+        0,
+        1
+      ],
+      "start": 14,
+      "end": 17
+    },
+    {
+      "vertical": true,
+      "constant": -3,
+      "normal": [
+        -1,
+        0
+      ],
+      "start": -16,
+      "end": -13
+    },
+    {
+      "vertical": true,
+      "constant": -3,
+      "normal": [
+        -1,
+        0
+      ],
+      "start": -10,
+      "end": -8
+    },
+    {
+      "vertical": true,
+      "constant": -3,
+      "normal": [
+        -1,
+        0
+      ],
+      "start": 8,
+      "end": 10
+    },
+    {
+      "vertical": true,
+      "constant": -3,
+      "normal": [
+        -1,
+        0
+      ],
+      "start": 12,
+      "end": 14
+    },
+    {
+      "vertical": true,
+      "constant": 3,
+      "normal": [
+        1,
+        0
+      ],
+      "start": -15,
+      "end": -12
+    },
+    {
+      "vertical": true,
+      "constant": 3,
+      "normal": [
+        1,
+        0
+      ],
+      "start": -10,
+      "end": -8
+    },
+    {
+      "vertical": true,
+      "constant": 3,
+      "normal": [
+        1,
+        0
+      ],
+      "start": 9,
+      "end": 11
+    },
+    {
+      "vertical": true,
+      "constant": 3,
+      "normal": [
+        1,
+        0
+      ],
+      "start": 13,
+      "end": 15
+    }
+  ]
+}

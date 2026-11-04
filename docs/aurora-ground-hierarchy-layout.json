@@ -1,0 +1,28 @@
+{
+  "revision": "GROUND-final-tints",
+  "note": "Blockout aprovado em 2026-10-23 (Comercio a partir do ponto 2). Cores finais da Task 4: periferia escurecida, caminho sem tint, pátio quente, anel escuro. Linhas centrais vêm de routes[] de docs/plaza-level-design-layout.json pelo id.",
+  "court": { "center": [0, 0], "radius": 6.5, "ringWidth": 1.0 },
+  "paths": [
+    { "route": "Fonte", "width": 5, "fromPoint": 0 },
+    { "route": "Saida", "width": 5, "fromPoint": 3 },
+    { "route": "Jardim", "width": 3, "fromPoint": 0 },
+    { "route": "Comercio", "width": 3, "fromPoint": 2 },
+    { "route": "Investigacao", "width": 3, "fromPoint": 0 },
+    { "route": "Estar sudeste", "width": 3, "fromPoint": 0 },
+    { "route": "Circuito do jardim", "width": 3, "fromPoint": 0 }
+  ],
+  "tints": {
+    "Before": {
+      "periphery": [0.80, 0.80, 0.86],
+      "path": [1.0, 1.0, 1.0],
+      "court": [0.96, 0.93, 0.88],
+      "ring": [0.72, 0.68, 0.70]
+    },
+    "After": {
+      "periphery": [0.84, 0.80, 0.80],
+      "path": [1.0, 1.0, 1.0],
+      "court": [1.0, 0.94, 0.86],
+      "ring": [0.78, 0.68, 0.66]
+    }
+  }
+}

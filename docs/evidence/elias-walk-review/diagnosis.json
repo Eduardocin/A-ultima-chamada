@@ -1,0 +1,21 @@
+{
+  "sourceRef": "origin/codex/sprint-02",
+  "sourceCommit": "7cb6291",
+  "character": "Elias",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "frames": 16,
+  "directions": 4,
+  "findings": [
+    "Front/back code mirrors the whole stride sprite",
+    "Grid313 metadata does not match actual frame placement",
+    "Down visible centers inside grid:236,187,139,80px",
+    "Uniform slicing includes neighboring-row alpha in Right frames",
+    "Detailed corrective rectangles already exist in branch script json but meta remains grid"
+  ],
+  "sceneChange": false,
+  "previewOnly": true,
+  "baselinePreview": "current-four-directions.gif"
+}

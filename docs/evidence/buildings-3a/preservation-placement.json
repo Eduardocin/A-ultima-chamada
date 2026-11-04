@@ -1,0 +1,27 @@
+{
+  "before": "EAB3B1ED4B0E3CD078C773B4EE082F4E3D82D1BC74F36ACAE85AA9006D3E65DE",
+  "after": "EAB3B1ED4B0E3CD078C773B4EE082F4E3D82D1BC74F36ACAE85AA9006D3E65DE",
+  "equal": true,
+  "removedPaths": [
+    "Plaza/Environment/Dressing/Commerce/WestStorefront",
+    "Plaza/Environment/Dressing/Commerce/EastStorefront",
+    "Plaza/Environment/Landscape/EastTree41",
+    "Plaza/Environment/Landscape/EastTree43",
+    "Plaza/Environment/Landscape/NorthTree8",
+    "Plaza/Environment/Landscape/NorthTree10",
+    "Plaza/Environment/Landscape/NorthTree12",
+    "Plaza/Environment/Landscape/NorthTree14",
+    "Plaza/Environment/Landscape/WestHouseVolume",
+    "Plaza/Environment/Landscape/EastHouseVolume",
+    "Plaza/Environment/Dressing/Exit/Fence_4.2",
+    "Plaza/Environment/Dressing/Exit/Fence_-4.2",
+    "Plaza/Environment/Dressing/Exit/Fence_6.3",
+    "Plaza/Environment/Dressing/Exit/Fence_-6.3",
+    "Plaza/Environment/Dressing/Exit/Fence_8.4",
+    "Plaza/Environment/Dressing/Exit/Fence_-8.4",
+    "Plaza/Environment/Dressing/Exit/Fence_10.5",
+    "Plaza/Environment/Dressing/Exit/Fence_-10.5",
+    "Plaza/Environment/Dressing/Exit/Fence_12.6",
+    "Plaza/Environment/Dressing/Exit/Fence_-12.6"
+  ]
+}

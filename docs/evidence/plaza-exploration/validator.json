@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaExplorationSetup.cs",
+      "entry": "PlazaExplorationSetup.CheckValidatorRejectsBadData",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 134,
+      "executeMs": 26,
+      "assemblyName": "PipelineRunScript_PlazaExplorationSetup_1a67cb6340484e868ac396e0d89b0c94",
+      "success": true,
+      "result": "PASS: validator rejects six broken-reference/state mutations; all originals restored"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

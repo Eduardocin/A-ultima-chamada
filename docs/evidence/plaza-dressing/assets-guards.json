@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaDressingAssets.cs",
+      "entry": "PlazaDressingAssets.CheckValidationGuards",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 284,
+      "executeMs": 2486,
+      "assemblyName": "PipelineRunScript_PlazaDressingAssets_d8646a0630044da0969ed4ece8ea9862",
+      "success": true,
+      "result": "PASS: duplicate destination, wrong source hash and out-of-bounds crop rejected before writes"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,78 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editmode",
+      "filter": "InvestigationStateTests"
+    },
+    "result": {
+      "Summary": {
+        "Total": 6,
+        "Passed": 6,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.DiscoveringTwiceCountsOnceAndNotifiesOnce",
+          "Status": "Passed",
+          "Duration": 0.0200139,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.HudShowsOnlyDiscoveredTitles",
+          "Status": "Passed",
+          "Duration": 0.0091632,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.InvalidCluesAreRejected",
+          "Status": "Passed",
+          "Duration": 0.0016876,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryNeedsEveryRequiredClue",
+          "Status": "Passed",
+          "Duration": 0.0014026,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.MemoryWithoutRequirementsIsReady",
+          "Status": "Passed",
+          "Duration": 0.0010263,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.InvestigationStateTests.ReconstructionWorksOnceForTheAssociatedNpcOnly",
+          "Status": "Passed",
+          "Duration": 0.0025429,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 2.85,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: InvestigationStateTests",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
+

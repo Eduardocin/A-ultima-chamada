@@ -1,0 +1,11 @@
+status: completed
+id: 88adec98-2d68-4908-ae68-1ebcb12122ce
+job_id: 88adec98-2d68-4908-ae68-1ebcb12122ce
+frames: 1
+transparent: yes
+asset_id: bae06ae3-74e3-5e46-9bdb-e22e0fa610a4
+asset_type: image
+asset_status: saved
+gallery: saved to your PixelLab gallery (pixellab.ai/create)
+charged: 1 generation
+download: https://api.pixellab.ai/mcp/images/88adec98-2d68-4908-ae68-1ebcb12122ce/download

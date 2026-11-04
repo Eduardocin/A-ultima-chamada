@@ -1,0 +1,11 @@
+{
+  "Assets/Prefabs/Player/PlazaPlayer.prefab": "a5ae65469808a6da156150d74a6c17b20d25a8f7f4de59a7b891861a4f201b72",
+  "Assets/Settings/FoundationControls.inputactions": "652c3d449a18362c8710f9c4602881da92e6eae7e9424dbd73e267d49c1b6d20",
+  "ProjectSettings/ProjectSettings.asset": "4442e504eb46dec8e0b2be7a2dc602d583ccde04eb02c00bac937201262c94a5",
+  "Packages/manifest.json": "8ea7310582d58ff1f126c99e27eafd6dd46da3bac1a4d2aed264c54d3367244c",
+  "Packages/packages-lock.json": "635e85f5e1a81f160a2bdf6a15aeb765dabf1308dbbf03cb02bd527e4448b926",
+  "Assets/Scripts/Player/PlayerMovement.cs": "23ab46688f657b7e5b0875e6b33db0e2a63086f5048550a97b8b756935dc6cac",
+  "Assets/Scripts/Player/PlayerInputReader.cs": "062b60a736355917aaeab0339a14096673b39fc32d2db8322bcee039d8eaa52e",
+  "Assets/Scripts/Player/FoundationInputRouter.cs": "8bfead89237ec546495570f2ab0e6ccd4a7782ca81fb282a294543c3e7479ac7",
+  "Assets/Scripts/Camera/PlazaCameraFollow.cs": "0494cca34a17387c47cb5f9bbab4ac9a94360141de7e433553a8a64782af42e7"
+}

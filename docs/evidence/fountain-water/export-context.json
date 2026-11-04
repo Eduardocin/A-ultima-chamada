@@ -1,0 +1,36 @@
+{
+  "recording": {
+    "status": "completed",
+    "frames": 72,
+    "fps": 12,
+    "firstFrame": 2785,
+    "lastFrame": 3245,
+    "elapsed": 5.91925049,
+    "orthographicSize": 7.5,
+    "frameDirectory": "Logs/FountainWater/frames-context",
+    "particleCounts": [
+      2,
+      2,
+      2
+    ],
+    "sourceOrder": 2,
+    "groupOrder": 2,
+    "errors": []
+  },
+  "motionBbox": [
+    434,
+    236,
+    531,
+    303
+  ],
+  "effectBbox": [
+    434,
+    236,
+    531,
+    302
+  ],
+  "gifFrames": 72,
+  "durationMs": 6000,
+  "gif": "docs\\evidence\\fountain-water\\plaza-context.gif",
+  "sha256": "be54cb9350c312faeeb758bfa6659fc53f2f6cd6e20132fa0c1cae723d0f814b"
+}

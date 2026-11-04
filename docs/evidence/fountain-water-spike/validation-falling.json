@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-26",
+  "requirement": "WATER-SPIKE-05",
+  "status": "completed-experimental",
+  "productionIntegrationApproved": false,
+  "continuousDownwardStreams": 4,
+  "recordings": {
+    "detail": {
+      "recording": {
+        "status": "completed",
+        "frames": 72,
+        "fps": 12,
+        "firstFrame": 2029,
+        "lastFrame": 2574,
+        "elapsed": 5.921135,
+        "orthographicSize": 4.4,
+        "frameDirectory": "Logs/FountainWaterSpike/frames-falling-detail"
+      },
+      "staticLeftDifferenceBbox": null,
+      "animatedRightDifferenceBbox": [
+        167,
+        226,
+        333,
+        343
+      ],
+      "durationMs": 6000,
+      "gif": "docs\\evidence\\fountain-water-spike\\comparison-falling-detail.gif",
+      "sha256": "d1e75fe0725028f9dc0ec0a3aa70e7cd38b8cfe667d5f84926f41665313ddc18"
+    },
+    "normal": {
+      "recording": {
+        "status": "completed",
+        "frames": 72,
+        "fps": 12,
+        "firstFrame": 16062,
+        "lastFrame": 16310,
+        "elapsed": 5.92059326,
+        "orthographicSize": 7.5,
+        "frameDirectory": "Logs/FountainWaterSpike/frames-falling-normal"
+      },
+      "staticLeftDifferenceBbox": null,
+      "animatedRightDifferenceBbox": [
+        98,
+        245,
+        195,
+        312
+      ],
+      "durationMs": 6000,
+      "gif": "docs\\evidence\\fountain-water-spike\\comparison-falling-normal.gif",
+      "sha256": "0b12f20c5a8bbc37cf4dab48d6132e3125cfd11e08da9cc75c845c9acef7dc8f"
+    }
+  },
+  "runtimeProof": {
+    "playing": true,
+    "paused": false,
+    "frame": 32478,
+    "emitters": [
+      {
+        "name": "UpperBowlDrops",
+        "live": 3,
+        "minY": -0.95,
+        "maxY": -0.7,
+        "zMin": 0,
+        "zMax": 0
+      },
+      {
+        "name": "LeftBowlDrops",
+        "live": 3,
+        "minY": -0.95,
+        "maxY": -0.7,
+        "zMin": 0,
+        "zMax": 0
+      },
+      {
+        "name": "RightBowlDrops",
+        "live": 3,
+        "minY": -0.95,
+        "maxY": -0.7,
+        "zMin": 0,
+        "zMax": 0
+      }
+    ]
+  },
+  "newConsoleErrorsAfterAddition": 0,
+  "protectedFiles": [
+    {
+      "path": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+      "unchanged": true,
+      "sha256": "659ACAD061D8AC1B3D69E1154A2A4888C0E66F7B27F78B515F2E684DF422BC64"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png",
+      "unchanged": true,
+      "sha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E"
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png.meta",
+      "unchanged": true,
+      "sha256": "69A4C0B1422967E77EB7A1AC9A2D7B5884AABEFCD6CA53D40F355E5489E1A4CF"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "unchanged": true,
+      "sha256": "4442E504EB46DEC8E0B2BE7A2DC602D583CCDE04EB02C00BAC937201262C94A5"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "unchanged": true,
+      "sha256": "CA0137D80F07A367EF09E06B240F6E8EF30D23AE59843D77F6AE15E05CD14A7E"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "unchanged": true,
+      "sha256": "8EA7310582D58FF1F126C99E27EAFD6DD46DA3BAC1A4D2AED264C54D3367244C"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "unchanged": true,
+      "sha256": "635E85F5E1A81F160A2BDF6A15AEB765DABF1308DBBF03CB02BD527E4448B926"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "beforeBindings": 108,
+  "afterBindings": 153,
+  "benches": 11,
+  "walls": 34,
+  "benchPpu": 125.0,
+  "benchPivot": "(108, 8.96)",
+  "wallPpu": 86.44068,
+  "wallPivot": "(90, 11.0745764)",
+  "state": "Before"
+}
