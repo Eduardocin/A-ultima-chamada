@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "duration": 1.95,
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.AfterLightsRealEmitterAndReversesWithoutAccumulation",
+      "Status": "Passed",
+      "Duration": 0.045606,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.BeforeRestoresPairedSpritesAndSwitchesLightOff",
+      "Status": "Passed",
+      "Duration": 0.0114589,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.InvalidSourcePairOwnerOrDisabledComponentFailsClosed",
+      "Status": "Passed",
+      "Duration": 0.0187451,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDecorPresentationTests.PresentationPreservesSupportMaterialPhysicsAndDepth",
+      "Status": "Passed",
+      "Duration": 0.0318801,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.CurrentUserEnvironmentPosesAndBaseMaterialsRemain",
+      "Status": "Passed",
+      "Duration": 0.4463356,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidContactRetreatAndFrontBehindUseActualV2Player",
+      "Status": "Passed",
+      "Duration": 0.4468712,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.NewSolidsUseBaseAndKeepPreviouslyClearTwoUnitRoutes",
+      "Status": "Passed",
+      "Duration": 0.0994829,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.RealLightAndWaterRoundTripInCurrentV2",
+      "Status": "Passed",
+      "Duration": 0.2955389,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageDressingTests.SavedV2HasCompleteBeforeBindingsAndOwnedAssets",
+      "Status": "Passed",
+      "Duration": 0.1984714,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges",
+      "Status": "Passed",
+      "Duration": 0.1295541,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.SavedFurniturePairsKeepWidthSolidFootAndReferences",
+      "Status": "Passed",
+      "Duration": 0.1769779,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

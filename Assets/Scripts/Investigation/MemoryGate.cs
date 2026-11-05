@@ -14,6 +14,8 @@ namespace UltimaChamada.Investigation
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private Sprite openSprite;
         [SerializeField] private Collider2D blocker;
+        [SerializeField] private GameObject openVisuals;
+        [SerializeField] private Sprite closedSprite;
 
         public bool IsOpen { get; private set; }
         public string Prompt => "Examinar portão";
@@ -25,7 +27,7 @@ namespace UltimaChamada.Investigation
         {
             if (state == null) return;
             state.MemoryRecovered += OnRecovered;
-            if (state.IsRecovered(memory)) Open();
+            RefreshPresentation();
         }
 
         private void OnDisable()
@@ -35,7 +37,7 @@ namespace UltimaChamada.Investigation
 
         private void OnRecovered(MemoryData recovered)
         {
-            if (recovered == memory) Open();
+            if (recovered == memory) RefreshPresentation();
         }
 
         public void Interact()
@@ -43,11 +45,20 @@ namespace UltimaChamada.Investigation
             if (CanInteract) dialogueController.TryOpen(lockedDialogue);
         }
 
-        private void Open()
+        public void RefreshPresentation()
         {
-            IsOpen = true;
-            if (blocker != null) blocker.enabled = false;
-            if (spriteRenderer != null && openSprite != null) spriteRenderer.sprite = openSprite;
+            IsOpen = state != null && state.IsRecovered(memory);
+            if (blocker != null) blocker.enabled = !IsOpen;
+            if (openVisuals != null)
+            {
+                openVisuals.SetActive(IsOpen);
+                if (spriteRenderer != null) spriteRenderer.enabled = !IsOpen;
+            }
+            else if (spriteRenderer != null)
+            {
+                var sprite = IsOpen ? openSprite : closedSprite;
+                if (sprite != null) spriteRenderer.sprite = sprite;
+            }
         }
     }
 }

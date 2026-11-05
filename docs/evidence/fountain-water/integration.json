@@ -1,0 +1,7 @@
+{
+  "status": "integrated-before",
+  "preservation": "PASS: 282 original objects/components preserved; eight protected file hashes match",
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "prefab": "Assets/Prefabs/Environment/FountainWaterEffects.prefab",
+  "sceneSha256": "6C4B7343E3F4B98ABCA2D07BC4B64B594167F477A742F3F587FED919A682485E"
+}

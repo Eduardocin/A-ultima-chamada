@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 1.28,
+  "summary": {
+    "total": 2,
+    "passed": 0,
+    "failed": 2,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges",
+      "Status": "Failed",
+      "Duration": 1.0909995,
+      "Message": "  MOB-01 unchanged: CentralBench-6_-5\r\n  Expected string length 66 but was 55. Strings differ at index 29.\r\n  Expected: \"...s/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png\"\r\n  But was:  \"...s/Art/Environment/Plaza/Props/PlazaBenchBefore.png\"\r\n  --------------------------------------^\r\n",
+      "StackTrace": "at UltimaChamada.Tests.VillageFurnitureTests+<EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges>d__7.MoveNext () [0x0018e] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\VillageFurnitureTests.cs:39\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.SavedFurniturePairsKeepWidthSolidFootAndReferences",
+      "Status": "Failed",
+      "Duration": 0.1045274,
+      "Message": "  MOB-01 saved bench bindings\r\n  Expected: 11\r\n  But was:  0\r\n",
+      "StackTrace": "at UltimaChamada.Tests.VillageFurnitureTests+<SavedFurniturePairsKeepWidthSolidFootAndReferences>d__9.MoveNext () [0x001bc] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\VillageFurnitureTests.cs:68\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

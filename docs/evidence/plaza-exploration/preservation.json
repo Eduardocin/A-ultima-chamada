@@ -1,0 +1,609 @@
+{
+  "protectedFiles": 120,
+  "allUnchanged": true,
+  "stageUnchanged": false,
+  "missingMetas": [],
+  "files": [
+    {
+      "path": "Assets/Art.meta",
+      "sha256": "6798380E745CE54FF4EAF73014CAED96240913F12F9D0EF2891CEAA58F9146FA",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scenes.meta",
+      "sha256": "A80A7B316E7D7CE80C8A01ECB374702A04E91228A0729629C894C70250BAEA5D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts.meta",
+      "sha256": "16AEAD9C5F501E762F000A854FA9882EE4C23A800710D66F48C3B1F472536353",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings.meta",
+      "sha256": "0B5BA35DAAE66CBFCFA17BF61091AEAB7F3BED07681F8DB7BED3FB72D178C2D4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests.meta",
+      "sha256": "7F557F47CD0166CD790C2D603F12A7D43FC029958C42619C19E9E8C8E7FDA159",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment.meta",
+      "sha256": "DBEDA0E14D2917370249C22E13E3025DFC1DD6AD4653713A89BAD91FBBDCD27A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza.meta",
+      "sha256": "626BE9A1A44D206C733F7461A5F8DD74EF968235A6FD5806860D2132381B62EE",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/PlazaScaleReference.mat",
+      "sha256": "4F53F5C480C211D0213F9B9AC9566D4EB0036B0379DD4886C370B239AD0DF70C",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/PlazaScaleReference.mat.meta",
+      "sha256": "DA7DAEDB1D7E2265D16D093674424404F5B07BF3856E9477EB8DE62905F4C4FA",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props.meta",
+      "sha256": "AF77A058224A0EAD01BAEC99B00C9BB783C7AB491B3851BCE66B3DABD11DB885",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source.meta",
+      "sha256": "4761CAF7F430C005B69702BBDB6A2F0E2AF5D079A758E143A0676ECB94A8BA9B",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures.meta",
+      "sha256": "0E676F61AA388EE7E0DB5C2BA433E73B15583ED3BA43739719ACCAFF4BEAF110",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain.meta",
+      "sha256": "8731CBBDE1395B0B481A34B1A7085BD3FA539279C50EFA32145A99F5767491DD",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation.meta",
+      "sha256": "D710C44D02A5B404621B8F47A2696B29AF7D76BCA15900230DC65064D6E0FB4F",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchAfter.png",
+      "sha256": "2BFAE62410856645AD470BC7AA1852770ACC40F249F722C093539697DA02A092",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchAfter.png.meta",
+      "sha256": "0F38993B3FC7092EBB101850EBEA2DE18E720FC10B81E602FA61176BE1A8C3AF",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "sha256": "F3C2284EEF7C4A8468BC3B299ED58624E0FA40FBF19AB957705120B41F309338",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png.meta",
+      "sha256": "7B181D1F5FD2F6F8762D059C16A2A483917C660E22AAE3F47420D8CBA2EB2598",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "sha256": "CA1CFC8B50E34241600C4CB867E0A784062598C038E8BE50BF4BC9869C472C69",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png.meta",
+      "sha256": "874CB2A7D8C5ECF05C820A16BD41D23554D234ABBEFF6A654B08D19B1F8B2989",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "sha256": "3C637341AF7A66E97141E6BBE02C847F61527443278D710B76479739FC6BC4F3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png.meta",
+      "sha256": "2C3462A7E057A3F55B20AE47694FA8CFCDFADC9D49308068B7A92B635240253F",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_35 PM-1.png",
+      "sha256": "F60B01329C512EAC63914F85B77EC5872A52BBD853F20CE8864736DC9BFA908E",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_35 PM-1.png.meta",
+      "sha256": "90DB9E42CDDB6EFA3514510ADE59BAC8D5D7C3634A682FD501D4032863FD7EDB",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_36 PM-2.png",
+      "sha256": "5F8C10E2F2E6DCFD6C66EB5B45461B3B83EBBFB239EF536CFC5D33626C82100A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_00_36 PM-2.png.meta",
+      "sha256": "F09CF573CDB6AC9D89EE826453DC9773B597D1F58C2726B6E07993579022B4B9",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_41 PM-1.png",
+      "sha256": "040EC8B70561349C6215246EDCA71B0714F9406A280762FB1F904FFD8DAF4193",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_41 PM-1.png.meta",
+      "sha256": "87CAF932B2072F14A1FE9E974EA7A2DDCAD357340E5D2D26A57514B83337B8FC",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_42 PM-2.png",
+      "sha256": "1B7AFB70A9F3E5DC0AFC9F2FEB0F263622A87FD87D538E729E18E25AB51B7B8D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/ChatGPT Image Oct 22, 2026, 06_02_42 PM-2.png.meta",
+      "sha256": "2265D1EA729386AD029FB6033070F6E5E3E4042E0BFCF1FADB89E60DF7850BF3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Pixel Art Plaza Before and After-2.png",
+      "sha256": "1BB1C58F99DEC77FAE0F33A341650E672E18C914C6567D7F2E3876364A4D1ABA",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Pixel Art Plaza Before and After-2.png.meta",
+      "sha256": "60935439A1E6DA73FAAC62B55FDA11A2B020184539D76B26B0ADF817869EC4A2",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora-1.png",
+      "sha256": "16D5C3290696FD98C4026CD00A8661B3D1CB8563D438EFA6BE520B790182562C",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora-1.png.meta",
+      "sha256": "237798067F2E6D3ABB54323DA5AECF40B3F0B21B512B9BD0ED7462BD3FFBF2CB",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora.png",
+      "sha256": "16D5C3290696FD98C4026CD00A8661B3D1CB8563D438EFA6BE520B790182562C",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Source/Tileset da Praça de Aurora.png.meta",
+      "sha256": "799506EC542B169BEEF8051D3D57B9939A8A281F9E7F08E6195518A062DD27D7",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainAfter.png",
+      "sha256": "30F3B0D1DA2F4B5A8CB54D95FAF43162BD2994C7AFF58E18EA685B81B3293D5E",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainAfter.png.meta",
+      "sha256": "4E6361F503741F7D6EE0B321E21ED08C42BFE6B6138EF1F72B97CB6C58B6B0A4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainBefore.png",
+      "sha256": "70CBCB0548361B92355C9B57D5A2E48E15B04A56A8594941E677D6C879F9E29D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Structures/PlazaFountainBefore.png.meta",
+      "sha256": "B9800A1514FD23F151BFDC65B433E7340CC372DC059530499FE55753254EB0B8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.asset",
+      "sha256": "0BD779DC4447E45662A0861C32E56F53277230965015AF9953D9D421DB83D675",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.asset.meta",
+      "sha256": "69E5FDB7FA2FCAEF2FCDE4DBFFB9F8001F69177C955A1049FD735E9883AF77F1",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.png",
+      "sha256": "CACD92827C59A20C9183C0FD64381B765CC5E7408EA28C42578BD6DA60B80ADF",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Terrain/PlazaStoneFloor.png.meta",
+      "sha256": "A2FB86C01BFAAD439DF87CAE100F8FAEE94FFF098419F08322D6485D07C9D3AC",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "sha256": "E1C909967B6458BBF8876D79D419A31C11D955DE9373500128F7938E26967161",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png.meta",
+      "sha256": "07CDBF1B62E014EBB0149460BE49C0350E924EE92924EDC3DF042DA7E297D29A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "sha256": "16888A159615AD91B8F9021C0B36BE83EBE8F01EB1F5B339AB4A8A043143DACB",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png.meta",
+      "sha256": "30ABC67520C56F47024BA651FF6A1C995012B010538BA6C7622C5897ECD68DD4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scenes/PlazaArtPrototype.unity",
+      "sha256": "30B49D3BD14F046107ACAC5AC02364EE353AE8842DC185A99AF7D6D314C1F231",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scenes/PlazaArtPrototype.unity.meta",
+      "sha256": "980A651A72B0AB2C76DB1A0A0FE6C49CEB73AB6787CA93CA6329E98C5630A107",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity",
+      "sha256": "387D8216A517BE775B6ECC2AB55B97ECE687C3372322DA2BA027A96908014912",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity.meta",
+      "sha256": "204F446BC13539151C15AF875550A7FA6F791662E967572A1B4B06FD0005DAD1",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player.meta",
+      "sha256": "4C6276F78058219FBB6D25B804A3D7766AE046C82B04D1F232E6B317B6F36E0A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/UltimaChamada.Runtime.asmdef",
+      "sha256": "EB7FB5787D6AF96DE9E975693DDCE845058F1DEB3623B93B17B4CA0E53BB59B6",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/UltimaChamada.Runtime.asmdef.meta",
+      "sha256": "7A2332F58751417687C7CC8B06BC719E8C0FCA906E362CD48F899605BB1CA58A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/FoundationInputRouter.cs",
+      "sha256": "B4C066E9C15A68A2F1223506CD9D427BCDE40094695BB1A81ADD2C87E37F303F",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/FoundationInputRouter.cs.meta",
+      "sha256": "00B8B6E79D1E1C25CE6091CCDD7C121CCF33A93B4DDF7C07BD608581D0753F9D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/PlayerInputReader.cs",
+      "sha256": "13F26F3ECB783E60520F6E6976B96B018C596AC2827FD101F095365E3D256805",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/PlayerInputReader.cs.meta",
+      "sha256": "A5A2F376902587E29FE0BCA4C4254940F09026E7962F9900A3170E9869676DFE",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/PlayerMovement.cs",
+      "sha256": "233171BDA57E3D73756B576C408529E213C37A51FC97B107E1D228DFC96A536D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/Player/PlayerMovement.cs.meta",
+      "sha256": "231904F874C7AF3324BDA2AAAAA09047B07B2EB61A0879126806F478AE7BCA46",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/DefaultVolumeProfile.asset",
+      "sha256": "CB88AC788E6F2AC42DDA3D6BC1593CEFABA460E96AEAE1B1C8FA7BEF3E90E1E7",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+      "sha256": "037700FC76EE8E15BF57A6608BF0229B50B9BA78A1095A943FE0ADD01A6BF5C5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/FoundationControls.inputactions",
+      "sha256": "652C3D449A18362C8710F9C4602881DA92E6EAE7E9424DBD73E267D49C1B6D20",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/FoundationControls.inputactions.meta",
+      "sha256": "BCBDFABA7B67D15AD4D375A97E6B52F28DEB585FD18C727412735B5E12B20B34",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/InputSystem_Actions.inputactions",
+      "sha256": "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/InputSystem_Actions.inputactions.meta",
+      "sha256": "E2DF3DE96691137DC24B37BD9009E7BE17040F3E5CD6D5401B2CD9D8AE2C9C1D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate",
+      "sha256": "CA928761BF976C878D54DF524A3742C5F1BCA53A013B4061ABD2C752C8A212AA",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta",
+      "sha256": "D4CC0F73332C3228945AA64F9C5019F1C1950D77703728C5E9674A0367C5E4D1",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Renderer2D.asset",
+      "sha256": "900455794D0D788504847C3AA54E03A0374FD3635AFA295ED05C2F646F974705",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Renderer2D.asset.meta",
+      "sha256": "9689252004910CFAD653E8A8D09B8C96BEFB560E1FB583033630DB0F5BB76420",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Scenes.meta",
+      "sha256": "705B24F629AF6836450C9FD2085F781FE11D8633BCAA0C7B3197058B93A766E5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+      "sha256": "13F07659E1737B1103FF80FF1B5BE2491B7185AEB9581B6642DB0C0A1F5E5E9A",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "sha256": "746A38B93F8F49B644FF6893456CF24DB401E5C342AAAE3864E91560D37C5422",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/UniversalRP.asset",
+      "sha256": "D617D04CEE2A11732B596D4ED4C5076499D5C0CBDEDF8EB53B120BBECA9FA352",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/UniversalRP.asset.meta",
+      "sha256": "8B7653265C1A9A054461264FC7B03BDBAFC030149949FCE5BF9E85924FB565A5",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity",
+      "sha256": "F6FB3E91AAA90417E2920B7F903066833B3B9AEA72DDCB5E46B91AFA729C2E90",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity.meta",
+      "sha256": "E7391FF924B7DEFDF30E0B0B235F8113618481C93F567E0C699C8895A9534579",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/EditMode.meta",
+      "sha256": "891A8DC1D7E563156A508DFFC4DFCD9D6B396BEA158305EEBAB032C70BD91D45",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode.meta",
+      "sha256": "50A4C6D4CB95B69278266DE0F265B4F02619FE37C6E060D331A6AEDCBB899969",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/EditMode/PlayerMovementTests.cs",
+      "sha256": "6CBFA3F07F0F792D51E41C2167BBAE4944BD0125E3C2CF4452505580DA2FEC77",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/EditMode/PlayerMovementTests.cs.meta",
+      "sha256": "8EE27FA982573DBEC93792E58257673EB19E2842791E58612651A229F7F3E9E8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/EditMode/UltimaChamada.EditMode.Tests.asmdef",
+      "sha256": "3AEA1AAFA7CE39171FE1F6520F741A69EFAA07551070CF1CA4F89DFA8975BDAC",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/EditMode/UltimaChamada.EditMode.Tests.asmdef.meta",
+      "sha256": "73A6B6B887F675F546DE2F7EF95E5265C44AEFC5A3C01BE52DE1A91C0B4C8618",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/FoundationInputTests.cs",
+      "sha256": "62FB0BDA4BD00F3F574D82BD571D8687F9B7996AB9EA6EDEE7D613F57B6A7629",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/FoundationInputTests.cs.meta",
+      "sha256": "B49C10359C544C60B08F863BBFAD7E3139856CE8863A07A7A29BBFEC8A4F3D55",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/PlayerMovementPhysicsTests.cs",
+      "sha256": "54BA157D3C3D752E26CAFA9BD8CC855C9F91623CC4617A355FC71B982D238833",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/PlayerMovementPhysicsTests.cs.meta",
+      "sha256": "3AAC6C11CA8051974F88C0CDDDDD3EB0396F52CBB17CC30817B16A80EA2417B9",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/UltimaChamada.PlayMode.Tests.asmdef",
+      "sha256": "24CB74B628524101E00731054AACD4B258E672C7F2031A49DC788D4121A8E34D",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Tests/PlayMode/UltimaChamada.PlayMode.Tests.asmdef.meta",
+      "sha256": "7F71AA5B8077BF3099E65FFF2B8CB241784C6E6D389CCE5DFAF578B2C853E36D",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "sha256": "AEEDEB3243F07B61DBBE854AA08B5EF6F0B5274DD9852AD9F6129DDE3E105A31",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "sha256": "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "sha256": "B7C9A9DC08B98990109D4346F68745E15E238DE400F96C583E53E1C83C743A78",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "CA0137D80F07A367EF09E06B240F6E8EF30D23AE59843D77F6AE15E05CD14A7E",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "sha256": "7A4375021262D850BC7DBC2CE33AA6741F1B7287FD31E42CC34C129E4E7420B0",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "sha256": "633877667963839CB174FCF4022A0C12675E785532B98861C0545C4725152F85",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "sha256": "7A1BB836A1008D26D0860D143E9D9DF7CA41731D30A72901B518063819C62DF2",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "sha256": "1E8379A461B10AE09F3F696911088C16875D63E87ED5F2D95DF9E1892703F9FD",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/MultiplayerManager.asset",
+      "sha256": "ABA89FD1A1DDAD182727AD82727E536D27372E90328A8196DA2A4560398983DD",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "sha256": "80106CFA7E6181A1928B142C075F3E510D527441E3D79BC83590E4AC91E7CD66",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/NetworkManager.asset",
+      "sha256": "46395DEF99A6B5AE38EBB19B3E18F75215A9D4172C219361521A5A51E051F386",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/PackageManagerSettings.asset",
+      "sha256": "B8E259A60832B646384484377FD70F82E4E7CC80C8D3DB0B0B67C1D716683860",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "sha256": "50E61D70BC38C632CB0E6EFE364A9C5BCFD9A8DBCF4E7B5ECFB06A2030C4518F",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+      "sha256": "BEDC5339A832C60DC3F11B84ABC4F4384DBFA20B0CD9AD6C444B907E751FC35E",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "sha256": "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ProjectAuditorSettings.asset",
+      "sha256": "5E40807B54A51F2FAFB156C8DEEBA785328010EC5D296C089CFA74F146B751F4",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "4442E504EB46DEC8E0B2BE7A2DC602D583CCDE04EB02C00BAC937201262C94A5",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "sha256": "E06E05029943A1F6537D7CF3CA00AE2FB38DFE68D41075504802051E78C1D707",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "sha256": "E7DC185B977703EC43789F2E73CF2F44F31A73BB42BD594F69D5A799D65B2883",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/SceneTemplateSettings.json",
+      "sha256": "BB9098B3BFCDE78D93E264B96F7B77B5430E64E8C57A7AAD7F5A5D9C3945E16A",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ShaderGraphSettings.asset",
+      "sha256": "5C432C9C73FDF73FEE91C8823EA02AB98E3B7A8EDF341B5AE6901D699CCE52A7",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "sha256": "8E18B1C820E9C09E16BBD1F1B7842E9FB3B0158A0921B0964E0B8FA12C6E2C01",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "sha256": "1A83E54ADBBDA7C9F4851103A0C6AB7F6448A3343D4EA5B7620452FA08416ECD",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "sha256": "B7DD1E8290598F5CE86919BA1C98B42B766C8C42191A30FA2C4D12195C4ECD00",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/URPProjectSettings.asset",
+      "sha256": "C317FE22B9488785C0611F0642429922E5D324430D929BFFB41648130F30C218",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "sha256": "E199CDFA6A8F2BF33CFD47E549198F13E3EB2A5099E908FDB4E0F14D939CCC6B",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "sha256": "F066C6483919961332415EE64204F74FE52F38C02E82892EB02B7A5B2E381F0E",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/XRSettings.asset",
+      "sha256": "EDD2BEB4A2E388312B4B7DA241AA51070434005D82C59363F1237DD2E567585F",
+      "unchanged": true
+    },
+    {
+      "path": "Packages/manifest.json",
+      "sha256": "E642BC6D152B005D94D7CF655E46F011C0818D34C81C803F366272E222C17117",
+      "unchanged": true
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "sha256": "73AF303FA5ADC6C5E237D3979303ECC6DA8C9A3499E9F2D12E875CD1F7381843",
+      "unchanged": true
+    }
+  ],
+  "stageBaseline": "Empty index, as recorded at pre-flight; index remains empty"
+}

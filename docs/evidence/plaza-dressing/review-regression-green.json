@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "AgentScripts/PlazaDressingSetup.cs",
+      "entry": "PlazaDressingSetup.CheckDivergentStatesRejected",
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 133,
+      "executeMs": 963,
+      "assemblyName": "PipelineRunScript_PlazaDressingSetup_476811201ec9493f9bd30005735840a4",
+      "success": true,
+      "result": "PASS: 5 divergent active/enabled/rotation states rejected; originals restored without saving"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "duration": 3.25,
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.BranchesAreTwoToFourCellsWide",
+      "Status": "Passed",
+      "Duration": 0.4326114,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.CourtIsACompleteSymmetricDiscWithOneCellRing",
+      "Status": "Passed",
+      "Duration": 0.1585659,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.EntryAxisIsFourToSixCellsWideAndReachesCourt",
+      "Status": "Passed",
+      "Duration": 0.1157688,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.EveryRegionConnectsToCourt",
+      "Status": "Passed",
+      "Duration": 0.1354899,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.GreenCellsStayOutOfPavedFootprints",
+      "Status": "Passed",
+      "Duration": 1.91617,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.SavedSceneUsesBeforeTintsForEachClass",
+      "Status": "Passed",
+      "Duration": 0.3519112,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraGroundHierarchyTests.SurfaceTiersAreVisuallyDistinct",
+      "Status": "Passed",
+      "Duration": 0.1116672,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

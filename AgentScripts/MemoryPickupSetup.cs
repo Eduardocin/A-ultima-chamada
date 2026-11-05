@@ -29,7 +29,7 @@ public static class MemoryPickupSetup
             var letter = All<Transform>(scene).Single(t => t.name == "ClueLetter").gameObject;
             // Capture unrelated overrides before removing the old prefab component.
             var retained = (PrefabUtility.GetPropertyModifications(letter) ?? Array.Empty<PropertyModification>())
-                .Where(m => m.target != null && !(m.target is ClueInteractable)).ToArray();
+                .Where(m => m.target != null && !(m.target is ClueInteractable) && !(m.target is ClueObject)).ToArray();
             var memory = Load<MemoryData>("Memory_friendship");
             var text = Load<DialogueData>("LetterExamine");
             var note = Load<ClueData>("Clue_note");
@@ -42,6 +42,8 @@ public static class MemoryPickupSetup
             {
                 var old = root.GetComponent<ClueInteractable>();
                 if (old != null) Object.DestroyImmediate(old);
+                var clueObject = root.GetComponent<ClueObject>();
+                if (clueObject != null) Object.DestroyImmediate(clueObject);
                 var pickup = root.GetComponent<MemoryPickup>() ?? root.AddComponent<MemoryPickup>();
                 Set(pickup, "spriteRenderer", root.GetComponent<SpriteRenderer>());
                 Set(pickup, "memory", memory);

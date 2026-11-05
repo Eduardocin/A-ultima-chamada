@@ -1,0 +1,19 @@
+{
+  "frame": 8962,
+  "time": 34.10329,
+  "groups": 8,
+  "butterflies": 32,
+  "beforeVisibleParts": 0,
+  "unrecoveredWithAfterSpriteVisibleParts": 0,
+  "initialAuras": 3,
+  "aurasAfterClues": [
+    2,
+    1,
+    0
+  ],
+  "readyAfterTwo": false,
+  "recovered": true,
+  "afterVisibleParts": 103,
+  "gateOpen": true,
+  "playerMoved": false
+}

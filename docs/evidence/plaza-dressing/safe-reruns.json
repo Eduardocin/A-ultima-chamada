@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaDressingSetup.cs",
+      "entry": "PlazaDressingSetup.CheckSafeReruns",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 190,
+      "executeMs": 592,
+      "assemblyName": "PipelineRunScript_PlazaDressingSetup_3eda3a039d01474cb81bd99b7220e2d3",
+      "success": true,
+      "result": "PASS: rerun preserved scene bytes/GUID; dirty scene rejected"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "duration": 1.64,
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.AfterEmitsAndReturningBeforeClearsLivingDrops",
+      "Status": "Passed",
+      "Duration": 0.2830888,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.BeforeKeepsBaseArtAndPhysicsWithoutWater",
+      "Status": "Passed",
+      "Duration": 0.0143725,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.UnknownMissingOrDisabledPresentationFailsClosed",
+      "Status": "Passed",
+      "Duration": 0.1280406,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterEffectTests.WholeFountainTracksSourceDepthWithoutChangingBaseOrder",
+      "Status": "Passed",
+      "Duration": 0.0267659,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.AfterUsesLargeSplashesAndBeforeClearsThem",
+      "Status": "Passed",
+      "Duration": 0.869104,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.BaseMaterialFootprintAndLocalDepthArePreserved",
+      "Status": "Passed",
+      "Duration": 0.0952954,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.FountainWaterIntegrationTests.SavedBeforeHasCompleteIndependentBindings",
+      "Status": "Passed",
+      "Duration": 0.191109,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

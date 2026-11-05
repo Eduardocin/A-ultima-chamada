@@ -1,0 +1,8 @@
+{
+  "sprites": 116,
+  "tilemaps": 2,
+  "tilePairs": 36,
+  "decor": 1,
+  "gate": "(0, 22.15, 0)",
+  "openLeafWidth": 1.0454545
+}

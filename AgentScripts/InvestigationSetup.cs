@@ -62,6 +62,8 @@ public static class InvestigationSetup
         var controller = Object.FindAnyObjectByType<DialogueController>();
         var stateObject = GameObject.Find("InvestigationState") ?? new GameObject("InvestigationState");
         var state = stateObject.GetComponent<InvestigationState>() ?? stateObject.AddComponent<InvestigationState>();
+        var clueManager = stateObject.GetComponent<ClueManager>() ?? stateObject.AddComponent<ClueManager>();
+        Set(clueManager, "state", state);
 
         var orange = GameObject.Find("InspectableObject");
         if (orange != null) Object.DestroyImmediate(orange);
@@ -76,9 +78,9 @@ public static class InvestigationSetup
         var memory = Load<MemoryData>("Memory_friendship");
 
         var bench = Place(Prefabs + "ClueBench.prefab", new Vector2(-5.2f, 2.9f));
-        Wire(bench.GetComponent<ClueInteractable>(), note, Load<DialogueData>("BenchExamine"), state, controller);
+        Wire(bench.GetComponent<ClueObject>(), note, Load<DialogueData>("BenchExamine"), clueManager, controller);
         var photoObject = Place(Prefabs + "CluePhoto.prefab", new Vector2(2.6f, -2.2f));
-        Wire(photoObject.GetComponent<ClueInteractable>(), photo, Load<DialogueData>("PhotoExamine"), state, controller);
+        Wire(photoObject.GetComponent<ClueObject>(), photo, Load<DialogueData>("PhotoExamine"), clueManager, controller);
 
         var caio = GameObject.Find("Caio");
         var legacy = caio.GetComponent<NpcInteractable>();
@@ -93,7 +95,7 @@ public static class InvestigationSetup
         Set(npc, "readyDialogue", Load<DialogueData>("CaioReady"));
         Set(npc, "recoveredDialogue", Load<DialogueData>("CaioRecovered"));
 
-        BuildHud(state, new[] { note, photo }, memory);
+        BuildHud(state, new[] { Load<ClueData>("Clue_fragment"), note, photo }, memory);
         var dona = GameObject.Find("DonaMarta");
         if (dona != null) dona.transform.localPosition = new Vector2(-8.5f, 1.5f);
 
@@ -189,7 +191,7 @@ public static class InvestigationSetup
         var box = root.AddComponent<BoxCollider2D>();
         box.size = colliderSize;
         box.offset = colliderOffset;
-        var clue = root.AddComponent<ClueInteractable>();
+        var clue = root.AddComponent<ClueObject>();
         Set(clue, "spriteRenderer", renderer);
         if (examinedPath != null) Set(clue, "examinedSprite", AssetDatabase.LoadAssetAtPath<Sprite>(examinedPath));
         var so = new SerializedObject(clue);
@@ -207,11 +209,11 @@ public static class InvestigationSetup
         return instance;
     }
 
-    private static void Wire(ClueInteractable clue, ClueData data, DialogueData dialogue, InvestigationState state, DialogueController controller)
+    private static void Wire(ClueObject clue, ClueData data, DialogueData dialogue, ClueManager clueManager, DialogueController controller)
     {
         Set(clue, "clue", data);
         Set(clue, "examineDialogue", dialogue);
-        Set(clue, "state", state);
+        Set(clue, "clueManager", clueManager);
         Set(clue, "dialogueController", controller);
     }
 

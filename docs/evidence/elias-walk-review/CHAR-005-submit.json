@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "id: 1e0a78cb-a856-41a1-8a59-36059dd70259\njob_id: 1e0a78cb-a856-41a1-8a59-36059dd70259\naction: A complete repeating walk cycle in place facing right. Alternate left and right steps through contact and passing poses, with natural opposite arm swing. Keep the same character, asymmetric costume, steady head and body center, fixed camera and unchanged framing.\nframes: 4\nsize: 192x256px\ntransparent: True\nseed: 271037\nasset_id: 37085da6-8e83-5798-8fe0-c6e77438d220\nasset_status: pending (saved when generation completes)\ncost: 3 generations\nstatus: processing (~30-180s)\n\nhint: get_image(job_id=\"1e0a78cb-a856-41a1-8a59-36059dd70259\")"
+    }
+  ],
+  "isError": false
+}

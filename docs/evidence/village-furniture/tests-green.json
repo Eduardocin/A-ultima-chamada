@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 0.87,
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.EveryCurrentFurnitureChangesAndReturnsWithoutPhysicalChanges",
+      "Status": "Passed",
+      "Duration": 0.5997393,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.VillageFurnitureTests.SavedFurniturePairsKeepWidthSolidFootAndReferences",
+      "Status": "Passed",
+      "Duration": 0.2423881,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

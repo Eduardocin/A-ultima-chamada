@@ -1,0 +1,128 @@
+{
+  "steps": [
+    {
+      "step": "letter-fragment",
+      "clues": 0,
+      "discovered": true,
+      "recovered": false,
+      "movementLocked": true
+    },
+    {
+      "step": "clue:Clue_note",
+      "clues": 1,
+      "discovered": true,
+      "recovered": false,
+      "movementLocked": true
+    },
+    {
+      "step": "clue:Clue_photo",
+      "clues": 2,
+      "discovered": true,
+      "recovered": false,
+      "movementLocked": true
+    },
+    {
+      "step": "ambient-npc-ready-guard",
+      "prompt": "Conversar",
+      "didNotRecover": true
+    },
+    {
+      "step": "caio-reconstruction",
+      "clues": 2,
+      "discovered": true,
+      "recovered": true,
+      "movementLocked": true
+    }
+  ],
+  "treeEffects": 62,
+  "distinctPhases": 62,
+  "beforePetals": 0,
+  "gateOpen": true,
+  "hudObjectiveNorth": true,
+  "method": "Real interaction queries plus router E/Escape handlers; actor teleported between targets, not a manual physical route",
+  "observations": [
+    {
+      "frame": 30,
+      "time": 0.765729,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 128,
+      "time": 1.56776834,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 212,
+      "time": 2.26511645,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 313,
+      "time": 3.073255,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 425,
+      "time": 3.83145356,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 558,
+      "time": 4.5832386,
+      "petals": 0,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 692,
+      "time": 5.336325,
+      "petals": 11,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 829,
+      "time": 6.08939362,
+      "petals": 11,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 959,
+      "time": 6.8420825,
+      "petals": 11,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    },
+    {
+      "frame": 1084,
+      "time": 7.5947237,
+      "petals": 11,
+      "emittingTrees": 11,
+      "farEmitters": 25,
+      "farPetals": 0
+    }
+  ],
+  "beforeAndDisableCleanup": true,
+  "perEmitterMax": 6,
+  "ratePerTree": 0.22
+}

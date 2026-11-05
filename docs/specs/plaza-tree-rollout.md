@@ -1,0 +1,11 @@
+# Árvores da Praça — expansão aprovada em 2026-11-01
+
+O usuário autorizou seguir com a troca das árvores após a amostra VIDA-01..04 e publicar o PR desta branch junto com o encaminhamento do PR anterior. Esta alteração estende o efeito aprovado às árvores existentes, sem substituir o desenho ou o layout.
+
+- **ARV-01:** aplicar vento suave às árvores reconhecidas pelos pares CherryTreeBefore/AfterRestored e LDHeroTreeBefore/After da configuração atual. Manter tronco inferior fixo, apoio, sprites, posição, escala, profundidade e colisores. Não aplicar aos arbustos/vasos ou adicionar árvores.
+- **ARV-02:** fases e velocidades levemente diferentes entre árvores, evitando movimento sincronizado. Preservar intensidade da amostra: Before mais fraco e After suave.
+- **ARV-03:** pétalas rosadas somente no After e na vizinhança visível da câmera de jogo, com emissão menor por árvore (aproximadamente 0,22/s), no máximo seis por emissor. Before, desativação, referências inválidas e saída do enquadramento param/limpam partículas. Sem áudio ou novo gerenciador global.
+- **ARV-04:** preservar os 20 quadros ampliados do Elias, física/câmera/controles, cenário, narrativa e portão. Efeito local com referências serializadas; materiais novos derivados dos materiais originais quando necessário; nenhuma mudança de URP/pacotes.
+- **PR-01:** preparar os commits do trabalho autorizado acumulado nesta branch e publicar um PR para `development`, base confirmada pelo usuário. Corrigir o encaminhamento da FE-02 cujo PR #5 foi mergeado na branch `codex/s2-fe-01-memory-pickup` após essa branch já ter entrado em `development`. A V2 deve adotar carta como fragmento mais duas pistas, conforme escolha expressa do usuário. Preservar componentes legados da equipe e isolar o animador específico do Elias com seu GUID atual. Não efetuar merge de PR, fechar PRs de terceiros ou incluir configurações locais/backups/cache.
+
+Validação: uma passagem consolidada em Play para Before/After, múltiplas fases, limpeza e limite de pétalas, referências, Console e preservação de Transforms/colisores. Reutilizar a evidência anterior dos três testes de caminhada se seu código e quadros não mudarem; não repetir suítes por rotina. Documentar limites do percurso manual e de integração dos PRs.

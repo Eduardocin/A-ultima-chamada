@@ -1,0 +1,22 @@
+{
+  "recording": {
+    "status": "completed",
+    "frames": 72,
+    "fps": 12,
+    "firstFrame": 127,
+    "lastFrame": 694,
+    "elapsed": 5.922671,
+    "orthographicSize": 4.4,
+    "frameDirectory": "Logs/FountainWaterSpike/frames-large-splashes"
+  },
+  "staticLeftDifferenceBbox": null,
+  "animatedRightDifferenceBbox": [
+    167,
+    226,
+    333,
+    343
+  ],
+  "durationMs": 6000,
+  "gif": "docs\\evidence\\fountain-water-spike\\comparison-large-splashes.gif",
+  "sha256": "b999d153a16cf905572c8bf94ef42336f265e7017944339d9e4eaa309223b93e"
+}

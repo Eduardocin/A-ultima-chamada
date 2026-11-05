@@ -136,7 +136,7 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
-        public void HudAndNpcRequireFragmentEvenWhenAllCluesWereFound()
+        public void NpcAndObjectiveRequireFragmentEvenWhenAllCluesWereFound()
         {
             state.DiscoverClue(photo);
             state.DiscoverClue(note);
@@ -145,34 +145,21 @@ namespace UltimaChamada.Tests
             typeof(InvestigationNpc).GetField("state", flags).SetValue(npc, state);
             typeof(InvestigationNpc).GetField("memory", flags).SetValue(npc, friendship);
             Assert.That(npc.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.NoClues));
-            var hud = InvestigationHudView.Format(state, new[] { photo, note }, friendship);
-            Assert.That(hud, Does.Contain("não descoberta").And.Contain("procure fragmentos"));
+            Assert.That(Objective(), Is.EqualTo("Objetivo: explore a praça e procure fragmentos."));
             state.DiscoverMemory(friendship);
             Assert.That(npc.CurrentStage, Is.EqualTo(InvestigationNpc.Stage.Ready));
-            Assert.That(InvestigationHudView.Format(state, new[] { photo, note }, friendship),
-                Does.Contain("pronta para reconstruir").And.Contain("mostre as pistas ao Caio"));
+            Assert.That(Objective(), Is.EqualTo("Objetivo: descubra a quem pertence esta memória."));
         }
 
         [Test]
-        public void FragmentFeedbackNamesMemoryAndHudShowsDiscovery()
+        public void FragmentFeedbackNamesMemoryAndObjectiveAdvances()
         {
             Assert.That(NotificationView.FragmentMessage(friendship), Is.EqualTo("Fragmento encontrado: Amizade"));
             state.DiscoverMemory(friendship);
-            Assert.That(InvestigationHudView.Format(state, new[] { photo, note }, friendship),
-                Does.Contain("— descoberta").And.Contain("continue procurando pistas"));
+            Assert.That(Objective(), Is.EqualTo("Objetivo: continue procurando pistas."));
         }
 
-        [Test]
-        public void HudShowsOnlyDiscoveredTitles()
-        {
-            state.DiscoverMemory(friendship);
-            var clues = new[] { photo, note };
-            Assert.That(InvestigationHudView.Format(state, clues, friendship),
-                Does.Contain("Pistas 0/2").And.Contain("[ ] ???").And.Contain("— descoberta"));
-            state.DiscoverClue(photo);
-            Assert.That(InvestigationHudView.Format(state, clues, friendship), Does.Contain("Pistas 1/2").And.Contain("[x] photo"));
-            state.DiscoverClue(note);
-            Assert.That(InvestigationHudView.Format(state, clues, friendship), Does.Contain("pronta para reconstruir"));
-        }
+        private string Objective() => InvestigationObjective.Text(state.CountFound(friendship),
+            friendship.RequiredClues.Count, state.IsRecovered(friendship), state.IsDiscovered(friendship));
     }
 }

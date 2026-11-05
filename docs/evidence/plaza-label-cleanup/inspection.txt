@@ -1,0 +1,15 @@
+MAP-LABEL-01/02 — Editor inspection; no gameplay route or automated tests.
+Before:
+scene=Assets/Scenes/PlazaTerrainV2Prototype.unity dirty=False play=False
+Plaza/Region_Fonte central active=True text=Fonte central
+Plaza/Region_Jardim active=True text=Jardim
+Plaza/Region_Comércio (provisório) active=True text=Comércio (provisório)
+Plaza/Region_Investigação (provisório) active=True text=Investigação (provisório)
+Plaza/Region_Saída (sem transição) active=True text=Saída (sem transição)
+After:
+scene=Assets/Scenes/PlazaTerrainV2Prototype.unity dirty=False play=False
+Plaza/Region_Fonte central active=False text=Fonte central
+Plaza/Region_Jardim active=False text=Jardim
+Plaza/Region_Comércio (provisório) active=False text=Comércio (provisório)
+Plaza/Region_Investigação (provisório) active=False text=Investigação (provisório)
+Plaza/Region_Saída (sem transição) active=False text=Saída (sem transição)

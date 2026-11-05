@@ -1,0 +1,717 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "backup": "Assets/_Recovery/BeforeVillageFurniture-20261027.unity",
+  "originalDirty": false,
+  "items": [
+    {
+      "path": "Plaza/Environment/CentralBench-6_-5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-9.0,\"y\":-8.550000190734864,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2802,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/CentralBench-6_5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-9.0,\"y\":7.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -2798,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/CentralBench6_-5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":9.0,\"y\":-7.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2802,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/CentralBench6_5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":9.0,\"y\":7.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -2798,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/InvestigationBench",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-18.0,\"y\":-12.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 4802,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-27",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-27.0,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-24.7",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-24.700000762939454,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-22.4",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-22.399999618530275,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-20.1",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-20.100000381469728,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-17.8",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-17.799999237060548,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-15.5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-15.5,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-13.2",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-13.199999809265137,\"y\":19.200000762939454,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -7678,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_14",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":14.0,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_16.3",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":16.299999237060548,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_18.6",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":18.600000381469728,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_20.9",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":20.899999618530275,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_23.2",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":23.200000762939454,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_25.5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":25.5,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_27.8",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":27.799999237060548,\"y\":20.299999237060548,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -8118,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-17.4",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-18.540000915527345,\"y\":-6.409999847412109,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 3602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-15.1",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-16.31999969482422,\"y\":-6.360000133514404,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.14000000059604646},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.9500000476837159,\"y\":0.2800000011920929},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 3602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/GardenMemoryBench",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-23.09000015258789,\"y\":5.239999771118164,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7300000190734864,\"y\":0.8999999761581421},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.6200000047683716,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -2198,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/TerraceBenchA",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":23.049999237060548,\"y\":-8.90999984741211,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7300000190734864,\"y\":0.8999999761581421},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.6200000047683716,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 3602,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/TerraceBenchB",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":13.5,\"y\":-15.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7300000190734864,\"y\":0.8999999761581421},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.6200000047683716,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 6002,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall78",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-27.0,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall79",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-24.899999618530275,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall80",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-22.799999237060548,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall81",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-20.700000762939454,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall82",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-14.100000381469727,\"y\":-6.349999904632568,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall83",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-12.0,\"y\":-6.300000190734863,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall83 (1)",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-9.739999771118164,\"y\":-6.199999809265137,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall84",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":12.0,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall85",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":14.100000381469727,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall86",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":22.799999237060548,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall87",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":24.899999618530275,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall88",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":27.0,\"y\":-6.5,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.0799999237060549,\"y\":0.7400000095367432},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 2602,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall3",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":12.0,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall4",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":14.100000381469727,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall5",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":16.200000762939454,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall6",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":23.799999237060548,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall7",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":25.899999618530275,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall8",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":28.0,\"y\":3.0999999046325685,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.15000000596046449},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"newSize\":{\"x\":2.082352876663208,\"y\":0.7411764860153198},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.30000001192092898},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1238,
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench9",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":14.5,\"y\":5.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.3499999940395355},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.699999988079071},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1998,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench10",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":25.5,\"y\":5.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.3499999940395355},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.699999988079071},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": -1998,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench11",
+      "transform": "{\"Transform\":{\"serializedVersion\":\"2\",\"m_LocalRotation\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":1.0},\"m_LocalPosition\":{\"x\":-24.5,\"y\":-15.0,\"z\":0.0},\"m_LocalScale\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_ConstrainProportionsScale\":false,\"m_LocalEulerAnglesHint\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}",
+      "materials": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+      ],
+      "colliders": [
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.3499999940395355},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.699999988079071},\"m_EdgeRadius\":0.0}}"
+      ],
+      "depth": [
+        "{\"MonoBehaviour\":{\"m_Enabled\":true,\"m_EditorHideFlags\":0,\"m_Name\":\"\",\"m_EditorClassIdentifier\":\"UltimaChamada.Runtime::UltimaChamada.World.WorldDepthOrder\",\"feetAnchor\":{\"instanceID\":0},\"targetRenderer\":{\"instanceID\":0},\"tiePriority\":2}}"
+      ],
+      "sortingLayer": 0,
+      "order": 6002,
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    }
+  ]
+}

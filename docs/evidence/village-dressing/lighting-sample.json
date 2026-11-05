@@ -1,0 +1,20 @@
+{
+  "width": 1280,
+  "height": 720,
+  "frame": 38501,
+  "mode": "two",
+  "centers": [
+    {
+      "x": 347.68,
+      "y": 578.5374,
+      "radiusPixels": 153.6
+    },
+    {
+      "x": 942.88,
+      "y": 578.5374,
+      "radiusPixels": 153.6
+    }
+  ],
+  "localLightCount": 14,
+  "ambientIntensity": 1
+}

@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "frames": 72,
+  "fps": 12,
+  "firstFrame": 2785,
+  "lastFrame": 3245,
+  "elapsed": 5.91925049,
+  "orthographicSize": 7.5,
+  "frameDirectory": "Logs/FountainWater/frames-context",
+  "particleCounts": [
+    2,
+    2,
+    2
+  ],
+  "sourceOrder": 2,
+  "groupOrder": 2,
+  "errors": []
+}

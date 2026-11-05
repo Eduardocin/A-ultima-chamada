@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "duration": 0.46,
+  "summary": {
+    "total": 3,
+    "passed": 0,
+    "failed": 3,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.ApprovedRoutesRemainPavedAndTwoUnitsWide",
+      "Status": "Failed",
+      "Duration": 0.2718888,
+      "Message": "  FULL-01: full expansion marker absent\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.Ground () [0x00000] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:36\r\nat UltimaChamada.Tests.AuroraTerrainV2IntegrationTests+<ApprovedRoutesRemainPavedAndTwoUnitsWide>d__8.MoveNext () [0x00021] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:71\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.FullMapHasSevenConnectedBedsAndPavedFountain",
+      "Status": "Failed",
+      "Duration": 0.0702556,
+      "Message": "  FULL-01: full expansion marker absent\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.Ground () [0x00000] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:36\r\nat UltimaChamada.Tests.AuroraTerrainV2IntegrationTests+<FullMapHasSevenConnectedBedsAndPavedFountain>d__7.MoveNext () [0x00021] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:42\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.OnlyApprovedShrubsAndProtectedPlayerReferencesRemain",
+      "Status": "Failed",
+      "Duration": 0.0692595,
+      "Message": "  FULL-01: full expansion marker absent\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.AuroraTerrainV2IntegrationTests.Ground () [0x00000] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:36\r\nat UltimaChamada.Tests.AuroraTerrainV2IntegrationTests+<OnlyApprovedShrubsAndProtectedPlayerReferencesRemain>d__9.MoveNext () [0x00021] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2IntegrationTests.cs:90\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

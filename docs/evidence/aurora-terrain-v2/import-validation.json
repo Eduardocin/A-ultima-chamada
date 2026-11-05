@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "sprites": 146,
+  "tiles": 128,
+  "vegetationSprites": 18,
+  "ppu": 64,
+  "sourcePixelsUnchanged": true,
+  "pairedPivotsEqual": true
+}

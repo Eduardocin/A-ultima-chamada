@@ -23,3 +23,7 @@ Renomear ClueInteractable inteiro afetaria pistas comuns. Manter carta apenas co
 Substitui a escolha da terceira pista na ADR-004 e acrescenta pré-requisito aos critérios S03-REQ/REC. A equipe deve revisar esse contrato com o eixo Sistemas antes da integração por Marcos; não há push ou merge implícitos. Os cinco estados completos do PDF e os demais gerenciadores permanecem fora desta task. PDF não precisa de correção conceitual; um adendo técnico pode registrar APIs, propriedade dos arquivos e aceite após revisão da equipe.
 
 Requisitos: S2-FE-01-A a F; S02-CLUE/HUD, S03-REQ/REC/NPC, S04-FRAG/OBJ/FEED/LOOP. Evidências novas em `docs/sprints/sprint-02-fe-01-progress.md`; relatórios históricos não são reescritos.
+
+## Ajuste aprovado para a Praça — 2026-11-01
+
+O usuário escolheu seguir os documentos corretos da Sprint 2: Carta rasgada (`fragment`), Bilhete no banco (`note`) e Fotografia da fonte (`photo`) são as três pistas exigidas para Amizade. Nas cenas da Praça, `MemoryPickup` mantém a descoberta da memória e, quando configurado com `ClueData`/`ClueManager`, também registra `fragment`. Assim, os componentes e as cenas antigas sem essa configuração preservam o contrato original. Na V2, a saída e a fala adaptada de Caio apontam ao portão norte, preservando a decisão do usuário; `PracaTeste` conserva sua saída sul. O desbloqueio permanece ligado a `MemoryRecovered`.

@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 0.32,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.PlazaNarrativeFoundationTests.DialogueSessionLocksPlayerAndCancellationReleasesControls",
+      "Status": "Failed",
+      "Duration": 0.0188845,
+      "Message": "  NAR-03: dialogue module is not integrated\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.PlazaNarrativeFoundationTests.DialogueSessionLocksPlayerAndCancellationReleasesControls () [0x00026] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\EditMode\\PlazaNarrativeFoundationTests.cs:19\r\n"
+    }
+  ]
+}

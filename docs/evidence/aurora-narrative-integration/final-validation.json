@@ -1,0 +1,19 @@
+{
+  "missingScripts": 0,
+  "changedOriginalTransforms": [],
+  "responsiveUiLayoutChanges": [
+    "Plaza/UI",
+    "Plaza/UI/Instructions"
+  ],
+  "changedOriginalTileCells": 0,
+  "changedProtectedFiles": [],
+  "missingReferences": [],
+  "clueCount": 3,
+  "requiredClues": [
+    "fragment",
+    "note",
+    "photo"
+  ],
+  "sceneDirty": false,
+  "gatePosition": "(0, 22.15, 0)"
+}

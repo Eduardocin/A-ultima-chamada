@@ -1,0 +1,39 @@
+{
+  "scope": "Approved and integrated in current V2",
+  "bench": {
+    "preview": "BenchAfter-trial.png",
+    "agentReview": "clean isolated warm wood bench; no leaf clutter; transparent background; feet need explicit alignment during import",
+    "size": [
+      216,
+      112
+    ],
+    "humanApproval": "Sim aceito"
+  },
+  "wall": {
+    "preview": "WallAfter-trial.png",
+    "agentReview": "isolated clean warm stone segment; alpha preserved; alignment/import and contextual acceptance pending",
+    "size": [
+      180,
+      64
+    ],
+    "humanApproval": "Sim aceito"
+  },
+  "preservation": {
+    "sceneDirtyAtAudit": false,
+    "playModeAtAudit": false,
+    "transformsChanged": false,
+    "assetsChanged": false,
+    "newAfterAssetsAdded": true
+  },
+  "previousTourFailure": {
+    "message": "Live route blocked at 5 (-21.96, 9.96)",
+    "verifiedBaselineTree": "GardenTree-23_12 is currently at (-21,11); historical route approaches this footprint",
+    "decision": "Preserve user tree position; no old-layout restoration or claim of complete tour"
+  },
+  "pixellab": {
+    "totalObjectDebit": 3,
+    "remainingForObjects": 17,
+    "reservedCharacter": 20,
+    "balance": 37
+  }
+}

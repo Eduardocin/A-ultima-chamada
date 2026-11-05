@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editmode",
+      "filter": "PlazaNarrativeFoundationTests"
+    },
+    "result": {
+      "Summary": {
+        "Total": 1,
+        "Passed": 1,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.PlazaNarrativeFoundationTests.DialogueSessionLocksPlayerAndCancellationReleasesControls",
+          "Status": "Passed",
+          "Duration": 0.0449063,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 5.26,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: PlazaNarrativeFoundationTests",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
+

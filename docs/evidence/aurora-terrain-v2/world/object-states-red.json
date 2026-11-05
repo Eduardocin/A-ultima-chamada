@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "duration": 0.8,
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.AuroraTerrainV2VisualTests.RestorationChangesFountainAndEveryTree",
+      "Status": "Failed",
+      "Duration": 0.7465516,
+      "Message": "  Restoration kept the Before sprite: CentralFountain\r\n  Expected: not same as <LDFountainBefore (UnityEngine.Sprite)>\r\n  But was:  <LDFountainBefore (UnityEngine.Sprite)>\r\n",
+      "StackTrace": "at UltimaChamada.Tests.AuroraTerrainV2VisualTests+<RestorationChangesFountainAndEveryTree>d__17.MoveNext () [0x00160] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\AuroraTerrainV2VisualTests.cs:97\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

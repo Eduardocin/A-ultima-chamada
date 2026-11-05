@@ -1,0 +1,18 @@
+friendship.requiredClues=fragment,note,photo
+friendship.reconstructedText=Uma praça e um sino. Dois amigos se encontravam ao pôr do sol, e um sempre chegava atrasado.
+clue=fragment title=Carta rasgada fragment=Uma praça e um sino
+clue=note title=Bilhete no banco fragment=um encontro ao pôr do sol
+clue=photo title=Fotografia da fonte fragment=dois rapazes rindo
+idle.frames=Caio_Idle_0,Caio_Idle_1,Caio_Idle_2,Caio_Idle_3
+idle.ppu=360 frameSize=(543.00, 724.00)
+scene=Assets/Scenes/PracaTeste.unity
+  pickup.clue=fragment manager=InvestigationState
+  hud.clues=3
+  caio.position=(-5.00, -0.50, 0.00) visualScale=(1.00, 1.00, 1.00) idleFrames=4 sprite=Caio_Idle_0
+  gate.position=(1.10, -6.20, 0.00) open=False
+scene=Assets/Scenes/PlazaTerrainV2Prototype.unity
+  pickup.clue=fragment manager=Narrative
+  hud.clues=3
+  caio.position=(-20.69, 4.14, 0.00) visualScale=(1.00, 1.00, 1.00) idleFrames=4 sprite=Caio_Idle_0
+  gate.position=(0.00, -22.15, 0.00) open=False
+  southColliders=size=(31.00, 1.00),offset=(-16.50, 0.00);size=(31.00, 1.00),offset=(16.50, 0.00)

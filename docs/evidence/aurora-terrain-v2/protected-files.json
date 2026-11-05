@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Assets/Scenes/PlazaExplorationPrototype.unity",
+    "unchanged": true
+  },
+  {
+    "path": "Assets/Scenes/PlazaExplorationPrototype.unity.meta",
+    "unchanged": true
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "unchanged": true
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "unchanged": true
+  },
+  {
+    "path": "Packages/manifest.json",
+    "unchanged": true
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "unchanged": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "file": "AgentScripts/PlazaLevelDesignValidation.cs",
+      "entry": "PlazaLevelDesignValidation.ValidateBlockout",
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 82,
+      "executeMs": 9,
+      "assemblyName": "PipelineRunScript_PlazaLevelDesignValidation_b0ba5d2f22f74dcab16cbb8542c03c44",
+      "success": true,
+      "result": "PASS: saved blockout has distinct surfaces, unit transforms and protected gameplay references"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

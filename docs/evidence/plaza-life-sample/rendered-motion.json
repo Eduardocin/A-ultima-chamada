@@ -1,0 +1,22 @@
+{
+  "comparedCaptureFrames": [
+    8,
+    36
+  ],
+  "threshold": 5,
+  "canopyRoi": [
+    330,
+    160,
+    480,
+    240
+  ],
+  "canopyChangedPixels": 5218,
+  "lowerTrunkRoi": [
+    402,
+    251,
+    418,
+    264
+  ],
+  "lowerTrunkChangedPixels": 0,
+  "source": "Real temporary-camera Play renders at 640x480; pixel comparison before GIF quantization"
+}

@@ -1,0 +1,450 @@
+{
+  "regions": [
+    {
+      "id": "Fonte central",
+      "position": {
+        "x": 0,
+        "y": "-5.5"
+      }
+    },
+    {
+      "id": "Jardim",
+      "position": {
+        "x": "-20",
+        "y": 15
+      }
+    },
+    {
+      "id": "Comércio (provisório)",
+      "position": {
+        "x": 20,
+        "y": 12
+      }
+    },
+    {
+      "id": "Investigação (provisório)",
+      "position": {
+        "x": "-18",
+        "y": "-10"
+      }
+    },
+    {
+      "id": "Saída (sem transição)",
+      "position": {
+        "x": 0,
+        "y": 22
+      }
+    }
+  ],
+  "props": [
+    {
+      "size": {
+        "x": 2.85,
+        "y": 1.1
+      },
+      "id": "CentralFountain",
+      "kind": "fountain",
+      "offset": {
+        "x": 0,
+        "y": 0.55
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "size": {
+        "x": 1.62,
+        "y": 0.4
+      },
+      "id": "CentralBench-6_-5",
+      "kind": "bench",
+      "offset": {
+        "x": 0,
+        "y": 0.2
+      },
+      "position": {
+        "x": -6,
+        "y": -5
+      }
+    },
+    {
+      "size": {
+        "x": 1.62,
+        "y": 0.4
+      },
+      "id": "CentralBench-6_5",
+      "kind": "bench",
+      "offset": {
+        "x": 0,
+        "y": 0.2
+      },
+      "position": {
+        "x": -6,
+        "y": 5
+      }
+    },
+    {
+      "size": {
+        "x": 1.62,
+        "y": 0.4
+      },
+      "id": "CentralBench6_-5",
+      "kind": "bench",
+      "offset": {
+        "x": 0,
+        "y": 0.2
+      },
+      "position": {
+        "x": 6,
+        "y": -5
+      }
+    },
+    {
+      "size": {
+        "x": 1.62,
+        "y": 0.4
+      },
+      "id": "CentralBench6_5",
+      "kind": "bench",
+      "offset": {
+        "x": 0,
+        "y": 0.2
+      },
+      "position": {
+        "x": 6,
+        "y": 5
+      }
+    },
+    {
+      "size": {
+        "x": 1.45,
+        "y": 0.65
+      },
+      "id": "GardenTree-23_12",
+      "kind": "tree",
+      "offset": {
+        "x": 0,
+        "y": 0.35
+      },
+      "position": {
+        "x": -23,
+        "y": 12
+      }
+    },
+    {
+      "size": {
+        "x": 1.45,
+        "y": 0.65
+      },
+      "id": "GardenTree-17_12",
+      "kind": "tree",
+      "offset": {
+        "x": 0,
+        "y": 0.35
+      },
+      "position": {
+        "x": -17,
+        "y": 12
+      }
+    },
+    {
+      "size": {
+        "x": 1.45,
+        "y": 0.65
+      },
+      "id": "GardenTree-23_6",
+      "kind": "tree",
+      "offset": {
+        "x": 0,
+        "y": 0.35
+      },
+      "position": {
+        "x": -23,
+        "y": 6
+      }
+    },
+    {
+      "size": {
+        "x": 1.62,
+        "y": 0.4
+      },
+      "id": "InvestigationBench",
+      "kind": "bench",
+      "offset": {
+        "x": 0,
+        "y": 0.2
+      },
+      "position": {
+        "x": "-18",
+        "y": "-12"
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp-3_-17",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": -3,
+        "y": -15
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp-3_-10",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": -3,
+        "y": -10
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp-3_9",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": -3,
+        "y": 9
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp-3_16",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": -3,
+        "y": 16
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp-3_20",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": -3,
+        "y": 20
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp3_-17",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": 3,
+        "y": -15
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp3_-10",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": 3,
+        "y": -10
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp3_9",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": 3,
+        "y": 9
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp3_16",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": 3,
+        "y": 16
+      }
+    },
+    {
+      "size": {
+        "x": 0.28,
+        "y": 0.28
+      },
+      "id": "Lamp3_20",
+      "kind": "lamp",
+      "offset": {
+        "x": 0,
+        "y": 0.1
+      },
+      "position": {
+        "x": 3,
+        "y": 20
+      }
+    }
+  ],
+  "width": 64,
+  "spawn": {
+    "x": 0,
+    "y": "-18"
+  },
+  "routes": [
+    {
+      "id": "Fonte",
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": 0,
+          "y": "-4"
+        }
+      ]
+    },
+    {
+      "id": "Saida",
+      "points": [
+        {
+          "x": 0,
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "id": "Jardim",
+      "points": [
+        {
+          "x": "-4",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Comercio",
+      "points": [
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Investigacao",
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-15"
+        }
+      ]
+    }
+  ],
+  "height": 48
+}

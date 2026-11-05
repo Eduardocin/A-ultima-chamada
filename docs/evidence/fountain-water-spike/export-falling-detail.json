@@ -1,0 +1,22 @@
+{
+  "recording": {
+    "status": "completed",
+    "frames": 72,
+    "fps": 12,
+    "firstFrame": 2029,
+    "lastFrame": 2574,
+    "elapsed": 5.921135,
+    "orthographicSize": 4.4,
+    "frameDirectory": "Logs/FountainWaterSpike/frames-falling-detail"
+  },
+  "staticLeftDifferenceBbox": null,
+  "animatedRightDifferenceBbox": [
+    167,
+    226,
+    333,
+    343
+  ],
+  "durationMs": 6000,
+  "gif": "docs\\evidence\\fountain-water-spike\\comparison-falling-detail.gif",
+  "sha256": "d1e75fe0725028f9dc0ec0a3aa70e7cd38b8cfe667d5f84926f41665313ddc18"
+}

@@ -9,8 +9,9 @@ namespace UltimaChamada.Investigation
         [SerializeField] private ClueData[] clues = System.Array.Empty<ClueData>();
         [SerializeField] private MemoryData memory;
         [SerializeField] private TMPro.TMP_Text label;
+        [SerializeField] private string recoveredObjective;
 
-        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory)
+        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory, string recoveredObjective = null)
         {
             var text = new StringBuilder();
             var found = 0;
@@ -24,10 +25,24 @@ namespace UltimaChamada.Investigation
                     : !state.IsDiscovered(memory) ? "não descoberta"
                     : state.CanReconstruct(memory) ? "pronta para reconstruir" : "descoberta";
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
-                text.Append("\n\n").Append(InvestigationObjective.Text(
-                    state.CountFound(memory), memory.RequiredClues.Count, state.IsRecovered(memory), state.IsDiscovered(memory)));
+                var objective = state.IsRecovered(memory) && !string.IsNullOrWhiteSpace(recoveredObjective)
+                    ? recoveredObjective
+                    : HudObjective(state.CountFound(memory), memory.RequiredClues.Count,
+                        state.IsRecovered(memory), state.IsDiscovered(memory));
+                text.Append("\n\n").Append(objective);
             }
             return text.ToString();
+        }
+
+        // Preserve the PR 8 checklist copy; ObjectiveView keeps the UI01 wording independently.
+        private static string HudObjective(int found, int required, bool recovered, bool discovered)
+        {
+            if (discovered && !recovered)
+            {
+                if (found >= required) return "Objetivo: mostre as pistas ao Caio.";
+                if (found > 0) return $"Objetivo: continue procurando pistas ({found}/{required}).";
+            }
+            return InvestigationObjective.Text(found, required, recovered, discovered);
         }
 
         private void OnEnable()
@@ -43,7 +58,7 @@ namespace UltimaChamada.Investigation
 
         private void Refresh()
         {
-            if (state != null && label != null) label.text = Format(state, clues, memory);
+            if (state != null && label != null) label.text = Format(state, clues, memory, recoveredObjective);
         }
     }
 }

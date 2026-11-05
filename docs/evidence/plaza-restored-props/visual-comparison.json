@@ -1,0 +1,12 @@
+[
+  {
+    "state": "Before",
+    "instances": 8,
+    "wrongState": []
+  },
+  {
+    "state": "After",
+    "instances": 8,
+    "wrongState": []
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaExplorationSetup.cs",
+      "entry": "PlazaExplorationSetup.ValidatePrototype",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 223,
+      "executeMs": 8,
+      "assemblyName": "PipelineRunScript_PlazaExplorationSetup_b20b999927184b31bed31e5bf2ccfe98",
+      "success": true,
+      "result": "PASS: 3072 cells (64x48), player prefab at speed5, orthographic7.5, 2D footprints, valid references. Visual and circulation checks required."
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

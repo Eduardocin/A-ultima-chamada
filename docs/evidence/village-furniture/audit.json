@@ -1,0 +1,337 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "playing": false,
+  "dirty": false,
+  "fountain": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+  "items": [
+    {
+      "path": "Plaza/Environment/CentralBench-6_-5",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(-9, -8.55, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/CentralBench-6_5",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(-9, 7, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/CentralBench6_-5",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(9, -7, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/CentralBench6_5",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(9, 7, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/InvestigationBench",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(-18, -12, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-27",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-27, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-24.7",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-24.7, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-22.4",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-22.4, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-20.1",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-20.1, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-17.8",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-17.8, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-15.5",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-15.5, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-13.2",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-13.2, 19.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_14",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(14, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_16.3",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(16.3, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_18.6",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(18.6, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_20.9",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(20.9, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_23.2",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(23.2, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_25.5",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(25.5, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_27.8",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(27.8, 20.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-17.4",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-18.54, -6.41, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-15.1",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-16.32, -6.36, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-2.1",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": "(-2.1, 22.15, 0)",
+      "size": "(2.17333341, 1.06666672, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Dressing/Exit/Fence_2.1",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": "(2.1, 22.15, 0)",
+      "size": "(2.17333341, 1.06666672, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/GardenMemoryBench",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(-23.09, 5.24, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/TerraceBenchA",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(23.05, -8.91, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/TerraceBenchB",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(13.5, -15, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall78",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-27, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall79",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-24.9, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall80",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-22.8, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall81",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-20.7, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall82",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-14.1, -6.35, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall83",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-12, -6.3, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall83 (1)",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(-9.74, -6.2, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall84",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(12, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall85",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(14.1, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall86",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(22.8, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall87",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(24.9, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall88",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(27, -6.5, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall3",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(12, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall4",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(14.1, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall5",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(16.2, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall6",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(23.8, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall7",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(25.9, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall8",
+      "sprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": "(28, 3.1, 0)",
+      "size": "(2.08235288, 0.7411765, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench9",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(14.5, 5, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench10",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(25.5, 5, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtBench11",
+      "sprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": "(-24.5, -15, 0)",
+      "size": "(1.728, 0.896, 0.2)",
+      "villageBinding": false
+    }
+  ]
+}

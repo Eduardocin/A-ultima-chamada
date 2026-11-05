@@ -1,0 +1,497 @@
+[
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-28_5",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-28_7.4",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-28_9.8",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-28_12.2",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-28_14.6",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-12_5",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-12_7.4",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-12_9.8",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-12_12.2",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/Shrub_-12_14.6",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/SouthHedge_-27",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/SouthHedge_-24.5",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/SouthHedge_-22",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/SouthHedge_-17",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Garden/SouthHedge_-14.5",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Dressing/Investigation/EastHedge",
+    "sprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub45",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub46",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub47",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub49",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub50",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub51",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub53",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub54",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub55",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub57",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub58",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub59",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub61",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub62",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub63",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub65",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub66",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/BedShrub67",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge68",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge69",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge70",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge71",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge72",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge73",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge74",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge75",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge76",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/SouthBedHedge77",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub3",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub4",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub5",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub6",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub7",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub8",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub9",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub10",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub14",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub15",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub16",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub17",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub18",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub19",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub20",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub21",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub25",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub26",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub27",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub28",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub29",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub30",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub31",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub32",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub36",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub37",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub38",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub39",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub40",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub41",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub42",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/IslandShrub43",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge44",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge45",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge46",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge47",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge48",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge49",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge50",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenHedge51",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge52",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge53",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge54",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge55",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge56",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge57",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/GardenSideHedge58",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/FountainBedShrub59",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/FountainBedShrub60",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/FountainBedShrub61",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/FountainBedShrub62",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/FountainBedShrub63",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/InvestigationHedge16",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/InvestigationHedge17",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  },
+  {
+    "object": "Plaza/Environment/Landscape/InvestigationHedge18",
+    "sprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+    "colliders": 1
+  }
+]

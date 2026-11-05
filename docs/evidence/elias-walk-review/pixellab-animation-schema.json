@@ -1,0 +1,144 @@
+{
+  "name": "animate_image_pixminimax",
+  "description": "Animate with text (PixMiniMax): animate any image from a motion description.\n\nWorks on a loose sprite \u2014 unlike animate_character / animate_object, which\nneed an id of something PixelLab generated. Same inputs as animate_image;\nframe counts are multiples of four, capped by the frame's longer side (see Limits).\n\nget_image returns frame_count + 1 images: index 0 is your input frame\nunchanged, then the generated ones. Play them in order.\n\nExamples:\n- animate_image_pixminimax(first_frame_url=<png>, description=\"walking forward\", frame_count=8)\n- pin the ending: animate_image_pixminimax(first_frame_base64=<open>,\n    last_frame_base64=<closed>, description=\"chest lid closing\", frame_count=4)\n- short prompt, expanded for you: animate_image_pixminimax(first_frame_url=<png>,\n    description=\"shooting a bow\", direction=\"south\", enhance_prompt=True)\n\nCaption fields (subject_description, initial_pose, view, direction) left out\nare read off the image by an AI model, which can decline some requests; the\njob then fails asking you to send them yourself.\n\nBeta, every plan.\nLimits: frame max 256x256; 4 to 40 frames in multiples of 4 at any size.\n\nCost: priced by generation time, which follows the UPSCALED canvas the model\nworks on \u2014 x4 up to 64px, x2 up to 128px, x1 above (longer side). So 64, 128\nand 256 all price identically, and each is the MOST expensive size in its\nneighbourhood. At 64/128/256: 4-8 frames = 1 generation, 12-16 = 2, 20-24 = 3,\n28 = 4, 32-36 = 5, 40 = 6.\nFour pixels over the step is ~3x cheaper on a long clip: 40 frames costs 6 at\n128x128 and 2 at 132x132 (likewise 64x64 -> 68x68). Splitting helps too \u2014 four\n8-frame calls cost 4 where one 32-frame call costs 5.\nGeneration time: ~1-6 minutes (async). Poll with get_image(job_id).\n\nPowered by MiniMax H3.",
+  "inputSchema": {
+    "additionalProperties": false,
+    "properties": {
+      "description": {
+        "description": "The motion (e.g. 'walking forward', 'flame flickering', 'chest opening'). Describe movement, not appearance.",
+        "maxLength": 1000,
+        "type": "string"
+      },
+      "frame_count": {
+        "default": 8,
+        "description": "Frames to generate, a multiple of 4 from 4 to 40 at any size up to 256x256. 4 for idle loops, 8 for walk/run, 16+ for complex actions.",
+        "type": "integer"
+      },
+      "first_frame_base64": {
+        "default": null,
+        "description": "Base64 PNG to animate \u2014 the first frame. Max 256x256. PREFER first_frame_url; MCP clients routinely truncate large inline base64.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "first_frame_url": {
+        "default": null,
+        "description": "Alternative to first_frame_base64: an https (or data:) URL to the first frame PNG. PREFER THIS. Give one, not both.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "last_frame_base64": {
+        "default": null,
+        "description": "Optional final frame, same size as the first, to pin where the motion ends.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "last_frame_url": {
+        "default": null,
+        "description": "Alternative to last_frame_base64: an https (or data:) URL to the final frame PNG. Give one, not both.",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "no_background": {
+        "default": true,
+        "description": "True (default) returns the frames on transparency; an opaque input is cut out of its first frame before animating. False keeps an opaque backdrop.",
+        "type": "boolean"
+      },
+      "seed": {
+        "default": null,
+        "description": "Seed for reproducible generation.",
+        "minimum": 0,
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "enhance_prompt": {
+        "default": false,
+        "description": "True rewrites a short description ('shooting a bow') as PixMiniMax's action caption before generating (+0.05 generations); the rewritten text is returned.",
+        "type": "boolean"
+      },
+      "direction": {
+        "default": null,
+        "description": "Facing of the sprite (south = towards the camera), the model's facing caption field. Omit to have it read from the image.",
+        "enum": [
+          "south",
+          "north",
+          "east",
+          "west",
+          "south-east",
+          "south-west",
+          "north-east",
+          "north-west"
+        ],
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "view": {
+        "default": null,
+        "description": "Camera view of the sprite, the model's view caption field. Omit to have it read from the image.",
+        "enum": [
+          "low top-down",
+          "high top-down",
+          "side"
+        ],
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "subject_description": {
+        "default": null,
+        "description": "What the first frame shows, one noun phrase (e.g. 'a knight in silver plate armour'). Omit to have it read from the image.",
+        "maxLength": 300,
+        "minLength": 1,
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "initial_pose": {
+        "default": null,
+        "description": "The pose the first frame is in (e.g. 'standing upright with the sword lowered'). Omit to have it read from the image.",
+        "maxLength": 300,
+        "minLength": 1,
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "project_id": {
+        "default": null,
+        "description": "Internal Game Builder project context; the finished image is linked after generation.",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "description"
+    ],
+    "type": "object"
+  },
+  "annotations": {
+    "readOnlyHint": false,
+    "destructiveHint": false,
+    "idempotentHint": false,
+    "openWorldHint": false
+  },
+  "_meta": {
+    "fastmcp": {
+      "tags": []
+    }
+  }
+}
