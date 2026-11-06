@@ -1,6 +1,6 @@
 """UI02-SFX / UI03: synthesizes the provisional sounds and music (no external assets, no license).
 
-Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py
+Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe]
 Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/{SFX,Music,Ambience}/. Final audio replaces these in Sprint 6.
 Deterministic (fixed seeds), so rerunning produces identical files.
 """
@@ -169,7 +169,7 @@ def add_note(buffer, start, duration, freq, volume, attack, release, partials):
         else:
             env = math.exp(-5.0 * (t - duration) / release)
         value = sum(a * math.sin(2 * math.pi * freq * r * t) for r, a in partials)
-        buffer[(begin + i) % LOOP] += volume * env * value
+        buffer[(begin + i) % len(buffer)] += volume * env * value
 
 
 def music_layers():
@@ -211,7 +211,85 @@ def wind():
     return [0.5 * v / peak for v in out]
 
 
+# UI05-MUSIC (S4-MA-02): the Cafeteria. A quiet room ("A casa anda quieta"), the same room with a record
+# crackling, and the gramophone tune Dona Marta never finishes ("sobe, sobe... e some"), here with its ending.
+CAFE_LOOP = int(RATE * 12)
+
+
+def cafe_room():
+    """Quiet interior: soft fridge-like hum plus a wall clock ticking once a second (12 s loop)."""
+    rng = random.Random(21)
+    out = [0.0] * CAFE_LOOP
+    for i in range(CAFE_LOOP):
+        t = i / RATE
+        out[i] = 0.025 * math.sin(2 * math.pi * 58 * t) + 0.012 * math.sin(2 * math.pi * 116 * t)
+    hiss = lowpass([rng.uniform(-1, 1) for _ in range(CAFE_LOOP)], 500)
+    for i in range(CAFE_LOOP):
+        out[i] += 0.05 * hiss[i]
+    for second in range(12):
+        tick = tone([2100.0, 3400.0], 0.05, volume=0.12 if second % 2 == 0 else 0.09, attack=0.001, decay=90.0)
+        start = second * RATE
+        for j, v in enumerate(tick):
+            out[(start + j) % CAFE_LOOP] += v
+    return out
+
+
+def crackle(seed, count, rate_per_second):
+    """Record surface: faint hiss and sparse clicks."""
+    rng = random.Random(seed)
+    out = [0.012 * v for v in lowpass([rng.uniform(-1, 1) for _ in range(count)], 2500)]
+    for _ in range(int(count / RATE * rate_per_second)):
+        start, size = rng.randrange(count), rng.uniform(0.05, 0.2)
+        for j in range(int(RATE * 0.002)):
+            out[(start + j) % count] += size * (1 - j / (RATE * 0.002)) * rng.choice((-1, 1))
+    return out
+
+
+def gramophone():
+    """Waltz in C at 96 BPM, 8 bars of 3/4 (15 s), band-limited like an old record, over crackle."""
+    beat = 60.0 / 96
+    bar = 3 * beat
+    buffer = [0.0] * int(RATE * bar * 8)
+    c4, d4, e4, f4, g4, a4, b4 = 261.63, 293.66, 329.63, 349.23, 392.00, 440.00, 493.88
+    c5, d5, e5 = 523.25, 587.33, 659.25
+    # Rises, rises... and this time resolves on the last bar.
+    melody = [[c4, e4, g4], [a4, g4, e4], [f4, a4, c5], [b4, g4, None],
+              [c4, e4, g4], [a4, c5, e5], [d5, b4, g4], [c5, None, None]]
+    chords = [(130.81, [c4, e4, g4]), (174.61, [f4, a4, c5]), (174.61, [f4, a4, c5]), (196.00, [g4, b4, d5]),
+              (130.81, [c4, e4, g4]), (174.61, [f4, a4, c5]), (196.00, [g4, b4, d5]), (130.81, [c4, e4, g4])]
+    voice = [(1.0, 1.0), (2.0, 0.35), (3.0, 0.15)]
+    pad = [(1.0, 1.0), (2.0, 0.12)]
+    for index, (notes, (root, chord)) in enumerate(zip(melody, chords)):
+        start = index * bar
+        for step, note in enumerate(notes):
+            if note is not None:
+                length = beat * (3 if index == 7 else 0.9)
+                add_note(buffer, start + step * beat, length, note, 0.16, 0.02, 0.6, voice)
+        add_note(buffer, start, beat * 0.8, root / 2, 0.14, 0.01, 0.3, pad)
+        for step in (1, 2):
+            for note in chord:
+                add_note(buffer, start + step * beat, beat * 0.5, note / 2, 0.035, 0.01, 0.2, pad)
+    highpassed = [x - y for x, y in zip(buffer, lowpass(buffer, 280))]
+    record = lowpass(highpassed, 3200)
+    surface = crackle(31, len(record), 6)
+    mixed = [r + c for r, c in zip(record, surface)]
+    peak = max(abs(v) for v in mixed)
+    return [0.8 * v / peak for v in mixed]
+
+
+def write_cafe():
+    room = cafe_room()
+    write("AMB_cafe.wav", room, AMBIENCE)
+    # Same room sample for sample, plus the crackle of a record, so it crossfades in place.
+    write("AMB_cafe_recovered.wav", [r + c for r, c in zip(room, crackle(41, CAFE_LOOP, 4))], AMBIENCE)
+    write("MUS_cafe_gramophone.wav", gramophone(), MUSIC)
+
+
 if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["cafe"]:  # UI05: only the Cafeteria files, leaving the plaza ones untouched
+        write_cafe()
+        sys.exit(0)
     os.makedirs(OUT, exist_ok=True)
     # Clue: short bright two-note chime (E6 -> B6).
     write("SFX_clue.wav", sequence([([1318.5, 2637.0], 0.12), ([1975.5, 3951.1], 0.35)]))
@@ -241,3 +319,4 @@ if __name__ == "__main__":
     # ambience is the same wind, sample for sample, plus the fountain, so it crossfades in place.
     write("AMB_plaza_recovered.wav", [w + f for w, f in zip(wind(), fountain())], AMBIENCE)
     write("SFX_bell_toll.wav", bell_toll())
+    write_cafe()
