@@ -17,7 +17,8 @@ using UnityEngine.Video;
 using Object = UnityEngine.Object;
 
 // Editor authoring only (UI04): the plaza audio and pause of UI03 for any plaza scene, plus the main flow
-// (title, videos, fade, exit) for the V2 plaza. Idempotent: it deletes and recreates the objects it owns.
+// (title, videos, fade, exit) for the V2 plaza. UI05-SETUP: the same wiring for Eduardo's Cafeteria
+// (ConfigureCafeteria), once that scene and Iasmin's Memory_music exist. Idempotent: it deletes and recreates the objects it owns.
 // Batch: copy this file and Ui03Setup.cs to Assets/Editor/_AgentTemp/, run
 //   Unity -batchmode -projectPath . -executeMethod Ui04Setup.ConfigureAll -quit
 // then delete Assets/Editor/_AgentTemp. Audio from generate_placeholder_sfx.py, video from
@@ -33,6 +34,9 @@ public static class Ui04Setup
     public const string ComingName = "CafeteriaEmBreve";
     // UI04-EXIT: the gate leads here once a scene with this name is in the build (Eduardo, S4).
     public const string CafeteriaName = "Cafeteria";
+    public const string Cafeteria = "Assets/Scenes/Cafeteria.unity";
+    public const string FriendshipId = "friendship";
+    public const string MusicId = "music";
 
     private const string Audio = "Assets/Audio/";
     private const string Video = "Assets/Video/";
@@ -42,6 +46,19 @@ public static class Ui04Setup
     private static readonly Color Night = new Color32(0x12, 0x10, 0x1A, 0xFF);
     private static readonly string[] Owned =
         { "AudioManager", "PlazaAudio", "PauseCanvas", "VideoCanvas", "FadeCanvas", "MemoryFlow", "GateExit" };
+
+    // What the area plays: no base track, so each area starts with its ambience alone (UI03-SILENCE,
+    // UI05 decision 6) and its music enters with the memory.
+    private sealed class AreaSound
+    {
+        public string RecoveredMusic, Ambience, RecoveredAmbience;
+    }
+
+    private static readonly AreaSound PlazaSound = new AreaSound
+        { RecoveredMusic = "Music/MUS_plaza_recovered", Ambience = "Ambience/AMB_plaza", RecoveredAmbience = "Ambience/AMB_plaza_recovered" };
+    // UI05-MUSIC (S4-MA-02): the gramophone is the Cafeteria's recovered music, on the same PlazaMusic.
+    private static readonly AreaSound CafeSound = new AreaSound
+        { RecoveredMusic = "Music/MUS_cafe_gramophone", Ambience = "Ambience/AMB_cafe", RecoveredAmbience = "Ambience/AMB_cafe_recovered" };
 
     private sealed class Plaza
     {
@@ -57,6 +74,8 @@ public static class Ui04Setup
         public GateSfx Creak;
         public InvestigationSfx InvestigationSfx;
         public PauseMenu Pause;
+        public SceneFader Fader;
+        public VideoInterlude Interlude;
         public Behaviour[] Input => new Behaviour[] { Router, Interaction };
     }
 
@@ -72,7 +91,7 @@ public static class Ui04Setup
     public static void ConfigurePracaTeste()
     {
         var scene = Open(PracaTeste);
-        ConfigurePlaza();
+        ConfigurePlaza(PlazaSound);
         Save(scene);
     }
 
@@ -80,29 +99,89 @@ public static class Ui04Setup
     public static void ConfigureV2()
     {
         var scene = Open(V2);
-        var plaza = ConfigurePlaza();
-        var fader = CreateFader(plaza.Input, plaza.Manager);
-        var interlude = CreateInterlude(plaza.Input, plaza.Manager, SkipActions(plaza.Reader));
-
-        // Decision 8 (path A): bell, music, fountain and creak wait for the memory video.
-        var flow = new GameObject("MemoryFlow");
-        flow.SetActive(false);
-        var presentation = flow.AddComponent<MemoryPresentation>();
-        presentation.Configure(plaza.State, plaza.Memory, plaza.Dialogue, interlude, VideoClip("VID_memory_friendship"));
-        EditorUtility.SetDirty(presentation);
-        flow.SetActive(true);
-        plaza.Music.WaitFor(presentation);
-        plaza.Creak.WaitFor(presentation);
-        plaza.InvestigationSfx.WaitFor(presentation);
-        plaza.Pause.ConfigureFlow(interlude, fader, TitleName);
-        foreach (var component in new Object[] { plaza.Music, plaza.Creak, plaza.InvestigationSfx, plaza.Pause })
-            EditorUtility.SetDirty(component);
-
-        CreateGateExit(plaza.Gate, fader);
+        var plaza = ConfigurePlaza(PlazaSound);
+        ConfigureFlow(plaza, VideoClip("VID_memory_friendship"));
+        CreateGateExit(plaza.Gate, plaza.Fader);
         Save(scene);
     }
 
-    private static Plaza ConfigurePlaza()
+    // UI05-SETUP: the Cafeteria gets the plaza wiring with the gramophone, the flow (fade, optional memory
+    // video, pause back to the title) and the HUD listing Amizade then Música. Everything it needs is checked
+    // before the scene is touched, so a missing piece fails with a clear error and nothing is saved.
+    public static void ConfigureCafeteria() => ConfigureCafeteria(Cafeteria, Cafeteria);
+
+    public static void ConfigureCafeteria(string scenePath, string savePath)
+    {
+        if (AssetDatabase.LoadAssetAtPath<SceneAsset>(scenePath) == null)
+            throw new InvalidOperationException($"UI05: scene not found: {scenePath}. The Cafeteria comes from S4-ED-01.");
+        // Look the memories up only after opening: opening a scene unloads unreferenced assets, and an unloaded
+        // memory compares equal to null, which would silently fall back to the gate's memory.
+        var scene = Open(scenePath);
+        var friendship = MemoryById(FriendshipId);
+        var music = MemoryById(MusicId);
+        var states = Object.FindObjectsByType<InvestigationState>(FindObjectsInactive.Include).Length;
+        var huds = Object.FindObjectsByType<InvestigationHudView>(FindObjectsInactive.Include).Length;
+        if (states != 1 || huds != 1)
+            throw new InvalidOperationException($"UI05: {scenePath} needs one InvestigationState and one InvestigationHudView (found {states} and {huds}).");
+
+        var plaza = ConfigurePlaza(CafeSound, music);
+        // UI05 decision 7: the Música video is optional; without one the reward comes when the dialogue closes.
+        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + "VID_memory_music.mp4");
+        ConfigureFlow(plaza, video);
+        ConfigureHud(plaza.State, friendship, music);
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene, savePath);
+        Debug.Log($"UI05 configured {savePath} (video: {(video != null ? video.name : "none")}).");
+    }
+
+    // UI05-HUD/OBJ: Amizade first, so in the Cafeteria it collapses to one line once the state carries it.
+    private static void ConfigureHud(InvestigationState state, MemoryData friendship, MemoryData music)
+    {
+        var hud = One<InvestigationHudView>();
+        var label = new SerializedObject(hud).FindProperty("label").objectReferenceValue as TMPro.TMP_Text;
+        if (label == null) throw new InvalidOperationException("UI05: the HUD has no label.");
+        hud.Configure(state, label, new[]
+        {
+            new InvestigationHudView.Entry(friendship, friendship.RequiredClues.ToArray()),
+            new InvestigationHudView.Entry(music, music.RequiredClues.ToArray(),
+                "Objetivo: investigue a cafeteria.", "Objetivo: siga o caminho até a Torre.",
+                "Objetivo: mostre as pistas à Dona Marta.")
+        });
+        EditorUtility.SetDirty(hud);
+    }
+
+    // UI04 flow in an area: fade, memory video, and the rewards waiting for it (decision 8, path A).
+    private static void ConfigureFlow(Plaza plaza, VideoClip video)
+    {
+        plaza.Fader = CreateFader(plaza.Input, plaza.Manager);
+        plaza.Interlude = CreateInterlude(plaza.Input, plaza.Manager, SkipActions(plaza.Reader));
+        var flow = new GameObject("MemoryFlow");
+        flow.SetActive(false);
+        var presentation = flow.AddComponent<MemoryPresentation>();
+        presentation.Configure(plaza.State, plaza.Memory, plaza.Dialogue, plaza.Interlude, video);
+        EditorUtility.SetDirty(presentation);
+        flow.SetActive(true);
+        plaza.Music.WaitFor(presentation);
+        if (plaza.Creak != null) plaza.Creak.WaitFor(presentation);
+        plaza.InvestigationSfx.WaitFor(presentation);
+        plaza.Pause.ConfigureFlow(plaza.Interlude, plaza.Fader, TitleName);
+        foreach (var component in new Object[] { plaza.Music, plaza.Creak, plaza.InvestigationSfx, plaza.Pause })
+            if (component != null) EditorUtility.SetDirty(component);
+    }
+
+    private static MemoryData MemoryById(string id)
+    {
+        var matches = AssetDatabase.FindAssets("t:MemoryData")
+            .Select(guid => AssetDatabase.LoadAssetAtPath<MemoryData>(AssetDatabase.GUIDToAssetPath(guid)))
+            .Where(memory => memory != null && memory.Id == id).ToArray();
+        if (matches.Length != 1)
+            throw new InvalidOperationException($"UI05: expected one MemoryData with id '{id}', found {matches.Length}.");
+        return matches[0];
+    }
+
+    // memory: the area's memory; null takes it from the scene's single MemoryGate (the plazas). With a memory
+    // given, the gate is optional (the Cafeteria's way to the Tower is S4-ED-04).
+    private static Plaza ConfigurePlaza(AreaSound sound, MemoryData memory = null)
     {
         ConfigureLoopImport();
         foreach (var name in Owned)
@@ -118,10 +197,12 @@ public static class Ui04Setup
             Interaction = One<PlayerInteraction>(),
             Dialogue = One<DialogueController>(),
             State = One<InvestigationState>(),
-            Gate = One<MemoryGate>()
+            Gate = memory == null ? One<MemoryGate>()
+                : Object.FindObjectsByType<MemoryGate>(FindObjectsInactive.Include).SingleOrDefault()
         };
         var body = plaza.Interaction.GetComponent<Rigidbody2D>();
-        plaza.Memory = (MemoryData)new SerializedObject(plaza.Gate).FindProperty("memory").objectReferenceValue;
+        plaza.Memory = memory != null ? memory
+            : (MemoryData)new SerializedObject(plaza.Gate).FindProperty("memory").objectReferenceValue;
         if (body == null || plaza.Memory == null) throw new InvalidOperationException("Player body or gate memory missing.");
         if (Object.FindObjectsByType<AudioListener>(FindObjectsInactive.Include).Length == 0)
             throw new InvalidOperationException("The plaza has no AudioListener.");
@@ -144,15 +225,19 @@ public static class Ui04Setup
         var plazaAudio = new GameObject("PlazaAudio");
         plazaAudio.SetActive(false);
         plaza.Music = plazaAudio.AddComponent<PlazaMusic>();
-        plaza.Music.Configure(plaza.State, plaza.Memory, manager, null, Clip("Music/MUS_plaza_recovered"),
-            Clip("Ambience/AMB_plaza"), Clip("Ambience/AMB_plaza_recovered"), 4f);
+        plaza.Music.Configure(plaza.State, plaza.Memory, manager, null, Clip(sound.RecoveredMusic),
+            Clip(sound.Ambience), Clip(sound.RecoveredAmbience), 4f);
         var steps = plazaAudio.AddComponent<FootstepSfx>();
         steps.Configure(body, manager, new[] { Clip("SFX/SFX_step_1"), Clip("SFX/SFX_step_2") });
         var click = plazaAudio.AddComponent<InteractionSfx>();
         click.Configure(ReaderAction(plaza.Reader, "interactAction"), plaza.Interaction, manager, Clip("SFX/SFX_interact"));
-        plaza.Creak = plazaAudio.AddComponent<GateSfx>();
-        plaza.Creak.Configure(plaza.Gate, manager, Clip("SFX/SFX_gate_open"));
-        foreach (var component in new Object[] { plaza.Music, steps, click, plaza.Creak }) EditorUtility.SetDirty(component);
+        if (plaza.Gate != null)
+        {
+            plaza.Creak = plazaAudio.AddComponent<GateSfx>();
+            plaza.Creak.Configure(plaza.Gate, manager, Clip("SFX/SFX_gate_open"));
+            EditorUtility.SetDirty(plaza.Creak);
+        }
+        foreach (var component in new Object[] { plaza.Music, steps, click }) EditorUtility.SetDirty(component);
         plazaAudio.SetActive(true);
 
         EnsureEventSystem();
@@ -336,7 +421,8 @@ public static class Ui04Setup
     private static void ConfigureLoopImport()
     {
         foreach (var name in new[] { "Music/MUS_plaza_base", "Music/MUS_plaza_recovered",
-                     "Ambience/AMB_plaza", "Ambience/AMB_plaza_recovered" })
+                     "Ambience/AMB_plaza", "Ambience/AMB_plaza_recovered",
+                     CafeSound.RecoveredMusic, CafeSound.Ambience, CafeSound.RecoveredAmbience })
         {
             var importer = (AudioImporter)AssetImporter.GetAtPath(Audio + name + ".wav");
             var settings = importer.defaultSampleSettings;
