@@ -18,7 +18,8 @@ using Object = UnityEngine.Object;
 
 // Editor authoring only (UI04): the plaza audio and pause of UI03 for any plaza scene, plus the main flow
 // (title, videos, fade, exit) for the V2 plaza. UI05-SETUP: the same wiring for Eduardo's Cafeteria
-// (ConfigureCafeteria), once that scene and Iasmin's Memory_music exist. Idempotent: it deletes and recreates the objects it owns.
+// (ConfigureCafeteria), once that scene and Iasmin's Memory_music exist, and UI06-SETUP the same for the
+// Tower (ConfigureTower). Idempotent: it deletes and recreates the objects it owns.
 // Batch: copy this file and Ui03Setup.cs to Assets/Editor/_AgentTemp/, run
 //   Unity -batchmode -projectPath . -executeMethod Ui04Setup.ConfigureAll -quit
 // then delete Assets/Editor/_AgentTemp. Audio from generate_placeholder_sfx.py, video from
@@ -37,6 +38,9 @@ public static class Ui04Setup
     public const string Cafeteria = "Assets/Scenes/Cafeteria.unity";
     public const string FriendshipId = "friendship";
     public const string MusicId = "music";
+    // UI06: the Tower scene name comes from Eduardo (S5-ED-01) and the final memory id from Iasmin (S5-IA-01).
+    public const string Tower = "Assets/Scenes/Tower.unity";
+    public const string FinalId = "final";
 
     private const string Audio = "Assets/Audio/";
     private const string Video = "Assets/Video/";
@@ -59,6 +63,9 @@ public static class Ui04Setup
     // UI05-MUSIC (S4-MA-02): the gramophone is the Cafeteria's recovered music, on the same PlazaMusic.
     private static readonly AreaSound CafeSound = new AreaSound
         { RecoveredMusic = "Music/MUS_cafe_gramophone", Ambience = "Ambience/AMB_cafe", RecoveredAmbience = "Ambience/AMB_cafe_recovered" };
+    // UI06-TOWER (S5-MA-02): the final theme enters with the last memory; the wind gains the city below.
+    private static readonly AreaSound TowerSound = new AreaSound
+        { RecoveredMusic = "Music/MUS_final", Ambience = "Ambience/AMB_tower", RecoveredAmbience = "Ambience/AMB_tower_recovered" };
 
     private sealed class Plaza
     {
@@ -105,48 +112,82 @@ public static class Ui04Setup
         Save(scene);
     }
 
-    // UI05-SETUP: the Cafeteria gets the plaza wiring with the gramophone, the flow (fade, optional memory
-    // video, pause back to the title) and the HUD listing Amizade then Música. Everything it needs is checked
-    // before the scene is touched, so a missing piece fails with a clear error and nothing is saved.
+    // UI05-SETUP / UI06-SETUP: a later area gets the plaza wiring with its own sounds, the flow (fade, optional
+    // memory video, pause back to the title) and the HUD listing every memory so far. Everything it needs is
+    // checked before anything is created, so a missing piece fails with a clear error and nothing is saved.
     public static void ConfigureCafeteria() => ConfigureCafeteria(Cafeteria, Cafeteria);
 
-    public static void ConfigureCafeteria(string scenePath, string savePath)
+    public static void ConfigureCafeteria(string scenePath, string savePath) => ConfigureArea(CafeArea, scenePath, savePath);
+
+    public static void ConfigureTower() => ConfigureTower(Tower, Tower);
+
+    public static void ConfigureTower(string scenePath, string savePath) => ConfigureArea(TowerArea, scenePath, savePath);
+
+    // One HUD entry: the memory by id, plus its own objective phrases (UI05-OBJ); null keeps the defaults.
+    private sealed class HudLine
+    {
+        public string Id, Explore, Ready, Recovered;
+    }
+
+    private sealed class Area
+    {
+        public string Name, Owner, MemoryId, Video;
+        public AreaSound Sound;
+        public HudLine[] Hud;
+    }
+
+    private static readonly HudLine FriendshipLine = new HudLine { Id = FriendshipId };
+    private static readonly HudLine MusicLine = new HudLine
+    {
+        Id = MusicId, Explore = "Objetivo: investigue a cafeteria.", Ready = "Objetivo: mostre as pistas à Dona Marta.",
+        Recovered = "Objetivo: siga o caminho até a Torre."
+    };
+    // UI06 decision 6: the ready phrase waits for Theo's revelation (S5-TH-02); the game ends after the recovery.
+    private static readonly HudLine FinalLine = new HudLine { Id = FinalId, Explore = "Objetivo: suba até o alto da Torre." };
+
+    private static readonly Area CafeArea = new Area
+    {
+        Name = "Cafeteria", Owner = "S4-ED-01", MemoryId = MusicId, Video = "VID_memory_music", Sound = CafeSound,
+        Hud = new[] { FriendshipLine, MusicLine }
+    };
+    private static readonly Area TowerArea = new Area
+    {
+        Name = "Torre", Owner = "S5-ED-01", MemoryId = FinalId, Video = "VID_memory_final", Sound = TowerSound,
+        Hud = new[] { FriendshipLine, MusicLine, FinalLine }
+    };
+
+    private static void ConfigureArea(Area area, string scenePath, string savePath)
     {
         if (AssetDatabase.LoadAssetAtPath<SceneAsset>(scenePath) == null)
-            throw new InvalidOperationException($"UI05: scene not found: {scenePath}. The Cafeteria comes from S4-ED-01.");
+            throw new InvalidOperationException($"UI05: scene not found: {scenePath}. The {area.Name} comes from {area.Owner}.");
         // Look the memories up only after opening: opening a scene unloads unreferenced assets, and an unloaded
         // memory compares equal to null, which would silently fall back to the gate's memory.
         var scene = Open(scenePath);
-        var friendship = MemoryById(FriendshipId);
-        var music = MemoryById(MusicId);
+        var memories = area.Hud.Select(line => MemoryById(line.Id)).ToArray();
+        var memory = MemoryById(area.MemoryId);
         var states = Object.FindObjectsByType<InvestigationState>(FindObjectsInactive.Include).Length;
         var huds = Object.FindObjectsByType<InvestigationHudView>(FindObjectsInactive.Include).Length;
         if (states != 1 || huds != 1)
             throw new InvalidOperationException($"UI05: {scenePath} needs one InvestigationState and one InvestigationHudView (found {states} and {huds}).");
 
-        var plaza = ConfigurePlaza(CafeSound, music);
-        // UI05 decision 7: the Música video is optional; without one the reward comes when the dialogue closes.
-        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + "VID_memory_music.mp4");
+        var plaza = ConfigurePlaza(area.Sound, memory);
+        // UI05 decision 7 / UI06: the memory video is optional; without one the reward comes when the dialogue closes.
+        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".mp4");
         ConfigureFlow(plaza, video);
-        ConfigureHud(plaza.State, friendship, music);
+        ConfigureHud(plaza.State, area.Hud, memories);
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, savePath);
-        Debug.Log($"UI05 configured {savePath} (video: {(video != null ? video.name : "none")}).");
+        Debug.Log($"UI05 configured {area.Name} at {savePath} (video: {(video != null ? video.name : "none")}).");
     }
 
-    // UI05-HUD/OBJ: Amizade first, so in the Cafeteria it collapses to one line once the state carries it.
-    private static void ConfigureHud(InvestigationState state, MemoryData friendship, MemoryData music)
+    // UI05-HUD/OBJ: in game order, so each earlier memory collapses to one line once the state carries it.
+    private static void ConfigureHud(InvestigationState state, HudLine[] lines, MemoryData[] memories)
     {
         var hud = One<InvestigationHudView>();
         var label = new SerializedObject(hud).FindProperty("label").objectReferenceValue as TMPro.TMP_Text;
         if (label == null) throw new InvalidOperationException("UI05: the HUD has no label.");
-        hud.Configure(state, label, new[]
-        {
-            new InvestigationHudView.Entry(friendship, friendship.RequiredClues.ToArray()),
-            new InvestigationHudView.Entry(music, music.RequiredClues.ToArray(),
-                "Objetivo: investigue a cafeteria.", "Objetivo: siga o caminho até a Torre.",
-                "Objetivo: mostre as pistas à Dona Marta.")
-        });
+        hud.Configure(state, label, lines.Select((line, i) => new InvestigationHudView.Entry(memories[i],
+            memories[i].RequiredClues.ToArray(), line.Explore, line.Recovered, line.Ready)).ToArray());
         EditorUtility.SetDirty(hud);
     }
 
@@ -422,7 +463,8 @@ public static class Ui04Setup
     {
         foreach (var name in new[] { "Music/MUS_plaza_base", "Music/MUS_plaza_recovered",
                      "Ambience/AMB_plaza", "Ambience/AMB_plaza_recovered",
-                     CafeSound.RecoveredMusic, CafeSound.Ambience, CafeSound.RecoveredAmbience })
+                     CafeSound.RecoveredMusic, CafeSound.Ambience, CafeSound.RecoveredAmbience,
+                     TowerSound.RecoveredMusic, TowerSound.Ambience, TowerSound.RecoveredAmbience })
         {
             var importer = (AudioImporter)AssetImporter.GetAtPath(Audio + name + ".wav");
             var settings = importer.defaultSampleSettings;
