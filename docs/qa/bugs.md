@@ -1,0 +1,56 @@
+# Lista de bugs
+
+Tarefa S5-MA-04 (Marcos, UI / Áudio / Integração). Aberta em 2026-11-06. Lista viva: cada eixo atualiza o status dos seus itens, e o Marcos revisa as prioridades na integração de cada semana.
+
+## Prioridades
+
+- **P0 — trava o jogo:** impede terminar (softlock, crash, objetivo impossível, personagem preso sem saída). Corrigir antes da próxima integração.
+- **P1 — atrapalha:** dá para terminar, mas o jogador se perde, fica preso por um tempo ou algo importante não funciona como na spec. Corrigir na sprint.
+- **P2 — estético ou interno:** visual, texto, som ou teste desatualizado que não afeta quem joga. Corrigir quando houver folga, ou até a Sprint 7.
+
+## Como registrar
+
+Uma linha por bug, com um ID novo (`BUG-NNN`), a prioridade, o eixo dono, o que acontece, a evidência (teste, captura, relato de playtest) e o status (`aberto`, `em andamento`, `corrigido em <PR>`, `não é bug`). Relatos do playtest com pessoas de fora (roteiro em [s3-playtest-roteiro.md](../sprints/s3-playtest-roteiro.md)) entram aqui. Não marque como corrigido sem a evidência da correção.
+
+## Situação em 2026-11-06
+
+- **P0:** nenhum conhecido. O Marcos jogou o fluxo inteiro no build de macOS sem travar (ver [ui-04-progress.md](../sprints/ui-04-progress.md)). O playtest com pessoas de fora (S3-MA-06) ainda não foi feito, e é a fonte mais provável de P0.
+- **Evidência:** rodada completa no Unity 6000.5.9f1, na branch `feature/ui-s4-memorias` (development + PR #11 + PR #12): EditMode 123/126, PlayMode 264/281 (15 falhas, 2 ignorados). Todas as falhas já existiam na `development` antes da UI04 (base registrada em [ui-04-progress.md](../sprints/ui-04-progress.md)).
+
+## Mundo (Eduardo)
+
+A maioria destes testes confere números aprovados em specs antigas (quantidade de canteiros, arbustos, árvores, móveis). A cena V2 evoluiu depois. Para cada um, o dono decide se a cena está certa (atualiza a spec e o teste) ou se o teste está certo (corrige a cena). Os dois primeiros podem afetar quem joga e por isso são P1.
+
+| ID | P | O que acontece | Evidência | Status |
+| --- | --- | --- | --- | --- |
+| BUG-001 | P1 | Um corredor da saída da praça V2 aparece bloqueado pela pista da fotografia, em (-4, -1). Conferir se o jogador consegue passar sem contornar | PlayMode `AuroraTerrainV2IntegrationTests.ApprovedRoutesRemainPavedAndTwoUnitsWide`: "FULL-04 blocked corridor Saida by CluePhoto at (-4.00, -1.00)" | aberto |
+| BUG-002 | P1 | O passeio automático pela V2 fica preso perto de (-21,96, 10,03), a 4 unidades do ponto 5 da rota. Conferir se há um collider fechando a passagem | PlayMode `AuroraTerrainV2VisualTests.TerrainV2LiveWalksRegionsAndCaptures`: "Live route blocked at 5" | aberto |
+| BUG-003 | P2 | Grama sobre o caminho do Jardim em (-22, 0) | PlayMode `AuroraGroundHierarchyTests.GreenCellsStayOutOfPavedFootprints` | aberto |
+| BUG-004 | P2 | A V2 tem 9 canteiros, e a spec pede 7 conectados | PlayMode `AuroraTerrainV2IntegrationTests.FullMapHasSevenConnectedBedsAndPavedFountain` | aberto |
+| BUG-005 | P2 | A V2 tem 116 arbustos fora da lista aprovada (a spec admite 2) | PlayMode `AuroraTerrainV2IntegrationTests.OnlyApprovedShrubsAndProtectedPlayerReferencesRemain` | aberto |
+| BUG-006 | P2 | A restauração troca 63 árvores, e a spec conta 60 depois das seis remoções aprovadas | PlayMode `AuroraTerrainV2VisualTests.RestorationChangesFountainAndEveryTree` | aberto |
+| BUG-007 | P2 | O muro `Wall3 (1)` não troca de sprite na restauração | PlayMode `CentralRouteBordersTests.DecorationsRoundTripAndSolidBasesBlockAndRelease` | aberto |
+| BUG-008 | P2 | A abertura leste–oeste dos braços centrais tem 11,5 unidades, fora do limite da spec | PlayMode `CentralRouteBordersTests.FourCentralArmsKeepPavementAndWideSideOpenings` | aberto |
+| BUG-009 | P2 | Dois prédios ficam a 0,09 de distância (mínimo 0,1), e a base de um collider não confere com o sprite | PlayMode `PlazaBuildingsTests.NoOverlapAndInsideMap` e `OnlyBaseCollides` | aberto |
+| BUG-010 | P2 | A árvore `GardenTree-23_12` saiu 0,69 da posição salva, e um sólido novo fica a 0,65 de uma rota (máximo 0,3) | PlayMode `VillageDressingTests` (2 testes) | aberto |
+| BUG-011 | P2 | Há 41 móveis com par antes/depois, e a lista salva tem 45; há 30 ligações de muro, e são esperadas 34 | PlayMode `VillageFurnitureTests` (2 testes) | aberto |
+| BUG-012 | P2 | As ferramentas de editor da praça procuram um `Canvas` no objeto `Plaza`, que não o tem. Só afeta o editor | EditMode `PlazaPresentationTests` (3 testes): `MissingComponentException` | aberto |
+| BUG-013 | P2 | O poste aceso mantém um halo escuro do recorte automático | [sprint-04-progress.md](../sprints/sprint-04-progress.md) | aberto, arte da Sprint 6 |
+
+## Gameplay (Fernanda)
+
+| ID | P | O que acontece | Evidência | Status |
+| --- | --- | --- | --- | --- |
+| BUG-014 | P2 | A câmera da `Foundation` fica em profundidade -1,44, e o teste espera -3,26. Confirmar se a câmera ou o teste mudou | PlayMode `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth` | aberto |
+| BUG-015 | P2 | Os testes de teclado da `FoundationSceneTests` falham de forma intermitente. Eles dependem de a janela da Unity estar em foco: com o Editor em segundo plano, até 6 falham; em 2026-11-06 falharam nas 4 rodadas completas da UI04 e passaram na rodada da UI05, sem mudança nesses testes. O jogo não é afetado | [ui-01-progress.md](../sprints/ui-01-progress.md), [ui-04-progress.md](../sprints/ui-04-progress.md) | aberto, instável |
+| BUG-016 | P2 | No espelhamento da caminhada do Elias, a tira da bolsa troca de lado | [sprint-02-03-progress.md](../sprints/sprint-02-03-progress.md) | aberto, arte da Sprint 6 |
+
+## UI / Áudio / Integração (Marcos)
+
+| ID | P | O que acontece | Evidência | Status |
+| --- | --- | --- | --- | --- |
+| BUG-017 | P1 | O build de Windows nunca foi aberto, porque a máquina do Marcos é macOS. A entrega final é um build de PC | [ui-04-progress.md](../sprints/ui-04-progress.md) | aberto: pedir a alguém com Windows para abrir o build |
+| BUG-018 | P2 | O volume dos sons de pista e interação ainda não foi conferido contra a música da S3 | Revisão da UI02 ([ui-02-progress.md](../sprints/ui-02-progress.md)) | aberto |
+| BUG-019 | P2 | Pendências menores da revisão da UI02: a revelação do diálogo não tem limite de tempo depois de um travamento, `Hide()` deixa a revelação parcial, `InvestigationSfx.Configure` não reassina eventos com o componente ativo, e o `PlayOneShot` roda com `AudioSource` desabilitado. Nenhuma aparece no jogo hoje | [ui-02-progress.md](../sprints/ui-02-progress.md) | aberto |
+| BUG-020 | P2 | O cartão de memória (UI01) pode ficar preso em "recolhendo" se o diálogo for desativado sem `Close()`. O cartão não está ligado em nenhuma cena (ADR-011) | [ui-01-progress.md](../sprints/ui-01-progress.md) | aberto, só se o cartão voltar |
+| BUG-021 | P2 | A `RenderTexture` do vídeo tem o tamanho do primeiro vídeo tocado. Só importa se a mesma cena tocar vídeos de resoluções diferentes | Revisão da UI04 ([ui-04-progress.md](../sprints/ui-04-progress.md)) | aberto |
