@@ -1,6 +1,6 @@
 # UI04 — Fluxo principal na praça V2
 
-Status: **rascunho**, aguardando as decisões do Marcos no fim deste documento. Nada aqui está aprovado para implementação.
+Status: aprovada pelo Marcos em 2026-11-05 ("Aprovo todas"), com as oito propostas da seção de decisões.
 Fonte: reunião de 2026-11-05, repassada por áudio ao Marcos. Tarefas do eixo UI / Áudio / Integração: S4-MA-03 (fade na troca de cena) e parte da S4-MA-05 (integrar o caminho até a Cafeteria). Base: [UI03](ui-03-s3.md) e [ADR-011](../decisions/ADR-011-pr8-conflict-resolution.md).
 
 ## Intenção e sucesso

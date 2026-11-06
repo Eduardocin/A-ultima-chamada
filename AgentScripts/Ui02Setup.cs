@@ -19,6 +19,13 @@ public static class Ui02Setup
     private const string Plaza = "Assets/Scenes/PracaTeste.unity";
     private const string Foundation = "Assets/Scenes/Foundation.unity";
     private const string Sfx = "Assets/Audio/SFX/";
+    // UI04-BUILD: the main flow (title, V2 plaza, Cafeteria stand-in); PracaTeste stays out of the build.
+    private static readonly string[] BuildScenes =
+    {
+        "Assets/Scenes/Title.unity",
+        "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+        "Assets/Scenes/CafeteriaEmBreve.unity"
+    };
 
     public static void ConfigureScenes()
     {
@@ -51,10 +58,9 @@ public static class Ui02Setup
         Debug.Log("UI02 scenes configured.");
     }
 
-    // UI02-BUILD: only the playable slice goes into the build.
     public static void ConfigureBuild()
     {
-        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(Plaza, true) };
+        EditorBuildSettings.scenes = Array.ConvertAll(BuildScenes, path => new EditorBuildSettingsScene(path, true));
         PlayerSettings.productName = "Última Chamada";
         AssetDatabase.SaveAssets();
         Debug.Log("UI02 build settings configured.");
@@ -72,7 +78,7 @@ public static class Ui02Setup
     {
         var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
         {
-            scenes = new[] { Plaza },
+            scenes = BuildScenes,
             locationPathName = path,
             target = target,
             options = BuildOptions.None
