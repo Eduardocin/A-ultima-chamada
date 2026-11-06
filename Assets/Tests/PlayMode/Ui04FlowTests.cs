@@ -8,6 +8,7 @@ using UltimaChamada.Investigation;
 using UltimaChamada.UI;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEngine.UI;
 using UnityEngine.Video;
@@ -144,7 +145,10 @@ namespace UltimaChamada.Tests
         {
             var interlude = Ui04Rig.Interlude(owned, new Behaviour[0], null);
             var finished = 0;
-            interlude.Play(Ui04Rig.Clip(), () => finished++);
+            var clip = Ui04Rig.Clip();
+            Assert.That(clip, Is.Not.Null, Ui04Rig.IntroVideo);
+            interlude.Play(clip, () => finished++);
+            Assert.That(interlude.IsPlaying, Is.True);
             yield return Ui04Rig.Until(() => finished > 0, 9f);
             Assert.That(finished, Is.EqualTo(1));
             Assert.That(Time.timeScale, Is.EqualTo(1f));
@@ -323,17 +327,18 @@ namespace UltimaChamada.Tests
             var behaviour = input.AddComponent<PlazaMusic>();
             var fader = Create(new Behaviour[] { behaviour }, out var curtain);
             yield return Ui04Rig.Until(() => curtain.alpha <= 0f, 2f);
+            LogAssert.Expect(LogType.Error, "SceneFader: scene not in the build: Scene that does not exist");
             fader.FadeTo("Scene that does not exist");
+            Assert.That(fader.IsLeaving, Is.False, "A scene missing from the build must not black the screen out.");
+            Assert.That(behaviour.enabled, Is.True);
+            fader.FadeTo("CafeteriaEmBreve");
             Assert.That(fader.IsLeaving, Is.True);
             Assert.That(behaviour.enabled, Is.False);
             Assert.That(curtain.blocksRaycasts, Is.True);
-            fader.FadeTo("Another");
-            Assert.That(fader.PendingScene, Is.EqualTo("Scene that does not exist"), "A second request is ignored.");
-            LogAssert.ignoreFailingMessages = true; // the load of a missing scene logs an error
-            yield return Ui04Rig.Until(() => curtain.alpha >= 1f, 2f);
-            yield return null;
-            LogAssert.ignoreFailingMessages = false;
-            Assert.That(curtain.alpha, Is.EqualTo(1f));
+            fader.FadeTo("Title");
+            Assert.That(fader.PendingScene, Is.EqualTo("CafeteriaEmBreve"), "A second request is ignored.");
+            yield return Ui04Rig.Until(() => SceneManager.GetActiveScene().name == "CafeteriaEmBreve", 5f);
+            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("CafeteriaEmBreve"));
         }
     }
 }

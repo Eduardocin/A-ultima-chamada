@@ -40,6 +40,12 @@ namespace UltimaChamada.UI
         public void FadeTo(string sceneName)
         {
             if (IsLeaving || string.IsNullOrEmpty(sceneName)) return;
+            // A scene missing from the build would leave a black screen with no input.
+            if (!Application.CanStreamedLevelBeLoaded(sceneName))
+            {
+                Debug.LogError("SceneFader: scene not in the build: " + sceneName);
+                return;
+            }
             IsLeaving = true;
             PendingScene = sceneName;
             foreach (var behaviour in disabledWhileLeaving) if (behaviour != null) behaviour.enabled = false;

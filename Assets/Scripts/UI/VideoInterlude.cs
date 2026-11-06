@@ -167,9 +167,11 @@ namespace UltimaChamada.UI
             subscribed = new InputAction[0];
         }
 
+        // Restores the game, but drops the callback: being disabled means the scene is going away.
         private void OnDisable()
         {
             InputSystem.onAfterUpdate -= FinishAfterFlush;
+            onFinished = null;
             Finish();
         }
 

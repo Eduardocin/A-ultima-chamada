@@ -89,7 +89,8 @@ namespace UltimaChamada.UI
                 InputSystem.onAfterUpdate += ResumeAfterFlush;
             }
             else if ((dialogueController == null || !dialogueController.IsOpen)
-                && (interlude == null || !interlude.IsPlaying)) Pause();
+                && (interlude == null || !interlude.IsPlaying)
+                && (fader == null || !fader.IsLeaving)) Pause();
         }
 
         private void ResumeAfterFlush()
