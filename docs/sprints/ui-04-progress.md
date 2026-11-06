@@ -2,9 +2,9 @@
 
 Data: 2026-11-05 e 06. Unity 6000.5.9f1. Spec: [UI04](../specs/ui-04-fluxo-v2.md). Plano: [2026-11-05-ui-04-fluxo-v2](../superpowers/plans/2026-11-05-ui-04-fluxo-v2.md). Branch `feature/ui-s4-fluxo-v2`, a partir da `development` em `1607eaa`.
 
-**Status: em andamento.** O código, o cabeamento, os builds e a revisão estão prontos. Ainda faltam:
-- o playtest do Marcos;
-- explicar uma regressão intermitente nos testes de teclado da `FoundationSceneTests`.
+**Status: pronta para PR.** O código, o cabeamento, os builds, a revisão e o playtest do Marcos estão feitos. Pendência registrada: a regressão intermitente nos testes de teclado da `FoundationSceneTests` (ver "Resultados com a UI04").
+
+**Playtest:** em 2026-11-06, o Marcos jogou o build de macOS seguindo o roteiro abaixo e confirmou: "Joguei, tudo certo".
 
 | Requisito | Entrega | Verificação |
 | --- | --- | --- |
