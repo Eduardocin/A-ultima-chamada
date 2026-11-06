@@ -1,6 +1,6 @@
 """UI02-SFX / UI03: synthesizes the provisional sounds and music (no external assets, no license).
 
-Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe]
+Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe|tower]
 Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/{SFX,Music,Ambience}/. Final audio replaces these in Sprint 6.
 Deterministic (fixed seeds), so rerunning produces identical files.
 """
@@ -285,10 +285,102 @@ def write_cafe():
     write("MUS_cafe_gramophone.wav", gramophone(), MUSIC)
 
 
+# UI06 (S5-MA-02): the Tower. Strong wind high up over the hum of a structure without power; once the final
+# memory returns, the same wind with the living city below, and the final theme joining the plaza and the café.
+TOWER_LOOP = int(RATE * 12)
+
+
+def tower_wind():
+    """Strong wind with gusts (brown noise, brighter than the plaza's) over a low beating hum. 12 s loop."""
+    rng = random.Random(51)
+    fade = int(RATE * 1.5)
+    raw, y = [], 0.0
+    for i in range(TOWER_LOOP + fade):
+        y = 0.99 * y + 0.08 * rng.uniform(-1, 1)
+        t = i / RATE
+        gust = 0.5 + 0.3 * math.sin(2 * math.pi * t / 3.0) + 0.2 * math.sin(2 * math.pi * t / 1.7)
+        raw.append(y * gust)
+    raw = lowpass(raw, 1400)
+    out = raw[:TOWER_LOOP]
+    for i in range(fade):
+        k = i / fade
+        out[i] = out[i] * k + raw[TOWER_LOOP + i] * (1 - k)
+    peak = max(abs(v) for v in out)
+    out = [0.5 * v / peak for v in out]
+    for i in range(TOWER_LOOP):  # 45 Hz and 46 Hz beat once a second, so the hum loops cleanly
+        t = i / RATE
+        out[i] += 0.05 * (math.sin(2 * math.pi * 45 * t) + math.sin(2 * math.pi * 46 * t))
+    return out
+
+
+def city_below():
+    """The living city far below: a soft murmur and a distant bell twice per loop."""
+    rng = random.Random(61)
+    white = [rng.uniform(-1, 1) for _ in range(TOWER_LOOP)]
+    low = lowpass(white, 300)
+    murmur = lowpass([w - l for w, l in zip(white, low)], 1200)
+    out = []
+    for i in range(TOWER_LOOP):
+        t = i / RATE
+        out.append(0.06 * murmur[i] * (0.7 + 0.3 * math.sin(2 * math.pi * t / 4.0)))
+    for start in (2.0, 8.0):
+        bell = lowpass(tone([440.0, 660.0, 880.0], 3.5, volume=0.05, attack=0.004, decay=1.2), 1500)
+        begin = int(RATE * start)
+        for j, v in enumerate(bell):
+            out[(begin + j) % TOWER_LOOP] += v
+    return out
+
+
+def final_theme():
+    """16 bars of 3/4 at 80 BPM (36 s). Bars 1-8: the plaza progression with its bell arpeggio. Bars 9-16:
+    Helena's waltz from the gramophone, whole, over its chords and the same bells."""
+    beat = 60.0 / 80
+    bar = 3 * beat
+    buffer = [0.0] * int(RATE * bar * 16)
+    c4, d4, e4, f4, g4, a4, b4 = 261.63, 293.66, 329.63, 349.23, 392.00, 440.00, 493.88
+    c5, d5, e5 = 523.25, 587.33, 659.25
+    plaza = CHORDS  # (bass root, pad notes) from the plaza music
+    waltz = [(130.81, [c4, e4, g4]), (174.61, [f4, a4, c5]), (174.61, [f4, a4, c5]), (196.00, [g4, b4, d5]),
+             (130.81, [c4, e4, g4]), (174.61, [f4, a4, c5]), (196.00, [g4, b4, d5]), (130.81, [c4, e4, g4])]
+    melody = [[c4, e4, g4], [a4, g4, e4], [f4, a4, c5], [b4, g4, None],
+              [c4, e4, g4], [a4, c5, e5], [d5, b4, g4], [c5, None, None]]
+    pad = [(1.0, 1.0), (2.0, 0.18), (3.0, 0.06)]
+    bass = [(1.0, 1.0), (2.0, 0.3)]
+    bell = [(1.0, 1.0), (2.76, 0.25), (5.4, 0.08)]
+    voice = [(1.0, 1.0), (2.0, 0.35), (3.0, 0.15)]
+    for index, (root, notes) in enumerate(plaza + waltz):
+        start = index * bar
+        for note in notes:
+            add_note(buffer, start, bar * 0.9, note, 0.07, 0.6, 1.2, pad)
+        add_note(buffer, start, beat * 1.6, root / 2 if root > 120 else root, 0.14, 0.03, 0.5, bass)
+        arpeggio = [notes[0] * 2, notes[1] * 2, notes[2] * 2]
+        for step in range(6):  # eighth notes up and back down
+            freq = arpeggio[step] if step < 3 else arpeggio[5 - step]
+            add_note(buffer, start + step * beat / 2, 0.05, freq, 0.09 if index >= 8 else 0.13, 0.005, 1.0, bell)
+        if index >= 8:
+            for step, note in enumerate(melody[index - 8]):
+                if note is not None:
+                    length = beat * (3 if index == 15 else 0.9)
+                    add_note(buffer, start + step * beat, length, note, 0.15, 0.03, 0.7, voice)
+    peak = max(abs(v) for v in buffer)
+    return [0.85 * v / peak for v in buffer]
+
+
+def write_tower():
+    wind_loop = tower_wind()
+    write("AMB_tower.wav", wind_loop, AMBIENCE)
+    # Same wind sample for sample, plus the city, so it crossfades in place.
+    write("AMB_tower_recovered.wav", [w + c for w, c in zip(wind_loop, city_below())], AMBIENCE)
+    write("MUS_final.wav", final_theme(), MUSIC)
+
+
 if __name__ == "__main__":
     import sys
     if sys.argv[1:] == ["cafe"]:  # UI05: only the Cafeteria files, leaving the plaza ones untouched
         write_cafe()
+        sys.exit(0)
+    if sys.argv[1:] == ["tower"]:  # UI06: only the Tower and final files
+        write_tower()
         sys.exit(0)
     os.makedirs(OUT, exist_ok=True)
     # Clue: short bright two-note chime (E6 -> B6).
@@ -320,3 +412,4 @@ if __name__ == "__main__":
     write("AMB_plaza_recovered.wav", [w + f for w, f in zip(wind(), fountain())], AMBIENCE)
     write("SFX_bell_toll.wav", bell_toll())
     write_cafe()
+    write_tower()
