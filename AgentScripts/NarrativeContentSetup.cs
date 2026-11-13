@@ -1,14 +1,9 @@
 using System;
 using System.Collections.Generic;
-using System.IO;
 using UltimaChamada.Dialogue;
-using UltimaChamada.Investigation;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
-using UnityEngine.SceneManagement;
-using Object = UnityEngine.Object;
 
 // Editor authoring only: sprint 2 narrative content (Narrativa / Theo).
 // Para rodar sem o run_script: copie este arquivo para Assets/Editor/ (pasta temporaria),
@@ -18,8 +13,6 @@ public static class NarrativeContentSetup
 {
     private const string Data = "Assets/ScriptableObjects/Investigation/";
     private const string Characters = "Assets/Art/Characters/";
-    private const string SourceScene = "Assets/Scenes/PracaTeste.unity";
-    private const string TestScene = "Assets/Scenes/NarrativaTeste.unity";
     private static readonly string[] Rows = { "Down", "Left", "Right", "Up" };
 
     [MenuItem("Ultima Chamada/Narrativa Sprint 2/1 Atualizar falas existentes")]
@@ -30,9 +23,6 @@ public static class NarrativeContentSetup
 
     [MenuItem("Ultima Chamada/Narrativa Sprint 2/3 Criar falas dos moradores")]
     public static void CreateResidentDialoguesMenu() => Log(CreateResidentDialogues());
-
-    [MenuItem("Ultima Chamada/Narrativa Sprint 2/4 Montar cena NarrativaTeste")]
-    public static void BuildTestSceneMenu() => Log(BuildTestScene());
 
     private static void Log(string message) => Debug.Log("[NarrativeContentSetup] " + message);
 
@@ -129,75 +119,6 @@ public static class NarrativeContentSetup
             "Algo mudou na praça. Parece que o silêncio foi embora.");
         AssetDatabase.SaveAssets();
         return "4 falas de moradores criadas ou atualizadas.";
-    }
-
-    // 4. Copia da PracaTeste com os dois moradores. A PracaTeste original nao e alterada.
-    public static string BuildTestScene()
-    {
-        if (EditorApplication.isPlaying) throw new InvalidOperationException("Pare o Play Mode primeiro.");
-        if (File.Exists(TestScene)) return "NarrativaTeste ja existe; apague a cena para gerar de novo.";
-        for (var i = 0; i < SceneManager.sceneCount; i++)
-            if (SceneManager.GetSceneAt(i).isDirty) throw new InvalidOperationException("Salve a cena aberta antes (Ctrl/Cmd+S).");
-        if (!AssetDatabase.CopyAsset(SourceScene, TestScene)) throw new InvalidOperationException("Falha ao copiar a PracaTeste.");
-
-        var scene = EditorSceneManager.OpenScene(TestScene, OpenSceneMode.Single);
-        var controller = Object.FindAnyObjectByType<DialogueController>();
-        var state = Object.FindAnyObjectByType<InvestigationState>();
-        var memory = AssetDatabase.LoadAssetAtPath<MemoryData>(Data + "Memory_friendship.asset");
-        var material = AssetDatabase.LoadAssetAtPath<Material>("Assets/Art/Placeholders/FoundationSprite.mat");
-        var environment = GameObject.Find("Environment").transform;
-
-        Resident(environment, "SeuOsvaldo", "osvaldo", "Osvaldo", new Vector2(-3.6f, 2.7f), "OsvaldoBefore", "OsvaldoAfter", memory, state, controller, material);
-        Resident(environment, "Lucia", "lucia", "Lucia", new Vector2(-6.6f, 2.7f), "LuciaBefore", "LuciaAfter", memory, state, controller, material);
-
-        EditorSceneManager.MarkSceneDirty(scene);
-        if (!EditorSceneManager.SaveScene(scene, TestScene)) throw new InvalidOperationException("Falha ao salvar a cena.");
-        return "NarrativaTeste criada com Seu Osvaldo e Lucia.";
-    }
-
-    private static void Resident(Transform parent, string objectName, string npcId, string sheet, Vector2 position,
-        string before, string after, MemoryData memory, InvestigationState state, DialogueController controller, Material material)
-    {
-        var root = new GameObject(objectName);
-        root.transform.SetParent(parent, false);
-        root.transform.localPosition = position;
-        var renderer = root.AddComponent<SpriteRenderer>();
-        renderer.sprite = Frame(sheet, "Down_0");
-        renderer.sharedMaterial = material;
-        renderer.sortingOrder = 10;
-        var body = root.AddComponent<BoxCollider2D>();
-        body.size = new Vector2(0.9f, 0.6f);
-        body.offset = new Vector2(0, 0.05f);
-
-        // Reaproveita o InvestigationNpc: "antes" ate a memoria ser recuperada, "depois" na entrega.
-        // O npcId nao e o do dono da memoria, entao a conversa nunca reconstroi a memoria.
-        var npc = root.AddComponent<UltimaChamada.Investigation.InvestigationNpc>();
-        var beforeDialogue = Load<DialogueData>(before);
-        var afterDialogue = Load<DialogueData>(after);
-        var so = new SerializedObject(npc);
-        so.FindProperty("npcId").stringValue = npcId;
-        so.FindProperty("memory").objectReferenceValue = memory;
-        so.FindProperty("state").objectReferenceValue = state;
-        so.FindProperty("dialogueController").objectReferenceValue = controller;
-        so.FindProperty("noCluesDialogue").objectReferenceValue = beforeDialogue;
-        so.FindProperty("partialDialogue").objectReferenceValue = beforeDialogue;
-        so.FindProperty("readyDialogue").objectReferenceValue = beforeDialogue;
-        so.FindProperty("recoveredDialogue").objectReferenceValue = afterDialogue;
-        so.ApplyModifiedPropertiesWithoutUndo();
-    }
-
-    private static Sprite Frame(string character, string frame)
-    {
-        foreach (var asset in AssetDatabase.LoadAllAssetsAtPath(Characters + character + ".png"))
-            if (asset is Sprite sprite && sprite.name == $"{character}_{frame}") return sprite;
-        throw new InvalidOperationException("Falta o sprite " + character + "_" + frame + " (rode o passo 2).");
-    }
-
-    private static T Load<T>(string name) where T : Object
-    {
-        var asset = AssetDatabase.LoadAssetAtPath<T>(Data + name + ".asset");
-        if (asset == null) throw new InvalidOperationException("Falta o asset " + name + " (rode o passo 3).");
-        return asset;
     }
 
     // Cria o asset se nao existir; se existir, troca so o texto (mantem GUID e referencias).

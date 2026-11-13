@@ -17,6 +17,14 @@ Uma linha por bug, com um ID novo (`BUG-NNN`), a prioridade, o eixo dono, o que 
 - **P0:** nenhum conhecido. O Marcos jogou o fluxo inteiro no build de macOS sem travar (ver [ui-04-progress.md](../sprints/ui-04-progress.md)). O playtest com pessoas de fora (S3-MA-06) ainda não foi feito, e é a fonte mais provável de P0.
 - **Evidência:** rodada completa no Unity 6000.5.9f1, na branch `feature/ui-s4-memorias` (development + PR #11 + PR #12): EditMode 123/126, PlayMode 264/281 (15 falhas, 2 ignorados). Todas as falhas já existiam na `development` antes da UI04 (base registrada em [ui-04-progress.md](../sprints/ui-04-progress.md)).
 
+## Consolidação de cenas e testes — 2026-11-12
+
+`Foundation` e `NarrativaTeste` foram removidas do projeto após auditoria de dependências serializadas no Unity Editor, sem referências de assets apontando para elas. Build Settings permanece `Title`, `PlazaTerrainV2Prototype`, `CafeteriaEmBreve`; `SampleScene` e `Title` foram preservadas. Não havia teste ou fixture com referência direta a `NarrativaTeste`.
+
+Foram retirados os oito casos de `FoundationSceneTests`, os três casos de `FoundationRoomTests` e a assertion `FoundationSceneRetainsPrefabSources`. Os três casos de contrato reutilizável de prefab/entrada/diálogo foram mantidos em `ReusablePrefabTests`; `FoundationInputTests` e testes de câmera, física, diálogo e interação independentes da cena também foram mantidos. O caminho de autoria que recriava `NarrativaTeste` foi removido; os utilitários de diálogo e importação de sprites foram preservados.
+
+O Test Runner não foi executado nesta consolidação; os resultados de 2026-11-06 e anteriores permanecem evidência histórica. BUG-014 e BUG-015 foram encerrados como verificações exclusivas da cena aposentada, não como bugs de gameplay corrigidos.
+
 ## Mundo (Eduardo)
 
 A maioria destes testes confere números aprovados em specs antigas (quantidade de canteiros, arbustos, árvores, móveis). A cena V2 evoluiu depois. Para cada um, o dono decide se a cena está certa (atualiza a spec e o teste) ou se o teste está certo (corrige a cena). Os dois primeiros podem afetar quem joga e por isso são P1.
@@ -41,8 +49,8 @@ A maioria destes testes confere números aprovados em specs antigas (quantidade 
 
 | ID | P | O que acontece | Evidência | Status |
 | --- | --- | --- | --- | --- |
-| BUG-014 | P2 | A câmera da `Foundation` fica em profundidade -1,44, e o teste espera -3,26. Confirmar se a câmera ou o teste mudou | PlayMode `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth` | aberto |
-| BUG-015 | P2 | Os testes de teclado da `FoundationSceneTests` falham de forma intermitente. Eles dependem de a janela da Unity estar em foco: com o Editor em segundo plano, até 6 falham; em 2026-11-06 falharam nas 4 rodadas completas da UI04 e passaram na rodada da UI05, sem mudança nesses testes. O jogo não é afetado | [ui-01-progress.md](../sprints/ui-01-progress.md), [ui-04-progress.md](../sprints/ui-04-progress.md) | aberto, instável |
+| BUG-014 | P2 | A câmera da `Foundation` ficava em profundidade -1,44, e o teste esperava -3,26 | PlayMode histórico `FoundationSceneTests.CameraFollowsScenePlayerAndKeepsDepth` | aposentado em 2026-11-12: cena e verificação específica removidas; não é correção de gameplay |
+| BUG-015 | P2 | Testes de teclado da `FoundationSceneTests` falhavam de forma intermitente e dependiam do foco do Editor | [ui-01-progress.md](../sprints/ui-01-progress.md), [ui-04-progress.md](../sprints/ui-04-progress.md) | aposentado em 2026-11-12: cena e suíte específica removidas; comportamento reutilizável continua coberto por testes independentes |
 | BUG-016 | P2 | No espelhamento da caminhada do Elias, a tira da bolsa troca de lado | [sprint-02-03-progress.md](../sprints/sprint-02-03-progress.md) | aberto, arte da Sprint 6 |
 
 ## UI / Áudio / Integração (Marcos)

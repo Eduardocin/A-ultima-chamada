@@ -17,7 +17,6 @@ using Object = UnityEngine.Object;
 public static class Ui02Setup
 {
     private const string Plaza = "Assets/Scenes/PracaTeste.unity";
-    private const string Foundation = "Assets/Scenes/Foundation.unity";
     private const string Sfx = "Assets/Audio/SFX/";
     // UI04-BUILD: the main flow (title, V2 plaza, Cafeteria stand-in); PracaTeste stays out of the build.
     private static readonly string[] BuildScenes =
@@ -31,8 +30,7 @@ public static class Ui02Setup
     {
         if (EditorApplication.isPlaying) throw new InvalidOperationException("Stop Play Mode first.");
 
-        // UI02-TYPE: Foundation stays the instant sprint-1 reference; PracaTeste reveals at the default speed.
-        SetRevealSpeed(Foundation, 0f);
+        // UI02-TYPE: the retained PracaTeste reveals at the configured default speed.
         SetRevealSpeed(Plaza, 40f);
 
         // UI02-SFX: provisional investigation sounds in PracaTeste.
