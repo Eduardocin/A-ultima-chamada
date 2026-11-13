@@ -28,8 +28,8 @@ Data: 2026-11-12. Branch `development`. Plano: [development-consolidation](../su
 
 ## Limitações e pendências
 
-- EditMode e PlayMode não foram executados nesta consolidação. Os resultados dos relatórios anteriores continuam históricos; esta entrega não declara aprovação da suíte atual.
+- Na execução inicial da consolidação, o Test Runner e o fluxo manual ainda não haviam sido executados. Depois, o usuário informou na conversa que executou o Test Runner e verificou o fluxo normal. Essa confirmação permite marcar essas duas verificações na PR, mas não inclui contagens de testes, log da execução nem roteiro detalhado; esses números não são declarados aqui.
 - A análise automática do Project Auditor não estava disponível: nenhum módulo de regras estava instalado. O Console e as dependências serializadas foram verificados separadamente.
 - BUG-001/002 (rotas), BUG-003 (grama na rota), BUG-006 (inventário de árvores), BUG-007 (par de muro), BUG-008 (largura normativa), BUG-009 (colisores de prédio), BUG-010 (baseline de posições) e BUG-011 (pares de mobília/muro) mantêm os estados e critérios vigentes; não foram removidos nem marcados como corrigidos.
 - `git status` completo continua indisponível porque o clean filter LFS falha ao criar temporário local em `.git/lfs/tmp`. Os caminhos alvo foram conferidos individualmente antes das mudanças. A alteração local não relacionada em `ProjectSettings/SceneTemplateSettings.json` foi preservada.
-- Nada foi commitado ou publicado. A integração em `main` continua dependente do fluxo da equipe.
+- A consolidação foi commitada em `e867e46` e enviada para `development`. A PR #14 de `development` para `main` foi aberta como rascunho. A integração em `main` continua dependente do fluxo da equipe.

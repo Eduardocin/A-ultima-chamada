@@ -89,3 +89,5 @@
 ## Handoff note
 
 The user authorized inline execution with “vamos executar”. User workspace has existing local modifications and an untracked scene-template setting/design document. Git's LFS clean filter currently prevents a complete `git status`; avoid any broad Git operation and verify each target path individually before editing. No Test Runner execution is authorized by this plan's constraints.
+
+Subsequently, the user authorized the PR from `development` to `main`, and the scoped consolidation was committed as `e867e46`. The user later reported executing the Test Runner and checking the normal flow; the reported verification and its lack of counts/logs are recorded in `docs/sprints/development-consolidation-progress.md`.
