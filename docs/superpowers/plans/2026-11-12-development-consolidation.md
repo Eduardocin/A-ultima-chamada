@@ -83,11 +83,11 @@
 - [x] Replace active README guidance to open Foundation with the current V2 flow, leaving SampleScene preservation explicit.
 - [x] Mark sprint 1 scene acceptance and Foundation-specific UI04 failures as historical, without rewriting dated test results.
 - [x] Update the QA backlog only for obsolescence proven by this retirement; do not mark gameplay bugs fixed without Editor evidence.
-- [x] Record pending normative decisions and the fact that Test Runner was not executed.
+- [x] Record pending normative decisions and the initial validation limit; append later user reported Test Runner results when provided.
 - [x] Run static path/GUID reference searches and `git diff --check` on files changed in this plan.
 
 ## Handoff note
 
 The user authorized inline execution with “vamos executar”. User workspace has existing local modifications and an untracked scene-template setting/design document. Git's LFS clean filter currently prevents a complete `git status`; avoid any broad Git operation and verify each target path individually before editing. No Test Runner execution is authorized by this plan's constraints.
 
-Subsequently, the user authorized the PR from `development` to `main`, and the scoped consolidation was committed as `e867e46`. The user later reported executing the Test Runner and checking the normal flow; the reported verification and its lack of counts/logs are recorded in `docs/sprints/development-consolidation-progress.md`.
+Subsequently, the user authorized the PR from `development` to `main`, and the scoped consolidation was committed as `e867e46`. The user later reported checking the normal flow and supplied Test Runner counts: EditMode 122/122; PlayMode 247/274 passed with 27 failures. The PlayMode XML report and these results are recorded in `docs/sprints/development-consolidation-progress.md`.
