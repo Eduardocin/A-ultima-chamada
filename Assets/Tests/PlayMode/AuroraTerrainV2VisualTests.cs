@@ -92,7 +92,7 @@ namespace UltimaChamada.Tests
         {
             var root=loaded.GetRootGameObjects().Single(g=>g.name=="Plaza");
             var originals=root.GetComponentsInChildren<SpriteRenderer>(true).Where(s=>(!s.GetComponentInParent<FountainWaterEffect>()||s.GetComponent<FountainWaterEffect>())&&s.sprite&&(s.sprite.name.Contains("Tree")||s.sprite.name.Contains("Fountain"))).ToDictionary(s=>s,s=>s.sprite);
-            Assert.That(originals.Count,Is.EqualTo(60),"BLD-04/05: one fountain and 59 remaining trees after six approved removals");
+            Assert.That(originals.Count,Is.EqualTo(63),"FULL-05: the fountain and all 62 trees currently paired in the V2 scene");
             var positions=originals.Keys.ToDictionary(s=>s,s=>s.transform.position);
             Present("After");
             foreach(var pair in originals)
@@ -119,7 +119,7 @@ namespace UltimaChamada.Tests
                 Assert.That(paired.pivot,Is.EqualTo(renderer.sprite.pivot));Assert.That(paired.rect.size,Is.EqualTo(renderer.sprite.rect.size));renderer.sprite=paired;
             }
             var bindings=JsonUtility.FromJson<ObjectPairs>(File.ReadAllText("docs/aurora-terrain-v2-object-states.json"));
-            foreach(var renderer in root.transform.Find("Environment").GetComponentsInChildren<SpriteRenderer>(true))
+            foreach(var renderer in root.GetComponentsInChildren<SpriteRenderer>(true))
             {
                 if(renderer.GetComponentInParent<FountainWaterEffect>()&&!renderer.GetComponent<FountainWaterEffect>())continue;
                 string path=AssetDatabase.GetAssetPath(renderer.sprite);var pair=bindings.pairs.FirstOrDefault(p=>p.Before==path||p.After==path);if(pair==null)continue;

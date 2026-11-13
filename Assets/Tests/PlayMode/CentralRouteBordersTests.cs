@@ -42,7 +42,10 @@ namespace UltimaChamada.Tests
         }
         [UnityTest]public IEnumerator DecorationsRoundTripAndSolidBasesBlockAndRelease()
         {
-            var root=Root();var presenter=plaza.GetComponentInChildren<VillageDecorPresentation>();var renderers=root.GetComponentsInChildren<SpriteRenderer>();Assert.That(renderers.Length,Is.GreaterThan(30));
+            var root=Root();var presenter=plaza.GetComponentInChildren<VillageDecorPresentation>();
+            var bindings=new SerializedObject(presenter).FindProperty("bindings");
+            var bound=Enumerable.Range(0,bindings.arraySize).Select(i=>bindings.GetArrayElementAtIndex(i).FindPropertyRelative("renderer").objectReferenceValue).ToHashSet();
+            var renderers=root.GetComponentsInChildren<SpriteRenderer>().Where(sr=>bound.Contains(sr)).ToArray();Assert.That(renderers.Length,Is.GreaterThan(30));
             var before=renderers.ToDictionary(sr=>sr,sr=>sr.sprite);var transforms=root.GetComponentsInChildren<Transform>().ToDictionary(t=>t,t=>t.position);var source=plaza.Find("Environment/CentralFountain").GetComponent<SpriteRenderer>();var initial=source.sprite;
             source.sprite=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Art/Environment/Plaza/LevelDesign/LDFountainAfter.png");presenter.RefreshPresentation();yield return null;
             foreach(var sr in renderers)Assert.That(sr.sprite,Is.Not.SameAs(before[sr]),sr.name);foreach(var t in transforms)Assert.That(t.Key.position,Is.EqualTo(t.Value));

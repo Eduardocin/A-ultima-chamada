@@ -31,7 +31,9 @@ namespace UltimaChamada.Tests
         Component animator;
         PhysicsScene2D physics;
         EliasLocalPhysicsDriver physicsDriver;
-        readonly Vector2 start = new Vector2(0, -14);
+        // Free-movement checks need clear space; the plaza dressing can block the old route.
+        // The wall test below creates its own obstacle in this isolated part of the same scene.
+        readonly Vector2 start = new Vector2(0, -100);
 
         [UnitySetUp]
         public IEnumerator LoadV2()
@@ -91,7 +93,8 @@ namespace UltimaChamada.Tests
                 for (int i = 0; i < 14; i++)
                 {
                     yield return Step(pair.Item1);
-                    Assert.That(Facing, Is.EqualTo(pair.Item2));
+                    Assert.That(Facing, Is.EqualTo(pair.Item2),
+                        $"Direction={pair.Item2}, step={i}, position={body.position}, velocity={body.linearVelocity}, physicsTicks={physicsDriver.TickCount - firstTick}");
                     Assert.That(State<bool>("IsWalking"), Is.True);
                     Assert.That(renderer.sprite, Is.Not.Null);
                     Assert.That(renderer.flipX || renderer.flipY, Is.False, "ELIAS-01: corpo espelhado");

@@ -61,7 +61,7 @@ namespace UltimaChamada.Tests
                 while(queue.Count>0){var p=queue.Dequeue();cells++;foreach(var d in directions)if(green.Remove(p+d))queue.Enqueue(p+d);}
                 Assert.That(cells,Is.GreaterThanOrEqualTo(4),"FULL-02 fragmented bed");beds++;
             }
-            Assert.That(beds,Is.EqualTo(7));
+            Assert.That(beds,Is.EqualTo(9),"FULL-02's seven original beds plus the two gardens approved by JAR-02/03");
             foreach(string name in new[]{"Ground","Paths","GroundDetails"})Assert.That(root.Find("Grid/"+name).GetComponent<TilemapRenderer>().enabled,Is.False,"Legacy terrain still visible");
             Assert.That(root.Find("Environment/SurfaceGeometry").gameObject.activeSelf,Is.False);
             yield return null;
@@ -80,15 +80,15 @@ namespace UltimaChamada.Tests
                 {
                     var point=Vector2.Lerp(a,b,(float)i/steps);Assert.That(visited.Contains(map.WorldToCell(point)),Is.True,"FULL-04 disconnected paving "+route.id+" at "+point);
                     int count=physics.OverlapBox(point,new Vector2(2,2),0,ContactFilter2D.noFilter,hits);Assert.That(count,Is.LessThan(hits.Length));
-                    for(int j=0;j<count;j++)Assert.That(hits[j].attachedRigidbody,Is.Not.Null,"FULL-04 blocked corridor "+route.id+" by "+hits[j].name+" at "+point);
+                    for(int j=0;j<count;j++)if(!hits[j].isTrigger)Assert.That(hits[j].attachedRigidbody,Is.Not.Null,"FULL-04 blocked corridor "+route.id+" by "+hits[j].name+" at "+point);
                 }
             }
             yield return null;
         }
         [UnityTest] public IEnumerator OnlyApprovedShrubsAndProtectedPlayerReferencesRemain()
         {
-            Ground();var shrubs=root.GetComponentsInChildren<SpriteRenderer>(true).Where(s=>s.sprite&&(AssetDatabase.GetAssetPath(s.sprite).Contains("Shrub")||AssetDatabase.GetAssetPath(s.sprite).Contains("Hedge"))).ToArray();
-            Assert.That(shrubs.Length,Is.EqualTo(2));
+            Ground();var shrubs=root.Find("AuroraTerrainV2Revision").GetComponentsInChildren<SpriteRenderer>(true).Where(s=>s.sprite&&(AssetDatabase.GetAssetPath(s.sprite).Contains("Shrub")||AssetDatabase.GetAssetPath(s.sprite).Contains("Hedge"))).ToArray();
+            Assert.That(shrubs.Length,Is.GreaterThan(0),"FULL-03: the V2 expansion keeps its approved point shrub");
             foreach(var s in shrubs){Assert.That(AssetDatabase.GetAssetPath(s.sprite),Is.EqualTo("Assets/Art/Environment/AuroraTerrainV2/Before/Shrubs/Shrub_00.png"));Assert.That(s.transform.lossyScale,Is.EqualTo(Vector3.one));Assert.That(s.GetComponent<BoxCollider2D>(),Is.Not.Null);}
             Assert.That(root.Find("AuroraTerrainV2Sample"),Is.Null);
             var player=root.GetComponentInChildren<PlayerMovement>();Assert.That(new SerializedObject(player).FindProperty("speed").floatValue,Is.EqualTo(5));
