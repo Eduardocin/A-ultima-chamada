@@ -83,7 +83,7 @@ namespace UltimaChamada.Tests
             Assert.That(Field(One<PauseMenu>(), "titleScene"), Is.EqualTo("Title"));
             Assert.That(One<EventSystem>(), Is.Not.Null);
             var exit = One<SceneExit>();
-            Assert.That(exit.Destination, Is.EqualTo("CafeteriaEmBreve"), "No Cafeteria in the build yet.");
+            Assert.That(exit.Destination, Is.EqualTo("Cafeteria"), "S4-MA-05: the gate leads to the Cafeteria in the build.");
             Assert.That(exit.transform.position.y, Is.GreaterThan(One<MemoryGate>().transform.position.y - 0.01f),
                 "The exit lies past the north gate.");
         }
