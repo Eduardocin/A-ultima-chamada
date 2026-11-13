@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/PlazaTerrainV2Prototype.unity
     guid: e6325a3baed5b5e40b0f3625791209ec
   - enabled: 1
+    path: Assets/Scenes/Cafeteria.unity
+    guid: 11715a00bcf93ed4fafa6f51e3459633
+  - enabled: 1
     path: Assets/Scenes/CafeteriaEmBreve.unity
     guid: 460e29a58a4e44734a195442dbff3946
   m_configObjects:
