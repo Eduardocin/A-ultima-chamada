@@ -17,7 +17,7 @@ namespace UltimaChamada.Tests
 {
     internal static class Ui04Rig
     {
-        public const string IntroVideo = "Assets/Video/VID_intro.mp4";
+        public const string IntroVideo = "Assets/Video/VID_intro.webm";
 
         public static VideoClip Clip() => AssetDatabase.LoadAssetAtPath<VideoClip>(IntroVideo);
 

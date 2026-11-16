@@ -172,7 +172,7 @@ public static class Ui04Setup
 
         var plaza = ConfigurePlaza(area.Sound, memory);
         // UI05 decision 7 / UI06: the memory video is optional; without one the reward comes when the dialogue closes.
-        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".mp4");
+        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".webm");
         ConfigureFlow(plaza, video);
         ConfigureHud(plaza.State, area.Hud, memories);
         EditorSceneManager.MarkSceneDirty(scene);
@@ -633,7 +633,7 @@ public static class Ui04Setup
 
     private static VideoClip VideoClip(string name)
     {
-        var clip = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + name + ".mp4");
+        var clip = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + name + ".webm");
         if (clip == null) throw new InvalidOperationException("Missing video " + name);
         return clip;
     }

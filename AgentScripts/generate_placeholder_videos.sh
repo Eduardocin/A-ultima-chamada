@@ -1,7 +1,10 @@
 #!/bin/zsh
 # UI04-VIDEO: provisional videos until Narrativa (Theo) delivers the real ones. Each is a dark title card
-# that fades in and out, H.264 1280x720 without sound. Replace the .mp4 keeping the file name (and its
-# .meta) and nothing else changes. Needs Xcode's swift (text rendering) and ffmpeg with libx264.
+# that fades in and out, VP8 WebM 1280x720 without sound. BUG-022: the Unity Editor on Linux only imports
+# VP8, so every video in the project is WebM/VP8 (it plays on macOS, Windows and Linux alike). Replace the
+# .webm keeping the file name (and its .meta) and nothing else changes; convert a delivered .mp4 with
+#   ffmpeg -i in.mp4 -c:v libvpx -b:v 2M -c:a libvorbis out.webm
+# Needs Xcode's swift (text rendering) and ffmpeg with libvpx.
 # Usage: zsh AgentScripts/generate_placeholder_videos.sh
 set -euo pipefail
 cd "${0:A:h}/.."
@@ -37,9 +40,9 @@ card() {
     xcrun swift "$work/card.swift" "$title" "$subtitle" "$work/$name.png"
     ffmpeg -loglevel error -y -loop 1 -i "$work/$name.png" -t "$seconds" -r 30 \
         -vf "scale=1280:720,fade=in:0:15,fade=out:st=$((seconds - 1)):d=0.8,format=yuv420p" \
-        -c:v libx264 -preset slow -crf 20 -movflags +faststart -fflags +bitexact -flags:v +bitexact \
-        "$out/$name.mp4"
-    echo "$out/$name.mp4"
+        -c:v libvpx -b:v 1M -crf 10 -auto-alt-ref 0 -an -fflags +bitexact -flags:v +bitexact \
+        "$out/$name.webm"
+    echo "$out/$name.webm"
 }
 
 card VID_intro "Última Chamada" "Vídeo de introdução (provisório)" 4

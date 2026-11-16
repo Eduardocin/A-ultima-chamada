@@ -50,5 +50,5 @@ Branch `feature/ui-s4-cafeteria`, a partir da `development` em `77a12c0`, com me
 - **Playtest do Marcos** no build: entrar na Cafeteria pelo portão, recuperar a Música e ouvir a vitrola.
 - **Edições na cena da Cafeteria:** se o Eduardo mudar a cena depois deste merge, rodar `Ui04Setup.ConfigureCafeteria` de novo (é idempotente).
 - **A Amizade recuperada na Cafeteria** depende do estado entre cenas (Iasmin, S4-IA-02). Sem isso, a Cafeteria começa com a Amizade como memória ativa.
-- **Theo:** vídeo da memória da Música (decisão 7). Se existir, basta salvá-lo como `Assets/Video/VID_memory_music.mp4` e rodar o setup de novo.
+- **Theo:** vídeo da memória da Música (decisão 7). Se existir, basta salvá-lo como `Assets/Video/VID_memory_music.webm` e rodar o setup de novo.
 - A rodada completa de PlayMode não foi refeita. As mudanças não tocam as cenas versionadas, só código usado por elas (o HUD, com saída idêntica para uma memória).
