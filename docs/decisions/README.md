@@ -34,3 +34,4 @@ Os IDs desta série foram criados na branch da Praça; os caminhos distinguem-no
 - [ADR-010 — Preservação da V2 e integração narrativa](ADR-010-integracao-narrativa-v2.md): decisões explícitas do usuário em 2026-10-28 sobre portão atual, animação do Elias, novas animações dos NPCs e migração dos diálogos; detalhamento técnico em revisão.
 
 - [ADR-011 — Conciliação do PR 8 com development](ADR-011-pr8-conflict-resolution.md): mantém HUD do PR 8 e três pistas por decisão do usuário em 2026-11-03.
+- [ADR-012 — Interações e passagens da Cafeteria](ADR-012-cafeteria-interacoes-passagens.md): aceita pelo usuário em 2026-11-16; transporte de progresso em runtime, globo e baú examináveis, texto condicional da vitrola e prefab `Door` reutilizável.

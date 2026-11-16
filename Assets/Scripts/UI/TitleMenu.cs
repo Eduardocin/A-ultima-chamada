@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using UnityEngine.Video;
+using UltimaChamada.Interaction;
 
 namespace UltimaChamada.UI
 {
@@ -49,6 +50,7 @@ namespace UltimaChamada.UI
         public void Play()
         {
             if (HasStarted) return;
+            SceneTravelSession.Reset();
             HasStarted = true;
             if (playButton != null) playButton.interactable = false;
             if (quitButton != null) quitButton.interactable = false;
