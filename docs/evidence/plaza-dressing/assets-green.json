@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaDressingAssets.cs",
+      "entry": "PlazaDressingAssets.ConfigureAcceptedImports",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 126,
+      "executeMs": 10421,
+      "assemblyName": "PipelineRunScript_PlazaDressingAssets_5ba899afbb7d46ecba6f01fc65277698",
+      "success": true,
+      "result": "PASS: 11 accepted imports, hashes, PPU/pivots and originals valid"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

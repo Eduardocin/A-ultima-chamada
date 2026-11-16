@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "command": "command run_script",
+  "data": {
+    "command": "run_script",
+    "parameters": {
+      "caller": "plugin",
+      "skill": "unity-cli",
+      "file": "AgentScripts/PlazaExplorationSetup.cs",
+      "entry": "PlazaExplorationSetup.CheckSafeReruns",
+      "format": "json"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 2411,
+      "executeMs": 44,
+      "assemblyName": "PipelineRunScript_PlazaExplorationSetup_7e7818a997654254b73a75d6e95e05e5",
+      "success": true,
+      "result": "PASS: rerun preserved scene/prefab bytes and GUIDs; dirty scene refused before writes"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

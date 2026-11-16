@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "duration": 0.76,
+  "summary": {
+    "total": 2,
+    "passed": 0,
+    "failed": 2,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.CentralRouteBordersTests.DecorationsRoundTripAndSolidBasesBlockAndRelease",
+      "Status": "Failed",
+      "Duration": 0.6086047,
+      "Message": "  CENT-01 central groups absent\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.CentralRouteBordersTests.Root () [0x00010] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\CentralRouteBordersTests.cs:21\r\nat UltimaChamada.Tests.CentralRouteBordersTests+<DecorationsRoundTripAndSolidBasesBlockAndRelease>d__6.MoveNext () [0x00029] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\CentralRouteBordersTests.cs:44\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "UltimaChamada.Tests.CentralRouteBordersTests.FourCentralArmsKeepPavementAndWideSideOpenings",
+      "Status": "Failed",
+      "Duration": 0.1118714,
+      "Message": "  CENT-01 central groups absent\r\n  Expected: not null\r\n  But was:  null\r\n",
+      "StackTrace": "at UltimaChamada.Tests.CentralRouteBordersTests.Root () [0x00010] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\CentralRouteBordersTests.cs:21\r\nat UltimaChamada.Tests.CentralRouteBordersTests+<FourCentralArmsKeepPavementAndWideSideOpenings>d__5.MoveNext () [0x00027] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\.claude\\worktrees\\large-map-sprites-unity-3be9be\\Assets\\Tests\\PlayMode\\CentralRouteBordersTests.cs:24\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

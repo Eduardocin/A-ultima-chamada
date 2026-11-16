@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-22",
+  "unityVersion": "6000.5.9f1",
+  "baseCommit": "f027472",
+  "workingTree": "uncommitted",
+  "acceptedSprites": 7,
+  "rejectedSprites": 2,
+  "protectedFilesUnchanged": true,
+  "missingMetaCount": 0,
+  "guidChangesAfterReimport": 0,
+  "playRuns": [
+    {
+      "firstFrame": 8481,
+      "errors": 0,
+      "warnings": 0,
+      "lastFrame": 9936,
+      "capture": "play-final.png"
+    },
+    {
+      "firstFrame": 13954,
+      "errors": 0,
+      "warnings": 0,
+      "lastFrame": 15341,
+      "capture": "play-reopen.png"
+    }
+  ]
+}

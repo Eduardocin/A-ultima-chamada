@@ -1,0 +1,644 @@
+{
+ "frames": [
+  {
+   "name": "Caio_Down_0",
+   "x": 167,
+   "y": 947,
+   "w": 139,
+   "h": 247,
+   "pivotX": 0.4868,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Down_1",
+   "x": 429,
+   "y": 947,
+   "w": 143,
+   "h": 247,
+   "pivotX": 0.473,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Down_2",
+   "x": 689,
+   "y": 947,
+   "w": 150,
+   "h": 247,
+   "pivotX": 0.4528,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Down_3",
+   "x": 952,
+   "y": 947,
+   "w": 136,
+   "h": 248,
+   "pivotX": 0.4891,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Left_0",
+   "x": 158,
+   "y": 654,
+   "w": 141,
+   "h": 249,
+   "pivotX": 0.4822,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Left_1",
+   "x": 418,
+   "y": 654,
+   "w": 160,
+   "h": 248,
+   "pivotX": 0.4308,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Left_2",
+   "x": 684,
+   "y": 654,
+   "w": 155,
+   "h": 249,
+   "pivotX": 0.4333,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Left_3",
+   "x": 941,
+   "y": 654,
+   "w": 151,
+   "h": 248,
+   "pivotX": 0.4502,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Right_0",
+   "x": 158,
+   "y": 359,
+   "w": 147,
+   "h": 249,
+   "pivotX": 0.5304,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Right_1",
+   "x": 406,
+   "y": 358,
+   "w": 161,
+   "h": 250,
+   "pivotX": 0.5646,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Right_2",
+   "x": 666,
+   "y": 358,
+   "w": 157,
+   "h": 251,
+   "pivotX": 0.5698,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Right_3",
+   "x": 941,
+   "y": 358,
+   "w": 154,
+   "h": 251,
+   "pivotX": 0.5404,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Up_0",
+   "x": 164,
+   "y": 69,
+   "w": 135,
+   "h": 249,
+   "pivotX": 0.5055,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Up_1",
+   "x": 422,
+   "y": 69,
+   "w": 142,
+   "h": 256,
+   "pivotX": 0.5106,
+   "pivotY": 0.0117,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Up_2",
+   "x": 672,
+   "y": 69,
+   "w": 153,
+   "h": 248,
+   "pivotX": 0.5294,
+   "pivotY": 0.0121,
+   "sheet": "Caio"
+  },
+  {
+   "name": "Caio_Up_3",
+   "x": 948,
+   "y": 69,
+   "w": 140,
+   "h": 249,
+   "pivotX": 0.5028,
+   "pivotY": 0.012,
+   "sheet": "Caio"
+  },
+  {
+   "name": "DonaMarta_Down_0",
+   "x": 156,
+   "y": 945,
+   "w": 147,
+   "h": 251,
+   "pivotX": 0.4941,
+   "pivotY": 0.012,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Down_1",
+   "x": 426,
+   "y": 941,
+   "w": 144,
+   "h": 255,
+   "pivotX": 0.4948,
+   "pivotY": 0.0118,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Down_2",
+   "x": 688,
+   "y": 941,
+   "w": 148,
+   "h": 255,
+   "pivotX": 0.4775,
+   "pivotY": 0.0118,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Down_3",
+   "x": 946,
+   "y": 941,
+   "w": 149,
+   "h": 255,
+   "pivotX": 0.5188,
+   "pivotY": 0.0118,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Left_0",
+   "x": 152,
+   "y": 649,
+   "w": 156,
+   "h": 257,
+   "pivotX": 0.5,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Left_1",
+   "x": 419,
+   "y": 649,
+   "w": 158,
+   "h": 257,
+   "pivotX": 0.495,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Left_2",
+   "x": 680,
+   "y": 649,
+   "w": 162,
+   "h": 257,
+   "pivotX": 0.482,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Left_3",
+   "x": 947,
+   "y": 648,
+   "w": 155,
+   "h": 256,
+   "pivotX": 0.5079,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Right_0",
+   "x": 143,
+   "y": 352,
+   "w": 162,
+   "h": 259,
+   "pivotX": 0.4933,
+   "pivotY": 0.0116,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Right_1",
+   "x": 422,
+   "y": 355,
+   "w": 161,
+   "h": 256,
+   "pivotX": 0.5034,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Right_2",
+   "x": 672,
+   "y": 355,
+   "w": 168,
+   "h": 256,
+   "pivotX": 0.5165,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Right_3",
+   "x": 943,
+   "y": 355,
+   "w": 160,
+   "h": 256,
+   "pivotX": 0.498,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Up_0",
+   "x": 152,
+   "y": 73,
+   "w": 154,
+   "h": 250,
+   "pivotX": 0.4948,
+   "pivotY": 0.012,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Up_1",
+   "x": 415,
+   "y": 66,
+   "w": 157,
+   "h": 256,
+   "pivotX": 0.493,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Up_2",
+   "x": 672,
+   "y": 66,
+   "w": 161,
+   "h": 256,
+   "pivotX": 0.5301,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "DonaMarta_Up_3",
+   "x": 946,
+   "y": 66,
+   "w": 155,
+   "h": 257,
+   "pivotX": 0.5201,
+   "pivotY": 0.0117,
+   "sheet": "DonaMarta"
+  },
+  {
+   "name": "Elias_Down_0",
+   "x": 164,
+   "y": 943,
+   "w": 144,
+   "h": 251,
+   "pivotX": 0.4913,
+   "pivotY": 0.012,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Down_1",
+   "x": 427,
+   "y": 943,
+   "w": 146,
+   "h": 251,
+   "pivotX": 0.4877,
+   "pivotY": 0.012,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Down_2",
+   "x": 687,
+   "y": 943,
+   "w": 156,
+   "h": 251,
+   "pivotX": 0.4567,
+   "pivotY": 0.012,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Down_3",
+   "x": 947,
+   "y": 943,
+   "w": 145,
+   "h": 251,
+   "pivotX": 0.4988,
+   "pivotY": 0.012,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Left_0",
+   "x": 155,
+   "y": 652,
+   "w": 156,
+   "h": 252,
+   "pivotX": 0.4523,
+   "pivotY": 0.0119,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Left_1",
+   "x": 416,
+   "y": 651,
+   "w": 169,
+   "h": 252,
+   "pivotX": 0.4234,
+   "pivotY": 0.0119,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Left_2",
+   "x": 681,
+   "y": 651,
+   "w": 164,
+   "h": 252,
+   "pivotX": 0.4237,
+   "pivotY": 0.0119,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Left_3",
+   "x": 938,
+   "y": 652,
+   "w": 169,
+   "h": 251,
+   "pivotX": 0.4294,
+   "pivotY": 0.012,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Right_0",
+   "x": 148,
+   "y": 355,
+   "w": 161,
+   "h": 256,
+   "pivotX": 0.5508,
+   "pivotY": 0.0117,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Right_1",
+   "x": 399,
+   "y": 355,
+   "w": 171,
+   "h": 256,
+   "pivotX": 0.5788,
+   "pivotY": 0.0117,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Right_2",
+   "x": 663,
+   "y": 355,
+   "w": 166,
+   "h": 256,
+   "pivotX": 0.5635,
+   "pivotY": 0.0117,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Right_3",
+   "x": 938,
+   "y": 357,
+   "w": 160,
+   "h": 254,
+   "pivotX": 0.5389,
+   "pivotY": 0.0118,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Up_0",
+   "x": 157,
+   "y": 66,
+   "w": 147,
+   "h": 257,
+   "pivotX": 0.5074,
+   "pivotY": 0.0117,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Up_1",
+   "x": 414,
+   "y": 64,
+   "w": 154,
+   "h": 262,
+   "pivotX": 0.5235,
+   "pivotY": 0.0115,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Up_2",
+   "x": 667,
+   "y": 64,
+   "w": 165,
+   "h": 257,
+   "pivotX": 0.5294,
+   "pivotY": 0.0117,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Elias_Up_3",
+   "x": 947,
+   "y": 64,
+   "w": 147,
+   "h": 258,
+   "pivotX": 0.4948,
+   "pivotY": 0.0116,
+   "sheet": "Elias"
+  },
+  {
+   "name": "Helena_Down_0",
+   "x": 141,
+   "y": 941,
+   "w": 181,
+   "h": 257,
+   "pivotX": 0.4789,
+   "pivotY": 0.0117,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Down_1",
+   "x": 423,
+   "y": 938,
+   "w": 160,
+   "h": 257,
+   "pivotX": 0.4785,
+   "pivotY": 0.0117,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Down_2",
+   "x": 685,
+   "y": 940,
+   "w": 168,
+   "h": 258,
+   "pivotX": 0.4485,
+   "pivotY": 0.0116,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Down_3",
+   "x": 952,
+   "y": 938,
+   "w": 169,
+   "h": 260,
+   "pivotX": 0.4551,
+   "pivotY": 0.0115,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Left_0",
+   "x": 143,
+   "y": 648,
+   "w": 179,
+   "h": 258,
+   "pivotX": 0.4162,
+   "pivotY": 0.0116,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Left_1",
+   "x": 410,
+   "y": 648,
+   "w": 185,
+   "h": 259,
+   "pivotX": 0.4091,
+   "pivotY": 0.0116,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Left_2",
+   "x": 680,
+   "y": 648,
+   "w": 184,
+   "h": 259,
+   "pivotX": 0.4067,
+   "pivotY": 0.0116,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Left_3",
+   "x": 947,
+   "y": 648,
+   "w": 178,
+   "h": 254,
+   "pivotX": 0.413,
+   "pivotY": 0.0118,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Right_0",
+   "x": 131,
+   "y": 351,
+   "w": 183,
+   "h": 264,
+   "pivotX": 0.5869,
+   "pivotY": 0.0114,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Right_1",
+   "x": 393,
+   "y": 351,
+   "w": 189,
+   "h": 263,
+   "pivotX": 0.5995,
+   "pivotY": 0.0114,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Right_2",
+   "x": 650,
+   "y": 351,
+   "w": 187,
+   "h": 263,
+   "pivotX": 0.5966,
+   "pivotY": 0.0114,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Right_3",
+   "x": 931,
+   "y": 351,
+   "w": 181,
+   "h": 264,
+   "pivotX": 0.5807,
+   "pivotY": 0.0114,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Up_0",
+   "x": 128,
+   "y": 58,
+   "w": 181,
+   "h": 270,
+   "pivotX": 0.5222,
+   "pivotY": 0.0111,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Up_1",
+   "x": 410,
+   "y": 57,
+   "w": 173,
+   "h": 268,
+   "pivotX": 0.4756,
+   "pivotY": 0.0112,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Up_2",
+   "x": 674,
+   "y": 58,
+   "w": 179,
+   "h": 266,
+   "pivotX": 0.4839,
+   "pivotY": 0.0113,
+   "sheet": "Helena"
+  },
+  {
+   "name": "Helena_Up_3",
+   "x": 945,
+   "y": 58,
+   "w": 182,
+   "h": 264,
+   "pivotX": 0.4795,
+   "pivotY": 0.0114,
+   "sheet": "Helena"
+  }
+ ]
+}

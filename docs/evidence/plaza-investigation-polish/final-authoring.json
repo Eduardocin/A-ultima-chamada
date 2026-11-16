@@ -1,0 +1,228 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "dirty": false,
+  "playing": false,
+  "clues": [
+    {
+      "name": "InvestigationBench",
+      "position": "(-18.00, -12.00, 0.00)",
+      "data": "Clue_note"
+    },
+    {
+      "name": "CluePhoto",
+      "position": "(-3.20, 0.10, 0.00)",
+      "data": "Clue_photo"
+    }
+  ],
+  "letter": [
+    {
+      "name": "ClueLetter",
+      "position": "(-5.00, -16.40, 0.00)"
+    }
+  ],
+  "benches": [
+    {
+      "name": "TerraceBenchB",
+      "position": "(10.40, -15.41, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Grid",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchB (1)",
+      "position": "(10.40, -15.41, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Grid",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchB (3)",
+      "position": "(-13.85, -15.51, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Grid",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchB (4)",
+      "position": "(-9.79, -15.48, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Grid",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchB (2)",
+      "position": "(14.42, -15.52, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Grid",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CentralBench-6_-5",
+      "position": "(-9.00, -8.55, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Environment",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CentralBench-6_5",
+      "position": "(-9.00, 7.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Environment",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CentralBench6_-5",
+      "position": "(9.00, -7.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Environment",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CentralBench6_5",
+      "position": "(9.00, 7.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Environment",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "InvestigationBench",
+      "position": "(-18.00, -12.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Environment",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "GardenMemoryBench",
+      "position": "(-23.09, 5.24, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchA",
+      "position": "(23.05, -8.91, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "TerraceBenchB",
+      "position": "(14.42, -15.52, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CourtBench9",
+      "position": "(14.50, 5.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CourtBench10",
+      "position": "(25.50, 5.00, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    },
+    {
+      "name": "CourtBench11",
+      "position": "(-24.09, -15.20, 0.00)",
+      "sprite": "BenchAfter",
+      "parent": "Landscape",
+      "scale": "(1.00, 1.00, 1.00)"
+    }
+  ],
+  "actors": [
+    {
+      "name": "PlazaPlayer",
+      "position": "(0.00, -18.00, 0.00)"
+    },
+    {
+      "name": "Caio",
+      "position": "(-20.69, 4.14, 0.00)"
+    }
+  ],
+  "butterflies": [
+    {
+      "name": "Garden0",
+      "position": "(-22.00, 1.50, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden1",
+      "position": "(25.50, -1.80, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden2",
+      "position": "(-4.00, 2.50, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden3",
+      "position": "(5.00, -4.00, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 19,
+      "count": 4
+    },
+    {
+      "name": "Garden4",
+      "position": "(-18.00, -11.00, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden5",
+      "position": "(-6.00, -16.00, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden6",
+      "position": "(18.00, 11.00, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    },
+    {
+      "name": "Garden7",
+      "position": "(-16.00, 13.00, 0.00)",
+      "source": "CentralFountain",
+      "current": "LDFountainAfter",
+      "after": "LDFountainAfter",
+      "renderers": 12,
+      "count": 4
+    }
+  ],
+  "fountain": [
+    {
+      "name": "CentralFountain",
+      "sprite": "LDFountainAfter"
+    }
+  ],
+  "waveAssets": 2
+}

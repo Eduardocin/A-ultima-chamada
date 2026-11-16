@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
+  m_Name: OsvaldoBefore
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
+  speaker: Seu Osvaldo
+  lines:
+  - "Varro esta pra\xE7a todo dia e j\xE1 nem sei por qu\xEA. O h\xE1bito \xE9 mais
+    forte que a mem\xF3ria."
+  - "O rapaz do banco chega antes de mim e passa o dia olhando o port\xE3o. Nunca
+    vi ningu\xE9m passar por ele."
+  - "A fonte parou faz meses. Acho que algu\xE9m gostava de ouvi-la. N\xE3o lembro
+    quem."

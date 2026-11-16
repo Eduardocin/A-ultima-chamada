@@ -1,0 +1,24 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "kind": "Editor Time.unscaledDeltaTime; CPU/GPU not isolated; not a build FPS claim",
+  "width": 1920,
+  "height": 1080,
+  "cameraSize": 7.5,
+  "localLightCount": 14,
+  "off": {
+    "frames": 240,
+    "warmupFrames": 90,
+    "meanMs": 3.72365785,
+    "medianMs": 3.47879815,
+    "p95Ms": 5.10369873
+  },
+  "on": {
+    "frames": 240,
+    "warmupFrames": 90,
+    "meanMs": 3.3435142,
+    "medianMs": 3.25510216,
+    "p95Ms": 4.36369753
+  },
+  "firstFrame": 109254,
+  "lastFrame": 109914
+}

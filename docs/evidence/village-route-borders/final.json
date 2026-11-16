@@ -1,0 +1,17 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "state": "Before",
+  "playing": false,
+  "dirty": false,
+  "originalObjectsPreserved": 405,
+  "originalBindingsPreserved": 153,
+  "floorColorsPreserved": true,
+  "groundLocalPosition": [
+    0,
+    0,
+    0
+  ],
+  "sceneSha256": "b3269ad3d40f0791c4de2e7a442d3c15d65877aceb2272c5808c4e0234d70697",
+  "capturePlayModeVerified": true,
+  "userAlignmentDecision": "Restaurar o alinhamento original do piso (0, 0)"
+}

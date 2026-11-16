@@ -1,0 +1,15 @@
+{
+  "playing": true,
+  "frame": 142,
+  "clues": 0,
+  "recovered": false,
+  "fountain": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png",
+  "water": false,
+  "activeLocalLights": 0,
+  "gateOpen": false,
+  "gateBlocker": true,
+  "openPosts": false,
+  "dialogueOpen": false,
+  "movementEnabled": true,
+  "missingScripts": 0
+}

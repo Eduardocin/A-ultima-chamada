@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "terrainCells": 120,
+  "bedCells": 13,
+  "shrubObjects": 2,
+  "stateGeometryEqual": true,
+  "originalAnchorsEqual": true
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-003/frame-00.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-Idle.png",
+    "direction": "Down",
+    "frame": 0,
+    "sha256": "3a73ae7f8e755deb851dddee430f8351fb84ed7810e6416c104db761be573499",
+    "bounds": [
+      28,
+      10,
+      164,
+      253
+    ],
+    "headBounds": [
+      28,
+      10,
+      164,
+      100
+    ],
+    "pivot": [
+      0.5,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-003/frame-01.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-01.png",
+    "direction": "Down",
+    "frame": 1,
+    "sha256": "a0866b26e90177a6a118fa7acb1c670131befbb3c950d58b5c0fb5c4c771440d",
+    "bounds": [
+      29,
+      12,
+      163,
+      251
+    ],
+    "headBounds": [
+      29,
+      12,
+      163,
+      100
+    ],
+    "pivot": [
+      0.5,
+      0.02734375
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-003/frame-02.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-02.png",
+    "direction": "Down",
+    "frame": 2,
+    "sha256": "9ea3685f1e31afa576a6dc8e1e5136228d26c50b081c6eaeb847946304fcb067",
+    "bounds": [
+      31,
+      9,
+      161,
+      248
+    ],
+    "headBounds": [
+      31,
+      9,
+      161,
+      100
+    ],
+    "pivot": [
+      0.5,
+      0.0390625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-003/frame-03.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-03.png",
+    "direction": "Down",
+    "frame": 3,
+    "sha256": "4d5bd3785a78d58034e0b123b0648e2f9993a1a0a631b4ce267593621c1d9bc3",
+    "bounds": [
+      28,
+      6,
+      163,
+      251
+    ],
+    "headBounds": [
+      28,
+      6,
+      163,
+      100
+    ],
+    "pivot": [
+      0.4973958333333333,
+      0.02734375
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-003/frame-04.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Down-04.png",
+    "direction": "Down",
+    "frame": 4,
+    "sha256": "cc950da219d7f571e3441a06a1ab91494b1e0c791f07785b5c6d5d26a7079d54",
+    "bounds": [
+      28,
+      4,
+      163,
+      254
+    ],
+    "headBounds": [
+      28,
+      4,
+      163,
+      100
+    ],
+    "pivot": [
+      0.4973958333333333,
+      0.015625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-004/frame-00.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-Idle.png",
+    "direction": "Left",
+    "frame": 0,
+    "sha256": "08e5aa519ea0e7155984b793364d0fde893ceb5c6790675d8408f15d56f07e45",
+    "bounds": [
+      22,
+      7,
+      170,
+      253
+    ],
+    "headBounds": [
+      22,
+      7,
+      162,
+      100
+    ],
+    "pivot": [
+      0.4791666666666667,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-004/frame-01.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-01.png",
+    "direction": "Left",
+    "frame": 1,
+    "sha256": "ccd0c997b0f8b37c45ac5b14913d6ffa9e5d120201bab86c71af5b1f7a9efe0f",
+    "bounds": [
+      25,
+      9,
+      168,
+      253
+    ],
+    "headBounds": [
+      25,
+      9,
+      165,
+      100
+    ],
+    "pivot": [
+      0.4947916666666667,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-004/frame-02.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-02.png",
+    "direction": "Left",
+    "frame": 2,
+    "sha256": "7ecac7189247ee4e6bad64a081df5c9362ea95ed676f49baa7543e17ee74719a",
+    "bounds": [
+      22,
+      12,
+      166,
+      253
+    ],
+    "headBounds": [
+      22,
+      12,
+      163,
+      100
+    ],
+    "pivot": [
+      0.4817708333333333,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-004/frame-03.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-03.png",
+    "direction": "Left",
+    "frame": 3,
+    "sha256": "44892322786bdb1f6db0dff378173552f31bafd171c00dd3bd78c1c9dc64c7c7",
+    "bounds": [
+      21,
+      7,
+      172,
+      249
+    ],
+    "headBounds": [
+      21,
+      7,
+      160,
+      100
+    ],
+    "pivot": [
+      0.4713541666666667,
+      0.03515625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-004/frame-04.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Left-04.png",
+    "direction": "Left",
+    "frame": 4,
+    "sha256": "813001aa4ee6093a703bee019ef0ba46449b26ec78e3de1d4860b3aff67b499d",
+    "bounds": [
+      17,
+      10,
+      166,
+      253
+    ],
+    "headBounds": [
+      17,
+      10,
+      157,
+      100
+    ],
+    "pivot": [
+      0.453125,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-005/frame-00.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-Idle.png",
+    "direction": "Right",
+    "frame": 0,
+    "sha256": "a0320864c4c304b603f21810e8cf1772b94aba8c538fbd1c471fabda5fdd47d9",
+    "bounds": [
+      19,
+      5,
+      172,
+      253
+    ],
+    "headBounds": [
+      30,
+      5,
+      172,
+      100
+    ],
+    "pivot": [
+      0.5260416666666666,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-005/frame-01.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-01.png",
+    "direction": "Right",
+    "frame": 1,
+    "sha256": "ff12c7df490252dc85982716cfec826463fcd368bdf8a2648a2b6ab1eb0464ad",
+    "bounds": [
+      15,
+      3,
+      173,
+      254
+    ],
+    "headBounds": [
+      32,
+      3,
+      173,
+      100
+    ],
+    "pivot": [
+      0.5338541666666666,
+      0.015625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-005/frame-02.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-02.png",
+    "direction": "Right",
+    "frame": 2,
+    "sha256": "854bb0928220372683120d5ad62bfe24b918770caad47f74a68e91a928ba9d87",
+    "bounds": [
+      16,
+      0,
+      175,
+      254
+    ],
+    "headBounds": [
+      36,
+      0,
+      175,
+      100
+    ],
+    "pivot": [
+      0.5494791666666666,
+      0.015625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-005/frame-03.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-03.png",
+    "direction": "Right",
+    "frame": 3,
+    "sha256": "e94e46d108ac017e608bc2a24405a5a4a605adf9f0b473751356c179f00bd73f",
+    "bounds": [
+      19,
+      3,
+      179,
+      252
+    ],
+    "headBounds": [
+      39,
+      3,
+      179,
+      100
+    ],
+    "pivot": [
+      0.5677083333333334,
+      0.0234375
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-005/frame-04.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Right-04.png",
+    "direction": "Right",
+    "frame": 4,
+    "sha256": "b20bdf18b8092ab21f6a0ae51d1b391b059e3eb6a91b78adcf43662ebe99130f",
+    "bounds": [
+      20,
+      6,
+      179,
+      254
+    ],
+    "headBounds": [
+      36,
+      6,
+      179,
+      100
+    ],
+    "pivot": [
+      0.5598958333333334,
+      0.015625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-006/frame-00.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-Idle.png",
+    "direction": "Up",
+    "frame": 0,
+    "sha256": "c5d7b3c5cfbd023d5d1231c3967e93a3309682f9ecb7b083d805e427b9616f40",
+    "bounds": [
+      26,
+      4,
+      165,
+      253
+    ],
+    "headBounds": [
+      29,
+      4,
+      163,
+      100
+    ],
+    "pivot": [
+      0.5,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-006/frame-01.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-01.png",
+    "direction": "Up",
+    "frame": 1,
+    "sha256": "46d6301d5f2760651c43a9a3e65d3c8b4cbd390fe4e58c1856df3ad11af2e259",
+    "bounds": [
+      31,
+      7,
+      165,
+      252
+    ],
+    "headBounds": [
+      31,
+      7,
+      164,
+      100
+    ],
+    "pivot": [
+      0.5078125,
+      0.0234375
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-006/frame-02.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-02.png",
+    "direction": "Up",
+    "frame": 2,
+    "sha256": "8f63c774292354d13147c215f27b897798bb93123dfa3b575ed2fec539392b3a",
+    "bounds": [
+      33,
+      10,
+      167,
+      248
+    ],
+    "headBounds": [
+      33,
+      10,
+      167,
+      100
+    ],
+    "pivot": [
+      0.5208333333333334,
+      0.0390625
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-006/frame-03.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-03.png",
+    "direction": "Up",
+    "frame": 3,
+    "sha256": "f9cfa4dcfb3be1b2584257ca81ad922e7e203e367a11251d4d4bebef692957dd",
+    "bounds": [
+      32,
+      3,
+      166,
+      253
+    ],
+    "headBounds": [
+      32,
+      3,
+      166,
+      100
+    ],
+    "pivot": [
+      0.515625,
+      0.01953125
+    ],
+    "pixelsPerUnit": 256
+  },
+  {
+    "source": "docs/evidence/elias-walk-review/CHAR-006/frame-04.png",
+    "asset": "Assets/Art/Characters/Elias/GeneratedWalk/Up-04.png",
+    "direction": "Up",
+    "frame": 4,
+    "sha256": "7c3e29f354df431777051f5ca6d526652c21095dc8a039b938f388100ea1c2a2",
+    "bounds": [
+      32,
+      6,
+      164,
+      252
+    ],
+    "headBounds": [
+      32,
+      6,
+      164,
+      100
+    ],
+    "pivot": [
+      0.5104166666666666,
+      0.0234375
+    ],
+    "pixelsPerUnit": 256
+  }
+]

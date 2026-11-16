@@ -1,0 +1,34 @@
+[
+  {
+    "frame": 19133,
+    "time": 84.14088,
+    "sprite": "Caio_Wave_0",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "butterflyPosition": "(-1.42685044, -0.3258071, 0)",
+    "wing": 0.9732218
+  },
+  {
+    "frame": 19548,
+    "time": 86.38138,
+    "sprite": "Caio_Wave_1",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "butterflyPosition": "(-0.5108423, -0.459861159, 0)",
+    "wing": 0.2404738
+  },
+  {
+    "frame": 19584,
+    "time": 86.58027,
+    "sprite": "Caio_Wave_2",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "butterflyPosition": "(-0.4561742, -0.402528316, 0)",
+    "wing": 0.784378
+  },
+  {
+    "frame": 19714,
+    "time": 87.184494,
+    "sprite": "Caio_Wave_3",
+    "caioPosition": "(-20.69, 4.14, 0.00)",
+    "butterflyPosition": "(-0.3579631, -0.152780131, 0)",
+    "wing": 0.2933986
+  }
+]

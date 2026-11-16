@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: 3c852de5025035347b63b325c13f4151
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2877824986692086092
+    second: PlazaIronFenceAfter_0
+  - first:
+      213: -105484540836670995
+    second: PlazaIronFenceAfter_1
+  - first:
+      213: 8106565465158997084
+    second: PlazaIronFenceAfter_2
+  - first:
+      213: -5280696330178812894
+    second: PlazaIronFenceAfter_3
+  - first:
+      213: -5924361126075925140
+    second: PlazaIronFenceAfter_4
+  - first:
+      213: 8863494228434663085
+    second: PlazaIronFenceAfter_5
+  - first:
+      213: 2182311515986924257
+    second: PlazaIronFenceAfter_6
+  - first:
+      213: -582131133228409788
+    second: PlazaIronFenceAfter_7
+  - first:
+      213: -5692627003401866866
+    second: PlazaIronFenceAfter_8
+  - first:
+      213: 8557155733895348693
+    second: PlazaIronFenceAfter_9
+  - first:
+      213: -1105849239590073711
+    second: PlazaIronFenceAfter_10
+  - first:
+      213: -2568934249583912449
+    second: PlazaIronFenceAfter_11
+  - first:
+      213: -584054116734292182
+    second: PlazaIronFenceAfter_12
+  - first:
+      213: -2762602109460052091
+    second: PlazaIronFenceAfter_13
+  - first:
+      213: -4603371205585752032
+    second: PlazaIronFenceAfter_14
+  - first:
+      213: 7790718525357767521
+    second: PlazaIronFenceAfter_15
+  - first:
+      213: 7343678670987340206
+    second: PlazaIronFenceAfter_16
+  - first:
+      213: 4506544224945959536
+    second: PlazaIronFenceAfter_17
+  - first:
+      213: -8555950125047801957
+    second: PlazaIronFenceAfter_18
+  - first:
+      213: 1535764381503351010
+    second: PlazaIronFenceAfter_19
+  - first:
+      213: -6280207271813437969
+    second: PlazaIronFenceAfter_20
+  - first:
+      213: 6750424550734597810
+    second: PlazaIronFenceAfter_21
+  - first:
+      213: 3364583133862117138
+    second: PlazaIronFenceAfter_22
+  - first:
+      213: -6270929500427526807
+    second: PlazaIronFenceAfter_23
+  - first:
+      213: 6149105357276763536
+    second: PlazaIronFenceAfter_24
+  - first:
+      213: 4054262391027610020
+    second: PlazaIronFenceAfter_25
+  - first:
+      213: -3989711198637383129
+    second: PlazaIronFenceAfter_26
+  - first:
+      213: 8973671080250787043
+    second: PlazaIronFenceAfter_27
+  - first:
+      213: -5849672615314092020
+    second: PlazaIronFenceAfter_28
+  - first:
+      213: -7531156340924808149
+    second: PlazaIronFenceAfter_29
+  - first:
+      213: 225088879303959260
+    second: PlazaIronFenceAfter_30
+  - first:
+      213: -6499289326676232445
+    second: PlazaIronFenceAfter_31
+  - first:
+      213: -6142115216588529182
+    second: PlazaIronFenceAfter_32
+  - first:
+      213: 1211605804583555185
+    second: PlazaIronFenceAfter_33
+  - first:
+      213: -1566175405367511883
+    second: PlazaIronFenceAfter_34
+  - first:
+      213: 901936263332728378
+    second: PlazaIronFenceAfter_35
+  - first:
+      213: -7447020839678012427
+    second: PlazaIronFenceAfter_36
+  - first:
+      213: 4216304145605398553
+    second: PlazaIronFenceAfter_37
+  - first:
+      213: -6509685330905714077
+    second: PlazaIronFenceAfter_38
+  - first:
+      213: 6955409605439295846
+    second: PlazaIronFenceAfter_39
+  - first:
+      213: -3454488903816418358
+    second: PlazaIronFenceAfter_40
+  - first:
+      213: 4600316180459633250
+    second: PlazaIronFenceAfter_41
+  - first:
+      213: -3625117409412680910
+    second: PlazaIronFenceAfter_42
+  - first:
+      213: 5692969700605773589
+    second: PlazaIronFenceAfter_43
+  - first:
+      213: 2492694039046625520
+    second: PlazaIronFenceAfter_44
+  - first:
+      213: -6353028389896636358
+    second: PlazaIronFenceAfter_45
+  - first:
+      213: 5571785076002697849
+    second: PlazaIronFenceAfter_46
+  - first:
+      213: -6625423409161364914
+    second: PlazaIronFenceAfter_47
+  - first:
+      213: 8452360227137081674
+    second: PlazaIronFenceAfter_48
+  - first:
+      213: -1679308972008967590
+    second: PlazaIronFenceAfter_49
+  - first:
+      213: 8620439870628092652
+    second: PlazaIronFenceAfter_50
+  - first:
+      213: 2328131950666499772
+    second: PlazaIronFenceAfter_51
+  - first:
+      213: 5025236240016350785
+    second: PlazaIronFenceAfter_52
+  - first:
+      213: -510149474392722304
+    second: PlazaIronFenceAfter_53
+  - first:
+      213: -4970296074352109152
+    second: PlazaIronFenceAfter_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5036313, y: 0.09861725}
+  spritePixelsToUnits: 878.3557
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1778
+        height: 871
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b699760c69ef08d0800000000000000
+      internalID: -2877824986692086092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_1
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 870
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de192267e5e398ef0800000000000000
+      internalID: -105484540836670995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_2
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 854
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c545043175e408070800000000000000
+      internalID: 8106565465158997084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 70
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224abf08aa237b6b0800000000000000
+      internalID: -5280696330178812894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_4
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 50
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d7c17c1f078cda0800000000000000
+      internalID: -5924361126075925140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_5
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 54
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6b29a3a05710b70800000000000000
+      internalID: 8863494228434663085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 23
+        width: 108
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e215abe2c0294e10800000000000000
+      internalID: 2182311515986924257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_7
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 68
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c993f81dadbe7f0800000000000000
+      internalID: -582131133228409788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_8
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 62
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e817f67b6e9bff0b0800000000000000
+      internalID: -5692627003401866866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 72
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1878e5dcf11c670800000000000000
+      internalID: 8557155733895348693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_10
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 46
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a0913c9fb37a0f0800000000000000
+      internalID: -1105849239590073711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_11
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 46
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9573a29ef495cd0800000000000000
+      internalID: -2568934249583912449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_12
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 64
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fa27210e505e7f0800000000000000
+      internalID: -584054116734292182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_13
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 19
+        width: 91
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58783e1b40449a9d0800000000000000
+      internalID: -2762602109460052091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_14
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 64
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020bcc9374a8d10c0800000000000000
+      internalID: -4603371205585752032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_15
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 44
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b3109c8313e1c60800000000000000
+      internalID: 7790718525357767521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_16
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 38
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea920d0c7dcf9e560800000000000000
+      internalID: 7343678670987340206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_17
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 42
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072fd7c88167a8e30800000000000000
+      internalID: 4506544224945959536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_18
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 29
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97119051b8234980800000000000000
+      internalID: -8555950125047801957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_19
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 50
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e864327191205510800000000000000
+      internalID: 1535764381503351010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_20
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 26
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe52cbf92c838d8a0800000000000000
+      internalID: -6280207271813437969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_21
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 56
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be8c951d535ead50800000000000000
+      internalID: 6750424550734597810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_22
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 38
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f3f1fa88661be20800000000000000
+      internalID: 3364583133862117138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_23
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 56
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ddf7b18de29f8a0800000000000000
+      internalID: -6270929500427526807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_24
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 42
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095deea3eb2065550800000000000000
+      internalID: 6149105357276763536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_25
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 40
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a13d6b0a22a34830800000000000000
+      internalID: 4054262391027610020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_26
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 35
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72222d0adc2b1a8c0800000000000000
+      internalID: -3989711198637383129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_27
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 46
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e44b8d8d42e88c70800000000000000
+      internalID: 8973671080250787043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_28
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 44
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c009fdfcfb9c1dea0800000000000000
+      internalID: -5849672615314092020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 23
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b240f3fa535fb7790800000000000000
+      internalID: -7531156340924808149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_30
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 27
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2adc5a42daf1300800000000000000
+      internalID: 225088879303959260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_31
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 25
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307b9f6cac2edc5a0800000000000000
+      internalID: -6499289326676232445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_32
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 34
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e128b9b0c2d2caa0800000000000000
+      internalID: -6142115216588529182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_33
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17011065f0d70d010800000000000000
+      internalID: 1211605804583555185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_34
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 34
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4bd1b44c3d34ae0800000000000000
+      internalID: -1566175405367511883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_35
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 13
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e8df9b042548c00800000000000000
+      internalID: 901936263332728378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_36
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 17
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f39f08900ed6a890800000000000000
+      internalID: -7447020839678012427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_37
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 0
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91011df0842538a30800000000000000
+      internalID: 4216304145605398553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_38
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 31
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3623bcb6ea3f8a5a0800000000000000
+      internalID: -6509685330905714077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_39
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 23
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6619c8f4f24968060800000000000000
+      internalID: 6955409605439295846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_40
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 30
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb6e7705a03f00d0800000000000000
+      internalID: -3454488903816418358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_41
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 23
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a37ce413b97df30800000000000000
+      internalID: 4600316180459633250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_42
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 29
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2337fde3ceef0bdc0800000000000000
+      internalID: -3625117409412680910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_43
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 24
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5174ba1b7cd710f40800000000000000
+      internalID: 5692969700605773589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_44
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 21
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f89b1b8504d79220800000000000000
+      internalID: 2492694039046625520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_45
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 25
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a383d34d65285d7a0800000000000000
+      internalID: -6353028389896636358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_46
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 30
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972b6fb8105f25d40800000000000000
+      internalID: 5571785076002697849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_47
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a116a2384cd04a0800000000000000
+      internalID: -6625423409161364914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_48
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41552418d0dc4570800000000000000
+      internalID: 8452360227137081674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_49
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 15
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5277472365e1b8e0800000000000000
+      internalID: -1679308972008967590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_50
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 21
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cead668a364f1a770800000000000000
+      internalID: 8620439870628092652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_51
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 19
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6c6b59caf2f4020800000000000000
+      internalID: 2328131950666499772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_52
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e18964cb93db540800000000000000
+      internalID: 5025236240016350785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_53
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 17
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084387481c59be8f0800000000000000
+      internalID: -510149474392722304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlazaIronFenceAfter_54
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a959bbdd06f50bb0800000000000000
+      internalID: -4970296074352109152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlazaIronFenceAfter_0: -2877824986692086092
+      PlazaIronFenceAfter_1: -105484540836670995
+      PlazaIronFenceAfter_10: -1105849239590073711
+      PlazaIronFenceAfter_11: -2568934249583912449
+      PlazaIronFenceAfter_12: -584054116734292182
+      PlazaIronFenceAfter_13: -2762602109460052091
+      PlazaIronFenceAfter_14: -4603371205585752032
+      PlazaIronFenceAfter_15: 7790718525357767521
+      PlazaIronFenceAfter_16: 7343678670987340206
+      PlazaIronFenceAfter_17: 4506544224945959536
+      PlazaIronFenceAfter_18: -8555950125047801957
+      PlazaIronFenceAfter_19: 1535764381503351010
+      PlazaIronFenceAfter_2: 8106565465158997084
+      PlazaIronFenceAfter_20: -6280207271813437969
+      PlazaIronFenceAfter_21: 6750424550734597810
+      PlazaIronFenceAfter_22: 3364583133862117138
+      PlazaIronFenceAfter_23: -6270929500427526807
+      PlazaIronFenceAfter_24: 6149105357276763536
+      PlazaIronFenceAfter_25: 4054262391027610020
+      PlazaIronFenceAfter_26: -3989711198637383129
+      PlazaIronFenceAfter_27: 8973671080250787043
+      PlazaIronFenceAfter_28: -5849672615314092020
+      PlazaIronFenceAfter_29: -7531156340924808149
+      PlazaIronFenceAfter_3: -5280696330178812894
+      PlazaIronFenceAfter_30: 225088879303959260
+      PlazaIronFenceAfter_31: -6499289326676232445
+      PlazaIronFenceAfter_32: -6142115216588529182
+      PlazaIronFenceAfter_33: 1211605804583555185
+      PlazaIronFenceAfter_34: -1566175405367511883
+      PlazaIronFenceAfter_35: 901936263332728378
+      PlazaIronFenceAfter_36: -7447020839678012427
+      PlazaIronFenceAfter_37: 4216304145605398553
+      PlazaIronFenceAfter_38: -6509685330905714077
+      PlazaIronFenceAfter_39: 6955409605439295846
+      PlazaIronFenceAfter_4: -5924361126075925140
+      PlazaIronFenceAfter_40: -3454488903816418358
+      PlazaIronFenceAfter_41: 4600316180459633250
+      PlazaIronFenceAfter_42: -3625117409412680910
+      PlazaIronFenceAfter_43: 5692969700605773589
+      PlazaIronFenceAfter_44: 2492694039046625520
+      PlazaIronFenceAfter_45: -6353028389896636358
+      PlazaIronFenceAfter_46: 5571785076002697849
+      PlazaIronFenceAfter_47: -6625423409161364914
+      PlazaIronFenceAfter_48: 8452360227137081674
+      PlazaIronFenceAfter_49: -1679308972008967590
+      PlazaIronFenceAfter_5: 8863494228434663085
+      PlazaIronFenceAfter_50: 8620439870628092652
+      PlazaIronFenceAfter_51: 2328131950666499772
+      PlazaIronFenceAfter_52: 5025236240016350785
+      PlazaIronFenceAfter_53: -510149474392722304
+      PlazaIronFenceAfter_54: -4970296074352109152
+      PlazaIronFenceAfter_6: 2182311515986924257
+      PlazaIronFenceAfter_7: -582131133228409788
+      PlazaIronFenceAfter_8: -5692627003401866866
+      PlazaIronFenceAfter_9: 8557155733895348693
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

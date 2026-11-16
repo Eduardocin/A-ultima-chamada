@@ -1,0 +1,132 @@
+{
+  "status": "completed",
+  "duration": 0.44,
+  "summary": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.DiagonalHasSameSpeedAsAxis",
+      "Status": "Passed",
+      "Duration": 0.0004105,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.ReleaseStopsMovement",
+      "Status": "Passed",
+      "Duration": 0.0001801,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlayerMovementTests.SmallInputKeepsItsMagnitude",
+      "Status": "Passed",
+      "Duration": 0.0001603,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.CenterIsUnchangedAndDepthPreserved",
+      "Status": "Passed",
+      "Duration": 0.0002723,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 0.000646,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 6.37E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,-1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 8.81E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,-1,1.777778f,18.66667f)",
+      "Status": "Passed",
+      "Duration": 6.04E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 5.73E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 5.95E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(1,-1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 5.62E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.ClampsEveryCorner(-1,-1,1.333333f,22)",
+      "Status": "Passed",
+      "Duration": 5.72E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.PlazaCameraFollowTests.OversizedViewportCentersOnlyAffectedAxis",
+      "Status": "Passed",
+      "Duration": 0.0003835,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.EqualFeetUseStablePriority",
+      "Status": "Passed",
+      "Duration": 0.0003086,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.MapExtremesFitRendererRange(-24)",
+      "Status": "Passed",
+      "Duration": 0.0003226,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.MapExtremesFitRendererRange(24)",
+      "Status": "Passed",
+      "Duration": 4.6E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "UltimaChamada.Tests.WorldDepthOrderTests.SouthernFeetRenderInFront",
+      "Status": "Passed",
+      "Duration": 0.0003603,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

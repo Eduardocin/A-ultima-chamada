@@ -1,0 +1,7 @@
+{
+    "name": "UltimaChamada.EditMode.Tests",
+    "rootNamespace": "UltimaChamada.Tests",
+    "references": ["UltimaChamada.Runtime", "Unity.InputSystem"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

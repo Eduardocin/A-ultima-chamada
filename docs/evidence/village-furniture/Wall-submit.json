@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "id: 88adec98-2d68-4908-ae68-1ebcb12122ce\njob_id: 88adec98-2d68-4908-ae68-1ebcb12122ce\nmodel: pixen\nedit: Restore and refine this exact low stone garden wall for a cozy blossom village. Beautiful warm pale-grey masonry, crisp individual stone blocks, thick clean capstones and small square stone end posts. Detailed warm fantasy pixel art, subtle age, carefully crafted rather than ruined. Keep top-down frontal camera, low height, width, silhouette and ground contact aligned. One isolated horizontal wall segment, transparent background. No floor, no fence, no plants, no glow, no neighboring objects.\nsource: 180x64px\nsize: 180x64px\ntransparent: True\nseed: 271029\nasset_id: bae06ae3-74e3-5e46-9bdb-e22e0fa610a4\nasset_status: pending (saved when generation completes)\ncost: 1 generation\nstatus: processing (~10-40s)\n\nhint: get_image(job_id=\"88adec98-2d68-4908-ae68-1ebcb12122ce\")"
+    }
+  ],
+  "isError": false
+}

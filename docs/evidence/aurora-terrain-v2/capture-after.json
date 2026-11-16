@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "presentation": "After",
+  "firstFrame": 16487,
+  "lastFrame": 16492,
+  "elapsed": 0.291103363,
+  "aspect": 1.77897573,
+  "orthographicSize": 7.5,
+  "playerX": -10.0,
+  "playerY": -2.0,
+  "captureMethod": "real Game View; controlled position for visual comparison, not a navigation tour"
+}

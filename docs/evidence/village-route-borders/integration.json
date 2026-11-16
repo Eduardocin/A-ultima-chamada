@@ -1,0 +1,15 @@
+{
+  "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+  "groups": 16,
+  "walls": 8,
+  "planters": 32,
+  "flowerGroups": 37,
+  "addedBindings": 114,
+  "priorBindings": 153,
+  "rejectedSolidPositions": [
+    "(-3.85, -9)",
+    "(3.85, -9)"
+  ],
+  "floorChanged": false,
+  "state": "Before"
+}

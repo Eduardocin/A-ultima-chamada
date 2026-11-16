@@ -1,0 +1,164 @@
+{
+  "requirements": [
+    "BLD-03",
+    "BLD-04",
+    "BLD-05",
+    "BLD-06"
+  ],
+  "ppu": 48.5,
+  "minimumGap": 0.1,
+  "layoutGap": 0.12,
+  "northBaseDecision": {
+    "date": "2026-10-26",
+    "approvedBy": "user",
+    "y": 16.8
+  },
+  "variants": [
+    {
+      "id": "ShopA",
+      "storefront": "storefront00",
+      "roof": [
+        "roof10",
+        "roof13"
+      ],
+      "extra": "extra07",
+      "chimney": "roof11"
+    },
+    {
+      "id": "ShopB",
+      "storefront": "storefront01",
+      "roof": [
+        "roof03",
+        "roof13"
+      ],
+      "extra": "extra00",
+      "chimney": "roof12"
+    },
+    {
+      "id": "ShopC",
+      "storefront": "storefront02",
+      "roof": [
+        "roof01"
+      ],
+      "extra": "extra08",
+      "chimney": "roof11"
+    },
+    {
+      "id": "ShopD",
+      "storefront": "storefront03",
+      "roof": [
+        "roof03",
+        "roof13"
+      ],
+      "extra": "extra02",
+      "chimney": "roof15"
+    },
+    {
+      "id": "ShopE",
+      "storefront": "storefront04",
+      "roof": [
+        "roof05"
+      ],
+      "extra": "extra09",
+      "chimney": "roof12"
+    },
+    {
+      "id": "Cafeteria",
+      "storefront": "storefront00",
+      "roof": [
+        "roof10",
+        "roof13"
+      ],
+      "extra": "extra04",
+      "chimney": "roof15"
+    },
+    {
+      "id": "HouseG",
+      "storefront": "storefront02",
+      "roof": [
+        "roof08"
+      ],
+      "extra": "extra11",
+      "chimney": "roof12"
+    }
+  ],
+  "instances": [
+    {
+      "id": "Commerce1",
+      "variant": "ShopA",
+      "x": 13.48680412371134,
+      "y": 11,
+      "cafeteria": false
+    },
+    {
+      "id": "Commerce2",
+      "variant": "ShopB",
+      "x": 17.297525773195876,
+      "y": 11,
+      "cafeteria": false
+    },
+    {
+      "id": "Commerce3",
+      "variant": "ShopC",
+      "x": 20.5,
+      "y": 11,
+      "cafeteria": false
+    },
+    {
+      "id": "Commerce4",
+      "variant": "ShopD",
+      "x": 23.702474226804124,
+      "y": 11,
+      "cafeteria": false
+    },
+    {
+      "id": "Commerce5",
+      "variant": "ShopE",
+      "x": 26.956494845360826,
+      "y": 11,
+      "cafeteria": false
+    },
+    {
+      "id": "NorthWest1",
+      "variant": "HouseG",
+      "x": -4.143711340206186,
+      "y": 16.8,
+      "cafeteria": false
+    },
+    {
+      "id": "NorthWest2",
+      "variant": "ShopB",
+      "x": -7.346185567010309,
+      "y": 16.8,
+      "cafeteria": false
+    },
+    {
+      "id": "NorthWest3",
+      "variant": "ShopE",
+      "x": -10.60020618556701,
+      "y": 16.8,
+      "cafeteria": false
+    },
+    {
+      "id": "Cafeteria",
+      "variant": "Cafeteria",
+      "x": 4.7519587628865985,
+      "y": 16.8,
+      "cafeteria": true
+    },
+    {
+      "id": "NorthEast2",
+      "variant": "ShopC",
+      "x": 7.727628865979382,
+      "y": 16.8,
+      "cafeteria": false
+    },
+    {
+      "id": "NorthEast3",
+      "variant": "ShopD",
+      "x": 10.930103092783506,
+      "y": 16.8,
+      "cafeteria": false
+    }
+  ]
+}

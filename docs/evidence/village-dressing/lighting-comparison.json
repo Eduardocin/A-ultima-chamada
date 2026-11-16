@@ -1,0 +1,32 @@
+{
+  "ambientMaxDifference": 0,
+  "localMaxDifference": 119,
+  "changedPixels": 71935,
+  "outsideInfluenceChangedPixels": 0,
+  "captures": [
+    {
+      "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+      "playing": true,
+      "frame": 36040,
+      "time": 137.4707,
+      "cameraSize": 7.5,
+      "enabledLocalLights": 0
+    },
+    {
+      "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+      "playing": true,
+      "frame": 37700,
+      "time": 145.2333,
+      "cameraSize": 7.5,
+      "enabledLocalLights": 0
+    },
+    {
+      "scene": "Assets/Scenes/PlazaTerrainV2Prototype.unity",
+      "playing": true,
+      "frame": 39253,
+      "time": 151.947342,
+      "cameraSize": 7.5,
+      "enabledLocalLights": 2
+    }
+  ]
+}

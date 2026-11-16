@@ -1,0 +1,7114 @@
+{
+  "revision": "LD01",
+  "phase": "art",
+  "width": 64,
+  "height": 48,
+  "origin": {
+    "x": -32.0,
+    "y": -24.0
+  },
+  "spawn": {
+    "x": 0.0,
+    "y": -18.0
+  },
+  "regions": [
+    {
+      "id": "Fonte central",
+      "position": {
+        "x": 0,
+        "y": "-5.5"
+      }
+    },
+    {
+      "id": "Jardim",
+      "position": {
+        "x": "-20",
+        "y": 15
+      }
+    },
+    {
+      "id": "Comércio (provisório)",
+      "position": {
+        "x": 20,
+        "y": 12
+      }
+    },
+    {
+      "id": "Investigação (provisório)",
+      "position": {
+        "x": "-18",
+        "y": "-10"
+      }
+    },
+    {
+      "id": "Saída (sem transição)",
+      "position": {
+        "x": 0,
+        "y": 22
+      }
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "Garden",
+      "role": "soil",
+      "polygon": [
+        {
+          "x": -30.0,
+          "y": 2.0
+        },
+        {
+          "x": -10.0,
+          "y": 2.0
+        },
+        {
+          "x": -9.0,
+          "y": 7.0
+        },
+        {
+          "x": -10.0,
+          "y": 20.0
+        },
+        {
+          "x": -26.0,
+          "y": 21.0
+        },
+        {
+          "x": -30.0,
+          "y": 18.0
+        }
+      ]
+    },
+    {
+      "id": "Commerce",
+      "role": "court",
+      "polygon": [
+        {
+          "x": 10.0,
+          "y": 3.0
+        },
+        {
+          "x": 30.0,
+          "y": 3.0
+        },
+        {
+          "x": 30.0,
+          "y": 20.0
+        },
+        {
+          "x": 12.0,
+          "y": 20.0
+        },
+        {
+          "x": 10.0,
+          "y": 16.0
+        }
+      ]
+    },
+    {
+      "id": "Investigation",
+      "role": "court",
+      "polygon": [
+        {
+          "x": -29.0,
+          "y": -20.0
+        },
+        {
+          "x": -11.0,
+          "y": -20.0
+        },
+        {
+          "x": -10.0,
+          "y": -12.0
+        },
+        {
+          "x": -13.0,
+          "y": -7.0
+        },
+        {
+          "x": -27.0,
+          "y": -7.0
+        },
+        {
+          "x": -30.0,
+          "y": -12.0
+        }
+      ]
+    },
+    {
+      "id": "Terrace",
+      "role": "court",
+      "polygon": [
+        {
+          "x": 11.0,
+          "y": -20.0
+        },
+        {
+          "x": 29.0,
+          "y": -20.0
+        },
+        {
+          "x": 30.0,
+          "y": -14.0
+        },
+        {
+          "x": 28.0,
+          "y": -6.0
+        },
+        {
+          "x": 15.0,
+          "y": -6.0
+        },
+        {
+          "x": 10.0,
+          "y": -12.0
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "Fonte",
+      "width": 3.5,
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": 0,
+          "y": "-4"
+        }
+      ]
+    },
+    {
+      "id": "Saida",
+      "width": 3.5,
+      "points": [
+        {
+          "x": 0,
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "id": "Jardim",
+      "width": 3.5,
+      "points": [
+        {
+          "x": "-4",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Comercio",
+      "width": 3.5,
+      "points": [
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Investigacao",
+      "width": 3.5,
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-15"
+        }
+      ]
+    },
+    {
+      "id": "Anel da fonte",
+      "width": 4.0,
+      "points": [
+        {
+          "x": 0.0,
+          "y": -6.0
+        },
+        {
+          "x": 1.171,
+          "y": -5.885
+        },
+        {
+          "x": 2.296,
+          "y": -5.543
+        },
+        {
+          "x": 3.333,
+          "y": -4.989
+        },
+        {
+          "x": 4.243,
+          "y": -4.243
+        },
+        {
+          "x": 4.989,
+          "y": -3.333
+        },
+        {
+          "x": 5.543,
+          "y": -2.296
+        },
+        {
+          "x": 5.885,
+          "y": -1.171
+        },
+        {
+          "x": 6.0,
+          "y": 0.0
+        },
+        {
+          "x": 5.885,
+          "y": 1.171
+        },
+        {
+          "x": 5.543,
+          "y": 2.296
+        },
+        {
+          "x": 4.989,
+          "y": 3.333
+        },
+        {
+          "x": 4.243,
+          "y": 4.243
+        },
+        {
+          "x": 3.333,
+          "y": 4.989
+        },
+        {
+          "x": 2.296,
+          "y": 5.543
+        },
+        {
+          "x": 1.171,
+          "y": 5.885
+        },
+        {
+          "x": 0.0,
+          "y": 6.0
+        },
+        {
+          "x": -1.171,
+          "y": 5.885
+        },
+        {
+          "x": -2.296,
+          "y": 5.543
+        },
+        {
+          "x": -3.333,
+          "y": 4.989
+        },
+        {
+          "x": -4.243,
+          "y": 4.243
+        },
+        {
+          "x": -4.989,
+          "y": 3.333
+        },
+        {
+          "x": -5.543,
+          "y": 2.296
+        },
+        {
+          "x": -5.885,
+          "y": 1.171
+        },
+        {
+          "x": -6.0,
+          "y": 0.0
+        },
+        {
+          "x": -5.885,
+          "y": -1.171
+        },
+        {
+          "x": -5.543,
+          "y": -2.296
+        },
+        {
+          "x": -4.989,
+          "y": -3.333
+        },
+        {
+          "x": -4.243,
+          "y": -4.243
+        },
+        {
+          "x": -3.333,
+          "y": -4.989
+        },
+        {
+          "x": -2.296,
+          "y": -5.543
+        },
+        {
+          "x": -1.171,
+          "y": -5.885
+        },
+        {
+          "x": 0.0,
+          "y": -6.0
+        }
+      ]
+    },
+    {
+      "id": "Circuito do jardim",
+      "width": 3.5,
+      "points": [
+        {
+          "x": -20.0,
+          "y": 8.0
+        },
+        {
+          "x": -25.0,
+          "y": 8.0
+        },
+        {
+          "x": -25.0,
+          "y": 15.0
+        },
+        {
+          "x": -13.5,
+          "y": 15.0
+        },
+        {
+          "x": -13.5,
+          "y": 5.0
+        },
+        {
+          "x": -20.0,
+          "y": 5.0
+        },
+        {
+          "x": -20.0,
+          "y": 8.0
+        }
+      ]
+    },
+    {
+      "id": "Estar sudeste",
+      "width": 3.5,
+      "points": [
+        {
+          "x": 0.0,
+          "y": -18.0
+        },
+        {
+          "x": 18.0,
+          "y": -18.0
+        },
+        {
+          "x": 18.0,
+          "y": -10.0
+        },
+        {
+          "x": 20.0,
+          "y": -10.0
+        },
+        {
+          "x": 20.0,
+          "y": 0.0
+        }
+      ]
+    },
+    {
+      "id": "Eixo sul",
+      "width": 4,
+      "points": [
+        {
+          "x": 0.0,
+          "y": -22.0
+        },
+        {
+          "x": 0.0,
+          "y": -6.0
+        }
+      ]
+    },
+    {
+      "id": "Eixo norte",
+      "width": 4,
+      "points": [
+        {
+          "x": 0.0,
+          "y": 6.0
+        },
+        {
+          "x": 0.0,
+          "y": 21.0
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "Fonte",
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": 0,
+          "y": "-4"
+        }
+      ]
+    },
+    {
+      "id": "Saida",
+      "points": [
+        {
+          "x": 0,
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": "-4"
+        },
+        {
+          "x": "-4",
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "id": "Jardim",
+      "points": [
+        {
+          "x": "-4",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 0
+        },
+        {
+          "x": "-20",
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Comercio",
+      "points": [
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "id": "Investigacao",
+      "points": [
+        {
+          "x": 0,
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-18"
+        },
+        {
+          "x": "-18",
+          "y": "-15"
+        }
+      ]
+    },
+    {
+      "id": "Anel da fonte",
+      "points": [
+        {
+          "x": 0.0,
+          "y": -6.0
+        },
+        {
+          "x": 1.171,
+          "y": -5.885
+        },
+        {
+          "x": 2.296,
+          "y": -5.543
+        },
+        {
+          "x": 3.333,
+          "y": -4.989
+        },
+        {
+          "x": 4.243,
+          "y": -4.243
+        },
+        {
+          "x": 4.989,
+          "y": -3.333
+        },
+        {
+          "x": 5.543,
+          "y": -2.296
+        },
+        {
+          "x": 5.885,
+          "y": -1.171
+        },
+        {
+          "x": 6.0,
+          "y": 0.0
+        },
+        {
+          "x": 5.885,
+          "y": 1.171
+        },
+        {
+          "x": 5.543,
+          "y": 2.296
+        },
+        {
+          "x": 4.989,
+          "y": 3.333
+        },
+        {
+          "x": 4.243,
+          "y": 4.243
+        },
+        {
+          "x": 3.333,
+          "y": 4.989
+        },
+        {
+          "x": 2.296,
+          "y": 5.543
+        },
+        {
+          "x": 1.171,
+          "y": 5.885
+        },
+        {
+          "x": 0.0,
+          "y": 6.0
+        },
+        {
+          "x": -1.171,
+          "y": 5.885
+        },
+        {
+          "x": -2.296,
+          "y": 5.543
+        },
+        {
+          "x": -3.333,
+          "y": 4.989
+        },
+        {
+          "x": -4.243,
+          "y": 4.243
+        },
+        {
+          "x": -4.989,
+          "y": 3.333
+        },
+        {
+          "x": -5.543,
+          "y": 2.296
+        },
+        {
+          "x": -5.885,
+          "y": 1.171
+        },
+        {
+          "x": -6.0,
+          "y": 0.0
+        },
+        {
+          "x": -5.885,
+          "y": -1.171
+        },
+        {
+          "x": -5.543,
+          "y": -2.296
+        },
+        {
+          "x": -4.989,
+          "y": -3.333
+        },
+        {
+          "x": -4.243,
+          "y": -4.243
+        },
+        {
+          "x": -3.333,
+          "y": -4.989
+        },
+        {
+          "x": -2.296,
+          "y": -5.543
+        },
+        {
+          "x": -1.171,
+          "y": -5.885
+        },
+        {
+          "x": 0.0,
+          "y": -6.0
+        }
+      ]
+    },
+    {
+      "id": "Circuito do jardim",
+      "points": [
+        {
+          "x": -20.0,
+          "y": 8.0
+        },
+        {
+          "x": -25.0,
+          "y": 8.0
+        },
+        {
+          "x": -25.0,
+          "y": 15.0
+        },
+        {
+          "x": -13.5,
+          "y": 15.0
+        },
+        {
+          "x": -13.5,
+          "y": 5.0
+        },
+        {
+          "x": -20.0,
+          "y": 5.0
+        },
+        {
+          "x": -20.0,
+          "y": 8.0
+        }
+      ]
+    },
+    {
+      "id": "Estar sudeste",
+      "points": [
+        {
+          "x": 0.0,
+          "y": -18.0
+        },
+        {
+          "x": 18.0,
+          "y": -18.0
+        },
+        {
+          "x": 18.0,
+          "y": -10.0
+        },
+        {
+          "x": 20.0,
+          "y": -10.0
+        },
+        {
+          "x": 20.0,
+          "y": 0.0
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "id": "CentralFountain",
+      "path": "Plaza/Environment/CentralFountain",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaFountainBefore.png",
+      "position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "previousPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 4.0,
+        "y": 3.766
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDFountainBefore.png"
+    },
+    {
+      "id": "CentralBench-6_-5",
+      "path": "Plaza/Environment/CentralBench-6_-5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": -9.0,
+        "y": -7.0
+      },
+      "previousPosition": {
+        "x": -6.0,
+        "y": -5.0
+      },
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "CentralBench-6_5",
+      "path": "Plaza/Environment/CentralBench-6_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": -9.0,
+        "y": 7.0
+      },
+      "previousPosition": {
+        "x": -6.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "CentralBench6_-5",
+      "path": "Plaza/Environment/CentralBench6_-5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 9.0,
+        "y": -7.0
+      },
+      "previousPosition": {
+        "x": 6.0,
+        "y": -5.0
+      },
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "CentralBench6_5",
+      "path": "Plaza/Environment/CentralBench6_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 9.0,
+        "y": 7.0
+      },
+      "previousPosition": {
+        "x": 6.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "GardenTree-23_12",
+      "path": "Plaza/Environment/GardenTree-23_12",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -21.0,
+        "y": 11.0
+      },
+      "previousPosition": {
+        "x": -23.0,
+        "y": 12.0
+      },
+      "size": {
+        "x": 5.2,
+        "y": 5.5
+      },
+      "category": "tree",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png"
+    },
+    {
+      "id": "GardenTree-17_12",
+      "path": "Plaza/Environment/GardenTree-17_12",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -16.0,
+        "y": 17.2
+      },
+      "previousPosition": {
+        "x": -17.0,
+        "y": 12.0
+      },
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "category": "tree",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "GardenTree-23_6",
+      "path": "Plaza/Environment/GardenTree-23_6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -28.0,
+        "y": 11.0
+      },
+      "previousPosition": {
+        "x": -23.0,
+        "y": 6.0
+      },
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "category": "tree",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "InvestigationBench",
+      "path": "Plaza/Environment/InvestigationBench",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": -18.0,
+        "y": -12.0
+      },
+      "previousPosition": {
+        "x": -18.0,
+        "y": -12.0
+      },
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "Lamp-3_-17",
+      "path": "Plaza/Environment/Lamp-3_-17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": -4.0,
+        "y": -20.5
+      },
+      "previousPosition": {
+        "x": -3.0,
+        "y": -15.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp-3_-10",
+      "path": "Plaza/Environment/Lamp-3_-10",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": -4.0,
+        "y": -11.0
+      },
+      "previousPosition": {
+        "x": -3.0,
+        "y": -10.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp-3_9",
+      "path": "Plaza/Environment/Lamp-3_9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": -6.0,
+        "y": 8.2
+      },
+      "previousPosition": {
+        "x": -3.0,
+        "y": 9.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp-3_16",
+      "path": "Plaza/Environment/Lamp-3_16",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": -4.0,
+        "y": 15.0
+      },
+      "previousPosition": {
+        "x": -3.0,
+        "y": 16.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp-3_20",
+      "path": "Plaza/Environment/Lamp-3_20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": -4.0,
+        "y": 20.0
+      },
+      "previousPosition": {
+        "x": -3.0,
+        "y": 20.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp3_-17",
+      "path": "Plaza/Environment/Lamp3_-17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": 4.0,
+        "y": -20.5
+      },
+      "previousPosition": {
+        "x": 3.0,
+        "y": -15.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp3_-10",
+      "path": "Plaza/Environment/Lamp3_-10",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": 4.0,
+        "y": -11.0
+      },
+      "previousPosition": {
+        "x": 3.0,
+        "y": -10.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp3_9",
+      "path": "Plaza/Environment/Lamp3_9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": 6.0,
+        "y": 8.2
+      },
+      "previousPosition": {
+        "x": 3.0,
+        "y": 9.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp3_16",
+      "path": "Plaza/Environment/Lamp3_16",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": 4.0,
+        "y": 15.0
+      },
+      "previousPosition": {
+        "x": 3.0,
+        "y": 16.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Lamp3_20",
+      "path": "Plaza/Environment/Lamp3_20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "position": {
+        "x": 4.0,
+        "y": 20.0
+      },
+      "previousPosition": {
+        "x": 3.0,
+        "y": 20.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 1.9
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png"
+    },
+    {
+      "id": "Planter_-9_-5",
+      "path": "Plaza/Environment/Dressing/Fountain/Planter_-9_-5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -11.5,
+        "y": -7.5
+      },
+      "previousPosition": {
+        "x": -9.0,
+        "y": -5.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "Planter_-9_5",
+      "path": "Plaza/Environment/Dressing/Fountain/Planter_-9_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -10.8,
+        "y": 7.5
+      },
+      "previousPosition": {
+        "x": -9.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "Planter_9_-5",
+      "path": "Plaza/Environment/Dressing/Fountain/Planter_9_-5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 11.5,
+        "y": -7.5
+      },
+      "previousPosition": {
+        "x": 9.0,
+        "y": -5.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "Planter_9_5",
+      "path": "Plaza/Environment/Dressing/Fountain/Planter_9_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 10.8,
+        "y": 7.5
+      },
+      "previousPosition": {
+        "x": 9.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "Urn_-7_-8",
+      "path": "Plaza/Environment/Dressing/Fountain/Urn_-7_-8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -11.5,
+        "y": -7.5
+      },
+      "previousPosition": {
+        "x": -7.0,
+        "y": -8.0
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "Urn_-7_8",
+      "path": "Plaza/Environment/Dressing/Fountain/Urn_-7_8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -10.8,
+        "y": 7.5
+      },
+      "previousPosition": {
+        "x": -7.0,
+        "y": 8.0
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "Urn_7_-8",
+      "path": "Plaza/Environment/Dressing/Fountain/Urn_7_-8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": 11.5,
+        "y": -7.5
+      },
+      "previousPosition": {
+        "x": 7.0,
+        "y": -8.0
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "Urn_7_8",
+      "path": "Plaza/Environment/Dressing/Fountain/Urn_7_8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": 10.8,
+        "y": 7.5
+      },
+      "previousPosition": {
+        "x": 7.0,
+        "y": 8.0
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "NorthWall_-27",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-27",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -27.0,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-24.7",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-24.7",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -24.7,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -24.7,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-22.4",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-22.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -22.4,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -22.4,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-20.1",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-20.1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -20.1,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -20.1,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-17.8",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-17.8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -17.8,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -17.8,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-15.5",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-15.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -15.5,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -15.5,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "NorthWall_-13.2",
+      "path": "Plaza/Environment/Dressing/Garden/NorthWall_-13.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -13.2,
+        "y": 19.2
+      },
+      "previousPosition": {
+        "x": -13.2,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "Shrub_-28_5",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-28_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -29.0,
+        "y": 5.0
+      },
+      "previousPosition": {
+        "x": -28.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-28_7.4",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-28_7.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -29.0,
+        "y": 7.4
+      },
+      "previousPosition": {
+        "x": -28.0,
+        "y": 7.4
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-28_9.8",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-28_9.8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -29.0,
+        "y": 9.8
+      },
+      "previousPosition": {
+        "x": -28.0,
+        "y": 9.8
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-28_12.2",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-28_12.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -29.0,
+        "y": 12.2
+      },
+      "previousPosition": {
+        "x": -28.0,
+        "y": 12.2
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-28_14.6",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-28_14.6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -29.0,
+        "y": 14.6
+      },
+      "previousPosition": {
+        "x": -28.0,
+        "y": 14.6
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-12_5",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-12_5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 5.0
+      },
+      "previousPosition": {
+        "x": -12.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-12_7.4",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-12_7.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 7.4
+      },
+      "previousPosition": {
+        "x": -12.0,
+        "y": 7.4
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-12_9.8",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-12_9.8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 9.8
+      },
+      "previousPosition": {
+        "x": -12.0,
+        "y": 9.8
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-12_12.2",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-12_12.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 12.2
+      },
+      "previousPosition": {
+        "x": -12.0,
+        "y": 12.2
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "Shrub_-12_14.6",
+      "path": "Plaza/Environment/Dressing/Garden/Shrub_-12_14.6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 14.6
+      },
+      "previousPosition": {
+        "x": -12.0,
+        "y": 14.6
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png"
+    },
+    {
+      "id": "SouthHedge_-27",
+      "path": "Plaza/Environment/Dressing/Garden/SouthHedge_-27",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": 3.0
+      },
+      "previousPosition": {
+        "x": -27.0,
+        "y": 3.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "SouthHedge_-24.5",
+      "path": "Plaza/Environment/Dressing/Garden/SouthHedge_-24.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -24.5,
+        "y": 3.0
+      },
+      "previousPosition": {
+        "x": -24.5,
+        "y": 3.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "SouthHedge_-22",
+      "path": "Plaza/Environment/Dressing/Garden/SouthHedge_-22",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -22.0,
+        "y": 3.0
+      },
+      "previousPosition": {
+        "x": -22.0,
+        "y": 3.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "SouthHedge_-17",
+      "path": "Plaza/Environment/Dressing/Garden/SouthHedge_-17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -17.0,
+        "y": 3.0
+      },
+      "previousPosition": {
+        "x": -17.0,
+        "y": 3.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "SouthHedge_-14.5",
+      "path": "Plaza/Environment/Dressing/Garden/SouthHedge_-14.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -14.5,
+        "y": 3.0
+      },
+      "previousPosition": {
+        "x": -14.5,
+        "y": 3.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "Urn_-26",
+      "path": "Plaza/Environment/Dressing/Garden/Urn_-26",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": 17.1
+      },
+      "previousPosition": {
+        "x": -26.0,
+        "y": 13.6
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "Urn_-20",
+      "path": "Plaza/Environment/Dressing/Garden/Urn_-20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -20.0,
+        "y": 17.1
+      },
+      "previousPosition": {
+        "x": -20.0,
+        "y": 13.6
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "Urn_-14",
+      "path": "Plaza/Environment/Dressing/Garden/Urn_-14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -11.0,
+        "y": 17.1
+      },
+      "previousPosition": {
+        "x": -14.0,
+        "y": 13.6
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "GardenPlanter_-25",
+      "path": "Plaza/Environment/Dressing/Garden/GardenPlanter_-25",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -23.5,
+        "y": 5.5
+      },
+      "previousPosition": {
+        "x": -25.0,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "GardenPlanter_-15",
+      "path": "Plaza/Environment/Dressing/Garden/GardenPlanter_-15",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -11.0,
+        "y": 10.0
+      },
+      "previousPosition": {
+        "x": -15.0,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "WestStorefront",
+      "path": "Plaza/Environment/Dressing/Commerce/WestStorefront",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaBoardedStorefrontBefore.png",
+      "position": {
+        "x": 15.5,
+        "y": 11.0
+      },
+      "previousPosition": {
+        "x": 16.5,
+        "y": 11.0
+      },
+      "size": {
+        "x": 3.05154634,
+        "y": 4.22680426
+      },
+      "category": "building",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaBoardedStorefrontBefore.png"
+    },
+    {
+      "id": "EastStorefront",
+      "path": "Plaza/Environment/Dressing/Commerce/EastStorefront",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaShutteredStorefrontBefore.png",
+      "position": {
+        "x": 24.5,
+        "y": 11.0
+      },
+      "previousPosition": {
+        "x": 24.0,
+        "y": 11.0
+      },
+      "size": {
+        "x": 3.59183669,
+        "y": 4.163265
+      },
+      "category": "building",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaShutteredStorefrontBefore.png"
+    },
+    {
+      "id": "BackWall_14",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 14.0,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 14.0,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_16.3",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_16.3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 16.3,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 16.3,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_18.6",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_18.6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 18.6,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 18.6,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_20.9",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_20.9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 20.9,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 20.9,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_23.2",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_23.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 23.2,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 23.2,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_25.5",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_25.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 25.5,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 25.5,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_27.8",
+      "path": "Plaza/Environment/Dressing/Commerce/BackWall_27.8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 27.8,
+        "y": 20.3
+      },
+      "previousPosition": {
+        "x": 27.8,
+        "y": 17.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "Crate_27_11.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_27_11.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "position": {
+        "x": 27.0,
+        "y": 11.5
+      },
+      "previousPosition": {
+        "x": 27.0,
+        "y": 11.5
+      },
+      "size": {
+        "x": 0.8,
+        "y": 0.810000062
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png"
+    },
+    {
+      "id": "Crate_28_11.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_28_11.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "position": {
+        "x": 28.0,
+        "y": 11.5
+      },
+      "previousPosition": {
+        "x": 28.0,
+        "y": 11.5
+      },
+      "size": {
+        "x": 0.8,
+        "y": 0.810000062
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png"
+    },
+    {
+      "id": "Crate_27_12.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Crate_27_12.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "position": {
+        "x": 27.0,
+        "y": 12.5
+      },
+      "previousPosition": {
+        "x": 27.0,
+        "y": 12.5
+      },
+      "size": {
+        "x": 0.8,
+        "y": 0.810000062
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png"
+    },
+    {
+      "id": "Barrel_14_11.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_14_11.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 14.0,
+        "y": 11.5
+      },
+      "previousPosition": {
+        "x": 14.0,
+        "y": 11.5
+      },
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png"
+    },
+    {
+      "id": "Barrel_14_13",
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_14_13",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 14.0,
+        "y": 13.0
+      },
+      "previousPosition": {
+        "x": 14.0,
+        "y": 13.0
+      },
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png"
+    },
+    {
+      "id": "Barrel_28_14",
+      "path": "Plaza/Environment/Dressing/Commerce/Barrel_28_14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 28.0,
+        "y": 14.0
+      },
+      "previousPosition": {
+        "x": 28.0,
+        "y": 14.0
+      },
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png"
+    },
+    {
+      "id": "Planter_18.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Planter_18.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 18.5,
+        "y": 10.5
+      },
+      "previousPosition": {
+        "x": 18.5,
+        "y": 10.5
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "Planter_21.5",
+      "path": "Plaza/Environment/Dressing/Commerce/Planter_21.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 21.5,
+        "y": 10.5
+      },
+      "previousPosition": {
+        "x": 21.5,
+        "y": 10.5
+      },
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png"
+    },
+    {
+      "id": "BackWall_-22",
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-22",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -22.0,
+        "y": -9.0
+      },
+      "previousPosition": {
+        "x": -22.0,
+        "y": -9.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_-19.7",
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-19.7",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -19.7,
+        "y": -9.0
+      },
+      "previousPosition": {
+        "x": -19.7,
+        "y": -9.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_-17.4",
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-17.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -17.4,
+        "y": -9.0
+      },
+      "previousPosition": {
+        "x": -17.4,
+        "y": -9.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "BackWall_-15.1",
+      "path": "Plaza/Environment/Dressing/Investigation/BackWall_-15.1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -15.1,
+        "y": -9.0
+      },
+      "previousPosition": {
+        "x": -15.1,
+        "y": -9.0
+      },
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "category": "wall",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "WestUrn",
+      "path": "Plaza/Environment/Dressing/Investigation/WestUrn",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png",
+      "position": {
+        "x": -21.0,
+        "y": -12.0
+      },
+      "previousPosition": {
+        "x": -21.0,
+        "y": -12.0
+      },
+      "size": {
+        "x": 0.91,
+        "y": 1.0
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryUrnBefore.png"
+    },
+    {
+      "id": "EastHedge",
+      "path": "Plaza/Environment/Dressing/Investigation/EastHedge",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -14.0,
+        "y": -12.0
+      },
+      "previousPosition": {
+        "x": -14.0,
+        "y": -12.0
+      },
+      "size": {
+        "x": 1.29230773,
+        "y": 0.9846154
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png"
+    },
+    {
+      "id": "ClosedGate",
+      "path": "Plaza/Environment/Dressing/Exit/ClosedGate",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaClosedGateBefore.png",
+      "position": {
+        "x": 0.0,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 0.0,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17272735,
+        "y": 1.75454545
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaClosedGateBefore.png"
+    },
+    {
+      "id": "Fence_-12.6",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-12.6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -12.6,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -12.6,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_-10.5",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-10.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -10.5,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -10.5,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_-8.4",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-8.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -8.4,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -8.4,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_-6.3",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-6.3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -6.3,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -6.3,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_-4.2",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-4.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -4.2,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -4.2,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_-2.1",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_-2.1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": -2.1,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": -2.1,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_2.1",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_2.1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 2.1,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 2.1,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_4.2",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_4.2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 4.2,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 4.2,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_6.3",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_6.3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 6.3,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 6.3,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_8.4",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_8.4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 8.4,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 8.4,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_10.5",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_10.5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 10.5,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 10.5,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "Fence_12.6",
+      "path": "Plaza/Environment/Dressing/Exit/Fence_12.6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png",
+      "position": {
+        "x": 12.6,
+        "y": 22.15
+      },
+      "previousPosition": {
+        "x": 12.6,
+        "y": 22.15
+      },
+      "size": {
+        "x": 2.17333341,
+        "y": 1.06666672
+      },
+      "category": "prop",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaIronFenceBefore.png"
+    },
+    {
+      "id": "GardenMemoryBench",
+      "path": "Plaza/Environment/Landscape/GardenMemoryBench",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": -23.0,
+        "y": 5.5
+      },
+      "size": {
+        "x": 1.73,
+        "y": 0.9
+      },
+      "category": "prop",
+      "footprint": {
+        "size": {
+          "x": 1.62,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "TerraceBenchA",
+      "path": "Plaza/Environment/Landscape/TerraceBenchA",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 23.0,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.73,
+        "y": 0.9
+      },
+      "category": "prop",
+      "footprint": {
+        "size": {
+          "x": 1.62,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "TerraceBenchB",
+      "path": "Plaza/Environment/Landscape/TerraceBenchB",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 13.5,
+        "y": -15.0
+      },
+      "size": {
+        "x": 1.73,
+        "y": 0.9
+      },
+      "category": "prop",
+      "footprint": {
+        "size": {
+          "x": 1.62,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png"
+    },
+    {
+      "id": "WestHouseVolume",
+      "path": "Plaza/Environment/Landscape/WestHouseVolume",
+      "sourceSprite": null,
+      "position": {
+        "x": 15.5,
+        "y": 11.0
+      },
+      "size": {
+        "x": 6.4,
+        "y": 6.0
+      },
+      "category": "building",
+      "footprint": {
+        "size": {
+          "x": 6.4,
+          "y": 1.1
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.55
+        }
+      },
+      "artKind": "compositeBuilding"
+    },
+    {
+      "id": "EastHouseVolume",
+      "path": "Plaza/Environment/Landscape/EastHouseVolume",
+      "sourceSprite": null,
+      "position": {
+        "x": 24.5,
+        "y": 11.0
+      },
+      "size": {
+        "x": 6.4,
+        "y": 6.0
+      },
+      "category": "building",
+      "footprint": {
+        "size": {
+          "x": 6.4,
+          "y": 1.1
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.55
+        }
+      },
+      "artKind": "compositeBuilding"
+    },
+    {
+      "id": "NorthTree0",
+      "path": "Plaza/Environment/Landscape/NorthTree0",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -29.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree1",
+      "path": "Plaza/Environment/Landscape/SouthTree1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -29.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree2",
+      "path": "Plaza/Environment/Landscape/NorthTree2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -25.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree3",
+      "path": "Plaza/Environment/Landscape/SouthTree3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -25.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree4",
+      "path": "Plaza/Environment/Landscape/NorthTree4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -21.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree5",
+      "path": "Plaza/Environment/Landscape/SouthTree5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -21.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree6",
+      "path": "Plaza/Environment/Landscape/NorthTree6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -17.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree7",
+      "path": "Plaza/Environment/Landscape/SouthTree7",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -17.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree8",
+      "path": "Plaza/Environment/Landscape/NorthTree8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -13.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree9",
+      "path": "Plaza/Environment/Landscape/SouthTree9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -13.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree10",
+      "path": "Plaza/Environment/Landscape/NorthTree10",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -9.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree11",
+      "path": "Plaza/Environment/Landscape/SouthTree11",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -9.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree12",
+      "path": "Plaza/Environment/Landscape/NorthTree12",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 9.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree13",
+      "path": "Plaza/Environment/Landscape/SouthTree13",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 9.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree14",
+      "path": "Plaza/Environment/Landscape/NorthTree14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 13.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree15",
+      "path": "Plaza/Environment/Landscape/SouthTree15",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 13.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree16",
+      "path": "Plaza/Environment/Landscape/NorthTree16",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 17.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree17",
+      "path": "Plaza/Environment/Landscape/SouthTree17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 17.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree18",
+      "path": "Plaza/Environment/Landscape/NorthTree18",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 21.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree19",
+      "path": "Plaza/Environment/Landscape/SouthTree19",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 21.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree20",
+      "path": "Plaza/Environment/Landscape/NorthTree20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 25.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree21",
+      "path": "Plaza/Environment/Landscape/SouthTree21",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 25.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "NorthTree22",
+      "path": "Plaza/Environment/Landscape/NorthTree22",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 29.0,
+        "y": 21.2
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "SouthTree23",
+      "path": "Plaza/Environment/Landscape/SouthTree23",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 29.0,
+        "y": -22.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree24",
+      "path": "Plaza/Environment/Landscape/WestTree24",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": -19.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree25",
+      "path": "Plaza/Environment/Landscape/EastTree25",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": -19.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree26",
+      "path": "Plaza/Environment/Landscape/WestTree26",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": -15.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree27",
+      "path": "Plaza/Environment/Landscape/EastTree27",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": -15.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree28",
+      "path": "Plaza/Environment/Landscape/WestTree28",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": -11.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree29",
+      "path": "Plaza/Environment/Landscape/EastTree29",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": -11.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree30",
+      "path": "Plaza/Environment/Landscape/WestTree30",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": -7.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree31",
+      "path": "Plaza/Environment/Landscape/EastTree31",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": -7.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree32",
+      "path": "Plaza/Environment/Landscape/WestTree32",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": -3.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree33",
+      "path": "Plaza/Environment/Landscape/EastTree33",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": -3.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree34",
+      "path": "Plaza/Environment/Landscape/WestTree34",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": 1.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree35",
+      "path": "Plaza/Environment/Landscape/EastTree35",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": 1.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree36",
+      "path": "Plaza/Environment/Landscape/WestTree36",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree37",
+      "path": "Plaza/Environment/Landscape/EastTree37",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": 5.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree38",
+      "path": "Plaza/Environment/Landscape/WestTree38",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": 9.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree39",
+      "path": "Plaza/Environment/Landscape/EastTree39",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": 9.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree40",
+      "path": "Plaza/Environment/Landscape/WestTree40",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": 13.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree41",
+      "path": "Plaza/Environment/Landscape/EastTree41",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": 13.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "WestTree42",
+      "path": "Plaza/Environment/Landscape/WestTree42",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -30.0,
+        "y": 17.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "EastTree43",
+      "path": "Plaza/Environment/Landscape/EastTree43",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 30.0,
+        "y": 17.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedTree44",
+      "path": "Plaza/Environment/Landscape/BedTree44",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -24.0,
+        "y": -8.5
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub45",
+      "path": "Plaza/Environment/Landscape/BedShrub45",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -25.2,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub46",
+      "path": "Plaza/Environment/Landscape/BedShrub46",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -24.0,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub47",
+      "path": "Plaza/Environment/Landscape/BedShrub47",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -22.8,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedTree48",
+      "path": "Plaza/Environment/Landscape/BedTree48",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -13.0,
+        "y": -8.5
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub49",
+      "path": "Plaza/Environment/Landscape/BedShrub49",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -14.2,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub50",
+      "path": "Plaza/Environment/Landscape/BedShrub50",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -13.0,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub51",
+      "path": "Plaza/Environment/Landscape/BedShrub51",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -11.8,
+        "y": -9.0
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedTree52",
+      "path": "Plaza/Environment/Landscape/BedTree52",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -27.0,
+        "y": -16.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub53",
+      "path": "Plaza/Environment/Landscape/BedShrub53",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -28.2,
+        "y": -16.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub54",
+      "path": "Plaza/Environment/Landscape/BedShrub54",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": -16.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub55",
+      "path": "Plaza/Environment/Landscape/BedShrub55",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": -25.8,
+        "y": -16.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedTree56",
+      "path": "Plaza/Environment/Landscape/BedTree56",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 25.0,
+        "y": -15.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub57",
+      "path": "Plaza/Environment/Landscape/BedShrub57",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 23.8,
+        "y": -15.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub58",
+      "path": "Plaza/Environment/Landscape/BedShrub58",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 25.0,
+        "y": -15.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub59",
+      "path": "Plaza/Environment/Landscape/BedShrub59",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 26.2,
+        "y": -15.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedTree60",
+      "path": "Plaza/Environment/Landscape/BedTree60",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 13.0,
+        "y": -8.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub61",
+      "path": "Plaza/Environment/Landscape/BedShrub61",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 11.8,
+        "y": -8.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub62",
+      "path": "Plaza/Environment/Landscape/BedShrub62",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 13.0,
+        "y": -8.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub63",
+      "path": "Plaza/Environment/Landscape/BedShrub63",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 14.2,
+        "y": -8.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedTree64",
+      "path": "Plaza/Environment/Landscape/BedTree64",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 26.0,
+        "y": -7.0
+      },
+      "size": {
+        "x": 3.39,
+        "y": 3.58
+      },
+      "category": "tree",
+      "footprint": {
+        "size": {
+          "x": 1.25,
+          "y": 0.65
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.325
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png"
+    },
+    {
+      "id": "BedShrub65",
+      "path": "Plaza/Environment/Landscape/BedShrub65",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 24.8,
+        "y": -7.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "BedShrub66",
+      "path": "Plaza/Environment/Landscape/BedShrub66",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 26.0,
+        "y": -7.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "BedShrub67",
+      "path": "Plaza/Environment/Landscape/BedShrub67",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryShrubBefore.png",
+      "position": {
+        "x": 27.2,
+        "y": -7.5
+      },
+      "size": {
+        "x": 1.1,
+        "y": 1.08
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "SouthBedHedge68",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge68",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "SouthBedHedge69",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge69",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -24.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "SouthBedHedge70",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge70",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -21.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "SouthBedHedge71",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge71",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -18.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "SouthBedHedge72",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge72",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": -15.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "SouthBedHedge73",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge73",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": 12.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "SouthBedHedge74",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge74",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": 15.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "SouthBedHedge75",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge75",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": 21.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "SouthBedHedge76",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge76",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": 24.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png"
+    },
+    {
+      "id": "SouthBedHedge77",
+      "path": "Plaza/Environment/Landscape/SouthBedHedge77",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryHedgeBefore.png",
+      "position": {
+        "x": 27.0,
+        "y": -20.6
+      },
+      "size": {
+        "x": 1.29,
+        "y": 0.98
+      },
+      "category": "shrub",
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png"
+    },
+    {
+      "id": "CourtWall78",
+      "path": "Plaza/Environment/Landscape/CourtWall78",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -27.0,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall79",
+      "path": "Plaza/Environment/Landscape/CourtWall79",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -24.9,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall80",
+      "path": "Plaza/Environment/Landscape/CourtWall80",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -22.8,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall81",
+      "path": "Plaza/Environment/Landscape/CourtWall81",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -20.7,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall82",
+      "path": "Plaza/Environment/Landscape/CourtWall82",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -14.1,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall83",
+      "path": "Plaza/Environment/Landscape/CourtWall83",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": -12.0,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall84",
+      "path": "Plaza/Environment/Landscape/CourtWall84",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 12.0,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall85",
+      "path": "Plaza/Environment/Landscape/CourtWall85",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 14.1,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall86",
+      "path": "Plaza/Environment/Landscape/CourtWall86",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 22.8,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall87",
+      "path": "Plaza/Environment/Landscape/CourtWall87",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 24.9,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "CourtWall88",
+      "path": "Plaza/Environment/Landscape/CourtWall88",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 27.0,
+        "y": -6.5
+      },
+      "size": {
+        "x": 2.08,
+        "y": 0.74
+      },
+      "category": "wall",
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      },
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png"
+    },
+    {
+      "id": "TerraceMarketStall",
+      "path": "Plaza/Environment/Landscape/TerraceMarketStall",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+      "position": {
+        "x": 24.0,
+        "y": -13.0
+      },
+      "size": {
+        "x": 4.14,
+        "y": 2.95
+      },
+      "category": "stall",
+      "footprint": {
+        "size": {
+          "x": 3.8,
+          "y": 0.8
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.4
+        }
+      }
+    },
+    {
+      "id": "IslandTree0",
+      "path": "Plaza/Environment/Landscape/IslandTree0",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": 11.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree1",
+      "path": "Plaza/Environment/Landscape/IslandTree1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": 15.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree2",
+      "path": "Plaza/Environment/Landscape/IslandTree2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": 18.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandShrub3",
+      "path": "Plaza/Environment/Landscape/IslandShrub3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": 10.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub4",
+      "path": "Plaza/Environment/Landscape/IslandShrub4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": 10.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub5",
+      "path": "Plaza/Environment/Landscape/IslandShrub5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": 13.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub6",
+      "path": "Plaza/Environment/Landscape/IslandShrub6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": 13.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub7",
+      "path": "Plaza/Environment/Landscape/IslandShrub7",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": 16.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub8",
+      "path": "Plaza/Environment/Landscape/IslandShrub8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": 16.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub9",
+      "path": "Plaza/Environment/Landscape/IslandShrub9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": 19.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub10",
+      "path": "Plaza/Environment/Landscape/IslandShrub10",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": 19.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandTree11",
+      "path": "Plaza/Environment/Landscape/IslandTree11",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": 11.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree12",
+      "path": "Plaza/Environment/Landscape/IslandTree12",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": 15.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree13",
+      "path": "Plaza/Environment/Landscape/IslandTree13",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": 18.5
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandShrub14",
+      "path": "Plaza/Environment/Landscape/IslandShrub14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": 10.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub15",
+      "path": "Plaza/Environment/Landscape/IslandShrub15",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": 10.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub16",
+      "path": "Plaza/Environment/Landscape/IslandShrub16",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": 13.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub17",
+      "path": "Plaza/Environment/Landscape/IslandShrub17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": 13.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub18",
+      "path": "Plaza/Environment/Landscape/IslandShrub18",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": 16.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub19",
+      "path": "Plaza/Environment/Landscape/IslandShrub19",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": 16.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub20",
+      "path": "Plaza/Environment/Landscape/IslandShrub20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": 19.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub21",
+      "path": "Plaza/Environment/Landscape/IslandShrub21",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": 19.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandTree22",
+      "path": "Plaza/Environment/Landscape/IslandTree22",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": -15.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree23",
+      "path": "Plaza/Environment/Landscape/IslandTree23",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": -11.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree24",
+      "path": "Plaza/Environment/Landscape/IslandTree24",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": -7.5,
+        "y": -8.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandShrub25",
+      "path": "Plaza/Environment/Landscape/IslandShrub25",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": -16.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub26",
+      "path": "Plaza/Environment/Landscape/IslandShrub26",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": -16.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub27",
+      "path": "Plaza/Environment/Landscape/IslandShrub27",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": -13.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub28",
+      "path": "Plaza/Environment/Landscape/IslandShrub28",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": -13.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub29",
+      "path": "Plaza/Environment/Landscape/IslandShrub29",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": -10.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub30",
+      "path": "Plaza/Environment/Landscape/IslandShrub30",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": -10.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub31",
+      "path": "Plaza/Environment/Landscape/IslandShrub31",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -9.3,
+        "y": -7.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub32",
+      "path": "Plaza/Environment/Landscape/IslandShrub32",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": -5.7,
+        "y": -7.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandTree33",
+      "path": "Plaza/Environment/Landscape/IslandTree33",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": -15.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree34",
+      "path": "Plaza/Environment/Landscape/IslandTree34",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": -11.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandTree35",
+      "path": "Plaza/Environment/Landscape/IslandTree35",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "position": {
+        "x": 7.5,
+        "y": -8.0
+      },
+      "category": "tree",
+      "size": {
+        "x": 3.386111,
+        "y": 3.583333
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.6
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.3
+        }
+      }
+    },
+    {
+      "id": "IslandShrub36",
+      "path": "Plaza/Environment/Landscape/IslandShrub36",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": -16.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub37",
+      "path": "Plaza/Environment/Landscape/IslandShrub37",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": -16.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub38",
+      "path": "Plaza/Environment/Landscape/IslandShrub38",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": -13.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub39",
+      "path": "Plaza/Environment/Landscape/IslandShrub39",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": -13.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub40",
+      "path": "Plaza/Environment/Landscape/IslandShrub40",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": -10.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub41",
+      "path": "Plaza/Environment/Landscape/IslandShrub41",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": -10.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub42",
+      "path": "Plaza/Environment/Landscape/IslandShrub42",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubNarrow.png",
+      "position": {
+        "x": 5.7,
+        "y": -7.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 0.85,
+        "y": 0.95
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "IslandShrub43",
+      "path": "Plaza/Environment/Landscape/IslandShrub43",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 9.3,
+        "y": -7.5
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge44",
+      "path": "Plaza/Environment/Landscape/GardenHedge44",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -27.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge45",
+      "path": "Plaza/Environment/Landscape/GardenHedge45",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -25.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge46",
+      "path": "Plaza/Environment/Landscape/GardenHedge46",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -23.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge47",
+      "path": "Plaza/Environment/Landscape/GardenHedge47",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -21.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge48",
+      "path": "Plaza/Environment/Landscape/GardenHedge48",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -19.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge49",
+      "path": "Plaza/Environment/Landscape/GardenHedge49",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -17.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge50",
+      "path": "Plaza/Environment/Landscape/GardenHedge50",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -15.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenHedge51",
+      "path": "Plaza/Environment/Landscape/GardenHedge51",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -13.0,
+        "y": 18.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge52",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge52",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 4.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge53",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge53",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 6.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge54",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge54",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 8.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge55",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge55",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 10.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge56",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge56",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 12.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge57",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge57",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 14.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "GardenSideHedge58",
+      "path": "Plaza/Environment/Landscape/GardenSideHedge58",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -28.5,
+        "y": 16.0
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "FountainBedShrub59",
+      "path": "Plaza/Environment/Landscape/FountainBedShrub59",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -2.3,
+        "y": -0.6
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.25
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.125
+        }
+      }
+    },
+    {
+      "id": "FountainBedShrub60",
+      "path": "Plaza/Environment/Landscape/FountainBedShrub60",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 2.3,
+        "y": -0.6
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.25
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.125
+        }
+      }
+    },
+    {
+      "id": "FountainBedShrub61",
+      "path": "Plaza/Environment/Landscape/FountainBedShrub61",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": -1.6,
+        "y": -2.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.25
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.125
+        }
+      }
+    },
+    {
+      "id": "FountainBedShrub62",
+      "path": "Plaza/Environment/Landscape/FountainBedShrub62",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 0.0,
+        "y": -2.4
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.25
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.125
+        }
+      }
+    },
+    {
+      "id": "FountainBedShrub63",
+      "path": "Plaza/Environment/Landscape/FountainBedShrub63",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDDryShrubAlternate.png",
+      "position": {
+        "x": 1.6,
+        "y": -2.0
+      },
+      "category": "shrub",
+      "size": {
+        "x": 1.04,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.25
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.125
+        }
+      }
+    },
+    {
+      "id": "GardenBedPlant0",
+      "path": "Plaza/Environment/Landscape/GardenBedPlant0",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -17.0,
+        "y": 11.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "GardenBedPlant1",
+      "path": "Plaza/Environment/Landscape/GardenBedPlant1",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -16.5,
+        "y": 8.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "GardenBedPlant2",
+      "path": "Plaza/Environment/Landscape/GardenBedPlant2",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -16.0,
+        "y": 12.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall3",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall3",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 12.0,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall4",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall4",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 14.1,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall5",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall5",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 16.2,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall6",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall6",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 23.8,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall7",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall7",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 25.9,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CommerceCourtWall8",
+      "path": "Plaza/Environment/Landscape/CommerceCourtWall8",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "position": {
+        "x": 28.0,
+        "y": 3.1
+      },
+      "category": "wall",
+      "size": {
+        "x": 2.08235288,
+        "y": 0.7411765
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CourtBench9",
+      "path": "Plaza/Environment/Landscape/CourtBench9",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 14.5,
+        "y": 5.0
+      },
+      "category": "bench",
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.7
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "CourtBench10",
+      "path": "Plaza/Environment/Landscape/CourtBench10",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": 25.5,
+        "y": 5.0
+      },
+      "category": "bench",
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.7
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "CourtBench11",
+      "path": "Plaza/Environment/Landscape/CourtBench11",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "position": {
+        "x": -24.5,
+        "y": -15.0
+      },
+      "category": "bench",
+      "size": {
+        "x": 1.728,
+        "y": 0.896
+      },
+      "footprint": {
+        "size": {
+          "x": 2.0,
+          "y": 0.7
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.35
+        }
+      }
+    },
+    {
+      "id": "CourtPlanter12",
+      "path": "Plaza/Environment/Landscape/CourtPlanter12",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 12.5,
+        "y": 5.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CourtPlanter13",
+      "path": "Plaza/Environment/Landscape/CourtPlanter13",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": 27.5,
+        "y": 5.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CourtPlanter14",
+      "path": "Plaza/Environment/Landscape/CourtPlanter14",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -26.5,
+        "y": -14.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CourtPlanter15",
+      "path": "Plaza/Environment/Landscape/CourtPlanter15",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Vegetation/PlazaDryPlanterBefore.png",
+      "position": {
+        "x": -12.5,
+        "y": -13.0
+      },
+      "category": "planter",
+      "size": {
+        "x": 1.28,
+        "y": 0.96
+      },
+      "footprint": {
+        "size": {
+          "x": 1.1,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "InvestigationHedge16",
+      "path": "Plaza/Environment/Landscape/InvestigationHedge16",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -26.0,
+        "y": -10.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "InvestigationHedge17",
+      "path": "Plaza/Environment/Landscape/InvestigationHedge17",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -24.0,
+        "y": -10.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "InvestigationHedge18",
+      "path": "Plaza/Environment/Landscape/InvestigationHedge18",
+      "sourceSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "artSprite": "Assets/Art/Environment/Plaza/LevelDesign/LDLongHedge.png",
+      "position": {
+        "x": -22.0,
+        "y": -10.1
+      },
+      "category": "hedge",
+      "size": {
+        "x": 1.90588236,
+        "y": 0.5294118
+      },
+      "footprint": {
+        "size": {
+          "x": 1.8,
+          "y": 0.3
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "CourtBarrel19",
+      "path": "Plaza/Environment/Landscape/CourtBarrel19",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 12.3,
+        "y": 10.0
+      },
+      "category": "barrel",
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CourtBarrel20",
+      "path": "Plaza/Environment/Landscape/CourtBarrel20",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 28.0,
+        "y": 10.0
+      },
+      "category": "barrel",
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "CourtBarrel21",
+      "path": "Plaza/Environment/Landscape/CourtBarrel21",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenBarrelBefore.png",
+      "position": {
+        "x": 26.8,
+        "y": -14.0
+      },
+      "category": "barrel",
+      "size": {
+        "x": 0.74,
+        "y": 1.05
+      },
+      "footprint": {
+        "size": {
+          "x": 0.6,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    },
+    {
+      "id": "MarketSupportCrate",
+      "path": "Plaza/Environment/Landscape/MarketSupportCrate",
+      "sourceSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "artSprite": "Assets/Art/Environment/Plaza/Props/PlazaWoodenCrateBefore.png",
+      "position": {
+        "x": 22.0,
+        "y": -14.5
+      },
+      "category": "crate",
+      "size": {
+        "x": 0.8,
+        "y": 0.810000062
+      },
+      "footprint": {
+        "size": {
+          "x": 0.7,
+          "y": 0.4
+        },
+        "offset": {
+          "x": 0.0,
+          "y": 0.2
+        }
+      }
+    }
+  ],
+  "refinement": "bounded planting islands, continuous hedges and round joins",
+  "groundDetails": [
+    {
+      "x": -20,
+      "y": 2,
+      "tile": "LDLocalSteps"
+    },
+    {
+      "x": -18,
+      "y": -17,
+      "tile": "LDLocalSteps"
+    },
+    {
+      "x": 18,
+      "y": -17,
+      "tile": "LDLocalSteps"
+    },
+    {
+      "x": -23,
+      "y": 4,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": -24,
+      "y": 4,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": -12,
+      "y": 6,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": -13,
+      "y": -8,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": 14,
+      "y": 19,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": 28,
+      "y": 7,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": 26,
+      "y": -19,
+      "tile": "LDLocalLeafStone"
+    },
+    {
+      "x": -26,
+      "y": -19,
+      "tile": "LDLocalLeafStone"
+    }
+  ],
+  "courtyardFinish": "garden interior planting, commerce seating and walls, investigation bench group and market supports"
+}

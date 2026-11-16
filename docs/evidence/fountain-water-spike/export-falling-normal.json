@@ -1,0 +1,22 @@
+{
+  "recording": {
+    "status": "completed",
+    "frames": 72,
+    "fps": 12,
+    "firstFrame": 16062,
+    "lastFrame": 16310,
+    "elapsed": 5.92059326,
+    "orthographicSize": 7.5,
+    "frameDirectory": "Logs/FountainWaterSpike/frames-falling-normal"
+  },
+  "staticLeftDifferenceBbox": null,
+  "animatedRightDifferenceBbox": [
+    98,
+    245,
+    195,
+    312
+  ],
+  "durationMs": 6000,
+  "gif": "docs\\evidence\\fountain-water-spike\\comparison-falling-normal.gif",
+  "sha256": "0b12f20c5a8bbc37cf4dab48d6132e3125cfd11e08da9cc75c845c9acef7dc8f"
+}

@@ -1,0 +1,414 @@
+{
+  "repaired": [
+    {
+      "path": "Plaza/Grid/Planter8 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/GardenTree-23_12",
+      "before": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeBefore.png",
+      "after": "Assets/Art/Environment/Plaza/LevelDesign/LDHeroTreeAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Wall3 (1)",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/WallAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Lamp3_-10",
+      "before": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "lightBound": true
+    },
+    {
+      "path": "Plaza/Grid/Lamp3_-10 (1)",
+      "before": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "lightBound": true
+    },
+    {
+      "path": "Plaza/Grid/Planter8",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Planter9",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Planter10",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Planter11",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/TerraceBenchB",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/TerraceBenchB (1)",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/Lamp3_-10 (2)",
+      "before": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "lightBound": true
+    },
+    {
+      "path": "Plaza/Grid/TerraceBenchB (3)",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/TerraceBenchB (4)",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/TerraceBenchB (2)",
+      "before": "Assets/Art/Environment/Plaza/Props/PlazaBenchBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/BenchAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Grid/TerraceMarketStall",
+      "before": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStall.png",
+      "after": "Assets/Art/Environment/Plaza/LevelDesign/LDMarketStallAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/WestTree34 (1)",
+      "before": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeBeforeRestored.png",
+      "after": "Assets/Art/Environment/Plaza/Vegetation/CherryTreeAfterRestored.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/Landscape/CourtWall88 (1)",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/WallAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FloralBorders/GardenFlowers31 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FloralBorders/GardenFlowers32 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FloralBorders/GardenFlowers35 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FloralBorders/GardenFlowers37 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/Planters/VillagePlanter0 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/Planters/VillagePlanter0 (3)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/Planters/VillagePlanter0 (2)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FountainLamps/FountainLamp1 (1)",
+      "before": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "lightBound": true
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/FountainLamps/FountainLamp1 (2)",
+      "before": "Assets/Art/Environment/Plaza/Props/StreetLampBefore.png",
+      "after": "Assets/Art/Environment/Plaza/Props/StreetLampAfter.png",
+      "lightBound": true
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East3/Wall3 (1)",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/WallAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Planter6 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerPlanter.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerPlanter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Wall6 (1)",
+      "before": "Assets/Art/Environment/Plaza/Structures/PlazaStoneWallBefore.png",
+      "after": "Assets/Art/Environment/Plaza/VillageFurniture/After/WallAfter.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers18 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers18 (1)/LowStoneBed",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerBedBase.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerBedBase.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers19 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers19 (1)/LowStoneBed",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerBedBase.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerBedBase.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers20 (1)",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FloweringShrub.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FloweringShrub.png",
+      "lightBound": false
+    },
+    {
+      "path": "Plaza/Environment/VillageDressing/CentralRouteBorders/East6/Flowers20 (1)/LowStoneBed",
+      "before": "Assets/Art/Environment/Plaza/VillageDressing/Before/FlowerBedBase.png",
+      "after": "Assets/Art/Environment/Plaza/VillageDressing/After/FlowerBedBase.png",
+      "lightBound": false
+    }
+  ],
+  "count": 36,
+  "removedEmptyRendererSlots": 27,
+  "previousInvalidBindings": [
+    {
+      "array": "sprites",
+      "index": 48,
+      "renderer": null,
+      "before": "CherryTreeBeforeRestored",
+      "after": "CherryTreeAfterRestored"
+    },
+    {
+      "array": "sprites",
+      "index": 50,
+      "renderer": null,
+      "before": "CherryTreeBeforeRestored",
+      "after": "CherryTreeAfterRestored"
+    },
+    {
+      "array": "sprites",
+      "index": 65,
+      "renderer": null,
+      "before": "Roof10",
+      "after": "Roof10"
+    },
+    {
+      "array": "sprites",
+      "index": 67,
+      "renderer": null,
+      "before": "Roof11",
+      "after": "Roof11"
+    },
+    {
+      "array": "sprites",
+      "index": 70,
+      "renderer": null,
+      "before": "Roof03",
+      "after": "Roof03"
+    },
+    {
+      "array": "sprites",
+      "index": 72,
+      "renderer": null,
+      "before": "Roof12",
+      "after": "Roof12"
+    },
+    {
+      "array": "sprites",
+      "index": 76,
+      "renderer": null,
+      "before": "Roof11",
+      "after": "Roof11"
+    },
+    {
+      "array": "sprites",
+      "index": 92,
+      "renderer": null,
+      "before": "Roof03",
+      "after": "Roof03"
+    },
+    {
+      "array": "sprites",
+      "index": 107,
+      "renderer": null,
+      "before": "Roof11",
+      "after": "Roof11"
+    },
+    {
+      "array": "sprites",
+      "index": 112,
+      "renderer": null,
+      "before": "Roof15",
+      "after": "Roof15"
+    },
+    {
+      "array": "bindings",
+      "index": 27,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 35,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 38,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 47,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 56,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 59,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 60,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 66,
+      "renderer": null,
+      "before": "FloweringShrub",
+      "after": "FloweringShrub"
+    },
+    {
+      "array": "bindings",
+      "index": 139,
+      "renderer": null,
+      "before": "PlazaStoneWallBefore",
+      "after": "WallAfter"
+    },
+    {
+      "array": "bindings",
+      "index": 144,
+      "renderer": null,
+      "before": "PlazaStoneWallBefore",
+      "after": "WallAfter"
+    },
+    {
+      "array": "bindings",
+      "index": 145,
+      "renderer": null,
+      "before": "PlazaStoneWallBefore",
+      "after": "WallAfter"
+    },
+    {
+      "array": "bindings",
+      "index": 146,
+      "renderer": null,
+      "before": "PlazaStoneWallBefore",
+      "after": "WallAfter"
+    },
+    {
+      "array": "bindings",
+      "index": 209,
+      "renderer": null,
+      "before": "PlazaStoneWallBefore",
+      "after": "WallAfter"
+    },
+    {
+      "array": "bindings",
+      "index": 239,
+      "renderer": null,
+      "before": "FlowerPlanter",
+      "after": "FlowerPlanter"
+    },
+    {
+      "array": "bindings",
+      "index": 240,
+      "renderer": null,
+      "before": "FlowerPlanter",
+      "after": "FlowerPlanter"
+    },
+    {
+      "array": "bindings",
+      "index": 241,
+      "renderer": null,
+      "before": "FlowerPlanter",
+      "after": "FlowerPlanter"
+    },
+    {
+      "array": "bindings",
+      "index": 242,
+      "renderer": null,
+      "before": "FlowerPlanter",
+      "after": "FlowerPlanter"
+    }
+  ],
+  "transformsPreserved": true
+}

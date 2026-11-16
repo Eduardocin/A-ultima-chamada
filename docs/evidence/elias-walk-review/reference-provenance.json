@@ -1,0 +1,114 @@
+[
+  {
+    "direction": "Down",
+    "sourceGitRef": "origin/codex/sprint-02",
+    "sourceGitCommit": "7cb6291",
+    "sourceOid": "abaf1cebc050f011503b99d4eb554b2a17af18001fcd98bc0df802f3b340d3f8",
+    "sourceFrame": {
+      "name": "Elias_Down_0",
+      "x": 164,
+      "y": 943,
+      "w": 144,
+      "h": 251,
+      "pivotX": 0.4913,
+      "pivotY": 0.012,
+      "sheet": "Elias"
+    },
+    "cropBox": [
+      1,
+      1,
+      143,
+      250
+    ],
+    "paste": [
+      57,
+      7
+    ],
+    "output": "docs\\evidence\\elias-walk-review\\Elias-Down-reference.png",
+    "treatment": "Literal original PNG crop plus transparent padding; no rescale or paint. Crop alpha>=16 bbox +2px margin."
+  },
+  {
+    "direction": "Left",
+    "sourceGitRef": "origin/codex/sprint-02",
+    "sourceGitCommit": "7cb6291",
+    "sourceOid": "abaf1cebc050f011503b99d4eb554b2a17af18001fcd98bc0df802f3b340d3f8",
+    "sourceFrame": {
+      "name": "Elias_Left_0",
+      "x": 155,
+      "y": 652,
+      "w": 156,
+      "h": 252,
+      "pivotX": 0.4523,
+      "pivotY": 0.0119,
+      "sheet": "Elias"
+    },
+    "cropBox": [
+      1,
+      0,
+      155,
+      252
+    ],
+    "paste": [
+      51,
+      4
+    ],
+    "output": "docs\\evidence\\elias-walk-review\\Elias-Left-reference.png",
+    "treatment": "Literal original PNG crop plus transparent padding; no rescale or paint. Crop alpha>=16 bbox +2px margin."
+  },
+  {
+    "direction": "Right",
+    "sourceGitRef": "origin/codex/sprint-02",
+    "sourceGitCommit": "7cb6291",
+    "sourceOid": "abaf1cebc050f011503b99d4eb554b2a17af18001fcd98bc0df802f3b340d3f8",
+    "sourceFrame": {
+      "name": "Elias_Right_0",
+      "x": 148,
+      "y": 355,
+      "w": 161,
+      "h": 256,
+      "pivotX": 0.5508,
+      "pivotY": 0.0117,
+      "sheet": "Elias"
+    },
+    "cropBox": [
+      1,
+      1,
+      160,
+      255
+    ],
+    "paste": [
+      48,
+      2
+    ],
+    "output": "docs\\evidence\\elias-walk-review\\Elias-Right-reference.png",
+    "treatment": "Literal original PNG crop plus transparent padding; no rescale or paint. Crop alpha>=16 bbox +2px margin."
+  },
+  {
+    "direction": "Up",
+    "sourceGitRef": "origin/codex/sprint-02",
+    "sourceGitCommit": "7cb6291",
+    "sourceOid": "abaf1cebc050f011503b99d4eb554b2a17af18001fcd98bc0df802f3b340d3f8",
+    "sourceFrame": {
+      "name": "Elias_Up_0",
+      "x": 157,
+      "y": 66,
+      "w": 147,
+      "h": 257,
+      "pivotX": 0.5074,
+      "pivotY": 0.0117,
+      "sheet": "Elias"
+    },
+    "cropBox": [
+      1,
+      1,
+      146,
+      256
+    ],
+    "paste": [
+      55,
+      1
+    ],
+    "output": "docs\\evidence\\elias-walk-review\\Elias-Up-reference.png",
+    "treatment": "Literal original PNG crop plus transparent padding; no rescale or paint. Crop alpha>=16 bbox +2px margin."
+  }
+]

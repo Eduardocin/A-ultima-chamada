@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "credits: $0.00\ngenerations_remaining: 37\ngenerations_used: 3\ngenerations_total: 40\nsubscription: trial\ngenerations_today: 17\nnote: generations_today is a daily bonus, spent only once generations_remaining hits 0; it refills nightly (+5, up to 20). It also counts down with every charge while plan generations remain \u2014 that is the same charge, not a second one"
+    }
+  ],
+  "isError": false
+}

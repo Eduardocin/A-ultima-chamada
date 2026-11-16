@@ -1,0 +1,19 @@
+{
+    "key": 0.0,
+    "moveX": 0.0,
+    "moveY": 0.0,
+    "velocityX": 0.0,
+    "velocityY": 0.0,
+    "rawX": 0.0,
+    "rawY": 0.0,
+    "simulated": true,
+    "control": true,
+    "actionEnabled": true,
+    "routerEnabled": true,
+    "deviceAdded": true,
+    "deviceCount": 3,
+    "physicsMode": "FixedUpdate",
+    "bodyType": "Dynamic",
+    "actionName": "Move",
+    "controls": "/Keyboard/w,/Keyboard1/w,/Keyboard/upArrow,/Keyboard1/upArrow,/Keyboard/s,/Keyboard1/s,/Keyboard/downArrow,/Keyboard1/downArrow,/Keyboard/a,/Keyboard1/a,/Keyboard/leftArrow,/Keyboard1/leftArrow,/Keyboard/d,/Keyboard1/d,/Keyboard/rightArrow,/Keyboard1/rightArrow"
+}

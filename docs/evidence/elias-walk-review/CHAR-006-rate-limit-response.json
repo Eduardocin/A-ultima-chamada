@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "error: rate limit exceeded (1/1 jobs)\n\nhint: wait for a job to finish, then retry\n\nFree plan: 1 generation at a time. Upgrade for higher concurrency (more generations at once)."
+    }
+  ],
+  "isError": true
+}
