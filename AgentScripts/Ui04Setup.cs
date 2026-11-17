@@ -33,6 +33,8 @@ public static class Ui04Setup
     public const string TitleName = "Title";
     public const string V2Name = "PlazaTerrainV2Prototype";
     public const string ComingName = "CafeteriaEmBreve";
+    public const string Ending = "Assets/Scenes/Ending.unity";
+    public const string EndingName = "Ending";
     // UI04-EXIT: the gate leads here once a scene with this name is in the build (Eduardo, S4).
     public const string CafeteriaName = "Cafeteria";
     public const string Cafeteria = "Assets/Scenes/Cafeteria.unity";
@@ -92,6 +94,7 @@ public static class Ui04Setup
         ConfigureV2();
         CreateTitle();
         CreateComingSoon();
+        CreateEnding();
     }
 
     // UI03 in PracaTeste: audio and pause only, the reward right on the recovery.
@@ -249,14 +252,7 @@ public static class Ui04Setup
             throw new InvalidOperationException("The plaza has no AudioListener.");
 
         // UI03-AUDIO: one manager with two music sources, two ambience sources and effects.
-        var managerObject = new GameObject("AudioManager");
-        managerObject.SetActive(false);
-        var manager = managerObject.AddComponent<AudioManager>();
-        manager.Configure(Source(managerObject, "MusicA"), Source(managerObject, "MusicB"),
-            Source(managerObject, "AmbienceA"), Source(managerObject, "AmbienceB"), Source(managerObject, "Sfx"));
-        manager.AmbienceVolume = 0.35f; // UI03-SILENCE: the wind carries the plaza alone
-        EditorUtility.SetDirty(manager);
-        managerObject.SetActive(true);
+        var manager = CreateAudioManager(0.35f); // UI03-SILENCE: the wind carries the plaza alone
         plaza.Manager = manager;
 
         // UI02's investigation sounds go through the effects channel; the recovery is a bell (UI03-ALIGN).
@@ -348,6 +344,60 @@ public static class Ui04Setup
         menu.Configure(play, quit, interlude, VideoClip("VID_intro"), fader, V2Name);
         EditorUtility.SetDirty(menu);
         EditorSceneManager.SaveScene(scene, Title);
+    }
+
+    // UI07 (S5-MA-01): the ending. A provisional background (dark with a gold glow, as if the city were lit far
+    // below) until Eduardo's panorama (S5-ED-04) goes underneath the canvas; texts provisional until Theo (S5-TH-04).
+    public static void CreateEnding()
+    {
+        var scene = NewScene();
+        var manager = CreateAudioManager(0f);
+        var canvas = CreateCanvas("EndingCanvas", 10);
+        Stretch("Background", canvas.transform).AddComponent<Image>().color = Night;
+        const int bands = 8; // a cheap vertical gradient, brightest at the bottom
+        for (var i = 0; i < bands; i++)
+        {
+            var band = Rect("Glow" + i, canvas.transform, new Vector2(0f, 60f));
+            var rect = (RectTransform)band.transform;
+            rect.anchorMin = new Vector2(0f, 0f);
+            rect.anchorMax = new Vector2(1f, 0f);
+            rect.pivot = new Vector2(0.5f, 0f);
+            rect.anchoredPosition = new Vector2(0f, i * 60f);
+            var image = band.AddComponent<Image>();
+            image.color = new Color(Gold.r, Gold.g, Gold.b, 0.22f * (1f - i / (float)bands));
+            image.raycastTarget = false;
+        }
+        var font = Font();
+
+        var closingLabel = Label(canvas.transform, "Closing", "", font, 56f, new Vector2(0f, 40f), new Vector2(1500f, 200f),
+            Color.white);
+        var closing = closingLabel.gameObject.AddComponent<CanvasGroup>();
+        closing.alpha = 0f;
+
+        var creditsLabel = Label(canvas.transform, "Credits", "", font, 40f, new Vector2(0f, -950f), new Vector2(1200f, 700f),
+            Color.white);
+        creditsLabel.alignment = TMPro.TextAlignmentOptions.Top;
+        var gold = ColorUtility.ToHtmlStringRGB(Gold);
+        var creditsText = $"<size=84><color=#{gold}>Última Chamada</color></size>\n\n" +
+            "Fernanda — Gameplay\nTheo — Narrativa\nEduardo — Mundo\nIasmin — Sistemas\n" +
+            "Marcos — UI, Áudio e Integração\n\n" + $"<color=#{gold}>Obrigado por jogar</color>";
+
+        var back = MenuButton(canvas.transform, "Back", "Voltar ao início", font, new Vector2(0f, -420f), 460f);
+        var fader = CreateFader(new Behaviour[0], manager);
+        var sceneButton = back.gameObject.AddComponent<SceneButton>();
+        sceneButton.Configure(back, fader, TitleName);
+        EditorUtility.SetDirty(sceneButton);
+
+        var skip = SkipActions(PrefabReader());
+        var interlude = CreateInterlude(new Behaviour[0], manager, skip);
+        // UI07-AUDIO: Theo's ending video is optional.
+        var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + "VID_ending.webm");
+        var screen = canvas.AddComponent<EndingScreen>();
+        screen.Configure(manager, Clip(TowerSound.RecoveredMusic), interlude, video, closing, closingLabel,
+            (RectTransform)creditsLabel.transform, creditsLabel, creditsText, back, skip);
+        EditorUtility.SetDirty(screen);
+        EditorSceneManager.SaveScene(scene, Ending);
+        Debug.Log($"UI07 created {Ending} (video: {(video != null ? video.name : "none")}).");
     }
 
     // UI04-EXIT: stands in for the Cafeteria until it exists.
@@ -580,6 +630,20 @@ public static class Ui04Setup
         rectObject.transform.SetParent(parent, false);
         ((RectTransform)rectObject.transform).sizeDelta = size;
         return rectObject;
+    }
+
+    // UI03-AUDIO: one manager with two music sources, two ambience sources and effects.
+    private static AudioManager CreateAudioManager(float ambienceVolume)
+    {
+        var managerObject = new GameObject("AudioManager");
+        managerObject.SetActive(false);
+        var manager = managerObject.AddComponent<AudioManager>();
+        manager.Configure(Source(managerObject, "MusicA"), Source(managerObject, "MusicB"),
+            Source(managerObject, "AmbienceA"), Source(managerObject, "AmbienceB"), Source(managerObject, "Sfx"));
+        manager.AmbienceVolume = ambienceVolume;
+        EditorUtility.SetDirty(manager);
+        managerObject.SetActive(true);
+        return manager;
     }
 
     private static AudioSource Source(GameObject parent, string name)

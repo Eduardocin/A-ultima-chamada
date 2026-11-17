@@ -18,13 +18,14 @@ public static class Ui02Setup
 {
     private const string Plaza = "Assets/Scenes/PracaTeste.unity";
     private const string Sfx = "Assets/Audio/SFX/";
-    // UI04-BUILD: the main flow (title, V2 plaza, Cafeteria); PracaTeste stays out of the build. S4-MA-05: with
+    // UI04-BUILD: the main flow (title, V2 plaza, Cafeteria, UI07 Ending); PracaTeste stays out of the build. S4-MA-05: with
     // the Cafeteria in the build the plaza gate leads there; the stand-in stays as SceneExit's fallback.
     private static readonly string[] BuildScenes =
     {
         "Assets/Scenes/Title.unity",
         "Assets/Scenes/PlazaTerrainV2Prototype.unity",
         "Assets/Scenes/Cafeteria.unity",
+        "Assets/Scenes/Ending.unity",
         "Assets/Scenes/CafeteriaEmBreve.unity"
     };
 
