@@ -51,7 +51,10 @@ public static class Ui04Setup
     private static readonly Color Gold = new Color32(0xE0, 0xB4, 0x5A, 0xFF);
     private static readonly Color Night = new Color32(0x12, 0x10, 0x1A, 0xFF);
     private static readonly string[] Owned =
-        { "AudioManager", "PlazaAudio", "PauseCanvas", "VideoCanvas", "FadeCanvas", "MemoryFlow", "GateExit" };
+        { "AudioManager", "PlazaAudio", "PauseCanvas", "VideoCanvas", "FadeCanvas", "MemoryFlow" };
+    // The scene exits (the plaza GateExit and the Cafeteria's return door) belong to S4-FE (Door prefab, arrival
+    // points, travel state). This setup creates the plaza exit only when there is none, and rebinds every exit to the
+    // fader it recreates, so running it again never breaks a door (UI04-EXIT after PR #16).
 
     // What the area plays: no base track, so each area starts with its ambience alone (UI03-SILENCE,
     // UI05 decision 6) and its music enters with the memory.
@@ -106,13 +109,17 @@ public static class Ui04Setup
     }
 
     // UI04-AUDIO + UI04-VIDEO/FADE/EXIT in the V2 plaza.
-    public static void ConfigureV2()
+    public static void ConfigureV2() => ConfigureV2(V2, V2);
+
+    public static void ConfigureV2(string scenePath, string savePath)
     {
-        var scene = Open(V2);
+        var scene = Open(scenePath);
         var plaza = ConfigurePlaza(PlazaSound);
         ConfigureFlow(plaza, VideoClip("VID_memory_friendship"));
-        CreateGateExit(plaza.Gate, plaza.Fader);
-        Save(scene);
+        EnsureGateExit(plaza.Gate, plaza.Fader, plaza.State);
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene, savePath);
+        Debug.Log("UI04 configured " + savePath);
     }
 
     // UI05-SETUP / UI06-SETUP: a later area gets the plaza wiring with its own sounds, the flow (fade, optional
@@ -211,6 +218,22 @@ public static class Ui04Setup
         plaza.Pause.ConfigureFlow(plaza.Interlude, plaza.Fader, TitleName);
         foreach (var component in new Object[] { plaza.Music, plaza.Creak, plaza.InvestigationSfx, plaza.Pause })
             if (component != null) EditorUtility.SetDirty(component);
+        RebindExits(plaza.Fader, plaza.State);
+    }
+
+    // Every SceneExit keeps its target, gate and arrival; only the fader (recreated above) and a missing state change.
+    private static void RebindExits(SceneFader fader, InvestigationState state)
+    {
+        foreach (var exit in Object.FindObjectsByType<SceneExit>(FindObjectsInactive.Include))
+        {
+            var settings = new SerializedObject(exit);
+            settings.FindProperty("fader").objectReferenceValue = fader;
+            var stateField = settings.FindProperty("state");
+            if (stateField.objectReferenceValue == null) stateField.objectReferenceValue = state;
+            settings.ApplyModifiedPropertiesWithoutUndo();
+            PrefabUtility.RecordPrefabInstancePropertyModifications(exit);
+            EditorUtility.SetDirty(exit);
+        }
     }
 
     private static MemoryData MemoryById(string id)
@@ -305,8 +328,11 @@ public static class Ui04Setup
     }
 
     // UI04-EXIT: a trigger just past the gate's blocker, on the side away from the plaza (north in the V2).
-    private static void CreateGateExit(MemoryGate gate, SceneFader fader)
+    private static void EnsureGateExit(MemoryGate gate, SceneFader fader, InvestigationState state)
     {
+        var existing = GameObject.Find("GateExit");
+        if (existing != null && existing.GetComponent<SceneExit>() != null) return; // S4-FE's Door: RebindExits keeps it
+        if (existing != null) Object.DestroyImmediate(existing);
         var blocker = new SerializedObject(gate).FindProperty("blocker").objectReferenceValue as BoxCollider2D;
         if (blocker == null) throw new InvalidOperationException("The gate blocker is not a BoxCollider2D.");
         var t = blocker.transform;
@@ -320,6 +346,10 @@ public static class Ui04Setup
         trigger.size = new Vector2(Mathf.Abs(size.x), depth);
         var sceneExit = exit.AddComponent<SceneExit>();
         sceneExit.Configure(gate, fader, CafeteriaName, ComingName);
+        var settings = new SerializedObject(sceneExit);
+        settings.FindProperty("state").objectReferenceValue = state;
+        settings.FindProperty("arrivalId").stringValue = "from_plaza";
+        settings.ApplyModifiedPropertiesWithoutUndo();
         EditorUtility.SetDirty(sceneExit);
         Debug.Log($"UI04 gate exit at {exit.transform.position} size {trigger.size} (blocker at {center} size {size}).");
     }
