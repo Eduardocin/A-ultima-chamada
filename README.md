@@ -2,6 +2,31 @@
 
 Jogo 2D top-down de exploração narrativa em Aurora. O jogador investiga pistas, recupera memórias e percebe a transformação da cidade.
 
+## Como jogar
+
+**Controles**
+
+| Ação | Teclado |
+| --- | --- |
+| Andar | WASD ou setas |
+| Examinar, conversar e avançar o diálogo | E |
+| Fechar o diálogo, pausar e voltar | Esc |
+| Escolher nos menus | Setas e Enter (o mouse também funciona) |
+| Pular um vídeo ou os créditos | E, Enter ou Esc |
+
+**Rodar o jogo**
+- **Build de macOS:** abra `UltimaChamada.app`. Se o macOS bloquear por ser de "desenvolvedor não identificado", clique com o botão direito no app e escolha **Abrir**.
+- **Build de Windows:** extraia o zip inteiro e rode `UltimaChamada.exe`.
+- **No Unity Editor (6000.5.9f1):** abra `Assets/Scenes/Title.unity` e aperte Play.
+- **Gerar os builds:** `AgentScripts/Ui02Setup.cs` (`BuildMac` e `BuildWindows`), com as cenas `Title`, `PlazaTerrainV2Prototype`, `Cafeteria`, `Ending` e `CafeteriaEmBreve`.
+
+**Créditos** (provisórios, até a versão final do Theo)
+- Fernanda: Gameplay
+- Theo: Narrativa
+- Eduardo: Mundo
+- Iasmin: Sistemas
+- Marcos: UI, Áudio e Integração
+
 ## Estado atual
 
 Projeto Unity com URP 2D. As tarefas 1 a 5 da sprint 1 foram implementadas historicamente: player, câmera, interação e diálogo. A cena Foundation foi aposentada em 2026-11-12; controles, prefabs e scripts compartilhados permanecem onde são usados pelo fluxo atual. Os resultados de testes e a apresentação daquela entrega estão registrados nos documentos da sprint 1; não são uma execução atual. Não há build standalone ou CI verificados nesta consolidação.

@@ -51,7 +51,10 @@ public static class Ui04Setup
     private static readonly Color Gold = new Color32(0xE0, 0xB4, 0x5A, 0xFF);
     private static readonly Color Night = new Color32(0x12, 0x10, 0x1A, 0xFF);
     private static readonly string[] Owned =
-        { "AudioManager", "PlazaAudio", "PauseCanvas", "VideoCanvas", "FadeCanvas", "MemoryFlow", "GateExit" };
+        { "AudioManager", "PlazaAudio", "PauseCanvas", "VideoCanvas", "FadeCanvas", "MemoryFlow" };
+    // The scene exits (the plaza GateExit and the Cafeteria's return door) belong to S4-FE (Door prefab, arrival
+    // points, travel state). This setup creates the plaza exit only when there is none, and rebinds every exit to the
+    // fader it recreates, so running it again never breaks a door (UI04-EXIT after PR #16).
 
     // What the area plays: no base track, so each area starts with its ambience alone (UI03-SILENCE,
     // UI05 decision 6) and its music enters with the memory.
@@ -106,13 +109,17 @@ public static class Ui04Setup
     }
 
     // UI04-AUDIO + UI04-VIDEO/FADE/EXIT in the V2 plaza.
-    public static void ConfigureV2()
+    public static void ConfigureV2() => ConfigureV2(V2, V2);
+
+    public static void ConfigureV2(string scenePath, string savePath)
     {
-        var scene = Open(V2);
+        var scene = Open(scenePath);
         var plaza = ConfigurePlaza(PlazaSound);
         ConfigureFlow(plaza, VideoClip("VID_memory_friendship"));
-        CreateGateExit(plaza.Gate, plaza.Fader);
-        Save(scene);
+        EnsureGateExit(plaza.Gate, plaza.Fader, plaza.State);
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene, savePath);
+        Debug.Log("UI04 configured " + savePath);
     }
 
     // UI05-SETUP / UI06-SETUP: a later area gets the plaza wiring with its own sounds, the flow (fade, optional
@@ -211,6 +218,22 @@ public static class Ui04Setup
         plaza.Pause.ConfigureFlow(plaza.Interlude, plaza.Fader, TitleName);
         foreach (var component in new Object[] { plaza.Music, plaza.Creak, plaza.InvestigationSfx, plaza.Pause })
             if (component != null) EditorUtility.SetDirty(component);
+        RebindExits(plaza.Fader, plaza.State);
+    }
+
+    // Every SceneExit keeps its target, gate and arrival; only the fader (recreated above) and a missing state change.
+    private static void RebindExits(SceneFader fader, InvestigationState state)
+    {
+        foreach (var exit in Object.FindObjectsByType<SceneExit>(FindObjectsInactive.Include))
+        {
+            var settings = new SerializedObject(exit);
+            settings.FindProperty("fader").objectReferenceValue = fader;
+            var stateField = settings.FindProperty("state");
+            if (stateField.objectReferenceValue == null) stateField.objectReferenceValue = state;
+            settings.ApplyModifiedPropertiesWithoutUndo();
+            PrefabUtility.RecordPrefabInstancePropertyModifications(exit);
+            EditorUtility.SetDirty(exit);
+        }
     }
 
     private static MemoryData MemoryById(string id)
@@ -305,8 +328,11 @@ public static class Ui04Setup
     }
 
     // UI04-EXIT: a trigger just past the gate's blocker, on the side away from the plaza (north in the V2).
-    private static void CreateGateExit(MemoryGate gate, SceneFader fader)
+    private static void EnsureGateExit(MemoryGate gate, SceneFader fader, InvestigationState state)
     {
+        var existing = GameObject.Find("GateExit");
+        if (existing != null && existing.GetComponent<SceneExit>() != null) return; // S4-FE's Door: RebindExits keeps it
+        if (existing != null) Object.DestroyImmediate(existing);
         var blocker = new SerializedObject(gate).FindProperty("blocker").objectReferenceValue as BoxCollider2D;
         if (blocker == null) throw new InvalidOperationException("The gate blocker is not a BoxCollider2D.");
         var t = blocker.transform;
@@ -320,6 +346,10 @@ public static class Ui04Setup
         trigger.size = new Vector2(Mathf.Abs(size.x), depth);
         var sceneExit = exit.AddComponent<SceneExit>();
         sceneExit.Configure(gate, fader, CafeteriaName, ComingName);
+        var settings = new SerializedObject(sceneExit);
+        settings.FindProperty("state").objectReferenceValue = state;
+        settings.FindProperty("arrivalId").stringValue = "from_plaza";
+        settings.ApplyModifiedPropertiesWithoutUndo();
         EditorUtility.SetDirty(sceneExit);
         Debug.Log($"UI04 gate exit at {exit.transform.position} size {trigger.size} (blocker at {center} size {size}).");
     }
@@ -335,11 +365,34 @@ public static class Ui04Setup
         Label(canvas.transform, "Title", "Última Chamada", font, 120f, new Vector2(0f, 220f), new Vector2(1400f, 160f), Gold);
         Label(canvas.transform, "Subtitle", "Aurora", font, 40f, new Vector2(0f, 120f), new Vector2(800f, 60f), Color.white);
         var play = MenuButton(canvas.transform, "Play", "Jogar", font, new Vector2(0f, -80f));
-        var quit = MenuButton(canvas.transform, "Quit", "Sair", font, new Vector2(0f, -190f));
-        Vertical(play, quit);
+        var options = MenuButton(canvas.transform, "Options", "Opções", font, new Vector2(0f, -190f));
+        var quit = MenuButton(canvas.transform, "Quit", "Sair", font, new Vector2(0f, -300f));
+        Vertical(play, options, quit);
 
-        var fader = CreateFader(new Behaviour[0], null);
-        var interlude = CreateInterlude(new Behaviour[0], null, SkipActions(PrefabReader()));
+        // UI08-VOLUME: "Opções" opens the two volume sliders over the menu.
+        var optionsPanel = Stretch("OptionsPanel", canvas.transform);
+        optionsPanel.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.7f);
+        var optionsBox = Rect("Box", optionsPanel.transform, new Vector2(560f, 420f));
+        optionsBox.AddComponent<Image>().color = new Color32(0x1E, 0x1A, 0x2B, 0xF2);
+        optionsBox.AddComponent<Outline>().effectColor = Lilac;
+        Label(optionsBox.transform, "Title", "Opções", font, 56f, new Vector2(0f, 140f), new Vector2(460f, 80f), Gold);
+        var titleMusic = VolumeRow(optionsBox.transform, "MusicVolume", "Música", font, new Vector2(0f, 40f), AudioPreferences.Channel.Music);
+        var titleSounds = VolumeRow(optionsBox.transform, "SoundsVolume", "Sons", font, new Vector2(0f, -35f), AudioPreferences.Channel.Sounds);
+        var back = MenuButton(optionsBox.transform, "Back", "Voltar", font, new Vector2(0f, -140f));
+        Vertical(titleMusic, titleSounds, back);
+        var optionsController = canvas.AddComponent<OptionsPanel>();
+        optionsController.Configure(options, optionsPanel, titleMusic, back, new[] { play, options, quit });
+        EditorUtility.SetDirty(optionsController);
+        optionsPanel.SetActive(false);
+
+        // UI08-MENU: the plaza base without its bells, fading in; the intro video and the fade lower it.
+        var manager = CreateAudioManager(0f);
+        var menuMusic = canvas.AddComponent<SceneMusic>();
+        menuMusic.Configure(manager, Clip("Music/MUS_plaza_base"), 2f);
+        EditorUtility.SetDirty(menuMusic);
+
+        var fader = CreateFader(new Behaviour[0], manager);
+        var interlude = CreateInterlude(new Behaviour[0], manager, SkipActions(PrefabReader()));
         var menu = canvas.AddComponent<TitleMenu>();
         menu.Configure(play, quit, interlude, VideoClip("VID_intro"), fader, V2Name);
         EditorUtility.SetDirty(menu);
@@ -542,13 +595,16 @@ public static class Ui04Setup
         canvasObject.SetActive(false);
         var panel = Stretch("Panel", canvasObject.transform);
         panel.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.7f);
-        var box = Rect("Box", panel.transform, new Vector2(520f, 380f));
+        var box = Rect("Box", panel.transform, new Vector2(560f, 560f));
         box.AddComponent<Image>().color = new Color32(0x1E, 0x1A, 0x2B, 0xF2);
         box.AddComponent<Outline>().effectColor = Lilac;
-        Label(box.transform, "Title", "Pausado", font, 56f, new Vector2(0f, 110f), new Vector2(460f, 80f), Gold);
-        var resume = MenuButton(box.transform, "Continue", "Continuar", font, new Vector2(0f, 0f));
-        var quit = MenuButton(box.transform, "Quit", "Sair", font, new Vector2(0f, -110f));
-        Vertical(resume, quit);
+        Label(box.transform, "Title", "Pausado", font, 56f, new Vector2(0f, 200f), new Vector2(460f, 80f), Gold);
+        var resume = MenuButton(box.transform, "Continue", "Continuar", font, new Vector2(0f, 90f));
+        var quit = MenuButton(box.transform, "Quit", "Sair", font, new Vector2(0f, -20f));
+        // UI08-VOLUME: up/down walks the buttons and the sliders; left/right moves a slider.
+        var musicSlider = VolumeRow(box.transform, "MusicVolume", "Música", font, new Vector2(0f, -130f), AudioPreferences.Channel.Music);
+        var soundsSlider = VolumeRow(box.transform, "SoundsVolume", "Sons", font, new Vector2(0f, -205f), AudioPreferences.Channel.Sounds);
+        Vertical(resume, quit, musicSlider, soundsSlider);
         var menu = canvasObject.AddComponent<PauseMenu>();
         menu.Configure(cancel, dialogue, input, manager, panel, resume, quit);
         menu.ConfigureFlow(null, null, "");
@@ -571,12 +627,53 @@ public static class Ui04Setup
         return canvasObject;
     }
 
-    private static void Vertical(Button first, Button second)
+    private static void Vertical(params Selectable[] controls)
     {
-        var nav = first.navigation;
-        nav.mode = Navigation.Mode.Vertical;
-        first.navigation = nav;
-        second.navigation = nav;
+        foreach (var control in controls)
+        {
+            var nav = control.navigation;
+            nav.mode = Navigation.Mode.Vertical;
+            control.navigation = nav;
+        }
+    }
+
+    // UI08-VOLUME: "label ———o" row; the slider is bound to the player's volume for that channel.
+    private static Slider VolumeRow(Transform parent, string name, string text, TMPro.TMP_FontAsset font, Vector2 position,
+        AudioPreferences.Channel channel)
+    {
+        var row = Rect(name, parent, new Vector2(460f, 60f));
+        ((RectTransform)row.transform).anchoredPosition = position;
+        var label = Label(row.transform, "Label", text, font, 32f, new Vector2(-140f, 0f), new Vector2(180f, 50f), Color.white);
+        label.alignment = TMPro.TextAlignmentOptions.Left;
+
+        var sliderObject = Rect("Slider", row.transform, new Vector2(260f, 22f));
+        ((RectTransform)sliderObject.transform).anchoredPosition = new Vector2(90f, 0f);
+        var background = Stretch("Background", sliderObject.transform).AddComponent<Image>();
+        background.color = new Color(Lilac.r, Lilac.g, Lilac.b, 0.6f);
+        var fillArea = Stretch("Fill Area", sliderObject.transform);
+        var fill = Stretch("Fill", fillArea.transform).AddComponent<Image>();
+        fill.color = Gold;
+        var handleArea = Stretch("Handle Slide Area", sliderObject.transform);
+        var handle = Rect("Handle", handleArea.transform, new Vector2(22f, 40f)).AddComponent<Image>();
+        handle.color = Color.white;
+
+        var slider = sliderObject.AddComponent<Slider>();
+        slider.fillRect = (RectTransform)fill.transform;
+        slider.handleRect = (RectTransform)handle.transform;
+        slider.targetGraphic = handle;
+        slider.direction = Slider.Direction.LeftToRight;
+        slider.minValue = 0f;
+        slider.maxValue = 1f;
+        slider.value = 1f;
+        var colors = slider.colors;
+        colors.normalColor = Color.white;
+        colors.highlightedColor = Gold;
+        colors.selectedColor = Gold;
+        slider.colors = colors;
+        var binding = sliderObject.AddComponent<VolumeSlider>();
+        binding.Configure(slider, channel);
+        EditorUtility.SetDirty(binding);
+        return slider;
     }
 
     private static Button MenuButton(Transform parent, string name, string text, TMPro.TMP_FontAsset font,
