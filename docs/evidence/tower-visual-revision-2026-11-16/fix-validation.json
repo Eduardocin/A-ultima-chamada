@@ -1,0 +1,242 @@
+{
+  "date": "2026-11-17",
+  "editor": "6000.5.9f1",
+  "scene": "Assets/Scenes/Tower.unity",
+  "sceneSha256": "985d57846e910d989f1377e34ce54d38bf63cdf3d6fb0ce93f077a74775aa4c8",
+  "method": "Unity Editor APIs via batch executeMethod; no interactive map opening or builder execution",
+  "red": {
+    "file": "fix-red.xml",
+    "sha256": "1bb3478982220be98ab8fabf7d1571ceeef56c454cf1a426ee8d7ee9c0f1ba89",
+    "result": "Failed(Child)",
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "durationSeconds": 8.7628939,
+    "tests": [
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+        "result": "Failed",
+        "failure": "  Missing the parchment memory pickup\n  Expected: 1\n  But was:  0\n"
+      }
+    ]
+  },
+  "corridorDiagnostic": {
+    "file": "fix-corridor-red.xml",
+    "sha256": "50925fc0c32f5efd65560087357eb2a6fc2b8c25831ff39038aa1b041bec4ca5",
+    "result": "Failed(Child)",
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "durationSeconds": 6.5886243,
+    "tests": [
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.BothCompassSides_AllowPlayerPassage",
+        "result": "Failed",
+        "failure": "  No physical route to (-12.00, -5.50) from (-6.00, -1.10). (-12.00, -5.50): CornerFlowerPlanterSW bounds=Center: (-12.05, -5.88, -1.87), Extents: (0.56, 0.40, 0.00)\n  Expected: greater than or equal to 0\n  But was:  -1\n"
+      }
+    ]
+  },
+  "corridorTestCorrection": "Old southwest waypoint was inside CornerFlowerPlanterSW; waypoints moved to free corridors, preserving scene transforms and physical movement assertions.",
+  "editMode": {
+    "file": "fix-edit.xml",
+    "sha256": "863f29b696e09ba642cf1c374249f5f3a5151c5f09e77ed6e63dc5bea550384f",
+    "result": "Passed",
+    "total": 20,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 0.2533145,
+    "tests": [
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Before_HidesAllSequences",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(0.0f)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidInput_HidesSequence",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.DisableEnable_RebindsOnceAndRestarts",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.EvaluateAt_SelectsFramesAndWraps",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.NewUnrecoveredState_HidesPreviousAfter",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_ChangesWallTextureWithoutMutatingSharedMaterial",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_StartsAfterWithoutMovingSupports",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.SetVisible_DoesNotMoveTarget",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.UnrelatedMemory_DoesNotActivateOrRestart",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(0.0f)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidInput_HidesSequence",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.EvaluateAt_SelectsFramesAndWraps",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.SetVisible_DoesNotMoveTarget",
+        "result": "Passed"
+      }
+    ]
+  },
+  "playMode": {
+    "file": "fix-play.xml",
+    "sha256": "cd43f7b0498bfc4d1738b5acdf3c09f853920e5a8883e8ced2c830e22c6211ff",
+    "result": "Passed",
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 49.9717973,
+    "tests": [
+      {
+        "name": "UltimaChamada.Tests.InvestigationFlowTests.ClueIsNotRegisteredWhileAnotherDialogueIsOpen",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.InvestigationFlowTests.CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.InvestigationFlowTests.FullPlazaLoopRecoversTheMemoryAndOpensTheGate",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.InvestigationFlowTests.ThreeCluesIncludingLetterRecoverOnlyThroughCaio",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.BothCompassSides_AllowPlayerPassage",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.MovedClues_RemainReachableAndExistingFlowCompletes",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Recovery_ActivatesSequencesAndPreservesSupports",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects",
+        "result": "Passed"
+      },
+      {
+        "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+        "result": "Passed"
+      }
+    ]
+  },
+  "changes": [
+    "Restored Narrative/NarrativeUI",
+    "Restored Narrative/ActorsAndClues/ClueParchment",
+    "Removed orphan effect WarmLight_TowerLantern_1",
+    "Removed orphan effect WarmLight_TowerLantern_2",
+    "Removed orphan effect FlowerTwinkles",
+    "Removed orphan effect Flame_TowerLantern_1",
+    "Removed orphan effect Flame_TowerLantern_2",
+    "Removed orphan shadow ContactShadow_SpiralStaircase",
+    "Pruned absent sprite binding 68",
+    "Pruned absent sprite binding 67",
+    "Pruned absent sprite binding 61",
+    "Rebound sprite ClueParchment",
+    "Pruned absent sprite binding 56",
+    "Pruned absent sprite binding 51",
+    "Pruned absent sprite binding 50",
+    "Pruned absent sprite binding 49",
+    "Pruned absent sprite binding 46",
+    "Pruned absent sprite binding 42",
+    "Pruned absent sprite binding 37",
+    "Pruned absent sprite binding 28",
+    "Pruned absent sprite binding 15",
+    "Pruned absent sprite binding 6",
+    "Pruned sequences[15]",
+    "Pruned sequences[14]",
+    "Pruned sequences[12]",
+    "Pruned sequences[7]",
+    "Pruned sequences[6]",
+    "Pruned materialTargets[5]",
+    "Pruned materialTargets[0]",
+    "Removed disabled TowerAfterGlowEffect",
+    "Removed disabled TowerBellEffect",
+    "Removed disabled TowerAfterGlowEffect"
+  ],
+  "preservation": {
+    "existingTransformsCompared": 126,
+    "changedTransforms": [],
+    "sourceArtAndMetaChecked": 144,
+    "changedSources": [],
+    "unrelatedFilesChecked": 3,
+    "changedUnrelatedFiles": [],
+    "archivedFilesChecked": 15,
+    "changedArchiveCopies": []
+  },
+  "limitations": [
+    "Full-project regression and standalone build were not run."
+  ],
+  "visualAcceptance": {
+    "date": "2026-11-17",
+    "status": "approved",
+    "source": "Usuário validou no Unity e autorizou commit e push: esta otimo já validei pode subir."
+  }
+}

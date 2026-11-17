@@ -1,0 +1,33 @@
+{
+  "scene": "Assets/Scenes/Tower.unity",
+  "tilemapDimensions": "32x24",
+  "tileCellsPainted": 768,
+  "mapBounds": {
+    "x": -16.0,
+    "y": -10.0,
+    "width": 32.0,
+    "height": 19.5
+  },
+  "transforms": 100,
+  "missingScripts": 0,
+  "pairedSpritesBound": 61,
+  "tilePairsBound": 1,
+  "npcId": "helena",
+  "helenaIdleFrames": 4,
+  "towerBellEffectPresent": true,
+  "towerAfterGlowCount": 5,
+  "memoryPickupPresent": true,
+  "clueInteractablesCount": 2,
+  "memoryGatePresent": true,
+  "requiredClues": [
+    "clue_tower_parchment",
+    "clue_tower_hourglass_quill",
+    "clue_tower_framed_photos"
+  ],
+  "simulation": {
+    "discovered": true,
+    "foundAll3": true,
+    "reconstructed": true,
+    "isRecovered": true
+  }
+}

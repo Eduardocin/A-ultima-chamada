@@ -1,0 +1,62 @@
+{
+  "Bell": {
+    "width": 256,
+    "height": 256,
+    "count": 8,
+    "columns": 4,
+    "pivot": [
+      0.5,
+      0.9140625
+    ],
+    "fps": 6,
+    "source": "PixelLab ee42e899-01e4-4b1a-a3aa-62081b7a2be3, consecutive indices 3..10: one depth cycle, startup style transition excluded"
+  },
+  "Flower": {
+    "width": 7,
+    "height": 28,
+    "count": 12,
+    "columns": 4,
+    "pivot": [
+      0.7142857142857143,
+      0.5
+    ],
+    "fps": 12,
+    "source": "PixelLab VFX selected part twinkles"
+  },
+  "Compass": {
+    "width": 256,
+    "height": 144,
+    "count": 24,
+    "columns": 4,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "fps": 12,
+    "source": "PixelLab VFX custom 256x144: small orbiting motes, no platform or symbols"
+  },
+  "Resonance": {
+    "width": 256,
+    "height": 144,
+    "count": 24,
+    "columns": 4,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "fps": 12,
+    "source": "PixelLab VFX custom 256x144: small orbiting motes, no platform or symbols"
+  },
+  "Flame": {
+    "width": 20,
+    "height": 43,
+    "count": 8,
+    "columns": 4,
+    "pivot": [
+      0.5,
+      0.2325581395348837
+    ],
+    "fps": 10,
+    "source": "PixelLab VFX flame preset, small width/height, no embers"
+  }
+}

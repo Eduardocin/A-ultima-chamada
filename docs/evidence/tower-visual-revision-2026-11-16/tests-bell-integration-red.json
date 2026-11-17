@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": {
+      "status": "completed",
+      "duration": 4.16,
+      "summary": {
+        "total": 5,
+        "passed": 4,
+        "failed": 1,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair",
+          "Status": "Passed",
+          "Duration": 1.4061334,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders",
+          "Status": "Passed",
+          "Duration": 0.7166852,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Recovery_ActivatesSequencesAndPreservesSupports",
+          "Status": "Failed",
+          "Duration": 0.6871675,
+          "Message": "  Missing the PixelLab pendulum sequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests+<Recovery_ActivatesSequencesAndPreservesSupports>d__7.MoveNext () [0x001b1] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:80\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects",
+          "Status": "Passed",
+          "Duration": 0.615038,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+          "Status": "Passed",
+          "Duration": 0.6566962,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,21 @@
+{
+  "source": "Assets/Art/Environment/Tower/After/GreatBellBody.png",
+  "sourceRect": [
+    200,
+    140,
+    325,
+    364
+  ],
+  "ratio": 0.5824175824175825,
+  "ppu": 71.05494505494507,
+  "inputAnchor": [
+    128,
+    22
+  ],
+  "sourceAnchor": [
+    362,
+    140
+  ],
+  "maskColor": 4861994,
+  "output": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\docs\\evidence\\tower-visual-revision-2026-11-16\\bell-source.png"
+}

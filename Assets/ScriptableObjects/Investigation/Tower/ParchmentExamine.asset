@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
+  m_Name: ParchmentExamine
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
+  speaker: Elias
+  lines:
+  - "Um pergaminho com a \xC1rvore da Vida desenhada \xE0 m\xE3o. H\xE1 anota\xE7\xF5es
+    sobre o compasso e o toque do sino."
+  - "Anota\xE7\xE3o de Helena: 'Quando o som calou, at\xE9 as p\xE9talas da camp\xE2nula
+    congelaram'."

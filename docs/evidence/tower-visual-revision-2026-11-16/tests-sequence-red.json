@@ -1,0 +1,86 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editor",
+      "filter": "TowerSpriteSequenceTests",
+      "async_tests": "false",
+      "timeout": "30"
+    },
+    "result": {
+      "Summary": {
+        "Total": 7,
+        "Passed": 0,
+        "Failed": 7,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(0.0f)",
+          "Status": "Failed",
+          "Duration": 0.0620475,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+          "Status": "Failed",
+          "Duration": 0.0009502,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+          "Status": "Failed",
+          "Duration": 0.0006999,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+          "Status": "Failed",
+          "Duration": 0.000598,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidInput_HidesSequence",
+          "Status": "Failed",
+          "Duration": 0.0008118,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.EvaluateAt_SelectsFramesAndWraps",
+          "Status": "Failed",
+          "Duration": 0.0004617,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.SetVisible_DoesNotMoveTarget",
+          "Status": "Failed",
+          "Duration": 0.0003801,
+          "Message": "SetUp :   Missing runtime component TowerSpriteSequence\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerSpriteSequenceTests.SetUp () [0x00086] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:36\r\n"
+        }
+      ],
+      "Duration": 3.84,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: TowerSpriteSequenceTests",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

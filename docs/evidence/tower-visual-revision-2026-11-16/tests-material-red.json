@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editor",
+      "filter": "Recovery_ChangesWallTextureWithoutMutatingSharedMaterial",
+      "async_tests": "false",
+      "timeout": "30"
+    },
+    "result": {
+      "Summary": {
+        "Total": 1,
+        "Passed": 0,
+        "Failed": 1,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_ChangesWallTextureWithoutMutatingSharedMaterial",
+          "Status": "Failed",
+          "Duration": 0.0240796,
+          "Message": "  Missing scene-local material presentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_ChangesWallTextureWithoutMutatingSharedMaterial () [0x00053] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:95\r\n"
+        }
+      ],
+      "Duration": 20.29,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: Recovery_ChangesWallTextureWithoutMutatingSharedMaterial",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

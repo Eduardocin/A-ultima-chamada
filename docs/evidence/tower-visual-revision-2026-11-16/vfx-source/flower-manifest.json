@@ -1,0 +1,45 @@
+{
+  "app": "PixelLab VFX Creator",
+  "name": "Aurora Torre \u2014 Brilhos da flor",
+  "fps": 12,
+  "frame_ms": 83,
+  "frames": 12,
+  "loop": true,
+  "canvas": {
+    "w": 128,
+    "h": 128
+  },
+  "anchor": {
+    "kind": "origin",
+    "x": 64,
+    "y": 64
+  },
+  "clips": [
+    {
+      "name": "part-twinkles",
+      "title": "the twinkles part",
+      "part": "twinkles",
+      "depth": "front",
+      "loop": true,
+      "start_frame": 0,
+      "frames": 12,
+      "frame": {
+        "w": 7,
+        "h": 28
+      },
+      "sheets": [
+        {
+          "file": "part-twinkles.png",
+          "first_frame": 0,
+          "frames": 12,
+          "columns": 4,
+          "rows": 3
+        }
+      ],
+      "offset": {
+        "x": -5,
+        "y": -14
+      }
+    }
+  ]
+}

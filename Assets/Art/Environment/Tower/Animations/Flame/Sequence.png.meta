@@ -1,0 +1,354 @@
+fileFormatVersion: 2
+guid: 3a0dd1f9dc34a504a8902b2c70304020
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3737834477456647538
+    second: Sequence_0
+  - first:
+      213: 7030459953938498521
+    second: Sequence_1
+  - first:
+      213: -114467940548419565
+    second: Sequence_2
+  - first:
+      213: 5271987826467482207
+    second: Sequence_3
+  - first:
+      213: -2904394750959076741
+    second: Sequence_4
+  - first:
+      213: 3863935410949154150
+    second: Sequence_5
+  - first:
+      213: 1392694788840355267
+    second: Sequence_6
+  - first:
+      213: -7895027435754302757
+    second: Sequence_7
+  - first:
+      213: -1618036239577259160
+    second: Sequence_8
+  - first:
+      213: -3042359294265036892
+    second: Sequence_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sequence_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 43
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd4fd8bf0dd5b44a8c0aca579a4ec18
+      internalID: 1046860629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_01
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 43
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e74c9ecae6c3144a93a4d0cd24b469a
+      internalID: 766509679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_02
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 43
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae27e053113f4849a35a511b84aae20
+      internalID: 715070708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_03
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 43
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1f7fa95348e232479ab6780c734192f
+      internalID: -1717107875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832ef0096f7b08c4fbd0e35d58db7728
+      internalID: -1600646704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_05
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2beb29b381b19146a5c8d800472df24
+      internalID: 904226129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_06
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ec4e4a99be47240a755addb1c9e3cf
+      internalID: -1197122486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sequence_07
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 20
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23255815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5556afa574d3448b66bd3ac12e8298
+      internalID: 1105146614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 982d7d8e1e5e9004ba823210303601be
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sequence_0: 3737834477456647538
+      Sequence_00: 1046860629
+      Sequence_01: 766509679
+      Sequence_02: 715070708
+      Sequence_03: -1717107875
+      Sequence_04: -1600646704
+      Sequence_05: 904226129
+      Sequence_06: -1197122486
+      Sequence_07: 1105146614
+      Sequence_1: 7030459953938498521
+      Sequence_2: -114467940548419565
+      Sequence_3: 5271987826467482207
+      Sequence_4: -2904394750959076741
+      Sequence_5: 3863935410949154150
+      Sequence_6: 1392694788840355267
+      Sequence_7: -7895027435754302757
+      Sequence_8: -1618036239577259160
+      Sequence_9: -3042359294265036892
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
