@@ -18,6 +18,9 @@ namespace UltimaChamada.Interaction
         [SerializeField] private InvestigationState state;
         [SerializeField] private string arrivalId = "";
 
+        // S6-MA-03: raised as the player crosses, right before the fade (the door sound listens).
+        public event Action<SceneExit> Leaving;
+
         public void Configure(MemoryGate gate, SceneFader fader, string targetScene, string fallbackScene)
         {
             this.gate = gate;
@@ -39,6 +42,7 @@ namespace UltimaChamada.Interaction
             if (fader == null || fader.IsLeaving || state == null
                 || string.IsNullOrEmpty(destination) || !Application.CanStreamedLevelBeLoaded(destination)) return;
             SceneTravelSession.Prepare(destination, arrivalId, state.Capture());
+            Leaving?.Invoke(this);
             fader.FadeTo(destination);
         }
     }

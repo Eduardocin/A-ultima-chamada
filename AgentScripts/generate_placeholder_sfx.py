@@ -1,6 +1,6 @@
 """UI02-SFX / UI03: synthesizes the provisional sounds and music (no external assets, no license).
 
-Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe|tower]
+Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe|tower|door]
 Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/{SFX,Music,Ambience}/. Final audio replaces these in Sprint 6.
 Deterministic (fixed seeds), so rerunning produces identical files.
 """
@@ -85,6 +85,32 @@ def gate_creak():
     start = int(RATE * 1.05)
     for i, v in enumerate(thunk):
         if start + i < len(out):
+            out[start + i] += v
+    return out
+
+
+def door_pass():
+    """S6-MA-03 (door): a short wooden creak, higher and quicker than the gate, then a latch click (~0.55 s)."""
+    rng = random.Random(17)
+    n = int(RATE * 0.55)
+    out, phase = [], 0.0
+    for i in range(n):
+        t = i / RATE
+        freq = 260 + 60 * t / 0.35 + 14 * math.sin(2 * math.pi * 9 * t)
+        phase += 2 * math.pi * freq / RATE
+        saw = sum(math.sin(k * phase) / k for k in range(1, 6))
+        grain = 0.55 + 0.45 * rng.random()
+        env = min(1.0, t / 0.03) * (1.0 if t < 0.3 else math.exp(-25 * (t - 0.3)))
+        out.append(0.16 * env * grain * saw)
+    out = lowpass(out, 2400)
+    click = tone([1900.0, 3100.0], 0.08, volume=0.35, attack=0.001, decay=70.0)
+    thunk = tone([110.0, 220.0], 0.15, volume=0.35, attack=0.002, decay=30.0)
+    start = int(RATE * 0.38)
+    for i, v in enumerate(click):
+        if start + i < n:
+            out[start + i] += v
+    for i, v in enumerate(thunk):
+        if start + i < n:
             out[start + i] += v
     return out
 
@@ -382,6 +408,9 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["tower"]:  # UI06: only the Tower and final files
         write_tower()
         sys.exit(0)
+    if sys.argv[1:] == ["door"]:  # S6-MA-03: only the door sound
+        write("SFX_door.wav", door_pass())
+        sys.exit(0)
     os.makedirs(OUT, exist_ok=True)
     # Clue: short bright two-note chime (E6 -> B6).
     write("SFX_clue.wav", sequence([([1318.5, 2637.0], 0.12), ([1975.5, 3951.1], 0.35)]))
@@ -395,6 +424,7 @@ if __name__ == "__main__":
     write("SFX_step_2.wav", footstep(12, 110.0, 1700))
     write("SFX_interact.wav", tone([1180.0, 2360.0], 0.09, volume=0.5, attack=0.002, decay=45.0))
     write("SFX_gate_open.wav", gate_creak())
+    write("SFX_door.wav", door_pass())
 
     # UI03-MUSIC: same gain for both tracks, so the base is sample-identical in each and a linear
     # crossfade keeps it constant while only the bell layer fades in.

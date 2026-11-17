@@ -74,6 +74,8 @@ Aceite:
 
 ### UI04-EXIT — Portão até a Cafeteria
 
+> **Adendo 2026-11-16 (S6-MA-03, "porta"), pedido pelo Marcos ("Conferir e som das portas"):** atravessar uma passagem toca um som de porta provisório (`SFX_door.wav`: rangido curto de madeira e trinco, uns 0,5 s), no instante em que o fade de saída começa. Vale para todas as `SceneExit` da cena: o portão norte da praça e a porta de volta da Cafeteria, as duas do PR #16. Na Cafeteria, o som substitui o rangido do antigo `MemoryGate`, que o PR #16 removeu. O `SceneExit` ganha um evento `Leaving`, e um `DoorSfx` no objeto `PlazaAudio` ouve todas as saídas. Os sons definitivos da Sprint 6 trocam o arquivo mantendo o nome.
+
 - Atravessar o portão aberto, na saída norte, chama o `SceneFader` para a cena da Cafeteria.
 - Enquanto a cena da Cafeteria não estiver no build, aparece uma tela provisória: "A Cafeteria chega na próxima versão", com um botão para voltar à tela de início.
 

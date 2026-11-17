@@ -117,6 +117,7 @@ public static class Ui04Setup
         var plaza = ConfigurePlaza(PlazaSound);
         ConfigureFlow(plaza, VideoClip("VID_memory_friendship"));
         EnsureGateExit(plaza.Gate, plaza.Fader, plaza.State);
+        WireDoorSounds(plaza.Manager);
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, savePath);
         Debug.Log("UI04 configured " + savePath);
@@ -184,6 +185,7 @@ public static class Ui04Setup
         // UI05 decision 7 / UI06: the memory video is optional; without one the reward comes when the dialogue closes.
         var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".mp4");
         ConfigureFlow(plaza, video);
+        WireDoorSounds(plaza.Manager);
         ConfigureHud(plaza.State, area.Hud, memories);
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, savePath);
@@ -219,6 +221,22 @@ public static class Ui04Setup
         foreach (var component in new Object[] { plaza.Music, plaza.Creak, plaza.InvestigationSfx, plaza.Pause })
             if (component != null) EditorUtility.SetDirty(component);
         RebindExits(plaza.Fader, plaza.State);
+    }
+
+    // S6-MA-03 (door): the door sound listens to every passage of the scene, from the owned PlazaAudio object, so
+    // S4-FE's Door prefab instances get no overrides.
+    private static void WireDoorSounds(AudioManager manager)
+    {
+        var exits = Object.FindObjectsByType<SceneExit>(FindObjectsInactive.Include);
+        var host = GameObject.Find("PlazaAudio");
+        if (host == null) throw new InvalidOperationException("PlazaAudio missing: run ConfigurePlaza first.");
+        host.SetActive(false);
+        var door = host.GetComponent<DoorSfx>();
+        if (door == null) door = host.AddComponent<DoorSfx>(); // Unity objects: no ?? (fake null)
+        door.Configure(exits, manager, Clip("SFX/SFX_door"));
+        EditorUtility.SetDirty(door);
+        host.SetActive(true);
+        Debug.Log($"S6 door sound on {exits.Length} exit(s).");
     }
 
     // Every SceneExit keeps its target, gate and arrival; only the fader (recreated above) and a missing state change.
