@@ -1,10 +1,12 @@
 using System;
 using System.Collections.Generic;
+using UltimaChamada.Interaction;
 using UnityEngine;
 
 namespace UltimaChamada.Investigation
 {
     // Match state lives here; ClueData/MemoryData assets are never modified at runtime.
+    [DefaultExecutionOrder(-10000)]
     public sealed class InvestigationState : MonoBehaviour
     {
         private readonly HashSet<string> clues = new HashSet<string>();
@@ -16,6 +18,27 @@ namespace UltimaChamada.Investigation
         public event Action<ClueData> ClueDiscovered;
         public event Action<MemoryData> MemoryRecovered;
         public event Action<MemoryData> MemoryDiscovered;
+
+        private void Awake()
+        {
+            if (SceneTravelSession.TryGet(gameObject.scene.name, out _, out var snapshot) && snapshot != null)
+                Restore(snapshot);
+        }
+
+        public SceneTravelSession.Snapshot Capture()
+            => new SceneTravelSession.Snapshot(clues, discoveredMemories, memories);
+
+        public void Restore(SceneTravelSession.Snapshot snapshot)
+        {
+            if (snapshot == null) return;
+            clues.Clear();
+            discoveredMemories.Clear();
+            memories.Clear();
+            foreach (var id in snapshot.Clues) clues.Add(id);
+            foreach (var id in snapshot.DiscoveredMemories) discoveredMemories.Add(id);
+            foreach (var id in snapshot.RecoveredMemories) memories.Add(id);
+            Changed?.Invoke();
+        }
 
         public bool IsDiscovered(MemoryData memory)
             => memory != null && memory.IsValid && discoveredMemories.Contains(memory.Id);

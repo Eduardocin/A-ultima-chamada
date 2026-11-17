@@ -1565,6 +1565,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueInteractable
   clue: {fileID: 11400000, guid: 7589a614a16f3a4499c85d9e5de9109b, type: 2}
   examineDialogue: {fileID: 11400000, guid: 35e8e69c4a8ae5a45ad0338fe425efe3, type: 2}
+  conditionClue: {fileID: 0}
+  dialogueAfterCondition: {fileID: 0}
   state: {fileID: 1502198205}
   dialogueController: {fileID: 1502198204}
   spriteRenderer: {fileID: 189060233}
@@ -1703,6 +1705,7 @@ GameObject:
   - component: {fileID: 217265066}
   - component: {fileID: 217265065}
   - component: {fileID: 217265064}
+  - component: {fileID: 217265067}
   m_Layer: 0
   m_Name: AntiqueGlobe
   m_TagString: Untagged
@@ -1846,6 +1849,24 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &217265067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 217265062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b86dfc559d5c0fad086f2c98b622caf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.InspectableObject
+  spriteRenderer: {fileID: 217265066}
+  inspectedColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  clue: {fileID: 0}
+  examineDialogue: {fileID: 11400000, guid: 8dd84a8314a7a1cd38dbef9cdf12ff66, type: 2}
+  clueManager: {fileID: 0}
+  dialogueController: {fileID: 1502198204}
 --- !u!1 &223596187
 GameObject:
   m_ObjectHideFlags: 0
@@ -4224,6 +4245,37 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+--- !u!1 &519213250
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 519213251}
+  m_Layer: 0
+  m_Name: ArrivalPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &519213251
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519213250}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -11.4, y: 3.25, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1117225953}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &527886045
 GameObject:
   m_ObjectHideFlags: 0
@@ -5151,7 +5203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22cb2b754cbde467db66f0d7d4944f3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Audio.GateSfx
-  gate: {fileID: 1889807877}
+  gate: {fileID: 0}
   audioManager: {fileID: 2068554505}
   openClip: {fileID: 8300000, guid: 1800b2a2c24b84d279995f66e128f578, type: 3}
   volume: 0.9
@@ -5231,6 +5283,92 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &664445087
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1889807876}
+    m_Modifications:
+    - target: {fileID: 1167655487809825715, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_Size.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1167655487809825715, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_Size.y
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1342864040529489696, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_Name
+      value: PlazaReturnDoor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: fader
+      value: 
+      objectReference: {fileID: 1178049307}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: state
+      value: 
+      objectReference: {fileID: 1502198205}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: arrivalId
+      value: from_cafe
+      objectReference: {fileID: 0}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: targetScene
+      value: PlazaTerrainV2Prototype
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+--- !u!4 &664445088 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+  m_PrefabInstance: {fileID: 664445087}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &676756569
 GameObject:
   m_ObjectHideFlags: 0
@@ -5372,6 +5510,7 @@ GameObject:
   - component: {fileID: 684136544}
   - component: {fileID: 684136543}
   - component: {fileID: 684136542}
+  - component: {fileID: 684136545}
   m_Layer: 0
   m_Name: StorageChest
   m_TagString: Untagged
@@ -5515,6 +5654,24 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &684136545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 684136540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b86dfc559d5c0fad086f2c98b622caf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.InspectableObject
+  spriteRenderer: {fileID: 684136544}
+  inspectedColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  clue: {fileID: 0}
+  examineDialogue: {fileID: 11400000, guid: b82b62f7cfef4d2a09c7d6bd4445ed98, type: 2}
+  clueManager: {fileID: 0}
+  dialogueController: {fileID: 1502198204}
 --- !u!1 &704980447
 GameObject:
   m_ObjectHideFlags: 0
@@ -6917,6 +7074,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueInteractable
   clue: {fileID: 11400000, guid: 4382cc3873ac47b47be33e025eb51681, type: 2}
   examineDialogue: {fileID: 11400000, guid: 1d973bb074a8412479650e6ec97cdfc7, type: 2}
+  conditionClue: {fileID: 11400000, guid: 7589a614a16f3a4499c85d9e5de9109b, type: 2}
+  dialogueAfterCondition: {fileID: 11400000, guid: 94606d904824d76f5b0e80b6af8c8ac9, type: 2}
   state: {fileID: 1502198205}
   dialogueController: {fileID: 1502198204}
   spriteRenderer: {fileID: 924804151}
@@ -8177,6 +8336,55 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 9.2, y: 1.75}
   m_EdgeRadius: 0
+--- !u!1 &1117225951
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1117225953}
+  - component: {fileID: 1117225952}
+  m_Layer: 0
+  m_Name: SceneArrival
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1117225952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1117225951}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c52b8b97a37a416da39f6e048fcb39c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.SceneArrival
+  player: {fileID: 331317049}
+  markers:
+  - id: from_plaza
+    point: {fileID: 519213251}
+--- !u!4 &1117225953
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1117225951}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 519213251}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1120197063
 GameObject:
   m_ObjectHideFlags: 0
@@ -22401,8 +22609,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1889807876}
   - component: {fileID: 1889807879}
-  - component: {fileID: 1889807878}
-  - component: {fileID: 1889807877}
   m_Layer: 0
   m_Name: EntranceDoor
   m_TagString: Untagged
@@ -22424,75 +22630,9 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 403356897}
+  - {fileID: 664445088}
   m_Father: {fileID: 1247264119}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1889807877
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1889807875}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: be3451b680c9a004ebde1b93cded54b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.MemoryGate
-  state: {fileID: 1502198205}
-  memory: {fileID: 11400000, guid: 41e3c20e68204fe49955290f9d3561d9, type: 2}
-  dialogueController: {fileID: 1502198204}
-  lockedDialogue: {fileID: 11400000, guid: dca1fe4c46c40654c81a39e7cf4536bd, type: 2}
-  spriteRenderer: {fileID: 1889807879}
-  openSprite: {fileID: 21300000, guid: 6af222b31df8dbe469dfec79b40c56f6, type: 3}
-  blocker: {fileID: 1889807878}
-  openVisuals: {fileID: 403356896}
-  closedSprite: {fileID: 21300000, guid: 4d8770f08ef0a19419555c29d7a48002, type: 3}
---- !u!61 &1889807878
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1889807875}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.4}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.08}
-    oldSize: {x: 2.451282, y: 3.579487}
-    newSize: {x: 2.451282, y: 3.579487}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.65, y: 0.85}
-  m_EdgeRadius: 0
 --- !u!212 &1889807879
 SpriteRenderer:
   serializedVersion: 3
@@ -24938,3 +25078,4 @@ SceneRoots:
   - {fileID: 1178049311}
   - {fileID: 1247744142}
   - {fileID: 623246299}
+  - {fileID: 1117225953}

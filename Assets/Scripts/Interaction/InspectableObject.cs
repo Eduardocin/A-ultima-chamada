@@ -16,9 +16,11 @@ namespace UltimaChamada.Interaction
         private bool inspected;
 
         public bool CanInteract => isActiveAndEnabled && spriteRenderer != null
-            && (clue == null || (clue.IsValid && clueManager != null && clueManager.CanRegister
-                && examineDialogue != null && examineDialogue.IsValid
-                && dialogueController != null && dialogueController.isActiveAndEnabled && !dialogueController.IsOpen));
+            && (clue == null || (clue.IsValid && clueManager != null && clueManager.CanRegister))
+            && (examineDialogue == null
+                ? clue == null
+                : examineDialogue.IsValid && dialogueController != null
+                    && dialogueController.isActiveAndEnabled && !dialogueController.IsOpen);
         public string Prompt => "Examinar objeto";
 
         private void Awake()
@@ -29,9 +31,9 @@ namespace UltimaChamada.Interaction
         public void Interact()
         {
             if (!CanInteract) return;
+            if (examineDialogue != null && !dialogueController.TryOpen(examineDialogue)) return;
             if (clue != null)
             {
-                if (!dialogueController.TryOpen(examineDialogue)) return;
                 clueManager.RegisterClue(clue);
                 inspected = true;
             }

@@ -32646,6 +32646,55 @@ Transform:
   - {fileID: 2304724825210544018}
   m_Father: {fileID: 1386002835}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &222283622
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 222283624}
+  - component: {fileID: 222283623}
+  m_Layer: 0
+  m_Name: SceneArrival
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &222283623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222283622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c52b8b97a37a416da39f6e048fcb39c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.SceneArrival
+  player: {fileID: 991954743}
+  markers:
+  - id: from_cafe
+    point: {fileID: 1922020668}
+--- !u!4 &222283624
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222283622}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1922020668}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &226171320
 GameObject:
   m_ObjectHideFlags: 0
@@ -150511,101 +150560,87 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &809362785
-GameObject:
+--- !u!1001 &810955836
+PrefabInstance:
   m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 809362788}
-  - component: {fileID: 809362787}
-  - component: {fileID: 809362786}
-  m_Layer: 0
-  m_Name: GateExit
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &809362786
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 809362785}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c789c5b78df3b4653ac45183b46c87a7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.SceneExit
-  gate: {fileID: 752071460}
-  fader: {fileID: 396900880}
-  targetScene: Cafeteria
-  fallbackScene: CafeteriaEmBreve
---- !u!61 &809362787
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 809362785}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 2, y: 1}
-  m_EdgeRadius: 0
---- !u!4 &809362788
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 809362785}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 22.92, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1342864040529489696, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_Name
+      value: GateExit
+      objectReference: {fileID: 0}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: gate
+      value: 
+      objectReference: {fileID: 752071460}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: fader
+      value: 
+      objectReference: {fileID: 396900880}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: state
+      value: 
+      objectReference: {fileID: 1386002837}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: arrivalId
+      value: from_plaza
+      objectReference: {fileID: 0}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: targetScene
+      value: Cafeteria
+      objectReference: {fileID: 0}
+    - target: {fileID: 5895072670354652333, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: fallbackScene
+      value: CafeteriaEmBreve
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 22.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8547171449820912194, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c0b8cdfdcde00d1118df88b049246ff2, type: 3}
 --- !u!1 &813353401
 GameObject:
   m_ObjectHideFlags: 0
@@ -433913,6 +433948,37 @@ MonoBehaviour:
   afterDisplacement: 0.09
   phaseOffset: 45.599297
   windSpeed: 1.08
+--- !u!1 &1922020667
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1922020668}
+  m_Layer: 0
+  m_Name: ArrivalPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1922020668
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1922020667}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 20.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 222283624}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1927057631
 GameObject:
   m_ObjectHideFlags: 0
@@ -479406,4 +479472,5 @@ SceneRoots:
   - {fileID: 396900881}
   - {fileID: 1829983917}
   - {fileID: 1294165706}
-  - {fileID: 809362788}
+  - {fileID: 810955836}
+  - {fileID: 222283624}
