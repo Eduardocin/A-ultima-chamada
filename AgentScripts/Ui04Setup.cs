@@ -391,8 +391,8 @@ public static class Ui04Setup
         var optionsPanel = Stretch("OptionsPanel", canvas.transform);
         optionsPanel.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.7f);
         var optionsBox = Rect("Box", optionsPanel.transform, new Vector2(560f, 420f));
-        optionsBox.AddComponent<Image>().color = new Color32(0x1E, 0x1A, 0x2B, 0xF2);
-        optionsBox.AddComponent<Outline>().effectColor = Lilac;
+        ((RectTransform)optionsBox.transform).anchoredPosition = new Vector2(0f, -110f); // below the game title
+        Ui09Setup.StylePanel(optionsBox.AddComponent<Image>()); // UI09: pixel-art frame
         Label(optionsBox.transform, "Title", "Opções", font, 56f, new Vector2(0f, 140f), new Vector2(460f, 80f), Gold);
         var titleMusic = VolumeRow(optionsBox.transform, "MusicVolume", "Música", font, new Vector2(0f, 40f), AudioPreferences.Channel.Music);
         var titleSounds = VolumeRow(optionsBox.transform, "SoundsVolume", "Sons", font, new Vector2(0f, -35f), AudioPreferences.Channel.Sounds);
@@ -614,8 +614,7 @@ public static class Ui04Setup
         var panel = Stretch("Panel", canvasObject.transform);
         panel.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.7f);
         var box = Rect("Box", panel.transform, new Vector2(560f, 560f));
-        box.AddComponent<Image>().color = new Color32(0x1E, 0x1A, 0x2B, 0xF2);
-        box.AddComponent<Outline>().effectColor = Lilac;
+        Ui09Setup.StylePanel(box.AddComponent<Image>()); // UI09: pixel-art frame
         Label(box.transform, "Title", "Pausado", font, 56f, new Vector2(0f, 200f), new Vector2(460f, 80f), Gold);
         var resume = MenuButton(box.transform, "Continue", "Continuar", font, new Vector2(0f, 90f));
         var quit = MenuButton(box.transform, "Quit", "Sair", font, new Vector2(0f, -20f));
@@ -691,6 +690,7 @@ public static class Ui04Setup
         var binding = sliderObject.AddComponent<VolumeSlider>();
         binding.Configure(slider, channel);
         EditorUtility.SetDirty(binding);
+        Ui09Setup.StyleSlider(slider); // UI09: pixel-art track and handle
         return slider;
     }
 
@@ -711,6 +711,7 @@ public static class Ui04Setup
         colors.disabledColor = new Color(0.4f, 0.4f, 0.45f, 0.6f);
         button.colors = colors;
         Label(buttonObject.transform, "Label", text, font, 36f, Vector2.zero, new Vector2(width - 20f, 70f), Color.white);
+        Ui09Setup.StyleButton(button); // UI09: pixel-art frame
         return button;
     }
 
