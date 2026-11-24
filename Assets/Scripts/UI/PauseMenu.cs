@@ -13,6 +13,8 @@ namespace UltimaChamada.UI
     {
         [SerializeField] private InputActionReference cancelAction;
         [SerializeField] private DialogueController dialogueController;
+        [SerializeField, Tooltip("Opcional: impede pausar no mesmo Esc que fecha o Quadro de Memórias.")]
+        private MemoryJournalView memoryJournal;
         [SerializeField, Tooltip("Desabilitados durante a pausa (router e interação do jogador).")]
         private Behaviour[] disabledWhilePaused = new Behaviour[0];
         [SerializeField] private AudioManager audioManager;
@@ -38,6 +40,8 @@ namespace UltimaChamada.UI
             this.continueButton = continueButton;
             this.quitButton = quitButton;
         }
+
+        public void SetMemoryJournal(MemoryJournalView journal) => memoryJournal = journal;
 
         private void OnEnable()
         {
@@ -70,7 +74,11 @@ namespace UltimaChamada.UI
                 InputSystem.onAfterUpdate -= ResumeAfterFlush;
                 InputSystem.onAfterUpdate += ResumeAfterFlush;
             }
-            else if (dialogueController == null || !dialogueController.IsOpen) Pause();
+            else if ((dialogueController == null || !dialogueController.IsOpen)
+                && (memoryJournal == null || !memoryJournal.IsOpen))
+            {
+                Pause();
+            }
         }
 
         private void ResumeAfterFlush()

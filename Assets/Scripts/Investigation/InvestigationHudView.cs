@@ -10,8 +10,16 @@ namespace UltimaChamada.Investigation
         [SerializeField] private MemoryData memory;
         [SerializeField] private TMPro.TMP_Text label;
         [SerializeField] private string recoveredObjective;
+        [SerializeField] private string readyObjective;
+        [SerializeField] private bool showObjectiveLine = true;
 
-        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory, string recoveredObjective = null)
+        public static string Format(
+            InvestigationState state,
+            ClueData[] clues,
+            MemoryData memory,
+            string recoveredObjective = null,
+            string readyObjective = null,
+            bool showObjectiveLine = true)
         {
             var text = new StringBuilder();
             var found = 0;
@@ -25,21 +33,25 @@ namespace UltimaChamada.Investigation
                     : !state.IsDiscovered(memory) ? "não descoberta"
                     : state.CanReconstruct(memory) ? "pronta para reconstruir" : "descoberta";
                 text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
-                var objective = state.IsRecovered(memory) && !string.IsNullOrWhiteSpace(recoveredObjective)
-                    ? recoveredObjective
-                    : HudObjective(state.CountFound(memory), memory.RequiredClues.Count,
-                        state.IsRecovered(memory), state.IsDiscovered(memory));
-                text.Append("\n\n").Append(objective);
+                if (showObjectiveLine)
+                {
+                    var objective = state.IsRecovered(memory) && !string.IsNullOrWhiteSpace(recoveredObjective)
+                        ? recoveredObjective
+                        : HudObjective(state.CountFound(memory), memory.RequiredClues.Count,
+                            state.IsRecovered(memory), state.IsDiscovered(memory), readyObjective);
+                    text.Append("\n\n").Append(objective);
+                }
             }
             return text.ToString();
         }
 
         // Preserve the PR 8 checklist copy; ObjectiveView keeps the UI01 wording independently.
-        private static string HudObjective(int found, int required, bool recovered, bool discovered)
+        private static string HudObjective(int found, int required, bool recovered, bool discovered, string readyOverride = null)
         {
             if (discovered && !recovered)
             {
-                if (found >= required) return "Objetivo: mostre as pistas ao Caio.";
+                if (found >= required)
+                    return !string.IsNullOrWhiteSpace(readyOverride) ? readyOverride : "Objetivo: mostre as pistas ao Caio.";
                 if (found > 0) return $"Objetivo: continue procurando pistas ({found}/{required}).";
             }
             return InvestigationObjective.Text(found, required, recovered, discovered);
@@ -58,7 +70,8 @@ namespace UltimaChamada.Investigation
 
         private void Refresh()
         {
-            if (state != null && label != null) label.text = Format(state, clues, memory, recoveredObjective);
+            if (state != null && label != null)
+                label.text = Format(state, clues, memory, recoveredObjective, readyObjective, showObjectiveLine);
         }
     }
 }

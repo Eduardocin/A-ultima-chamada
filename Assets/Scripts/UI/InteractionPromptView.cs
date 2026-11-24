@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace UltimaChamada.UI
@@ -6,6 +7,10 @@ namespace UltimaChamada.UI
     {
         [SerializeField] private GameObject contentRoot;
         [SerializeField] private TMPro.TMP_Text label;
+
+        public bool StripKeyPrefix { get; set; }
+        public event Action<string> Shown;
+        public event Action Hidden;
 
         private void Awake() => Hide();
 
@@ -16,13 +21,15 @@ namespace UltimaChamada.UI
                 Hide();
                 return;
             }
-            label.text = $"E — {text}";
+            label.text = StripKeyPrefix ? text : $"E — {text}";
             contentRoot.SetActive(true);
+            Shown?.Invoke(text);
         }
 
         public void Hide()
         {
             if (contentRoot != null) contentRoot.SetActive(false);
+            Hidden?.Invoke();
         }
 
         private void OnDisable() => Hide();
