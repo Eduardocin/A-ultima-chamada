@@ -158,6 +158,35 @@ namespace UltimaChamada.Tests
 
 #if UNITY_EDITOR
         [Test]
+        public void MultiMemoryHudComponentRespectsShowObjectiveLineFlag()
+        {
+            var (state, memory, clue) = CreateInvestigation();
+            var labelObj = Own(new GameObject("HudLabel", typeof(RectTransform)));
+            var label = labelObj.AddComponent<TMPro.TextMeshProUGUI>();
+            var host = Own(new GameObject("MultiHudHost"));
+            host.SetActive(false);
+            var hud = host.AddComponent<InvestigationHudView>();
+            hud.Configure(state, label, new[]
+            {
+                new InvestigationHudView.Entry(memory, new[] { clue },
+                    exploreObjective: "Objetivo: investigue a cafeteria.",
+                    recoveredObjective: "Objetivo: siga adiante.",
+                    readyObjective: "Objetivo: mostre as pistas à Dona Marta.")
+            });
+            var so = new SerializedObject(hud);
+            so.FindProperty("showObjectiveLine").boolValue = false;
+            so.ApplyModifiedPropertiesWithoutUndo();
+            host.SetActive(true);
+
+            state.DiscoverMemory(memory);
+            state.DiscoverClue(clue);
+            Assert.That(label.text, Does.Contain("Pistas 1/1"));
+            Assert.That(label.text, Does.Not.Contain("Objetivo:"));
+        }
+#endif
+
+#if UNITY_EDITOR
+        [Test]
         public void PromptAnimatorStripsPrefixAnimatesEntranceAndPulsesKeycap()
         {
             var root = Own(new GameObject("PromptRoot", typeof(RectTransform)));

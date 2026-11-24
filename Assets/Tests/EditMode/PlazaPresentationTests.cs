@@ -54,9 +54,9 @@ namespace UltimaChamada.Tests
         void Apply(bool after) => Call("Apply", scene, after);
         Tilemap Ground => plaza.transform.Find("Grid/TerrainV2Ground").GetComponent<Tilemap>();
         SpriteRenderer Fountain => plaza.transform.Find("Environment/CentralFountain").GetComponent<SpriteRenderer>();
-        // Root Canvas RectTransforms are driven by the engine (Plaza/UI is ScreenSpaceOverlay), not authored positions.
+        // ScreenSpaceOverlay layout drives its entire RectTransform subtree during undo and redraw.
         string Transforms() => string.Join("|", plaza.GetComponentsInChildren<Transform>(true)
-            .Where(t => !(t.GetComponent<Canvas>() is Canvas c && c.isRootCanvas)).Select(t =>
+            .Where(t => t.GetComponentInParent<Canvas>() == null).Select(t =>
             t.GetEntityId() + ":" + t.localPosition.ToString("R") + t.localRotation.ToString("R") + t.localScale.ToString("R")));
         string Geometry() => string.Join("|", plaza.GetComponentsInChildren<Collider2D>(true).Select(c => EditorJsonUtility.ToJson(c)));
         string Sprites() => string.Join("|", plaza.GetComponentsInChildren<SpriteRenderer>(true).Select(r => r.GetEntityId() + ":" + AssetDatabase.GetAssetPath(r.sprite)));
@@ -129,13 +129,14 @@ namespace UltimaChamada.Tests
             clone.transform.localPosition += Vector3.right * .5f;
             var renderer = clone.GetComponent<SpriteRenderer>();
             var before = renderer.sprite; string transforms = Transforms();
+            var roots = scene.GetRootGameObjects().Select(g => g.name).ToArray();
             Apply(true);
             Assert.That(renderer.sprite, Is.Not.SameAs(before));
             Assert.That(AssetDatabase.GetAssetPath(renderer.sprite), Does.Contain("BenchAfter"));
             Apply(false);
             Assert.That(renderer.sprite, Is.SameAs(before));
             Assert.That(Transforms(), Is.EqualTo(transforms));
-            Assert.That(scene.rootCount, Is.EqualTo(1));
+            Assert.That(scene.GetRootGameObjects().Select(g => g.name), Is.EqualTo(roots));
         }
 
         [Test]

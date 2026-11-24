@@ -42,4 +42,4 @@ Os resultados históricos 23/23 EditMode e 7/7 PlayMode e as capturas anteriores
 - Rodada completa do projeto e build standalone não fazem parte das evidências desta correção.
 - Commit e push da branch `codex/torre` autorizados; merge permanece separado.
 
-[Resumo das evidências](../evidence/tower-visual-revision-2026-11-16/README.md). [Decisão de escopo](../decisions/ADR-012-tower-visual-revision.md).
+[Resumo das evidências](../evidence/tower-visual-revision-2026-11-16/README.md). [Decisão de escopo](../decisions/ADR-013-tower-visual-revision.md).

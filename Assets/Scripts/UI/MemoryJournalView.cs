@@ -25,6 +25,8 @@ namespace UltimaChamada.UI
         [SerializeField] private InvestigationState state;
         [SerializeField] private DialogueController dialogueController;
         [SerializeField] private PauseMenu pauseMenu;
+        [SerializeField] private VideoInterlude interlude;
+        [SerializeField] private SceneFader fader;
         [SerializeField] private InputActionReference cancelAction;
         [SerializeField, Tooltip("Opcional: sem referência usa a tecla M localmente.")]
         private InputActionReference toggleAction;
@@ -149,6 +151,12 @@ namespace UltimaChamada.UI
             this.slots = slots ?? Array.Empty<SlotEntry>();
             CaptureRestCardPosition();
             if (isActiveAndEnabled) Resubscribe();
+        }
+
+        public void ConfigureFlow(VideoInterlude interlude, SceneFader fader)
+        {
+            this.interlude = interlude;
+            this.fader = fader;
         }
 
         private void Awake() => CaptureRestCardPosition();
@@ -285,6 +293,8 @@ namespace UltimaChamada.UI
             if (IsOpen || !isActiveAndEnabled) return;
             if (dialogueController != null && dialogueController.IsOpen) return;
             if (pauseMenu != null && pauseMenu.IsPaused) return;
+            if (interlude != null && interlude.IsPlaying) return;
+            if (fader != null && fader.IsLeaving) return;
 
             IsOpen = true;
             wasEnabled = new bool[disabledWhileOpen.Length];

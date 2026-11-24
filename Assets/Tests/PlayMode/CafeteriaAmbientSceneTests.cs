@@ -142,7 +142,7 @@ namespace UltimaChamada.Tests
             Assert.That(All<InvestigationNpc>().Single().name,Is.EqualTo("DonaMarta"));
             Assert.That(All<DialogueView>().Length,Is.EqualTo(1));Assert.That(All<InteractionPromptView>().Length,Is.EqualTo(1));
             Assert.That(All<InvestigationHudView>().Length,Is.EqualTo(1));Assert.That(All<NotificationView>().Length,Is.EqualTo(1));
-            Assert.That(All<MemoryGate>().Single().IsOpen,Is.False);
+            Assert.That(All<SceneExit>().Any(e=>e.name=="PlazaReturnDoor"&&e.Destination=="PlazaTerrainV2Prototype"),Is.True);
         }
         private IEnumerator WalkTo(System.Func<Vector2,bool> goal, string description = "interaction")
         {
@@ -203,7 +203,7 @@ namespace UltimaChamada.Tests
                 if(target!=targets.Last())Assert.That(layers.All(s=>!s.GetComponent<SpriteRenderer>().enabled),Is.True);
             }
             Assert.That(state.CountFound(Music),Is.EqualTo(3));Assert.That(state.IsRecovered(Music),Is.True);
-            Assert.That(All<MemoryGate>().Single().IsOpen,Is.True);
+            Assert.That(All<SceneExit>().Any(e=>e.name=="PlazaReturnDoor"&&e.Destination=="PlazaTerrainV2Prototype"),Is.True);
             yield return new WaitForSeconds(.4f);
             Assert.That(hiddenRenderers.All(r=>!r.enabled),Is.True,"Collected clues must stay hidden");
             Assert.That(layers.All(s=>s.GetComponent<SpriteRenderer>().enabled),Is.True);

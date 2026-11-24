@@ -2,7 +2,7 @@
 
 Data: 2026-11-15.
 Status: decisões de escopo e design alinhadas com o usuário via `/brainstorming` em 2026-11-15.
-Revisão visual aprovada em 2026-11-16: [TOW-R01 a TOW-R06](../superpowers/specs/2026-11-16-tower-visual-revision-design.md) e [ADR-012](../decisions/ADR-012-tower-visual-revision.md). Essa revisão substitui os critérios de movimento horizontal e pulsação como animação principal; preserva assets, base 32 × 24 e gameplay existente. Implementação aplicada localmente; pickup/UI e vínculos órfãos corrigidos, com validação e aceite visual registrados separadamente. Ver [preparação do commit](../sprints/sprint-06-commit-preparation.md).
+Revisão visual aprovada em 2026-11-16: [TOW-R01 a TOW-R06](../superpowers/specs/2026-11-16-tower-visual-revision-design.md) e [ADR-013](../decisions/ADR-013-tower-visual-revision.md). Essa revisão substitui os critérios de movimento horizontal e pulsação como animação principal; preserva assets, base 32 × 24 e gameplay existente. Implementação aplicada localmente; pickup/UI e vínculos órfãos corrigidos, com validação e aceite visual registrados separadamente. Ver [preparação do commit](../sprints/sprint-06-commit-preparation.md).
 Fonte: `docs/product/vision.md` (Sprint 6 — Torre do Sino: terceira e última área conectada do MVP; Memória: A Última Chamada), `docs/evidence/tower-assets-pairs-2026-11-15/` e `docs/evidence/character-idle-generation-2026-11-10/`.
 
 ## Fatos verificados

@@ -19,19 +19,29 @@ using Object = UnityEngine.Object;
 
 namespace UltimaChamada.EditorTools
 {
-    // UI04-SKIN / UI04-EDITOR: generates 9-slice fill/border sprites, crisp icons, reusable HUD prefab,
-    // and idempotently styles active gameplay scenes in Unity 6 without editing YAML by hand.
+    // UI04 + UI09 conciliation: uses development's pixel-art UI_Panel / UI_Button frames ("Noite de Aurora")
+    // and overlays a 16x16 pixel-art UC_PixelBorder (border 5,5,5,5, PPU 100, scale 0.4) so borders and accents
+    // transition smoothly from Before (lilac/lavender) to After (warm gold) when the area's memory is recovered.
     public static class UltimaChamadaUiBuilder
     {
+        public const string Ui09Folder = "Assets/Art/UI";
         public const string SpriteFolder = "Assets/Art/UI/Generated";
         public const string PrefabFolder = "Assets/Prefabs/UI";
         public const string PrefabPath = PrefabFolder + "/UltimaChamadaHudCanvas.prefab";
 
-        private const string FillSpritePath = SpriteFolder + "/UC_PanelFill.png";
-        private const string BorderSpritePath = SpriteFolder + "/UC_PanelBorder.png";
+        private const string Ui09PanelPath = Ui09Folder + "/UI_Panel.png";
+        private const string Ui09ButtonPath = Ui09Folder + "/UI_Button.png";
+        private const string PixelBorderSpritePath = SpriteFolder + "/UC_PixelBorder.png";
+        private const string LegacyFillSpritePath = SpriteFolder + "/UC_PanelFill.png";
+        private const string LegacyBorderSpritePath = SpriteFolder + "/UC_PanelBorder.png";
         private const string DiamondSpritePath = SpriteFolder + "/UC_IconDiamond.png";
         private const string StarSpritePath = SpriteFolder + "/UC_IconStar.png";
         private const string ArrowSpritePath = SpriteFolder + "/UC_IconArrowDown.png";
+
+        private const float Ui09PixelScale = 0.4f;
+        private static readonly Color Ui09ButtonNormal = new Color32(0x6D, 0x5F, 0x8A, 0xFF);
+        private static readonly Color Ui09ButtonGold = new Color32(0xE0, 0xB4, 0x5A, 0xFF);
+        private static readonly Color Ui09ButtonPressed = new Color32(0xB8, 0x8F, 0x40, 0xFF);
 
         private const string FriendshipMemoryPath = "Assets/ScriptableObjects/Investigation/Memory_friendship.asset";
         private const string MusicMemoryPath = "Assets/ScriptableObjects/Investigation/Cafeteria/Memory_music.asset";
@@ -39,8 +49,9 @@ namespace UltimaChamada.EditorTools
 
         private struct UiSprites
         {
-            public Sprite fill;
-            public Sprite border;
+            public Sprite panel;
+            public Sprite button;
+            public Sprite pixelBorder;
             public Sprite diamond;
             public Sprite star;
             public Sprite arrowDown;
@@ -92,7 +103,7 @@ namespace UltimaChamada.EditorTools
                 EditorSceneManager.OpenScene(previousPath, OpenSceneMode.Single);
             AssetDatabase.SaveAssets();
             if (showDialog)
-                EditorUtility.DisplayDialog("Ultima Chamada UI", "UI estilizada aplicada e salva em todas as cenas de gameplay.", "OK");
+                EditorUtility.DisplayDialog("Ultima Chamada UI", "UI pixel-art Before/After aplicada e salva em todas as cenas de gameplay.", "OK");
         }
 
         public static void GenerateSpritesAndPrefab(bool showDialog = false)
@@ -109,6 +120,11 @@ namespace UltimaChamada.EditorTools
             }
 
             var sprites = EnsureSprites(forceRegenerate: true);
+            if (AssetDatabase.LoadAssetAtPath<Object>(LegacyFillSpritePath) != null)
+                AssetDatabase.DeleteAsset(LegacyFillSpritePath);
+            if (AssetDatabase.LoadAssetAtPath<Object>(LegacyBorderSpritePath) != null)
+                AssetDatabase.DeleteAsset(LegacyBorderSpritePath);
+
             EnsureFolder(PrefabFolder);
 
             var root = BuildStandalonePrefabHierarchy(sprites, font);
@@ -122,9 +138,9 @@ namespace UltimaChamada.EditorTools
             }
 
             AssetDatabase.SaveAssets();
-            Debug.Log("Ultima Chamada UI04: sprites e prefab salvos em " + PrefabPath);
+            Debug.Log("Ultima Chamada UI: sprites e prefab salvos em " + PrefabPath);
             if (showDialog)
-                EditorUtility.DisplayDialog("Ultima Chamada UI", "Sprites 9-slice, ícones e prefab salvos em:\n" + PrefabPath, "OK");
+                EditorUtility.DisplayDialog("Ultima Chamada UI", "Sprites pixel-art Before/After e prefab salvos em:\n" + PrefabPath, "OK");
         }
 
         public static void ApplyToActiveScene(bool showDialog = false)
@@ -150,6 +166,8 @@ namespace UltimaChamada.EditorTools
             var hudView = FindInScene<InvestigationHudView>(scene);
             var notificationView = FindInScene<NotificationView>(scene);
             var pauseMenu = FindInScene<PauseMenu>(scene);
+            var interlude = FindInScene<VideoInterlude>(scene);
+            var fader = FindInScene<SceneFader>(scene);
             var router = FindInScene<FoundationInputRouter>(scene);
             var interaction = FindInScene<PlayerInteraction>(scene);
             var inputReader = FindInScene<PlayerInputReader>(scene);
@@ -160,7 +178,7 @@ namespace UltimaChamada.EditorTools
 
             Undo.IncrementCurrentGroup();
             var undoGroup = Undo.GetCurrentGroup();
-            Undo.SetCurrentGroupName("Ultima Chamada: Aplicar UI Estilizada (UI04)");
+            Undo.SetCurrentGroupName("Ultima Chamada: Aplicar UI Pixel-Art Reativa");
 
             var panelBorders = new List<Graphic>();
             var highlightBorders = new List<Graphic>();
@@ -169,25 +187,23 @@ namespace UltimaChamada.EditorTools
             ConfigureCanvasScaler(targetCanvas);
             var canvasRect = targetCanvas.GetComponent<RectTransform>();
 
-            // Resolve area memory from InvestigationHudView if available, else by scene name.
             var areaMemory = ResolveAreaMemory(scene.name, hudView);
 
-            // 1. Hide legacy Controls/Instructions panels in top-left across all canvases in the scene.
+            // 1. Hide legacy Controls/Instructions panels in top-left across HUD canvases (excluding Pause/Video/Fade).
             HideLegacyTopLeftPanels(scene);
 
             // 2. Top-left Objective Banner.
-            var objectiveBanner = EnsureObjectiveBanner(
+            EnsureObjectiveBanner(
                 canvasRect, sprites, font, state, areaMemory, preset,
                 panelBorders, accentGraphics);
 
-            // 3. Style InvestigationHud (top-right below MemoryButton, preserving 1 direct TMP_Text child).
+            // 3. Style InvestigationHud (top-right below MemoryButton, preserving 1 direct TMP_Text child and multi-memory array).
             if (hudView != null)
             {
                 StyleInvestigationHud(hudView, sprites, preset, panelBorders);
             }
 
-            // 4. Style Notification (top-center pill, preserving 1 direct TMP_Text child).
-            // NotificationAnimator owns Notification/UI04_Border so theme interpolation does not overwrite gold recovery highlights.
+            // 4. Style Notification (top-center pill; NotificationAnimator owns Notification/UI04_Border).
             if (notificationView != null)
             {
                 StyleNotification(notificationView, sprites);
@@ -208,19 +224,19 @@ namespace UltimaChamada.EditorTools
             // 7. Memory Counter Button + Memory Journal Overlay.
             var cancelRef = GetObjectField<InputActionReference>(inputReader, "cancelAction");
             var journal = EnsureMemoryJournal(
-                canvasRect, sprites, font, state, dialogueController, pauseMenu, cancelRef,
+                canvasRect, sprites, font, state, dialogueController, pauseMenu, interlude, fader, cancelRef,
                 router, interaction, panelBorders, highlightBorders, accentGraphics);
 
+            // Preserve development's PauseMenu UI (UI_Panel + UI_Button + VolumeSliders) untouched; only link journal.
             if (pauseMenu != null)
             {
                 Undo.RecordObject(pauseMenu, "Vincular MemoryJournal ao PauseMenu");
                 var soPause = new SerializedObject(pauseMenu);
                 soPause.FindProperty("memoryJournal").objectReferenceValue = journal;
                 soPause.ApplyModifiedProperties();
-                StylePauseMenu(pauseMenu, sprites, panelBorders, highlightBorders);
             }
 
-            // 8. Theme Palette Controller (Before lavender -> After gold).
+            // 8. Theme Palette Controller (Before lilac -> After gold).
             var theme = targetCanvas.GetComponent<UiThemePaletteController>();
             if (theme == null) theme = Undo.AddComponent<UiThemePaletteController>(targetCanvas.gameObject);
             Undo.RecordObject(theme, "Configurar UiThemePaletteController");
@@ -233,16 +249,21 @@ namespace UltimaChamada.EditorTools
             if (!EditorSceneManager.IsPreviewScene(scene))
                 EditorSceneManager.MarkSceneDirty(scene);
 
-            Debug.Log($"Ultima Chamada UI04: estilo aplicado em '{scene.name}' (bordas={panelBorders.Count}, destaques={highlightBorders.Count}, acentos={accentGraphics.Count}).");
+            Debug.Log($"Ultima Chamada UI: estilo pixel-art Before/After aplicado em '{scene.name}' (bordas={panelBorders.Count}, destaques={highlightBorders.Count}, acentos={accentGraphics.Count}).");
             if (showDialog)
-                EditorUtility.DisplayDialog("Ultima Chamada UI", $"UI estilizada aplicada na cena '{scene.name}'.\nSalve a cena (Ctrl+S) após inspecionar.", "OK");
+                EditorUtility.DisplayDialog("Ultima Chamada UI", $"UI aplicada na cena '{scene.name}'.\nSalve a cena (Ctrl+S) após inspecionar.", "OK");
         }
 
         private static UiSprites EnsureSprites(bool forceRegenerate = false)
         {
             EnsureFolder("Assets/Art");
-            EnsureFolder("Assets/Art/UI");
+            EnsureFolder(Ui09Folder);
             EnsureFolder(SpriteFolder);
+
+            var panelSprite = EnsureUi09SpriteImported(Ui09PanelPath, new Vector4(5, 5, 5, 5));
+            var buttonSprite = EnsureUi09SpriteImported(Ui09ButtonPath, new Vector4(4, 4, 4, 4));
+            if (panelSprite == null || buttonSprite == null)
+                throw new InvalidOperationException("Sprites UI09 (UI_Panel.png / UI_Button.png) não encontrados em Assets/Art/UI/.");
 
             Sprite LoadOrCreate(string path, Func<string, Sprite> factory)
             {
@@ -256,12 +277,32 @@ namespace UltimaChamada.EditorTools
 
             return new UiSprites
             {
-                fill = LoadOrCreate(FillSpritePath, p => CreateRoundedPanelSprite(p, borderOnly: false)),
-                border = LoadOrCreate(BorderSpritePath, p => CreateRoundedPanelSprite(p, borderOnly: true)),
+                panel = panelSprite,
+                button = buttonSprite,
+                pixelBorder = LoadOrCreate(PixelBorderSpritePath, CreatePixelFrameBorderSprite),
                 diamond = LoadOrCreate(DiamondSpritePath, CreateDiamondIconSprite),
                 star = LoadOrCreate(StarSpritePath, CreateStarIconSprite),
                 arrowDown = LoadOrCreate(ArrowSpritePath, CreateArrowDownIconSprite)
             };
+        }
+
+        private static Sprite EnsureUi09SpriteImported(string path, Vector4 border)
+        {
+            var importer = AssetImporter.GetAtPath(path) as TextureImporter;
+            if (importer == null) return null;
+            if (importer.textureType != TextureImporterType.Sprite || importer.spriteBorder != border || importer.filterMode != FilterMode.Point)
+            {
+                importer.textureType = TextureImporterType.Sprite;
+                importer.spriteImportMode = SpriteImportMode.Single;
+                importer.spritePixelsPerUnit = 100f;
+                importer.spriteBorder = border;
+                importer.filterMode = FilterMode.Point;
+                importer.textureCompression = TextureImporterCompression.Uncompressed;
+                importer.mipmapEnabled = false;
+                importer.alphaIsTransparency = true;
+                importer.SaveAndReimport();
+            }
+            return AssetDatabase.LoadAssetAtPath<Sprite>(path);
         }
 
         private static GameObject BuildStandalonePrefabHierarchy(UiSprites sprites, TMP_FontAsset font)
@@ -282,18 +323,19 @@ namespace UltimaChamada.EditorTools
 
             // Checklist panel placeholder
             var hudRect = MakeRect("InvestigationHud", parent, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-28, -98), new Vector2(340, 195));
-            ApplyPanelVisual(hudRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+            ApplyPanelVisual(hudRect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
             var hudLabel = CreateTmp("HudLabel", hudRect, "Pistas 0/3\n[ ] ???\n[ ] ???\n[ ] ???\nMemória: Amizade — não descoberta",
-                font, 21, UiThemePalette.TextPrimary, TextAlignmentOptions.TopLeft, stretch: true, padX: 16, padY: 12);
+                font, 21, UiThemePalette.TextPrimary, TextAlignmentOptions.TopLeft, stretch: true, padX: 18, padY: 14);
             var hudView = root.AddComponent<InvestigationHudView>();
             SetSerializedRefs(hudView, ("label", hudLabel));
 
             // Notification pill (border owned exclusively by NotificationAnimator)
             var notifRect = MakeRect("Notification", parent, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -28), new Vector2(420, 54));
-            var notifBorder = ApplyPanelVisual(notifRect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, null, raycast: false);
-            ConfigurePillLayout(notifRect, 18, 10, 10);
+            var notifBorder = ApplyPanelVisual(notifRect, sprites, UiThemePalette.BeforeHighlightBorder, null, raycast: false);
+            ConfigurePillLayout(notifRect, 20, 12, 10);
             var notifCg = notifRect.gameObject.AddComponent<CanvasGroup>();
             var notifLabel = CreateTmp("NotificationLabel", notifRect, "Pista descoberta", font, 22, UiThemePalette.TextPrimary, TextAlignmentOptions.Center, stretch: false);
+            notifBorder.transform.SetAsLastSibling();
             var notifView = root.AddComponent<NotificationView>();
             SetSerializedRefs(notifView, ("contentRoot", notifRect.gameObject), ("label", notifLabel));
             var notifAnim = root.AddComponent<NotificationAnimator>();
@@ -302,11 +344,13 @@ namespace UltimaChamada.EditorTools
 
             // Prompt pill
             var promptRect = MakeRect("InteractionPrompt", parent, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, -135), new Vector2(260, 56));
-            ApplyPanelVisual(promptRect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
-            ConfigurePillLayout(promptRect, 16, 10, 10);
+            var promptBorder = ApplyPanelVisual(promptRect, sprites, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
+            ConfigurePillLayout(promptRect, 18, 11, 10);
             var promptCg = promptRect.gameObject.AddComponent<CanvasGroup>();
             var keyBadge = EnsureKeyBadge(promptRect, sprites, font, highlightBorders, accentGraphics);
             var promptLabel = CreateTmp("PromptLabel", promptRect, "Examinar", font, 23, UiThemePalette.TextPrimary, TextAlignmentOptions.Left, stretch: false);
+            keyBadge.SetAsFirstSibling();
+            promptBorder.transform.SetAsLastSibling();
             var promptView = root.AddComponent<InteractionPromptView>();
             SetSerializedRefs(promptView, ("contentRoot", promptRect.gameObject), ("label", promptLabel));
             var promptAnim = root.AddComponent<InteractionPromptAnimator>();
@@ -314,8 +358,8 @@ namespace UltimaChamada.EditorTools
             promptRect.gameObject.SetActive(false);
 
             // Dialogue panel
-            var dlgRect = MakeRect("DialoguePanel", parent, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 32), new Vector2(1240, 190));
-            ApplyPanelVisual(dlgRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+            var dlgRect = MakeRect("DialoguePanel", parent, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 32), new Vector2(1240, 196));
+            var dlgBorder = ApplyPanelVisual(dlgRect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
             var dlgCg = dlgRect.gameObject.AddComponent<CanvasGroup>();
             var (portraitContainer, portraitImg) = EnsurePortraitSlot(dlgRect, sprites, panelBorders);
             var speakerLabel = CreateTmp("SpeakerLabel", dlgRect, "Caio", font, 27, UiThemePalette.BeforeAccent, TextAlignmentOptions.Left, stretch: false);
@@ -326,13 +370,14 @@ namespace UltimaChamada.EditorTools
             var hintLabel = CreateTmp("DialogueControls", dlgRect, "E avançar · Esc fechar", font, 18, UiThemePalette.TextSecondary, TextAlignmentOptions.Right, stretch: false);
             PositionTopRight(hintLabel.rectTransform, -32, -22, 340, 30);
             var arrowRect = EnsureContinueArrow(dlgRect, sprites, accentGraphics);
+            dlgBorder.transform.SetAsLastSibling();
             var dlgView = root.AddComponent<DialogueView>();
             SetSerializedRefs(dlgView, ("contentRoot", dlgRect.gameObject), ("speakerLabel", speakerLabel), ("lineLabel", lineLabel));
             var dlgAnim = root.AddComponent<DialoguePanelAnimator>();
             SetSerializedRefs(dlgAnim, ("dialogueView", dlgView), ("canvasGroup", dlgCg), ("animatedRoot", dlgRect), ("continueIndicator", arrowRect.gameObject), ("continueRect", arrowRect), ("portraitImage", portraitImg), ("portraitContainer", portraitContainer));
             dlgRect.gameObject.SetActive(false);
 
-            EnsureMemoryJournal(parent, sprites, font, null, null, null, null, null, null, panelBorders, highlightBorders, accentGraphics);
+            EnsureMemoryJournal(parent, sprites, font, null, null, null, null, null, null, null, null, panelBorders, highlightBorders, accentGraphics);
 
             var theme = root.AddComponent<UiThemePaletteController>();
             WireThemeController(theme, null, null, panelBorders, highlightBorders, accentGraphics);
@@ -353,7 +398,7 @@ namespace UltimaChamada.EditorTools
             var bannerRect = FindChildByName(canvasRect, "UI04_ObjectiveBanner");
             if (bannerRect == null)
             {
-                bannerRect = MakeRect("UI04_ObjectiveBanner", canvasRect, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(28, -28), new Vector2(640, 78));
+                bannerRect = MakeRect("UI04_ObjectiveBanner", canvasRect, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(28, -28), new Vector2(640, 82));
                 Undo.RegisterCreatedObjectUndo(bannerRect.gameObject, "Criar ObjectiveBanner");
             }
             else
@@ -363,22 +408,24 @@ namespace UltimaChamada.EditorTools
                 bannerRect.anchorMax = new Vector2(0, 1);
                 bannerRect.pivot = new Vector2(0, 1);
                 bannerRect.anchoredPosition = new Vector2(28, -28);
-                bannerRect.sizeDelta = new Vector2(640, 78);
+                bannerRect.sizeDelta = new Vector2(640, 82);
             }
 
-            ApplyPanelVisual(bannerRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+            var borderImg = ApplyPanelVisual(bannerRect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
 
-            var iconRect = EnsureIconChild(bannerRect, "UI04_ObjectiveIcon", sprites.diamond, new Vector2(18, -19), new Vector2(24, 24), UiThemePalette.BeforeAccent, accentGraphics);
+            var iconRect = EnsureIconChild(bannerRect, "UI04_ObjectiveIcon", sprites.diamond, new Vector2(20, -20), new Vector2(24, 24), UiThemePalette.BeforeAccent, accentGraphics);
 
             var objLabel = EnsureTmpChild(bannerRect, "UI04_ObjectiveText", preset.undiscoveredObjective, font, 23, UiThemePalette.TextPrimary, TextAlignmentOptions.Left);
             objLabel.enableAutoSizing = true;
             objLabel.fontSizeMin = 17f;
             objLabel.fontSizeMax = 23f;
             objLabel.textWrappingMode = TextWrappingModes.NoWrap;
-            PositionTopLeft(objLabel.rectTransform, 54, -10, 566, 34);
+            PositionTopLeft(objLabel.rectTransform, 56, -12, 562, 34);
 
             var subLabel = EnsureTmpChild(bannerRect, "UI04_AreaSubtitle", preset.areaSubtitle, font, 17, UiThemePalette.TextSecondary, TextAlignmentOptions.Left);
-            PositionTopLeft(subLabel.rectTransform, 54, -46, 566, 24);
+            PositionTopLeft(subLabel.rectTransform, 56, -48, 562, 24);
+
+            borderImg.transform.SetAsLastSibling();
 
             var banner = bannerRect.GetComponent<ObjectiveBannerView>();
             if (banner == null) banner = Undo.AddComponent<ObjectiveBannerView>(bannerRect.gameObject);
@@ -405,10 +452,13 @@ namespace UltimaChamada.EditorTools
         {
             var so = new SerializedObject(hudView);
             var label = so.FindProperty("label").objectReferenceValue as TMP_Text;
+            var memoriesProp = so.FindProperty("memories");
+            var hasMultiMemories = memoriesProp != null && memoriesProp.arraySize > 1;
             var hudRect = label != null && label.transform.parent is RectTransform parentRect
                 ? parentRect
                 : hudView.GetComponent<RectTransform>();
 
+            UnityEngine.UI.Image borderImg = null;
             if (hudRect != null)
             {
                 Undo.RecordObject(hudRect, "Estilizar InvestigationHud");
@@ -416,8 +466,11 @@ namespace UltimaChamada.EditorTools
                 hudRect.anchorMax = new Vector2(1, 1);
                 hudRect.pivot = new Vector2(1, 1);
                 hudRect.anchoredPosition = new Vector2(-28, -98);
-                hudRect.sizeDelta = new Vector2(360, preset.showChecklistObjectiveLine ? 290 : 196);
-                ApplyPanelVisual(hudRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+                var targetHeight = preset.showChecklistObjectiveLine
+                    ? (hasMultiMemories ? 328 : 290)
+                    : (hasMultiMemories ? 250 : 204);
+                hudRect.sizeDelta = new Vector2(368, targetHeight);
+                borderImg = ApplyPanelVisual(hudRect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
             }
 
             if (label != null)
@@ -431,9 +484,11 @@ namespace UltimaChamada.EditorTools
                 Undo.RecordObject(lr, "Ajustar margens InvestigationHud");
                 lr.anchorMin = Vector2.zero;
                 lr.anchorMax = Vector2.one;
-                lr.offsetMin = new Vector2(16, 12);
-                lr.offsetMax = new Vector2(-16, -12);
+                lr.offsetMin = new Vector2(18, 14);
+                lr.offsetMax = new Vector2(-18, -14);
             }
+
+            if (borderImg != null) borderImg.transform.SetAsLastSibling();
 
             Undo.RecordObject(hudView, "Configurar InvestigationHudView");
             so.FindProperty("readyObjective").stringValue = preset.checklistReadyObjective;
@@ -457,8 +512,8 @@ namespace UltimaChamada.EditorTools
             rect.pivot = new Vector2(0.5f, 1f);
             rect.anchoredPosition = new Vector2(0, -28);
 
-            var border = ApplyPanelVisual(rect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, null, raycast: false);
-            ConfigurePillLayout(rect, 20, 11, 10);
+            var border = ApplyPanelVisual(rect, sprites, UiThemePalette.BeforeHighlightBorder, null, raycast: false);
+            ConfigurePillLayout(rect, 22, 12, 10);
 
             var cg = contentRoot.GetComponent<CanvasGroup>();
             if (cg == null) cg = Undo.AddComponent<CanvasGroup>(contentRoot);
@@ -472,6 +527,8 @@ namespace UltimaChamada.EditorTools
                 label.textWrappingMode = TextWrappingModes.NoWrap;
                 label.overflowMode = TextOverflowModes.Overflow;
             }
+
+            border.transform.SetAsLastSibling();
 
             var animator = notificationView.GetComponent<NotificationAnimator>();
             if (animator == null) animator = Undo.AddComponent<NotificationAnimator>(notificationView.gameObject);
@@ -504,8 +561,8 @@ namespace UltimaChamada.EditorTools
             rect.pivot = new Vector2(0.5f, 0.5f);
             rect.anchoredPosition = new Vector2(0, -135);
 
-            ApplyPanelVisual(rect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
-            ConfigurePillLayout(rect, 16, 10, 10);
+            var border = ApplyPanelVisual(rect, sprites, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
+            ConfigurePillLayout(rect, 18, 11, 10);
 
             var cg = contentRoot.GetComponent<CanvasGroup>();
             if (cg == null) cg = Undo.AddComponent<CanvasGroup>(contentRoot);
@@ -522,6 +579,8 @@ namespace UltimaChamada.EditorTools
                 label.textWrappingMode = TextWrappingModes.NoWrap;
                 label.overflowMode = TextOverflowModes.Overflow;
             }
+
+            border.transform.SetAsLastSibling();
 
             var animator = promptView.GetComponent<InteractionPromptAnimator>();
             if (animator == null) animator = Undo.AddComponent<InteractionPromptAnimator>(promptView.gameObject);
@@ -556,7 +615,7 @@ namespace UltimaChamada.EditorTools
             rect.anchoredPosition = new Vector2(0, 32);
             rect.sizeDelta = new Vector2(1240, 196);
 
-            ApplyPanelVisual(rect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+            var border = ApplyPanelVisual(rect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
 
             var cg = contentRoot.GetComponent<CanvasGroup>();
             if (cg == null) cg = Undo.AddComponent<CanvasGroup>(contentRoot);
@@ -577,7 +636,6 @@ namespace UltimaChamada.EditorTools
                 lineLabel.textWrappingMode = TextWrappingModes.Normal;
             }
 
-            // Important #1: keep legacy Controls / DialogueControls inside DialoguePanel top-right bounds.
             var controlsRect = FindChildByName(rect, "Controls") ?? FindChildByName(rect, "DialogueControls");
             if (controlsRect != null)
             {
@@ -596,6 +654,7 @@ namespace UltimaChamada.EditorTools
 
             var arrowRect = EnsureContinueArrow(rect, sprites, accentGraphics);
             var (portraitContainer, portraitImage) = EnsurePortraitSlot(rect, sprites, panelBorders);
+            border.transform.SetAsLastSibling();
 
             var animator = dialogueView.GetComponent<DialoguePanelAnimator>();
             if (animator == null) animator = Undo.AddComponent<DialoguePanelAnimator>(dialogueView.gameObject);
@@ -619,6 +678,8 @@ namespace UltimaChamada.EditorTools
             InvestigationState state,
             DialogueController dialogueController,
             PauseMenu pauseMenu,
+            VideoInterlude interlude,
+            SceneFader fader,
             InputActionReference cancelAction,
             FoundationInputRouter router,
             PlayerInteraction interaction,
@@ -626,7 +687,7 @@ namespace UltimaChamada.EditorTools
             List<Graphic> highlightBorders,
             List<Graphic> accentGraphics)
         {
-            // Top-right button
+            // Top-right button (styled with UI_Button for UI09 consistency)
             var btnRect = FindChildByName(canvasRect, "UI04_MemoryButton");
             if (btnRect == null)
             {
@@ -643,10 +704,7 @@ namespace UltimaChamada.EditorTools
                 btnRect.sizeDelta = new Vector2(288, 60);
             }
 
-            ApplyPanelVisual(btnRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: true);
-            var counterBtn = btnRect.GetComponent<UnityEngine.UI.Button>();
-            if (counterBtn == null) counterBtn = Undo.AddComponent<UnityEngine.UI.Button>(btnRect.gameObject);
-            ConfigureButtonTint(counterBtn);
+            var counterBtn = ApplyUi09ButtonVisual(btnRect, sprites);
 
             EnsureIconChild(btnRect, "UI04_MemoryStar", sprites.star, new Vector2(16, -18), new Vector2(24, 24), UiThemePalette.BeforeAccent, accentGraphics);
             var counterLabel = EnsureTmpChild(btnRect, "UI04_MemoryCounterText", "Memórias 0/3", font, 22, UiThemePalette.TextPrimary, TextAlignmentOptions.Left);
@@ -655,12 +713,13 @@ namespace UltimaChamada.EditorTools
             var mBadge = FindChildByName(btnRect, "UI04_ShortcutBadge");
             if (mBadge == null)
             {
-                mBadge = MakeRect("UI04_ShortcutBadge", btnRect, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-14, 0), new Vector2(32, 30));
+                mBadge = MakeRect("UI04_ShortcutBadge", btnRect, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-14, 0), new Vector2(34, 32));
                 Undo.RegisterCreatedObjectUndo(mBadge.gameObject, "Criar UI04_ShortcutBadge");
             }
-            ApplyPanelVisual(mBadge, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
-            var mLabel = EnsureTmpChild(mBadge, "UI04_ShortcutText", "M", font, 17, UiThemePalette.TextSecondary, TextAlignmentOptions.Center);
+            var mBadgeBorder = ApplyPanelVisual(mBadge, sprites, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
+            var mLabel = EnsureTmpChild(mBadge, "UI04_ShortcutText", "M", font, 17, UiThemePalette.TextPrimary, TextAlignmentOptions.Center);
             Stretch(mLabel.rectTransform, 0, 0);
+            mBadgeBorder.transform.SetAsLastSibling();
 
             // Overlay + Journal modal
             var overlayRect = FindChildByName(canvasRect, "UI04_MemoryOverlay");
@@ -674,17 +733,20 @@ namespace UltimaChamada.EditorTools
                 Stretch(overlayRect, 0, 0);
             }
 
+            var legacyOverlayButton = overlayRect.GetComponent<UnityEngine.UI.Button>();
+            if (legacyOverlayButton != null) Object.DestroyImmediate(legacyOverlayButton);
+
             var dimImage = overlayRect.GetComponent<UnityEngine.UI.Image>();
             if (dimImage == null) dimImage = Undo.AddComponent<UnityEngine.UI.Image>(overlayRect.gameObject);
+            dimImage.sprite = null;
             dimImage.color = UiThemePalette.OverlayDim;
             dimImage.raycastTarget = true;
 
             var overlayCg = overlayRect.GetComponent<CanvasGroup>();
             if (overlayCg == null) overlayCg = Undo.AddComponent<CanvasGroup>(overlayRect.gameObject);
 
-            var backdropBtn = overlayRect.GetComponent<UnityEngine.UI.Button>();
-            if (backdropBtn == null) backdropBtn = Undo.AddComponent<UnityEngine.UI.Button>(overlayRect.gameObject);
-            backdropBtn.transition = Selectable.Transition.None;
+            var backdrop = overlayRect.GetComponent<MemoryOverlayBackdrop>();
+            if (backdrop == null) backdrop = Undo.AddComponent<MemoryOverlayBackdrop>(overlayRect.gameObject);
 
             var cardRect = FindChildByName(overlayRect, "UI04_MemoryJournal");
             if (cardRect == null)
@@ -692,7 +754,7 @@ namespace UltimaChamada.EditorTools
                 cardRect = MakeRect("UI04_MemoryJournal", overlayRect, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(800, 590));
                 Undo.RegisterCreatedObjectUndo(cardRect.gameObject, "Criar UI04_MemoryJournal");
             }
-            ApplyPanelVisual(cardRect, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: true);
+            var cardBorder = ApplyPanelVisual(cardRect, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: true);
 
             var title = EnsureTmpChild(cardRect, "UI04_JournalTitle", "Memórias de Aurora", font, 38, UiThemePalette.TextPrimary, TextAlignmentOptions.Left);
             PositionTopLeft(title.rectTransform, 36, -26, 620, 50);
@@ -706,10 +768,7 @@ namespace UltimaChamada.EditorTools
                 closeRect = MakeRect("UI04_CloseButton", cardRect, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-24, -24), new Vector2(52, 48));
                 Undo.RegisterCreatedObjectUndo(closeRect.gameObject, "Criar UI04_CloseButton");
             }
-            ApplyPanelVisual(closeRect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: true);
-            var closeBtn = closeRect.GetComponent<UnityEngine.UI.Button>();
-            if (closeBtn == null) closeBtn = Undo.AddComponent<UnityEngine.UI.Button>(closeRect.gameObject);
-            ConfigureButtonTint(closeBtn);
+            var closeBtn = ApplyUi09ButtonVisual(closeRect, sprites);
             var closeLabel = EnsureTmpChild(closeRect, "UI04_CloseLabel", "X", font, 24, UiThemePalette.TextPrimary, TextAlignmentOptions.Center);
             Stretch(closeLabel.rectTransform, 0, 0);
 
@@ -732,7 +791,7 @@ namespace UltimaChamada.EditorTools
                     slotRect = MakeRect(slotName, cardRect, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(36, -138 - i * 138), new Vector2(728, 122));
                     Undo.RegisterCreatedObjectUndo(slotRect.gameObject, "Criar " + slotName);
                 }
-                ApplyPanelVisual(slotRect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
+                var slotBorder = ApplyPanelVisual(slotRect, sprites, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
 
                 var idxLabel = EnsureTmpChild(slotRect, "SlotIndex", "0" + (i + 1), font, 26, UiThemePalette.BeforeAccent, TextAlignmentOptions.Center);
                 PositionTopLeft(idxLabel.rectTransform, 14, -18, 52, 42);
@@ -748,6 +807,8 @@ namespace UltimaChamada.EditorTools
                 var detailLabel = EnsureTmpChild(slotRect, "SlotDetail", defaultAreas[i] + " · Explore para encontrar fragmentos", font, 19, UiThemePalette.TextSecondary, TextAlignmentOptions.TopLeft);
                 PositionTopLeft(detailLabel.rectTransform, 76, -54, 632, 56);
 
+                slotBorder.transform.SetAsLastSibling();
+
                 slotEntries[i] = new MemoryJournalView.SlotEntry
                 {
                     memory = memoryAssets[i],
@@ -759,6 +820,7 @@ namespace UltimaChamada.EditorTools
                 };
             }
 
+            cardBorder.transform.SetAsLastSibling();
             overlayRect.gameObject.SetActive(false);
 
             var journal = canvasRect.GetComponent<MemoryJournalView>();
@@ -773,13 +835,15 @@ namespace UltimaChamada.EditorTools
             so.FindProperty("state").objectReferenceValue = state;
             so.FindProperty("dialogueController").objectReferenceValue = dialogueController;
             so.FindProperty("pauseMenu").objectReferenceValue = pauseMenu;
+            so.FindProperty("interlude").objectReferenceValue = interlude;
+            so.FindProperty("fader").objectReferenceValue = fader;
             so.FindProperty("cancelAction").objectReferenceValue = cancelAction;
             so.FindProperty("overlayRoot").objectReferenceValue = overlayRect.gameObject;
             so.FindProperty("overlayCanvasGroup").objectReferenceValue = overlayCg;
             so.FindProperty("journalCardRect").objectReferenceValue = cardRect;
             so.FindProperty("counterButton").objectReferenceValue = counterBtn;
             so.FindProperty("closeButton").objectReferenceValue = closeBtn;
-            so.FindProperty("backdropButton").objectReferenceValue = backdropBtn;
+            so.FindProperty("backdropButton").objectReferenceValue = null;
             so.FindProperty("counterLabel").objectReferenceValue = counterLabel;
             so.FindProperty("counterRect").objectReferenceValue = btnRect;
 
@@ -802,32 +866,11 @@ namespace UltimaChamada.EditorTools
             }
             so.ApplyModifiedProperties();
 
+            Undo.RecordObject(backdrop, "Configurar MemoryOverlayBackdrop");
+            backdrop.Configure(journal);
+            EditorUtility.SetDirty(backdrop);
+
             return journal;
-        }
-
-        private static void StylePauseMenu(PauseMenu pauseMenu, UiSprites sprites, List<Graphic> panelBorders, List<Graphic> highlightBorders)
-        {
-            var so = new SerializedObject(pauseMenu);
-            var panel = so.FindProperty("panel").objectReferenceValue as GameObject;
-            var continueBtn = so.FindProperty("continueButton").objectReferenceValue as UnityEngine.UI.Button;
-            var quitBtn = so.FindProperty("quitButton").objectReferenceValue as UnityEngine.UI.Button;
-
-            if (panel != null && panel.transform is RectTransform panelRect)
-            {
-                var panelImg = panel.GetComponent<UnityEngine.UI.Image>();
-                if (panelImg != null)
-                {
-                    Undo.RecordObject(panelImg, "Estilizar fundo PauseMenu");
-                    panelImg.color = UiThemePalette.OverlayDim;
-                }
-            }
-
-            foreach (var btn in new[] { continueBtn, quitBtn })
-            {
-                if (btn == null || !(btn.transform is RectTransform btnRect)) continue;
-                ApplyPanelVisual(btnRect, sprites, UiThemePalette.PromptFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: true);
-                ConfigureButtonTint(btn);
-            }
         }
 
         private static void WireThemeController(
@@ -864,20 +907,21 @@ namespace UltimaChamada.EditorTools
             var badge = FindChildByName(promptRect, "UI04_KeyBadge");
             if (badge == null)
             {
-                badge = MakeRect("UI04_KeyBadge", promptRect, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(34, 34));
+                badge = MakeRect("UI04_KeyBadge", promptRect, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(36, 36));
                 Undo.RegisterCreatedObjectUndo(badge.gameObject, "Criar UI04_KeyBadge");
             }
 
             var le = badge.GetComponent<LayoutElement>();
             if (le == null) le = Undo.AddComponent<LayoutElement>(badge.gameObject);
-            le.minWidth = 34;
-            le.minHeight = 34;
-            le.preferredWidth = 34;
-            le.preferredHeight = 34;
+            le.minWidth = 36;
+            le.minHeight = 36;
+            le.preferredWidth = 36;
+            le.preferredHeight = 36;
 
-            ApplyPanelVisual(badge, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
+            var badgeBorder = ApplyPanelVisual(badge, sprites, UiThemePalette.BeforeHighlightBorder, highlightBorders, raycast: false);
             var keyText = EnsureTmpChild(badge, "UI04_KeyLabel", "E", font, 20, UiThemePalette.BeforeAccent, TextAlignmentOptions.Center);
             Stretch(keyText.rectTransform, 0, 0);
+            badgeBorder.transform.SetAsLastSibling();
             accentGraphics.Add(keyText);
             return badge;
         }
@@ -911,19 +955,20 @@ namespace UltimaChamada.EditorTools
                 container = MakeRect("UI04_Portrait", dlgRect, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(-148, 0), new Vector2(132, 132));
                 Undo.RegisterCreatedObjectUndo(container.gameObject, "Criar UI04_Portrait");
             }
-            ApplyPanelVisual(container, sprites, UiThemePalette.PanelFill, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
+            var portraitBorder = ApplyPanelVisual(container, sprites, UiThemePalette.BeforePanelBorder, panelBorders, raycast: false);
 
             var imgRect = FindChildByName(container, "PortraitImage");
             if (imgRect == null)
             {
                 imgRect = MakeRect("PortraitImage", container, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
-                Stretch(imgRect, 10, 10);
+                Stretch(imgRect, 12, 12);
                 Undo.RegisterCreatedObjectUndo(imgRect.gameObject, "Criar PortraitImage");
             }
             var img = imgRect.GetComponent<UnityEngine.UI.Image>();
             if (img == null) img = Undo.AddComponent<UnityEngine.UI.Image>(imgRect.gameObject);
             img.preserveAspect = true;
             img.raycastTarget = false;
+            portraitBorder.transform.SetAsLastSibling();
             container.gameObject.SetActive(img.sprite != null);
             return (container.gameObject, img);
         }
@@ -931,17 +976,20 @@ namespace UltimaChamada.EditorTools
         private static UnityEngine.UI.Image ApplyPanelVisual(
             RectTransform target,
             UiSprites sprites,
-            Color fillColor,
             Color borderColor,
             List<Graphic> borderRegistry,
             bool raycast)
         {
+            var legacyOutline = target.GetComponent<Outline>();
+            if (legacyOutline != null) Object.DestroyImmediate(legacyOutline);
+
             var fill = target.GetComponent<UnityEngine.UI.Image>();
             if (fill == null) fill = Undo.AddComponent<UnityEngine.UI.Image>(target.gameObject);
-            Undo.RecordObject(fill, "Aplicar sprite de fundo");
-            fill.sprite = sprites.fill;
+            Undo.RecordObject(fill, "Aplicar UI_Panel pixel-art");
+            fill.sprite = sprites.panel;
             fill.type = UnityEngine.UI.Image.Type.Sliced;
-            fill.color = fillColor;
+            fill.pixelsPerUnitMultiplier = Ui09PixelScale;
+            fill.color = Color.white;
             fill.raycastTarget = raycast;
 
             var borderRect = FindChildByName(target, "UI04_Border");
@@ -958,9 +1006,10 @@ namespace UltimaChamada.EditorTools
 
             var borderImg = borderRect.GetComponent<UnityEngine.UI.Image>();
             if (borderImg == null) borderImg = Undo.AddComponent<UnityEngine.UI.Image>(borderRect.gameObject);
-            Undo.RecordObject(borderImg, "Aplicar sprite de borda");
-            borderImg.sprite = sprites.border;
+            Undo.RecordObject(borderImg, "Aplicar UC_PixelBorder reativa");
+            borderImg.sprite = sprites.pixelBorder;
             borderImg.type = UnityEngine.UI.Image.Type.Sliced;
+            borderImg.pixelsPerUnitMultiplier = Ui09PixelScale;
             borderImg.color = borderColor;
             borderImg.raycastTarget = false;
 
@@ -968,6 +1017,38 @@ namespace UltimaChamada.EditorTools
                 borderRegistry.Add(borderImg);
 
             return borderImg;
+        }
+
+        private static UnityEngine.UI.Button ApplyUi09ButtonVisual(RectTransform target, UiSprites sprites)
+        {
+            var oldBorder = FindChildByName(target, "UI04_Border");
+            if (oldBorder != null) Object.DestroyImmediate(oldBorder.gameObject);
+
+            var legacyOutline = target.GetComponent<Outline>();
+            if (legacyOutline != null) Object.DestroyImmediate(legacyOutline);
+
+            var image = target.GetComponent<UnityEngine.UI.Image>();
+            if (image == null) image = Undo.AddComponent<UnityEngine.UI.Image>(target.gameObject);
+            Undo.RecordObject(image, "Aplicar UI_Button pixel-art");
+            image.sprite = sprites.button;
+            image.type = UnityEngine.UI.Image.Type.Sliced;
+            image.pixelsPerUnitMultiplier = Ui09PixelScale;
+            image.color = Color.white;
+            image.raycastTarget = true;
+
+            var button = target.GetComponent<UnityEngine.UI.Button>();
+            if (button == null) button = Undo.AddComponent<UnityEngine.UI.Button>(target.gameObject);
+            Undo.RecordObject(button, "Configurar cores UI_Button");
+            button.targetGraphic = image;
+            button.transition = Selectable.Transition.ColorTint;
+            var colors = button.colors;
+            colors.normalColor = Ui09ButtonNormal;
+            colors.highlightedColor = Ui09ButtonGold;
+            colors.selectedColor = Ui09ButtonGold;
+            colors.pressedColor = Ui09ButtonPressed;
+            colors.disabledColor = new Color(0.4f, 0.4f, 0.45f, 0.6f);
+            button.colors = colors;
+            return button;
         }
 
         private static void ConfigurePillLayout(RectTransform pill, int padX, int padY, float spacing)
@@ -997,17 +1078,6 @@ namespace UltimaChamada.EditorTools
             scaler.referenceResolution = new Vector2(1920, 1080);
             scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
             scaler.matchWidthOrHeight = 0.5f;
-        }
-
-        private static void ConfigureButtonTint(UnityEngine.UI.Button button)
-        {
-            button.transition = Selectable.Transition.ColorTint;
-            var colors = button.colors;
-            colors.normalColor = Color.white;
-            colors.highlightedColor = new Color(1.08f, 1.04f, 1.14f, 1f);
-            colors.pressedColor = new Color(0.86f, 0.82f, 0.92f, 1f);
-            colors.selectedColor = colors.highlightedColor;
-            button.colors = colors;
         }
 
         private static RectTransform EnsureIconChild(
@@ -1150,30 +1220,37 @@ namespace UltimaChamada.EditorTools
             Undo.RegisterCreatedObjectUndo(go, "Criar EventSystem");
         }
 
+        private static bool IsAuxiliaryCanvas(Canvas canvas)
+        {
+            if (canvas == null) return true;
+            var n = canvas.gameObject.name;
+            return n == "PauseCanvas" || n == "VideoCanvas" || n == "FadeCanvas";
+        }
+
         private static Canvas ResolveMainCanvas(Scene scene, params Component[] hints)
         {
             foreach (var hint in hints)
             {
                 if (hint == null) continue;
                 var canvas = hint.GetComponentInParent<Canvas>(true);
-                if (canvas != null && canvas.gameObject.name != "PauseCanvas") return canvas;
+                if (canvas != null && !IsAuxiliaryCanvas(canvas)) return canvas;
             }
             foreach (var root in scene.GetRootGameObjects())
             {
                 foreach (var canvas in root.GetComponentsInChildren<Canvas>(true))
-                    if (canvas.gameObject.name != "PauseCanvas") return canvas;
+                    if (!IsAuxiliaryCanvas(canvas)) return canvas;
             }
             return null;
         }
 
         private static MemoryData ResolveAreaMemory(string sceneName, InvestigationHudView hudView)
         {
-            var fromHud = GetObjectField<MemoryData>(hudView, "memory");
-            if (fromHud != null) return fromHud;
             if (sceneName.IndexOf("Cafeteria", StringComparison.OrdinalIgnoreCase) >= 0)
                 return AssetDatabase.LoadAssetAtPath<MemoryData>(MusicMemoryPath);
             if (sceneName.IndexOf("Tower", StringComparison.OrdinalIgnoreCase) >= 0)
                 return AssetDatabase.LoadAssetAtPath<MemoryData>(TowerMemoryPath);
+            var fromHud = GetObjectField<MemoryData>(hudView, "memory");
+            if (fromHud != null) return fromHud;
             return AssetDatabase.LoadAssetAtPath<MemoryData>(FriendshipMemoryPath);
         }
 
@@ -1183,7 +1260,7 @@ namespace UltimaChamada.EditorTools
             {
                 foreach (var canvas in root.GetComponentsInChildren<Canvas>(true))
                 {
-                    if (canvas.gameObject.name == "PauseCanvas") continue;
+                    if (IsAuxiliaryCanvas(canvas)) continue;
                     foreach (var legacyName in new[] { "Controls", "Instructions", "Title" })
                     {
                         var legacy = FindChildByName(canvas.transform, legacyName);
@@ -1208,7 +1285,7 @@ namespace UltimaChamada.EditorTools
                     readyObjective = "Mostre as pistas à Dona Marta.",
                     checklistReadyObjective = "Objetivo: mostre as pistas à Dona Marta.",
                     recoveredObjective = "Saia pela porta restaurada.",
-                    showChecklistObjectiveLine = false
+                    showChecklistObjectiveLine = true
                 };
             }
             if (sceneName.IndexOf("Tower", StringComparison.OrdinalIgnoreCase) >= 0)
@@ -1293,27 +1370,46 @@ namespace UltimaChamada.EditorTools
             AssetDatabase.CreateFolder(parent, name);
         }
 
-        private static Sprite CreateRoundedPanelSprite(string assetPath, bool borderOnly)
+        // 16x16 pixel-art reactive frame matching UI_Panel's exact geometry (2px frame + 4 corner 5x5 diamonds,
+        // 1px top highlight, transparent 1px outer outline & 10x10 interior so UI_Panel's dark body & outline show through).
+        private static Sprite CreatePixelFrameBorderSprite(string assetPath)
         {
-            const int size = 64;
-            const int radius = 12;
-            const int borderWidth = 3;
+            const int size = 16;
             var tex = new Texture2D(size, size, TextureFormat.RGBA32, false);
-            var white = new Color32(255, 255, 255, 255);
             var clear = new Color32(0, 0, 0, 0);
+            var frameTone = new Color32(232, 232, 240, 255);
+            var bright = new Color32(255, 255, 255, 255);
 
             for (var y = 0; y < size; y++)
-            {
                 for (var x = 0; x < size; x++)
+                    tex.SetPixel(x, y, clear);
+
+            // 2px frame inside the 1px outer outline (x,y in 1..14)
+            for (var y = 1; y <= 14; y++)
+            {
+                for (var x = 1; x <= 14; x++)
                 {
-                    var outer = InsideRounded(x, y, size, size, radius);
-                    var inner = InsideRounded(x - borderWidth, y - borderWidth, size - 2 * borderWidth, size - 2 * borderWidth, radius - borderWidth);
-                    var paint = borderOnly ? (outer && !inner) : outer;
-                    tex.SetPixel(x, y, paint ? white : clear);
+                    if (x <= 2 || x >= 13 || y <= 2 || y >= 13)
+                        tex.SetPixel(x, y, frameTone);
                 }
             }
+
+            // 1px inner top highlight (Unity bottom-up y=12 corresponds to PNG top-down y=3)
+            for (var x = 3; x <= 12; x++)
+                tex.SetPixel(x, 12, bright);
+
+            // 4 corner diamond ornaments (exact match to AgentScripts/generate_ui_sprites.py)
+            foreach (var (cx, cy) in new[] { (0, 0), (11, 0), (0, 11), (11, 11) })
+            {
+                tex.SetPixel(cx + 2, cy + 1, bright);
+                tex.SetPixel(cx + 1, cy + 2, bright);
+                tex.SetPixel(cx + 2, cy + 2, bright);
+                tex.SetPixel(cx + 3, cy + 2, bright);
+                tex.SetPixel(cx + 2, cy + 3, bright);
+            }
+
             tex.Apply();
-            return WriteAndImportSprite(assetPath, tex, new Vector4(15, 15, 15, 15), FilterMode.Point, 64f);
+            return WriteAndImportSprite(assetPath, tex, new Vector4(5, 5, 5, 5), FilterMode.Point, 100f);
         }
 
         private static Sprite CreateDiamondIconSprite(string assetPath)
@@ -1334,7 +1430,7 @@ namespace UltimaChamada.EditorTools
                 }
             }
             tex.Apply();
-            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Bilinear, 32f);
+            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Point, 32f);
         }
 
         private static Sprite CreateStarIconSprite(string assetPath)
@@ -1350,14 +1446,13 @@ namespace UltimaChamada.EditorTools
                 {
                     var nx = Mathf.Abs(x - center) / radius;
                     var ny = Mathf.Abs(y - center) / radius;
-                    // Astroid curve (x^0.65 + y^0.65 <= 1) gives a crisp 4-point sparkle star.
                     var dist = Mathf.Pow(nx, 0.65f) + Mathf.Pow(ny, 0.65f);
                     var alpha = Mathf.Clamp01((1f - dist) * 6f);
                     tex.SetPixel(x, y, new Color(1f, 1f, 1f, alpha));
                 }
             }
             tex.Apply();
-            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Bilinear, 32f);
+            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Point, 32f);
         }
 
         private static Sprite CreateArrowDownIconSprite(string assetPath)
@@ -1370,7 +1465,6 @@ namespace UltimaChamada.EditorTools
             {
                 for (var x = 0; x < size; x++)
                 {
-                    // Triangle pointing down: y from 6 (tip) to 24 (base).
                     var ny = (y - 6f) / 18f;
                     var halfWidth = ny * 11f;
                     var insideY = ny >= 0f && ny <= 1f;
@@ -1380,7 +1474,7 @@ namespace UltimaChamada.EditorTools
                 }
             }
             tex.Apply();
-            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Bilinear, 32f);
+            return WriteAndImportSprite(assetPath, tex, Vector4.zero, FilterMode.Point, 32f);
         }
 
         private static Sprite WriteAndImportSprite(string assetPath, Texture2D tex, Vector4 border, FilterMode filter, float ppu)
@@ -1404,16 +1498,6 @@ namespace UltimaChamada.EditorTools
             }
 
             return AssetDatabase.LoadAssetAtPath<Sprite>(assetPath);
-        }
-
-        private static bool InsideRounded(int x, int y, int w, int h, int r)
-        {
-            if (x < 0 || y < 0 || x >= w || y >= h) return false;
-            var nx = Mathf.Clamp(x, r, w - 1 - r);
-            var ny = Mathf.Clamp(y, r, h - 1 - r);
-            var dx = x - nx;
-            var dy = y - ny;
-            return dx * dx + dy * dy <= r * r;
         }
     }
 }

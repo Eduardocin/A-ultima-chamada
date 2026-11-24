@@ -547,7 +547,7 @@
     {
       "path": "Plaza/Environment/GardenTree-23_12",
       "position": [
-        -21.0,
+        -20.31,
         11.0,
         0.0
       ],
@@ -563,7 +563,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": []
     },
@@ -609,7 +609,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": []
     },
@@ -655,7 +655,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": []
     },
@@ -1323,131 +1323,6 @@
       "colliders": []
     },
     {
-      "path": "Plaza/Environment/Dressing/Fountain/Planter_-9_5",
-      "position": [
-        -10.8,
-        7.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.159999966621399,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Fountain/Planter_9_-5",
-      "position": [
-        11.5,
-        -7.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.159999966621399,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Fountain/Planter_9_5",
-      "position": [
-        10.8,
-        7.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.159999966621399,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Fountain/Urn_-7_-8",
-      "position": [
-        -11.5,
-        -7.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.1599999964237213},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"newSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.5,\"y\":0.3199999928474426},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Fountain/Urn_-7_8",
-      "position": [
-        -10.8,
-        7.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.1599999964237213},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"newSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.5,\"y\":0.3199999928474426},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
       "path": "Plaza/Environment/Dressing/Fountain/Urn_7_-8",
       "position": [
         11.5,
@@ -1766,56 +1641,6 @@
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.1599999964237213},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"newSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.5,\"y\":0.3199999928474426},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Garden/GardenPlanter_-25",
-      "position": [
-        -21.9,
-        10.26,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.159999966621399,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Dressing/Garden/GardenPlanter_-15",
-      "position": [
-        -11.0,
-        10.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.159999966621399,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -2286,31 +2111,6 @@
       ]
     },
     {
-      "path": "Plaza/Environment/Dressing/Investigation/WestUrn",
-      "position": [
-        -21.0,
-        -12.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.1599999964237213},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"newSize\":{\"x\":0.9100000262260437,\"y\":1.0},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.5,\"y\":0.3199999928474426},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
       "path": "Plaza/Environment/Dressing/Exit",
       "position": [
         0.0,
@@ -2335,7 +2135,7 @@
       "path": "Plaza/Environment/Dressing/Exit/ClosedGate",
       "position": [
         0.0,
-        22.15,
+        22.17,
         0.0
       ],
       "rotation": [
@@ -2480,8 +2280,8 @@
     {
       "path": "Plaza/Environment/Landscape/TerraceBenchB",
       "position": [
-        13.5,
-        -15.0,
+        14.42,
+        -15.52,
         0.0
       ],
       "rotation": [
@@ -2521,7 +2321,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2546,7 +2346,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2571,7 +2371,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2596,7 +2396,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2621,7 +2421,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2646,7 +2446,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2671,7 +2471,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2696,7 +2496,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2721,7 +2521,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2746,7 +2546,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2771,7 +2571,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2796,7 +2596,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2821,7 +2621,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2846,7 +2646,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2871,7 +2671,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2896,7 +2696,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2921,7 +2721,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2946,7 +2746,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2971,7 +2771,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -2996,7 +2796,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3021,7 +2821,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3046,7 +2846,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3071,7 +2871,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3096,7 +2896,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3121,7 +2921,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3146,7 +2946,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3171,7 +2971,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3196,7 +2996,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3221,7 +3021,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3246,7 +3046,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3271,7 +3071,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3296,7 +3096,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3321,7 +3121,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3346,7 +3146,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3371,7 +3171,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3396,7 +3196,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3421,7 +3221,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3446,7 +3246,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3471,7 +3271,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3496,7 +3296,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3505,8 +3305,8 @@
     {
       "path": "Plaza/Environment/Landscape/BedTree52",
       "position": [
-        -27.0,
-        -16.0,
+        -26.25,
+        -15.12,
         0.0
       ],
       "rotation": [
@@ -3521,32 +3321,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/BedTree56",
-      "position": [
-        22.9,
-        -7.25,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3555,8 +3330,8 @@
     {
       "path": "Plaza/Environment/Landscape/BedTree60",
       "position": [
-        13.0,
-        -8.0,
+        13.95,
+        -7.98,
         0.0
       ],
       "rotation": [
@@ -3571,32 +3346,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/BedTree64",
-      "position": [
-        26.0,
-        -7.34,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.32499998807907107},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.390000104904175,\"y\":3.5799999237060549},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.25,\"y\":0.6499999761581421},\"m_EdgeRadius\":0.0}}"
@@ -3905,18 +3655,18 @@
     {
       "path": "Plaza/Environment/Landscape/TerraceMarketStall",
       "position": [
-        24.0,
-        -13.0,
-        0.0
+        26.81,
+        -11.9,
+        -0.05
       ],
       "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
+        0.0167384483,
+        9.21720639E-05,
+        0.00280050142,
+        0.999856055
       ],
       "scale": [
-        1.0,
+        0.8293,
         1.0,
         1.0
       ],
@@ -3946,7 +3696,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -3971,7 +3721,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -3980,8 +3730,8 @@
     {
       "path": "Plaza/Environment/Landscape/IslandTree2",
       "position": [
-        -7.5,
-        18.5,
+        -8.73,
+        21.09,
         0.0
       ],
       "rotation": [
@@ -3996,7 +3746,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4021,7 +3771,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4046,7 +3796,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4055,8 +3805,8 @@
     {
       "path": "Plaza/Environment/Landscape/IslandTree13",
       "position": [
-        7.5,
-        18.5,
+        13.13,
+        20.99,
         0.0
       ],
       "rotation": [
@@ -4071,7 +3821,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4096,7 +3846,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4121,7 +3871,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4146,7 +3896,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4171,7 +3921,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4196,7 +3946,7 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
@@ -4221,85 +3971,10 @@
         1.0
       ],
       "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
+        "Assets/Materials/PlazaLifeSample/TreeBreezeRollout0.mat"
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.30000001192092898},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5299999713897705,\"y\":0.11500000208616257},\"oldSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"newSize\":{\"x\":3.38611102104187,\"y\":3.5833332538604738},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.6000000238418579},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/GardenBedPlant0",
-      "position": [
-        -20.6,
-        10.27,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/GardenBedPlant1",
-      "position": [
-        -19.28,
-        10.24,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/GardenBedPlant2",
-      "position": [
-        -17.98,
-        10.27,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -4505,8 +4180,8 @@
     {
       "path": "Plaza/Environment/Landscape/CourtBench11",
       "position": [
-        -24.5,
-        -15.0,
+        -24.09,
+        -15.2,
         0.0
       ],
       "rotation": [
@@ -4525,31 +4200,6 @@
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.3499999940395355},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"newSize\":{\"x\":1.7280000448226929,\"y\":0.8960000276565552},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.0,\"y\":0.699999988079071},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/CourtPlanter12",
-      "position": [
-        12.5,
-        5.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -4600,131 +4250,6 @@
       ],
       "colliders": [
         "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/CourtPlanter15",
-      "position": [
-        -12.5,
-        -13.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"newSize\":{\"x\":1.2799999713897706,\"y\":0.9599999785423279},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":1.100000023841858,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/CourtBarrel19",
-      "position": [
-        12.3,
-        10.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"newSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.6000000238418579,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/CourtBarrel20",
-      "position": [
-        28.0,
-        10.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"newSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.6000000238418579,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/CourtBarrel21",
-      "position": [
-        26.8,
-        -14.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"newSize\":{\"x\":0.7400000095367432,\"y\":1.0499999523162842},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.6000000238418579,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
-      "path": "Plaza/Environment/Landscape/MarketSupportCrate",
-      "position": [
-        22.0,
-        -14.5,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.20000000298023225},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.07999999821186066},\"oldSize\":{\"x\":0.800000011920929,\"y\":0.8100000023841858},\"newSize\":{\"x\":0.800000011920929,\"y\":0.8100000023841858},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.699999988079071,\"y\":0.4000000059604645},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -4927,7 +4452,7 @@
       ],
       "materials": [],
       "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.2639174461364748,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.9958770275115969,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -4954,56 +4479,10 @@
       "colliders": []
     },
     {
-      "path": "Plaza/Environment/Buildings/Commerce1/Roof0",
-      "position": [
-        -0.731958747,
-        3.8512888,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
       "path": "Plaza/Environment/Buildings/Commerce1/Roof1",
       "position": [
         1.0,
         3.81005168,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/Commerce1/Chimney",
-      "position": [
-        0.4156701,
-        4.26494837,
         0.0
       ],
       "rotation": [
@@ -5065,7 +4544,7 @@
       ],
       "materials": [],
       "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.7175257205963136,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.449486494064331,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -5092,56 +4571,10 @@
       "colliders": []
     },
     {
-      "path": "Plaza/Environment/Buildings/Commerce2/Roof0",
-      "position": [
-        -0.731958747,
-        4.09871149,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
       "path": "Plaza/Environment/Buildings/Commerce2/Roof1",
       "position": [
         1.22680414,
         4.07809258,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/Commerce2/Chimney",
-      "position": [
-        0.470103085,
-        4.285567,
         0.0
       ],
       "rotation": [
@@ -5232,31 +4665,8 @@
     {
       "path": "Plaza/Environment/Buildings/Commerce3/Roof0",
       "position": [
-        0.0,
-        3.047165,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/Commerce3/Chimney",
-      "position": [
-        0.2523711,
-        4.30618525,
+        -0.06,
+        2.39,
         0.0
       ],
       "rotation": [
@@ -5347,8 +4757,8 @@
     {
       "path": "Plaza/Environment/Buildings/Commerce4/Roof0",
       "position": [
-        -0.731958747,
-        3.91314435,
+        0.03,
+        3.04,
         0.0
       ],
       "rotation": [
@@ -5439,7 +4849,7 @@
     {
       "path": "Plaza/Environment/Buildings/Commerce5",
       "position": [
-        26.9564953,
+        26.98,
         11.0,
         0.0
       ],
@@ -5485,8 +4895,8 @@
     {
       "path": "Plaza/Environment/Buildings/Commerce5/Roof0",
       "position": [
-        0.0,
-        3.418299,
+        0.03,
+        2.94,
         0.0
       ],
       "rotation": [
@@ -5601,7 +5011,7 @@
       "path": "Plaza/Environment/Buildings/NorthWest1/Roof0",
       "position": [
         0.0,
-        3.02654624,
+        2.9,
         0.0
       ],
       "rotation": [
@@ -5686,7 +5096,7 @@
       ],
       "materials": [],
       "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.7175257205963136,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.4494845867156984,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -5694,29 +5104,6 @@
       "position": [
         0.0,
         0.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/NorthWest2/Roof0",
-      "position": [
-        -0.731958747,
-        4.09871149,
         0.0
       ],
       "rotation": [
@@ -5824,7 +5211,7 @@
       ],
       "materials": [],
       "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.15051531791687,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":2.2383506298065187,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -5853,8 +5240,8 @@
     {
       "path": "Plaza/Environment/Buildings/NorthWest3/Roof0",
       "position": [
-        0.0,
-        3.418299,
+        -0.16,
+        3.05,
         0.0
       ],
       "rotation": [
@@ -5939,7 +5326,7 @@
       ],
       "materials": [],
       "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.2639174461364748,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
+        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.5},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.0,\"y\":0.0},\"oldSize\":{\"x\":0.0,\"y\":0.0},\"newSize\":{\"x\":0.0,\"y\":0.0},\"adaptiveTilingThreshold\":0.0,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":3.2798964977264406,\"y\":1.0},\"m_EdgeRadius\":0.0}}"
       ]
     },
     {
@@ -5968,8 +5355,8 @@
     {
       "path": "Plaza/Environment/Buildings/Cafeteria/Roof0",
       "position": [
-        -0.731958747,
-        3.8512888,
+        0.15,
+        3.01,
         0.0
       ],
       "rotation": [
@@ -6060,7 +5447,7 @@
     {
       "path": "Plaza/Environment/Buildings/NorthEast2",
       "position": [
-        7.72762871,
+        7.86762857,
         16.8,
         0.0
       ],
@@ -6106,31 +5493,8 @@
     {
       "path": "Plaza/Environment/Buildings/NorthEast2/Roof0",
       "position": [
-        0.0,
-        3.047165,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/NorthEast2/Chimney",
-      "position": [
-        0.2523711,
-        4.30618525,
+        0.03,
+        2.53,
         0.0
       ],
       "rotation": [
@@ -6175,7 +5539,7 @@
     {
       "path": "Plaza/Environment/Buildings/NorthEast3",
       "position": [
-        10.9301033,
+        11.0701036,
         16.8,
         0.0
       ],
@@ -6221,8 +5585,8 @@
     {
       "path": "Plaza/Environment/Buildings/NorthEast3/Roof0",
       "position": [
-        -0.731958747,
-        3.91314435,
+        0.0,
+        3.89252615,
         0.0
       ],
       "rotation": [
@@ -6246,29 +5610,6 @@
       "position": [
         1.22680414,
         3.892526,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": []
-    },
-    {
-      "path": "Plaza/Environment/Buildings/NorthEast3/Chimney",
-      "position": [
-        0.470103085,
-        4.3474226,
         0.0
       ],
       "rotation": [
@@ -6587,8 +5928,8 @@
     {
       "path": "Plaza/UI",
       "position": [
-        960.0,
-        540.0,
+        379.0,
+        288.0,
         0.0
       ],
       "rotation": [
@@ -6598,9 +5939,9 @@
         1.0
       ],
       "scale": [
-        1.5,
-        1.5,
-        1.5
+        0.688295,
+        0.688295,
+        0.688295
       ],
       "materials": [],
       "colliders": []
@@ -6608,8 +5949,8 @@
     {
       "path": "Plaza/UI/Instructions",
       "position": [
-        -624.0,
-        344.0,
+        -534.636,
+        402.425232,
         0.0
       ],
       "rotation": [
@@ -6753,31 +6094,6 @@
       "colliders": []
     },
     {
-      "path": "Plaza/AuroraTerrainV2Revision/GardenShrub",
-      "position": [
-        -18.5,
-        11.0,
-        0.0
-      ],
-      "rotation": [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ],
-      "scale": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "materials": [
-        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat"
-      ],
-      "colliders": [
-        "{\"BoxCollider2D\":{\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Density\":1.0,\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_ForceSendLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ForceReceiveLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_ContactCaptureLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_CallbackLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":4294967295},\"m_IsTrigger\":false,\"m_UsedByEffector\":false,\"m_CompositeOperation\":0,\"m_CompositeOrder\":0,\"m_Offset\":{\"x\":0.0,\"y\":0.17499999701976777},\"m_SpriteTilingProperty\":{\"border\":{\"x\":0.0,\"y\":0.0,\"z\":0.0,\"w\":0.0},\"pivot\":{\"x\":0.5,\"y\":0.125},\"oldSize\":{\"x\":2.0,\"y\":2.0},\"newSize\":{\"x\":2.0,\"y\":2.0},\"adaptiveTilingThreshold\":0.5,\"drawMode\":0,\"adaptiveTiling\":false},\"m_AutoTiling\":false,\"m_Size\":{\"x\":0.699999988079071,\"y\":0.3499999940395355},\"m_EdgeRadius\":0.0}}"
-      ]
-    },
-    {
       "path": "Plaza/AuroraTerrainV2Revision/Zone_NE",
       "position": [
         0.0,
@@ -6822,8 +6138,8 @@
     {
       "path": "Plaza/AuroraTerrainV2Revision/InvestigationShrub",
       "position": [
-        -25.0,
-        -10.0,
+        -26.32,
+        -8.85,
         0.0
       ],
       "rotation": [
@@ -6888,7 +6204,7 @@
     }
   ],
   "originalPoleCount": 12,
-  "originalColliderCount": 171,
+  "originalColliderCount": 182,
   "clearRouteSamples": [
     {
       "x": 0.0,

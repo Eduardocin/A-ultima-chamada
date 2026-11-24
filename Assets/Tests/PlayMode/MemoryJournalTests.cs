@@ -243,6 +243,36 @@ namespace UltimaChamada.Tests
         }
 
         [Test]
+        public void JournalCannotOpenDuringVideoInterludeOrSceneFade()
+        {
+            var videoClip = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Video.VideoClip>("Assets/Video/VID_intro.mp4");
+            Assert.That(videoClip, Is.Not.Null);
+            var interlude = Ui04Rig.Interlude(owned, new Behaviour[0], audio);
+            var faderHost = new GameObject("FaderHost");
+            owned.Add(faderHost);
+            var curtain = new GameObject("Curtain", typeof(RectTransform), typeof(CanvasGroup)).GetComponent<CanvasGroup>();
+            owned.Add(curtain.gameObject);
+            var fader = faderHost.AddComponent<SceneFader>();
+            fader.Configure(curtain, 10f, new Behaviour[0], audio);
+
+            journal.ConfigureFlow(interlude, fader);
+            interlude.Play(videoClip, null);
+            Assert.That(interlude.IsPlaying, Is.True);
+            M();
+            counterButton.onClick.Invoke();
+            Assert.That(journal.IsOpen, Is.False, "M or button must not open journal while video plays.");
+            interlude.Skip();
+            InputSystem.Update();
+
+            fader.FadeTo("Title");
+            Assert.That(fader.IsLeaving, Is.True);
+            M();
+            counterButton.onClick.Invoke();
+            Assert.That(journal.IsOpen, Is.False, "M or button must not open journal during scene fade.");
+            faderHost.SetActive(false);
+        }
+
+        [Test]
         public void DisablingJournalMidPopResetsCounterScale()
         {
             state.DiscoverMemory(memory);

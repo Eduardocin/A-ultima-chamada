@@ -11,6 +11,81 @@ using Mode = UltimaChamada.UI.MemoryCardView.Mode;
 
 namespace UltimaChamada.Tests
 {
+    internal static class MemoryCardTestFixture
+    {
+        public static MemoryCardView Build(Transform parent, InvestigationState state, MemoryData memory,
+            DialogueController dialogue, out TMPro.TMP_Text phrase)
+        {
+            var cardObject = new GameObject("MemoryCard", typeof(RectTransform), typeof(Image));
+            cardObject.transform.SetParent(parent, false);
+            var rect = (RectTransform)cardObject.transform;
+            rect.anchorMin = rect.anchorMax = new Vector2(1, 1);
+            rect.pivot = new Vector2(1, 1);
+            rect.anchoredPosition = new Vector2(-24, -24);
+            rect.sizeDelta = new Vector2(480, 96);
+            cardObject.SetActive(false);
+            var frame = cardObject.GetComponent<Image>();
+            frame.color = new Color32(0x18, 0x13, 0x28, 0xEB);
+            var outline = cardObject.AddComponent<Outline>();
+            outline.effectColor = new Color32(0x6D, 0x5F, 0x8A, 0xFF);
+            outline.effectDistance = new Vector2(3, 3);
+
+            var content = new GameObject("Content", typeof(RectTransform));
+            content.transform.SetParent(cardObject.transform, false);
+            var contentRect = (RectTransform)content.transform;
+            contentRect.anchorMin = Vector2.zero;
+            contentRect.anchorMax = Vector2.one;
+            contentRect.offsetMin = contentRect.offsetMax = Vector2.zero;
+
+            var pieces = new Image[memory.RequiredClues.Count];
+            for (var i = 0; i < pieces.Length; i++)
+            {
+                var piece = new GameObject("Piece" + i, typeof(RectTransform), typeof(Image));
+                piece.transform.SetParent(content.transform, false);
+                var pieceRect = (RectTransform)piece.transform;
+                pieceRect.anchorMin = pieceRect.anchorMax = new Vector2(0, 1);
+                pieceRect.pivot = new Vector2(0, 1);
+                pieceRect.anchoredPosition = new Vector2(16 + i * 34, -16);
+                pieceRect.sizeDelta = new Vector2(28, 20);
+                pieces[i] = piece.GetComponent<Image>();
+                pieces[i].color = new Color32(0x9D, 0x8F, 0xC4, 0xFF);
+            }
+
+            var kicker = Label("Kicker", content.transform, 24);
+            var kickerRect = (RectTransform)kicker.transform;
+            kickerRect.anchorMin = new Vector2(0, 1);
+            kickerRect.anchorMax = new Vector2(1, 1);
+            kickerRect.pivot = new Vector2(0, 1);
+            kickerRect.offsetMin = new Vector2(16 + pieces.Length * 34 + 8, -44);
+            kickerRect.offsetMax = new Vector2(-16, -10);
+
+            phrase = Label("Phrase", content.transform, 28);
+            var phraseRect = (RectTransform)phrase.transform;
+            phraseRect.anchorMin = Vector2.zero;
+            phraseRect.anchorMax = Vector2.one;
+            phraseRect.offsetMin = new Vector2(16, 10);
+            phraseRect.offsetMax = new Vector2(-16, -46);
+
+            var card = cardObject.AddComponent<MemoryCardView>();
+            card.Configure(state, memory, dialogue, content, frame, kicker, phrase, pieces);
+            cardObject.SetActive(true);
+            return card;
+        }
+
+        private static TMPro.TMP_Text Label(string name, Transform parent, float size)
+        {
+            var go = new GameObject(name, typeof(RectTransform));
+            go.transform.SetParent(parent, false);
+            var label = go.AddComponent<TMPro.TextMeshProUGUI>();
+            label.font = TMPro.TMP_Settings.defaultFontAsset;
+            label.fontSize = size;
+            label.color = Color.white;
+            label.textWrappingMode = TMPro.TextWrappingModes.Normal;
+            label.raycastTarget = false;
+            return label;
+        }
+    }
+
     // UI01-PIECES, UI01-EXPAND, UI01-READY, UI01-RECOVER, UI01-OBJ on a transient canvas (no scene asset).
     public class MemoryCardViewTests
     {

@@ -19,6 +19,16 @@ namespace UltimaChamada.Tests
     {
         private const string ScenePath = "Assets/Scenes/PracaTeste.unity";
         private const string OutDir = "docs/sprints/evidence/ui-01";
+        private GameObject fixture;
+        private UnityEngine.Camera captureCamera;
+        private RenderTexture previousTarget;
+
+        [TearDown]
+        public void TearDown()
+        {
+            if (captureCamera != null) captureCamera.targetTexture = previousTarget;
+            if (fixture != null) Object.DestroyImmediate(fixture);
+        }
 
         [UnityTest]
         public IEnumerator CaptureStages()
@@ -27,15 +37,18 @@ namespace UltimaChamada.Tests
             var scene = SceneManager.GetSceneByPath(ScenePath);
             T One<T>() where T : Component => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<T>(true)).Single();
             var state = One<InvestigationState>();
-            var card = One<MemoryCardView>();
-            var canvas = card.GetComponentInParent<Canvas>();
-            var camera = UnityEngine.Camera.main;
+            var dialogue = One<UltimaChamada.Dialogue.DialogueController>();
+            var camera = captureCamera = UnityEngine.Camera.main;
+            previousTarget = camera.targetTexture;
             var memory = Resources.FindObjectsOfTypeAll<MemoryData>().Single(m => m.Id == "friendship");
             var clues = memory.RequiredClues;
             Directory.CreateDirectory(OutDir);
+            fixture = new GameObject("MemoryCard Capture Fixture", typeof(RectTransform), typeof(Canvas));
+            var canvas = fixture.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceCamera;
             canvas.worldCamera = camera;
             canvas.planeDistance = 1f;
+            var card = MemoryCardTestFixture.Build(canvas.transform, state, memory, dialogue, out _);
 
             state.DiscoverMemory(memory);
             card.Tick(5f);
