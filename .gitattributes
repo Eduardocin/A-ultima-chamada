@@ -116,6 +116,7 @@ Packages/packages-lock.json linguist-generated
 *.mp4                   lfs
 *.mpeg                  lfs
 *.mpg                   lfs
+*.webm                  lfs
 *.ogv                   lfs
 *.wmv                   lfs
 
