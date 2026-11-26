@@ -60,6 +60,9 @@ namespace UltimaChamada.Tests
                 : (object)property.stringValue;
         }
 
+        private static MemoryGate NorthGate() => GameObject.Find("ClosedGate").GetComponent<MemoryGate>();
+        private static SceneExit NorthExit() => GameObject.Find("GateExit").GetComponent<SceneExit>();
+
         private static IEnumerator WaitForScene(string name, float seconds)
         {
             for (var t = 0f; t < seconds && SceneManager.GetActiveScene().name != name; t += Time.unscaledDeltaTime)
@@ -82,9 +85,9 @@ namespace UltimaChamada.Tests
             Assert.That(Field(One<PauseMenu>(), "interlude"), Is.SameAs(One<VideoInterlude>()));
             Assert.That(Field(One<PauseMenu>(), "titleScene"), Is.EqualTo("Title"));
             Assert.That(One<EventSystem>(), Is.Not.Null);
-            var exit = One<SceneExit>();
+            var exit = NorthExit();
             Assert.That(exit.Destination, Is.EqualTo("Cafeteria"), "S4-MA-05: the gate leads to the Cafeteria in the build.");
-            Assert.That(exit.transform.position.y, Is.GreaterThan(One<MemoryGate>().transform.position.y - 0.01f),
+            Assert.That(exit.transform.position.y, Is.GreaterThan(NorthGate().transform.position.y - 0.01f),
                 "The exit lies past the north gate.");
         }
 
@@ -96,7 +99,7 @@ namespace UltimaChamada.Tests
             var state = One<InvestigationState>();
             var dialogue = One<DialogueController>();
             var interlude = One<VideoInterlude>();
-            var memory = (MemoryData)Field(One<MemoryGate>(), "memory");
+            var memory = (MemoryData)Field(NorthGate(), "memory");
             var lines = ScriptableObject.CreateInstance<DialogueData>();
             lines.Initialize("Caio", new[] { "Lembro." });
             state.DiscoverMemory(memory);

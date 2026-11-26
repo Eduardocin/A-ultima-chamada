@@ -1,0 +1,308 @@
+[
+  {
+    "name": "StoneFloor",
+    "before": "Assets/Art/Environment/Tower/Before/StoneFloor.png",
+    "after": "Assets/Art/Environment/Tower/After/StoneFloor.png",
+    "size": [
+      712,
+      712
+    ]
+  },
+  {
+    "name": "StoneWallPanel",
+    "before": "Assets/Art/Environment/Tower/Before/StoneWallPanel.png",
+    "after": "Assets/Art/Environment/Tower/After/StoneWallPanel.png",
+    "size": [
+      466,
+      278
+    ]
+  },
+  {
+    "name": "TimberPillar",
+    "before": "Assets/Art/Environment/Tower/Before/TimberPillar.png",
+    "after": "Assets/Art/Environment/Tower/After/TimberPillar.png",
+    "size": [
+      131,
+      421
+    ]
+  },
+  {
+    "name": "ParapetWallSegment",
+    "before": "Assets/Art/Environment/Tower/Before/ParapetWallSegment.png",
+    "after": "Assets/Art/Environment/Tower/After/ParapetWallSegment.png",
+    "size": [
+      446,
+      213
+    ]
+  },
+  {
+    "name": "GothicWindow",
+    "before": "Assets/Art/Environment/Tower/Before/GothicWindow.png",
+    "after": "Assets/Art/Environment/Tower/After/GothicWindow.png",
+    "size": [
+      511,
+      854
+    ]
+  },
+  {
+    "name": "GreatBellAltar",
+    "before": "Assets/Art/Environment/Tower/Before/GreatBellAltar.png",
+    "after": "Assets/Art/Environment/Tower/After/GreatBellAltar.png",
+    "size": [
+      724,
+      741
+    ]
+  },
+  {
+    "name": "TowerBanner",
+    "before": "Assets/Art/Environment/Tower/Before/TowerBanner.png",
+    "after": "Assets/Art/Environment/Tower/After/TowerBanner.png",
+    "size": [
+      276,
+      472
+    ]
+  },
+  {
+    "name": "BellGearWheel",
+    "before": "Assets/Art/Environment/Tower/Before/BellGearWheel.png",
+    "after": "Assets/Art/Environment/Tower/After/BellGearWheel.png",
+    "size": [
+      354,
+      404
+    ]
+  },
+  {
+    "name": "BellResonanceAura",
+    "before": "Assets/Art/Environment/Tower/Before/BellResonanceAura.png",
+    "after": "Assets/Art/Environment/Tower/After/BellResonanceAura.png",
+    "size": [
+      478,
+      372
+    ]
+  },
+  {
+    "name": "CentralCompassDais",
+    "before": "Assets/Art/Environment/Tower/Before/CentralCompassDais.png",
+    "after": "Assets/Art/Environment/Tower/After/CentralCompassDais.png",
+    "size": [
+      749,
+      794
+    ]
+  },
+  {
+    "name": "SpiralStaircase",
+    "before": "Assets/Art/Environment/Tower/Before/SpiralStaircase.png",
+    "after": "Assets/Art/Environment/Tower/After/SpiralStaircase.png",
+    "size": [
+      632,
+      504
+    ]
+  },
+  {
+    "name": "EntranceThreshold",
+    "before": "Assets/Art/Environment/Tower/Before/EntranceThreshold.png",
+    "after": "Assets/Art/Environment/Tower/After/EntranceThreshold.png",
+    "size": [
+      721,
+      494
+    ]
+  },
+  {
+    "name": "TallArchedBookcase",
+    "before": "Assets/Art/Environment/Tower/Before/TallArchedBookcase.png",
+    "after": "Assets/Art/Environment/Tower/After/TallArchedBookcase.png",
+    "size": [
+      370,
+      499
+    ]
+  },
+  {
+    "name": "WideBookcaseWithLadder",
+    "before": "Assets/Art/Environment/Tower/Before/WideBookcaseWithLadder.png",
+    "after": "Assets/Art/Environment/Tower/After/WideBookcaseWithLadder.png",
+    "size": [
+      448,
+      485
+    ]
+  },
+  {
+    "name": "LowCornerBookcase",
+    "before": "Assets/Art/Environment/Tower/Before/LowCornerBookcase.png",
+    "after": "Assets/Art/Environment/Tower/After/LowCornerBookcase.png",
+    "size": [
+      347,
+      324
+    ]
+  },
+  {
+    "name": "CartographyTable",
+    "before": "Assets/Art/Environment/Tower/Before/CartographyTable.png",
+    "after": "Assets/Art/Environment/Tower/After/CartographyTable.png",
+    "size": [
+      477,
+      370
+    ]
+  },
+  {
+    "name": "RoundWoodenStool",
+    "before": "Assets/Art/Environment/Tower/Before/RoundWoodenStool.png",
+    "after": "Assets/Art/Environment/Tower/After/RoundWoodenStool.png",
+    "size": [
+      185,
+      234
+    ]
+  },
+  {
+    "name": "HourglassAndQuillClue",
+    "before": "Assets/Art/Environment/Tower/Before/HourglassAndQuillClue.png",
+    "after": "Assets/Art/Environment/Tower/After/HourglassAndQuillClue.png",
+    "size": [
+      305,
+      303
+    ]
+  },
+  {
+    "name": "InvestigationBoardDesk",
+    "before": "Assets/Art/Environment/Tower/Before/InvestigationBoardDesk.png",
+    "after": "Assets/Art/Environment/Tower/After/InvestigationBoardDesk.png",
+    "size": [
+      863,
+      830
+    ]
+  },
+  {
+    "name": "BrassTelescope",
+    "before": "Assets/Art/Environment/Tower/Before/BrassTelescope.png",
+    "after": "Assets/Art/Environment/Tower/After/BrassTelescope.png",
+    "size": [
+      333,
+      480
+    ]
+  },
+  {
+    "name": "ArmillarySphere",
+    "before": "Assets/Art/Environment/Tower/Before/ArmillarySphere.png",
+    "after": "Assets/Art/Environment/Tower/After/ArmillarySphere.png",
+    "size": [
+      272,
+      462
+    ]
+  },
+  {
+    "name": "AstrologyRoundRug",
+    "before": "Assets/Art/Environment/Tower/Before/AstrologyRoundRug.png",
+    "after": "Assets/Art/Environment/Tower/After/AstrologyRoundRug.png",
+    "size": [
+      489,
+      333
+    ]
+  },
+  {
+    "name": "GlassDomeFlowerTable",
+    "before": "Assets/Art/Environment/Tower/Before/GlassDomeFlowerTable.png",
+    "after": "Assets/Art/Environment/Tower/After/GlassDomeFlowerTable.png",
+    "size": [
+      322,
+      476
+    ]
+  },
+  {
+    "name": "PhotoMemoryChestTable",
+    "before": "Assets/Art/Environment/Tower/Before/PhotoMemoryChestTable.png",
+    "after": "Assets/Art/Environment/Tower/After/PhotoMemoryChestTable.png",
+    "size": [
+      429,
+      347
+    ]
+  },
+  {
+    "name": "EnchantedFlowerCloche",
+    "before": "Assets/Art/Environment/Tower/Before/EnchantedFlowerCloche.png",
+    "after": "Assets/Art/Environment/Tower/After/EnchantedFlowerCloche.png",
+    "size": [
+      255,
+      411
+    ]
+  },
+  {
+    "name": "TreeOfLifeParchment",
+    "before": "Assets/Art/Environment/Tower/Before/TreeOfLifeParchment.png",
+    "after": "Assets/Art/Environment/Tower/After/TreeOfLifeParchment.png",
+    "size": [
+      480,
+      364
+    ]
+  },
+  {
+    "name": "FramedTowerPhotos",
+    "before": "Assets/Art/Environment/Tower/Before/FramedTowerPhotos.png",
+    "after": "Assets/Art/Environment/Tower/After/FramedTowerPhotos.png",
+    "size": [
+      392,
+      426
+    ]
+  },
+  {
+    "name": "StarryScrollCase",
+    "before": "Assets/Art/Environment/Tower/Before/StarryScrollCase.png",
+    "after": "Assets/Art/Environment/Tower/After/StarryScrollCase.png",
+    "size": [
+      431,
+      477
+    ]
+  },
+  {
+    "name": "TowerLantern",
+    "before": "Assets/Art/Environment/Tower/Before/TowerLantern.png",
+    "after": "Assets/Art/Environment/Tower/After/TowerLantern.png",
+    "size": [
+      235,
+      433
+    ]
+  },
+  {
+    "name": "TomeStack",
+    "before": "Assets/Art/Environment/Tower/Before/TomeStack.png",
+    "after": "Assets/Art/Environment/Tower/After/TomeStack.png",
+    "size": [
+      423,
+      422
+    ]
+  },
+  {
+    "name": "ScatteredNotes",
+    "before": "Assets/Art/Environment/Tower/Before/ScatteredNotes.png",
+    "after": "Assets/Art/Environment/Tower/After/ScatteredNotes.png",
+    "size": [
+      445,
+      302
+    ]
+  },
+  {
+    "name": "WisteriaWallGarland",
+    "before": "Assets/Art/Environment/Tower/Before/WisteriaWallGarland.png",
+    "after": "Assets/Art/Environment/Tower/After/WisteriaWallGarland.png",
+    "size": [
+      474,
+      475
+    ]
+  },
+  {
+    "name": "CornerFlowerPlanter",
+    "before": "Assets/Art/Environment/Tower/Before/CornerFlowerPlanter.png",
+    "after": "Assets/Art/Environment/Tower/After/CornerFlowerPlanter.png",
+    "size": [
+      351,
+      435
+    ]
+  },
+  {
+    "name": "WindowSillFlowerBox",
+    "before": "Assets/Art/Environment/Tower/Before/WindowSillFlowerBox.png",
+    "after": "Assets/Art/Environment/Tower/After/WindowSillFlowerBox.png",
+    "size": [
+      489,
+      417
+    ]
+  }
+]

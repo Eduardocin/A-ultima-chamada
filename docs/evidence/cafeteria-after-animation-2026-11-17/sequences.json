@@ -1,0 +1,176 @@
+{
+  "status": "Integrated Before scene; visual acceptance of remaining families pending",
+  "instances": [
+    {
+      "name": "MusicalNotes",
+      "support": "Cafeteria/Narrative/ActorsAndClues/ClueGramophone",
+      "anchor": "Cafeteria/Narrative/ActorsAndClues/ClueGramophone",
+      "phaseSeconds": 0.0,
+      "fps": 12.0,
+      "frames": 24,
+      "ppu": 32.0,
+      "pivot": [
+        0.375,
+        0.1875
+      ],
+      "position": [
+        7.82962847,
+        3.03055429,
+        0.0
+      ],
+      "replacesStatic": false
+    },
+    {
+      "name": "MachineSteam",
+      "support": "Cafeteria/Environment/CounterArea/CoffeeMachine",
+      "anchor": "Cafeteria/Environment/CounterArea/CounterLeft",
+      "phaseSeconds": 0.0,
+      "fps": 12.0,
+      "frames": 24,
+      "ppu": 64.0,
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "position": [
+        -2.2989285,
+        6.0,
+        0.0
+      ],
+      "replacesStatic": false
+    },
+    {
+      "name": "CupSteam",
+      "support": "Cafeteria/Environment/RightLounge/DeskTeacup",
+      "anchor": "Cafeteria/Environment/RightLounge/RightSideDesk",
+      "phaseSeconds": 0.8,
+      "fps": 12.0,
+      "frames": 24,
+      "ppu": 64.0,
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "position": [
+        11.4618025,
+        -0.47782588,
+        0.0
+      ],
+      "replacesStatic": false
+    },
+    {
+      "name": "RecordRotation",
+      "support": "Cafeteria/Narrative/ActorsAndClues/ClueGramophone",
+      "anchor": "Cafeteria/Narrative/ActorsAndClues/ClueGramophone",
+      "phaseSeconds": 0.0,
+      "fps": 8.0,
+      "frames": 16,
+      "ppu": 215.0,
+      "pivot": [
+        0.5,
+        0.07999999
+      ],
+      "position": [
+        7.4308,
+        0.3347,
+        0.0
+      ],
+      "replacesStatic": true
+    },
+    {
+      "name": "VineWind_0",
+      "support": "Cafeteria/Environment/WallsAndWindows/HangingVine_0",
+      "anchor": "Cafeteria/Environment/WallsAndWindows/HangingVine_0",
+      "phaseSeconds": 0.0,
+      "fps": 4.0,
+      "frames": 16,
+      "ppu": 175.0,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "position": [
+        -11.5,
+        8.25,
+        0.0
+      ],
+      "replacesStatic": true
+    },
+    {
+      "name": "VineWind_1",
+      "support": "Cafeteria/Environment/WallsAndWindows/HangingVine_1",
+      "anchor": "Cafeteria/Environment/WallsAndWindows/HangingVine_1",
+      "phaseSeconds": 0.4,
+      "fps": 4.0,
+      "frames": 16,
+      "ppu": 175.0,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "position": [
+        -5.8,
+        8.25,
+        0.0
+      ],
+      "replacesStatic": true
+    },
+    {
+      "name": "VineWind_2",
+      "support": "Cafeteria/Environment/WallsAndWindows/HangingVine_2",
+      "anchor": "Cafeteria/Environment/WallsAndWindows/HangingVine_2",
+      "phaseSeconds": 0.8,
+      "fps": 4.0,
+      "frames": 16,
+      "ppu": 175.0,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "position": [
+        -1.5,
+        8.25,
+        0.0
+      ],
+      "replacesStatic": true
+    },
+    {
+      "name": "VineWind_3",
+      "support": "Cafeteria/Environment/WallsAndWindows/HangingVine_4",
+      "anchor": "Cafeteria/Environment/WallsAndWindows/HangingVine_4",
+      "phaseSeconds": 1.2,
+      "fps": 4.0,
+      "frames": 16,
+      "ppu": 175.0,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "position": [
+        10.85,
+        9.1,
+        0.0
+      ],
+      "replacesStatic": true
+    },
+    {
+      "name": "VineWind_4",
+      "support": "Cafeteria/Environment/WallsAndWindows/HangingVine_4 (1)",
+      "anchor": "Cafeteria/Environment/WallsAndWindows/HangingVine_4 (1)",
+      "phaseSeconds": 1.6,
+      "fps": 4.0,
+      "frames": 16,
+      "ppu": 175.0,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "position": [
+        1.61,
+        9.08,
+        0.0
+      ],
+      "replacesStatic": true
+    }
+  ]
+}

@@ -7,13 +7,14 @@ using UnityEngine.UI;
 
 namespace UltimaChamada.UI
 {
-    // UI03-PAUSE (S3-MA-03): Esc toggles the pause when no dialogue is open. The Cancel callback runs before
-    // the reader flushes Esc to the router, so with a dialogue open this sees it open and leaves Esc to close it.
+    // UI03-PAUSE (S3-MA-03): Esc toggles the pause when no dialogue or memory journal is open.
     // UI04: a playing video keeps Esc for skipping, and Sair returns to the title screen when there is one.
     public sealed class PauseMenu : MonoBehaviour
     {
         [SerializeField] private InputActionReference cancelAction;
         [SerializeField] private DialogueController dialogueController;
+        [SerializeField, Tooltip("Opcional: impede pausar no mesmo Esc que fecha o Quadro de Memórias.")]
+        private MemoryJournalView memoryJournal;
         [SerializeField, Tooltip("Desabilitados durante a pausa (router e interação do jogador).")]
         private Behaviour[] disabledWhilePaused = new Behaviour[0];
         [SerializeField] private AudioManager audioManager;
@@ -51,6 +52,8 @@ namespace UltimaChamada.UI
             this.titleScene = titleScene ?? "";
         }
 
+        public void SetMemoryJournal(MemoryJournalView journal) => memoryJournal = journal;
+
         private void OnEnable()
         {
             if (panel != null) panel.SetActive(false);
@@ -83,14 +86,16 @@ namespace UltimaChamada.UI
         {
             if (IsPaused)
             {
-                // Resume after the reader flushes, so an E queued in the same update is dropped
-                // by the still-disabled router instead of interacting as the game resumes.
                 InputSystem.onAfterUpdate -= ResumeAfterFlush;
                 InputSystem.onAfterUpdate += ResumeAfterFlush;
             }
             else if ((dialogueController == null || !dialogueController.IsOpen)
+                && (memoryJournal == null || !memoryJournal.IsOpen)
                 && (interlude == null || !interlude.IsPlaying)
-                && (fader == null || !fader.IsLeaving)) Pause();
+                && (fader == null || !fader.IsLeaving))
+            {
+                Pause();
+            }
         }
 
         private void ResumeAfterFlush()

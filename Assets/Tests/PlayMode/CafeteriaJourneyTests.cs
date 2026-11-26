@@ -45,6 +45,9 @@ namespace UltimaChamada.Tests
         private static Object Reference(Object target, string name)
             => new SerializedObject(target).FindProperty(name).objectReferenceValue;
 
+        private static MemoryGate NorthGate() => GameObject.Find("ClosedGate").GetComponent<MemoryGate>();
+        private static SceneExit NorthExit() => GameObject.Find("GateExit").GetComponent<SceneExit>();
+
         private static IEnumerator RecoverFriendshipAndCross()
         {
             SceneTravelSession.Reset();
@@ -52,14 +55,14 @@ namespace UltimaChamada.Tests
                 new LoadSceneParameters(LoadSceneMode.Single));
             yield return null;
             var state = One<InvestigationState>();
-            var memory = (MemoryData)Reference(One<MemoryGate>(), "memory");
+            var memory = (MemoryData)Reference(NorthGate(), "memory");
             state.DiscoverMemory(memory);
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             var interlude = One<VideoInterlude>();
             if (interlude.IsPlaying) interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
-            One<PlayerMovement>().GetComponent<Rigidbody2D>().position = One<SceneExit>().transform.position;
+            One<PlayerMovement>().GetComponent<Rigidbody2D>().position = NorthExit().transform.position;
             for (var t = 0f; t < 10f && SceneManager.GetActiveScene().name != "Cafeteria"; t += Time.unscaledDeltaTime)
                 yield return null;
             Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("Cafeteria"));
@@ -92,14 +95,14 @@ namespace UltimaChamada.Tests
                 new LoadSceneParameters(LoadSceneMode.Single));
             yield return null;
             var state = One<InvestigationState>();
-            var memory = (MemoryData)Reference(One<MemoryGate>(), "memory");
+            var memory = (MemoryData)Reference(NorthGate(), "memory");
             state.DiscoverMemory(memory);
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             var interlude = One<VideoInterlude>();
             if (interlude.IsPlaying) interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
-            yield return Cross(One<SceneExit>(), "Cafeteria");
+            yield return Cross(NorthExit(), "Cafeteria");
             yield return null;
             yield return null;
             var back = Object.FindObjectsByType<SceneExit>(FindObjectsInactive.Include)

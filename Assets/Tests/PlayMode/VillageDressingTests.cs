@@ -79,7 +79,15 @@ namespace UltimaChamada.Tests
             Assert.That(layout.newPoles, Is.InRange(0, 4)); Assert.That(layout.originalPoleCount, Is.EqualTo(12));
             var solids = dressing.GetComponentsInChildren<Collider2D>(true); Assert.That(solids.Length, Is.GreaterThan(0));
             foreach (var c in solids) { Assert.That(c, Is.TypeOf<BoxCollider2D>()); Assert.That(((BoxCollider2D)c).size.y, Is.LessThanOrEqualTo(.3f)); Assert.That(c.isTrigger, Is.False); }
-            Assert.That(plaza.GetComponentsInChildren<Collider2D>(true).Length, Is.EqualTo(layout.originalColliderCount + solids.Length));
+            var towerGate = plaza.GetComponentsInChildren<Transform>(true).Single(t => t.name == "TowerGate");
+            var towerExit = plaza.GetComponentsInChildren<Transform>(true).Single(t => t.name == "TowerExit");
+            var southRightBoundary = plaza.GetComponentsInChildren<Transform>(true).Single(t => t.name == "SouthTowerRightBoundary");
+            var entryColliders = towerGate.GetComponentsInChildren<Collider2D>(true).Length
+                + towerExit.GetComponentsInChildren<Collider2D>(true).Length
+                + southRightBoundary.GetComponents<Collider2D>().Length;
+            Assert.That(entryColliders, Is.EqualTo(5), "S06-ENTRY adds the gate, posts, exit trigger, and split south boundary.");
+            Assert.That(plaza.GetComponentsInChildren<Collider2D>(true).Length - entryColliders,
+                Is.EqualTo(layout.originalColliderCount + solids.Length));
             Assert.That(dressing.GetComponentsInChildren<Rigidbody2D>(true), Is.Empty);
             var hits = new Collider2D[32]; var physics = loaded.GetPhysicsScene2D();
             Assert.That(layout.clearRouteSamples.Length, Is.GreaterThan(100));

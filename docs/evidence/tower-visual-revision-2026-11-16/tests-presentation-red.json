@@ -1,0 +1,191 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editor",
+      "filter": "Tower",
+      "async_tests": "false",
+      "timeout": "30"
+    },
+    "result": {
+      "Summary": {
+        "Total": 22,
+        "Passed": 10,
+        "Failed": 12,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationEffectsTests.TowerAfterGlowEffect_BeforeAndAfter_PulsesGlowWithoutMovingSourceTransform",
+          "Status": "Passed",
+          "Duration": 0.0357183,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationEffectsTests.TowerBellEffect_AfterMemoryRecovered_OscillatesBellPurelyHorizontallyAndPulsesAuraInPlace",
+          "Status": "Passed",
+          "Duration": 0.0022023,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationEffectsTests.TowerBellEffect_BeforeMemoryRecovered_KeepsBellBodyAuraAndCandleGlowsDisabledAndFrozen",
+          "Status": "Passed",
+          "Duration": 0.0012818,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Before_HidesAllSequences",
+          "Status": "Failed",
+          "Duration": 0.0103252,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(0.0f)",
+          "Status": "Failed",
+          "Duration": 0.000814,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+          "Status": "Failed",
+          "Duration": 0.000734,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+          "Status": "Failed",
+          "Duration": 0.0006168,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+          "Status": "Failed",
+          "Duration": 0.0006048,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidInput_HidesSequence",
+          "Status": "Failed",
+          "Duration": 0.0013423,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.DisableEnable_RebindsOnceAndRestarts",
+          "Status": "Failed",
+          "Duration": 0.0006423,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.EvaluateAt_SelectsFramesAndWraps",
+          "Status": "Failed",
+          "Duration": 0.0006893,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.NewUnrecoveredState_HidesPreviousAfter",
+          "Status": "Failed",
+          "Duration": 0.000589,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_StartsAfterWithoutMovingSupports",
+          "Status": "Failed",
+          "Duration": 0.0005974,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.SetVisible_DoesNotMoveTarget",
+          "Status": "Failed",
+          "Duration": 0.0009168,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerAnimationPresentationTests.UnrelatedMemory_DoesNotActivateOrRestart",
+          "Status": "Failed",
+          "Duration": 0.0009822,
+          "Message": "SetUp :   Missing runtime component TowerAnimationPresentation\r\n  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerSpriteSequenceTests.Add (UnityEngine.GameObject target, System.String name) [0x00020] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerSpriteSequenceTests.cs:25\r\nat UltimaChamada.Tests.TowerAnimationPresentationTests.SetUpPresentation () [0x00071] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\EditMode\\TowerAnimationPresentationTests.cs:34\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(0.0f)",
+          "Status": "Passed",
+          "Duration": 0.0013235,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0004409,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+          "Status": "Passed",
+          "Duration": 0.0004788,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+          "Status": "Passed",
+          "Duration": 0.000467,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidInput_HidesSequence",
+          "Status": "Passed",
+          "Duration": 0.0010613,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.EvaluateAt_SelectsFramesAndWraps",
+          "Status": "Passed",
+          "Duration": 0.0013695,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerSpriteSequenceTests.SetVisible_DoesNotMoveTarget",
+          "Status": "Passed",
+          "Duration": 0.0015874,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 4.54,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: Tower",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

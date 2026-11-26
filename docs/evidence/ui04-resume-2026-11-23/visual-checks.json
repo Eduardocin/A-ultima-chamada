@@ -1,0 +1,69 @@
+{
+    "method": "Saved scenes loaded in real PlayMode; keyboard M/Esc; temporary camera-mode canvases and UI-only high sorting for offscreen capture only. Render target 1920x1080; no scene saved.",
+    "scenes": [
+        {
+            "scene": "Cafeteria",
+            "frameBefore": 50,
+            "frameAfter": 641,
+            "width": 640,
+            "height": 480,
+            "timeBefore": 3.8760135173797609,
+            "timeAfter": 5.980562686920166,
+            "mOpened": true,
+            "escClosedWithoutPause": true,
+            "controlsRestored": true,
+            "afterGold": true,
+            "beforeCounter": "Memórias 0/3",
+            "afterCounter": "Memórias 1/3",
+            "activeLegacyRoots": []
+        },
+        {
+            "scene": "Tower",
+            "frameBefore": 812,
+            "frameAfter": 1753,
+            "width": 640,
+            "height": 480,
+            "timeBefore": 7.149346828460693,
+            "timeAfter": 9.172669410705567,
+            "mOpened": true,
+            "escClosedWithoutPause": true,
+            "controlsRestored": true,
+            "afterGold": true,
+            "beforeCounter": "Memórias 0/3",
+            "afterCounter": "Memórias 1/3",
+            "activeLegacyRoots": []
+        },
+        {
+            "scene": "PlazaTerrainV2Prototype",
+            "frameBefore": 1825,
+            "frameAfter": 2234,
+            "width": 640,
+            "height": 480,
+            "timeBefore": 10.53386116027832,
+            "timeAfter": 12.46469497680664,
+            "mOpened": true,
+            "escClosedWithoutPause": true,
+            "controlsRestored": true,
+            "afterGold": true,
+            "beforeCounter": "Memórias 0/3",
+            "afterCounter": "Memórias 1/3",
+            "activeLegacyRoots": []
+        },
+        {
+            "scene": "PracaTeste",
+            "frameBefore": 2429,
+            "frameAfter": 3393,
+            "width": 640,
+            "height": 480,
+            "timeBefore": 13.46915054321289,
+            "timeAfter": 15.380005836486817,
+            "mOpened": true,
+            "escClosedWithoutPause": true,
+            "controlsRestored": true,
+            "afterGold": true,
+            "beforeCounter": "Memórias 0/3",
+            "afterCounter": "Memórias 1/3",
+            "activeLegacyRoots": []
+        }
+    ]
+}
