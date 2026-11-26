@@ -3,6 +3,7 @@
 Data: 2026-11-15.
 Status: decisões de escopo e design alinhadas com o usuário via `/brainstorming` em 2026-11-15.
 Revisão visual aprovada em 2026-11-16: [TOW-R01 a TOW-R06](../superpowers/specs/2026-11-16-tower-visual-revision-design.md) e [ADR-013](../decisions/ADR-013-tower-visual-revision.md). Essa revisão substitui os critérios de movimento horizontal e pulsação como animação principal; preserva assets, base 32 × 24 e gameplay existente. Implementação aplicada localmente; pickup/UI e vínculos órfãos corrigidos, com validação e aceite visual registrados separadamente. Ver [preparação do commit](../sprints/sprint-06-commit-preparation.md).
+Correção de acesso aprovada em 2026-11-25: [S06-ENTRY](../superpowers/specs/2026-11-25-plaza-tower-passage-design.md) e [ADR-014](../decisions/ADR-014-plaza-tower-passage.md). Esta decisão adiciona uma passagem independente no sul da Praça e desloca o spawn inicial da Praça; não altera a porta Praça ↔ Cafeteria nem a soleira interna da Torre.
 Fonte: `docs/product/vision.md` (Sprint 6 — Torre do Sino: terceira e última área conectada do MVP; Memória: A Última Chamada), `docs/evidence/tower-assets-pairs-2026-11-15/` e `docs/evidence/character-idle-generation-2026-11-10/`.
 
 ## Fatos verificados
@@ -68,6 +69,15 @@ A regra de animação do item 3 registra a escolha anterior. Para a revisão atu
 ### S06-EXIT — Soleira de saída controlada por `MemoryGate`
 
 - `EntranceThreshold` bloqueia a saída com `TowerDoorLocked` antes da reconstrução e libera após `Memory_tower` ser recuperada.
+
+### S06-ENTRY — Acesso à Torre pela Praça
+
+- Uma segunda passagem fica no sul da Praça, distante da saída norte para a Cafeteria. A borda sul tem abertura somente na largura desse portão; o restante permanece sólido.
+- O novo `MemoryGate` depende exclusivamente de `Memory_music`: antes de Música recuperada, inclusive após Amizade, o portão permanece fechado, oferece diálogo de bloqueio e impede a travessia física e a troca de cena. Após recuperar Música na Cafeteria e voltar à Praça, aparece aberto e permite atravessar para `Tower`.
+- A saída usa uma instância do prefab `Door`, vinculada ao novo portão, ao `InvestigationState` e ao `SceneFader`, com `arrivalId = from_plaza`. A Torre recebe um `SceneArrival` na entrada sul interna, fora de triggers e colisores. Pistas e memórias atravessam com `SceneTravelSession`; abrir a Torre diretamente preserva seu spawn padrão.
+- O `PlazaPlayer` inicia em espaço caminhável entre Caio e a fonte, aproximadamente em `(-10.4, 1.0)`, calibrado no Editor para não sobrepor obstáculos nem acionar passagens. O início direto ou pela tela de título usa esse ponto. O retorno da Cafeteria continua chegando em `from_cafe`, ao norte da Praça.
+- A saída norte da Praça continua levando à Cafeteria e a porta da Cafeteria continua trazendo o jogador à Praça, antes e depois de Música. O portão de Amizade conserva seu destino e sua condição. O retorno da Torre à Praça não integra S06-ENTRY.
+- Validar bloqueio, abertura, física, transições, estado transportado, chegadas e novo spawn em EditMode/PlayMode e em percurso real no Unity `6000.5.9f1`; registrar erros de Console, referências ausentes e limitações.
 
 ### S06-INTG — Verificação automatizada e captura visual
 
