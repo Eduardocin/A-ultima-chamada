@@ -14,6 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Helena
   lines:
-  - "J\xE1 sinto um murm\xFArio nos vitrais. Voc\xEA encontrou parte do que mantinha
-    este campan\xE1rio desperto."
-  - "Ainda faltam vest\xEDgios nesta sala para que a \xFAltima badalada volte a ressoar."
+  - "Isso que voc\xEA achou... meu cora\xE7\xE3o disparou."
+  - Ainda falta alguma coisa. Olhe perto da entrada, dos dois lados.

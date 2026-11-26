@@ -14,5 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Dona Marta
   lines:
-  - "A partitura, a foto da mesa do canto e o disco... \xC9 claro, Elias! A nossa
-    m\xFAsica voltou!"
+  - Essa partitura, essa fotografia, o disco... Espera, meu bem.
+  - "Era a m\xFAsica da Helena, minha filha. Ela cantava isso desde pequena."
+  - "Naquela noite ela passou pela janela de bra\xE7o dado com um rapaz da sua altura."
+  - Pus o disco pra ela ouvir. Ela acenou, e os dois subiram pra Torre.
+  - "Na hora da \xFAltima chamada o sino tocou diferente, e a m\xFAsica parou ali."
+  - "Ela nunca mais desceu. Vai at\xE9 a Torre, meu bem. Ela est\xE1 esperando algu\xE9m."

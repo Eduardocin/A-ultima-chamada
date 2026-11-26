@@ -13,8 +13,6 @@ MonoBehaviour:
   m_Name: Clue_tower_hourglass_quill
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: clue_tower_hourglass_quill
-  title: Ampulheta e Pena de Helena
-  description: "Uma ampulheta com areia suspensa ao lado da pena usada nos registros
-    finais do campan\xE1rio."
-  memoryFragment: "A areia congelou no mesmo segundo em que a \xFAltima badalada
-    deixou de ecoar."
+  title: Ampulheta parada
+  description: A areia parou no meio da queda, ao lado de uma pena.
+  memoryFragment: um instante parado

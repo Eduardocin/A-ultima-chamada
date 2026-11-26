@@ -14,5 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: "Voc\xEA"
   lines:
-  - "O ba\xFA guarda lembran\xE7as da cafeteria, cobertas por uma fina camada de
-    poeira."
+  - "Um ba\xFA coberto de poeira. Faz tempo que ningu\xE9m procura nada aqui."

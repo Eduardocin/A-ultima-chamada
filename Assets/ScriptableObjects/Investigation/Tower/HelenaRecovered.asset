@@ -14,7 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Helena
   lines:
-  - "Ou\xE7a como a resson\xE2ncia atravessa a rosa-dos-ventos sem pressa. A torre
-    finalmente voltou a respirar."
-  - "O limiar ao sul est\xE1 livre outra vez, Elias. Leve essa claridade de volta
-    para fora."
+  - Esperei sem saber o que esperava. Agora sei.
+  - "N\xE3o precisa desejar que dure. Fica, e a gente lembra junto."

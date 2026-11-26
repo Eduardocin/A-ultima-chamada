@@ -13,13 +13,12 @@ MonoBehaviour:
   m_Name: Memory_tower
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.MemoryData
   id: memory_tower
-  title: "A \xDAltima Badalada da Torre"
+  title: "Mem\xF3ria Final"
   associatedNpcId: helena
   requiredClues:
   - {fileID: 11400000, guid: 10a454585e906c1479773019dd54b2ba, type: 2}
   - {fileID: 11400000, guid: d094173633ac21f41a6a041fcafa592d, type: 2}
   - {fileID: 11400000, guid: 8601ce3cfc033c746950370f43d7e4fe, type: 2}
-  reconstructedText: Quando o sino voltou a oscilar com suavidade, a luz aqueceu
-    os vitrais, as lanternas e a flor encantada.
-  openingFragment: "A torre guarda o \xFAltimo eco de Aurora esperando algu\xE9m
-    que religue sua voz."
+  reconstructedText: "No alto da Torre, na \xFAltima chamada, algu\xE9m fez um pedido
+    e desejou nunca esquecer aquela noite."
+  openingFragment: Uma noite no alto da Torre
