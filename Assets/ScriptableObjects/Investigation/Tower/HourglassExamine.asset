@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
   m_Name: HourglassExamine
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
-  speaker: Elias
+  speaker: "Voc\xEA"
   lines:
-  - "Uma pequena ampulheta ao lado de uma pena escura. Os gr\xE3os de areia pararam
-    exatamente no gargalo."
+  - Uma ampulheta ao lado de uma pena. A areia parou no meio da queda.
+  - "Parece que um instante ficou preso aqui, e ningu\xE9m deixou passar."

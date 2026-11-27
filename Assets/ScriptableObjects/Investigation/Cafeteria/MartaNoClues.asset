@@ -14,5 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Dona Marta
   lines:
-  - "A cafeteria ficou t\xE3o silenciosa... Sinto que esqueci a can\xE7\xE3o que
-    tocava aqui."
+  - "Entra, meu bem, senta onde quiser. A casa anda quieta, mas o caf\xE9 ainda \xE9
+    bom."
+  - "Tem uma m\xFAsica que eu cantarolo o dia inteiro. Ela sobe, sobe... e some antes
+    do fim."
+  - "Arrumo a mesa do canto toda manh\xE3, com duas x\xEDcaras. N\xE3o me pergunte
+    pra quem."

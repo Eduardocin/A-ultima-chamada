@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
   m_Name: TowerGateLocked
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
-  speaker: Elias
+  speaker: "Voc\xEA"
   lines:
-  - "O limiar sul est\xE1 selado pelo sil\xEAncio da torre. Preciso ajudar Helena
-    a despertar a mem\xF3ria do sino primeiro."
+  - "Ainda n\xE3o posso descer. Falta alguma coisa aqui em cima."
