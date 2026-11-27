@@ -72,6 +72,12 @@ Aceite: o teste de autoria da UI05 (cópia temporária da V2) passa para a Cafet
 7. **O sino da última chamada.** O Theo diz que o sino "tocou diferente" naquela noite. Proposta: a badalada da recuperação continua a mesma da praça. Um sino "diferente", desafinado, pode entrar depois como som da revelação, se o Theo quiser.
 8. **Branch.** Proposta: `feature/ui-s5-musicas`, a partir da `feature/ui-s4-memorias`, porque usa o gerador e o setup da UI05. A branch é rebaseada na `development` quando os PRs #11 e #12 entrarem.
 
+## Precisões de 2026-11-26 (Torre do PR #22)
+
+- **Decisão 5:** o ID da memória final ficou `memory_tower`, que é o asset da Torre (dona: Helena). A constante `Ui04Setup.FinalId` foi trocada.
+- **Decisão 6:** com a dona conhecida, a frase de pronta é "Objetivo: mostre as pistas à Helena.", e a de depois da memória é "Objetivo: saia da Torre.", porque a saída leva ao Ending (adendo da UI07). O tema do PR #22 mostra o objetivo fora do HUD; as frases ficam configuradas para quando ele for exibido.
+- **A V2 agora tem dois portões** (praça e passagem para a Torre). O setup reconhece o da praça pelo `GateExit` que passa por ele.
+
 ## Dependências e perguntas abertas
 
 - **Eduardo:** a cena da Torre e o nome dela (S5-ED-01), e a cena Ending (S5-ED-04).
