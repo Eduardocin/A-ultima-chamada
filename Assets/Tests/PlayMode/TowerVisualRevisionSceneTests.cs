@@ -64,7 +64,7 @@ namespace UltimaChamada.Tests
             Assert.That(boundary, Is.Not.Null);
             Assert.That(boundary.GetComponentsInChildren<EdgeCollider2D>().Length, Is.GreaterThanOrEqualTo(7));
             Physics2D.SyncTransforms();
-            foreach(var point in new[]{new Vector2(-14,0),new Vector2(14,0),new Vector2(-12.35f,4.3f),new Vector2(12.35f,4.3f)})
+            foreach(var point in new[]{new Vector2(-13.55f,0),new Vector2(13.55f,0),new Vector2(-13.55f,3.5f),new Vector2(13.55f,3.5f),new Vector2(-12f,3.95f),new Vector2(12f,3.95f),new Vector2(-10f,-8.35f),new Vector2(10f,-8.35f)})
                 Assert.That(Physics2D.OverlapCircle(point,.25f),Is.Not.Null,"Missing perimeter at "+point);
         }
         [Test] public void Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline()
