@@ -25,6 +25,15 @@ Sucesso: existe uma cena `Ending`, no build, que toca o tema final, mostra o tex
   - o `MUS_final` (UI06) é o tema da Torre recuperada e do final.
 - **PR #16, aberto:** a `TitleMenu` passa a zerar a sessão (`SceneTravelSession.Reset`) ao clicar em Jogar, então voltar ao início depois do fim já começa uma partida nova.
 
+## Adendo 2026-11-26 — o caminho até o Ending
+
+Pedido pelo Marcos ("Sim, começa"), com a Torre do PR #22 já na `development`. Até aqui, nenhum código levava à `Ending`.
+
+- **Na Torre:** o `Ui04Setup.ConfigureTower` cria uma saída `EndingExit` logo depois da entrada da Torre (`EntranceThreshold`, o `MemoryGate` da memória final), do lado oposto ao jogador, ou seja, ao sul.
+  - Recuperar a memória final abre a entrada. Sair da Torre toca o som de porta, escurece a tela e leva à `Ending`, com a visão da cidade viva.
+  - Antes da memória, a entrada continua fechada, e a saída não faz nada.
+- **Para os outros eixos:** a S5-FE-03 e a S5-FE-04 (Fernanda) previam o gatilho e a transição Torre → Ending. Com este adendo, eles passam a existir pelo `SceneExit`, o mesmo mecanismo das outras portas. Se o grupo preferir outro gatilho, como um diálogo final da Helena, basta trocar a saída.
+
 ## Requisitos e critérios de aceite
 
 ### UI07-SCENE — Cena `Ending`

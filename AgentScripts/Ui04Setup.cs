@@ -42,7 +42,8 @@ public static class Ui04Setup
     public const string MusicId = "music";
     // UI06: the Tower scene name comes from Eduardo (S5-ED-01) and the final memory id from Iasmin (S5-IA-01).
     public const string Tower = "Assets/Scenes/Tower.unity";
-    public const string FinalId = "final";
+    // The final memory as Iasmin/Eduardo authored it in the Tower (PR #22); was "final" in the UI06 draft.
+    public const string FinalId = "memory_tower";
 
     private const string Audio = "Assets/Audio/";
     private const string Video = "Assets/Video/";
@@ -116,7 +117,7 @@ public static class Ui04Setup
         var scene = Open(scenePath);
         var plaza = ConfigurePlaza(PlazaSound);
         ConfigureFlow(plaza, VideoClip("VID_memory_friendship"));
-        EnsureGateExit(plaza.Gate, plaza.Fader, plaza.State);
+        EnsureExitPastGate("GateExit", plaza.Gate, plaza.Fader, plaza.State, CafeteriaName, ComingName, "from_plaza");
         WireDoorSounds(plaza.Manager);
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, savePath);
@@ -143,6 +144,7 @@ public static class Ui04Setup
     private sealed class Area
     {
         public string Name, Owner, MemoryId, Video;
+        public string ExitTarget; // UI07: a scene reached past the area's gate once its memory returns (the Tower's Ending)
         public AreaSound Sound;
         public HudLine[] Hud;
     }
@@ -154,7 +156,12 @@ public static class Ui04Setup
         Recovered = "Objetivo: siga o caminho até a Torre."
     };
     // UI06 decision 6: the ready phrase waits for Theo's revelation (S5-TH-02); the game ends after the recovery.
-    private static readonly HudLine FinalLine = new HudLine { Id = FinalId, Explore = "Objetivo: suba até o alto da Torre." };
+    // UI06 decision 6, now that the owner is known (Helena, PR #22); after the memory the Tower door leads to the Ending.
+    private static readonly HudLine FinalLine = new HudLine
+    {
+        Id = FinalId, Explore = "Objetivo: suba até o alto da Torre.", Ready = "Objetivo: mostre as pistas à Helena.",
+        Recovered = "Objetivo: saia da Torre."
+    };
 
     private static readonly Area CafeArea = new Area
     {
@@ -164,6 +171,7 @@ public static class Ui04Setup
     private static readonly Area TowerArea = new Area
     {
         Name = "Torre", Owner = "S5-ED-01", MemoryId = FinalId, Video = "VID_memory_final", Sound = TowerSound,
+        ExitTarget = EndingName,
         Hud = new[] { FriendshipLine, MusicLine, FinalLine }
     };
 
@@ -185,6 +193,11 @@ public static class Ui04Setup
         // UI05 decision 7 / UI06: the memory video is optional; without one the reward comes when the dialogue closes.
         var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".webm");
         ConfigureFlow(plaza, video);
+        if (!string.IsNullOrEmpty(area.ExitTarget))
+        {
+            if (plaza.Gate == null) throw new InvalidOperationException($"UI07: the {area.Name} has no MemoryGate to lead past.");
+            EnsureExitPastGate("EndingExit", plaza.Gate, plaza.Fader, plaza.State, area.ExitTarget, "", "");
+        }
         WireDoorSounds(plaza.Manager);
         ConfigureHud(plaza.State, area.Hud, memories);
         EditorSceneManager.MarkSceneDirty(scene);
@@ -264,7 +277,21 @@ public static class Ui04Setup
         return matches[0];
     }
 
-    // memory: the area's memory; null takes it from the scene's single MemoryGate (the plazas). With a memory
+    // The plaza's own gate: the only one, or (since PR #22 added the Tower passage to the V2) the one the
+    // plaza exit leads past.
+    private static MemoryGate PlazaGate()
+    {
+        var gates = Object.FindObjectsByType<MemoryGate>(FindObjectsInactive.Include);
+        if (gates.Length == 1) return gates[0];
+        var exit = GameObject.Find("GateExit");
+        var gate = exit != null && exit.GetComponent<SceneExit>() != null
+            ? new SerializedObject(exit.GetComponent<SceneExit>()).FindProperty("gate").objectReferenceValue as MemoryGate
+            : null;
+        if (gate == null) throw new InvalidOperationException($"Expected one plaza MemoryGate or a GateExit naming it; found {gates.Length} gates.");
+        return gate;
+    }
+
+    // memory: the area's memory; null takes it from the scene's plaza gate (PlazaGate). With a memory
     // given, the gate is optional (the Cafeteria's way to the Tower is S4-ED-04).
     private static Plaza ConfigurePlaza(AreaSound sound, MemoryData memory = null)
     {
@@ -282,7 +309,7 @@ public static class Ui04Setup
             Interaction = One<PlayerInteraction>(),
             Dialogue = One<DialogueController>(),
             State = One<InvestigationState>(),
-            Gate = memory == null ? One<MemoryGate>()
+            Gate = memory == null ? PlazaGate()
                 : Object.FindObjectsByType<MemoryGate>(FindObjectsInactive.Include).SingleOrDefault()
         };
         var body = plaza.Interaction.GetComponent<Rigidbody2D>();
@@ -346,30 +373,35 @@ public static class Ui04Setup
     }
 
     // UI04-EXIT: a trigger just past the gate's blocker, on the side away from the plaza (north in the V2).
-    private static void EnsureGateExit(MemoryGate gate, SceneFader fader, InvestigationState state)
+    // UI04-EXIT / UI07: a trigger just past a gate's blocker, on the side away from the player (north of the plaza
+    // gate, south of the Tower's entrance). Kept when it already exists (S4-FE's Door: RebindExits updates it).
+    private static void EnsureExitPastGate(string name, MemoryGate gate, SceneFader fader, InvestigationState state,
+        string target, string fallback, string arrival)
     {
-        var existing = GameObject.Find("GateExit");
-        if (existing != null && existing.GetComponent<SceneExit>() != null) return; // S4-FE's Door: RebindExits keeps it
+        var existing = GameObject.Find(name);
+        if (existing != null && existing.GetComponent<SceneExit>() != null) return;
         if (existing != null) Object.DestroyImmediate(existing);
         var blocker = new SerializedObject(gate).FindProperty("blocker").objectReferenceValue as BoxCollider2D;
         if (blocker == null) throw new InvalidOperationException("The gate blocker is not a BoxCollider2D.");
         var t = blocker.transform;
         var center = (Vector2)t.TransformPoint(blocker.offset);
         var size = Vector2.Scale(blocker.size, (Vector2)t.lossyScale);
-        const float depth = 1f; // deep enough that a walk north cannot step over it
-        var exit = new GameObject("GateExit");
-        exit.transform.position = center + Vector2.up * (Mathf.Abs(size.y) + depth) * 0.5f;
+        var player = One<PlayerMovement>().transform.position;
+        var away = player.y < center.y ? Vector2.up : Vector2.down;
+        const float depth = 1f; // deep enough that a walk past the gate cannot step over it
+        var exit = new GameObject(name);
+        exit.transform.position = center + away * (Mathf.Abs(size.y) + depth) * 0.5f;
         var trigger = exit.AddComponent<BoxCollider2D>();
         trigger.isTrigger = true;
         trigger.size = new Vector2(Mathf.Abs(size.x), depth);
         var sceneExit = exit.AddComponent<SceneExit>();
-        sceneExit.Configure(gate, fader, CafeteriaName, ComingName);
+        sceneExit.Configure(gate, fader, target, fallback);
         var settings = new SerializedObject(sceneExit);
         settings.FindProperty("state").objectReferenceValue = state;
-        settings.FindProperty("arrivalId").stringValue = "from_plaza";
+        settings.FindProperty("arrivalId").stringValue = arrival;
         settings.ApplyModifiedPropertiesWithoutUndo();
         EditorUtility.SetDirty(sceneExit);
-        Debug.Log($"UI04 gate exit at {exit.transform.position} size {trigger.size} (blocker at {center} size {size}).");
+        Debug.Log($"UI07 exit {name} -> {target} at {exit.transform.position} size {trigger.size} (blocker at {center}, player at {player}).");
     }
 
     // UI04-TITLE

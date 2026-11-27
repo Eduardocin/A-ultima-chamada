@@ -245,7 +245,7 @@ namespace UltimaChamada.Tests
         [Test]
         public void JournalCannotOpenDuringVideoInterludeOrSceneFade()
         {
-            var videoClip = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Video.VideoClip>("Assets/Video/VID_intro.mp4");
+            var videoClip = UnityEditor.AssetDatabase.LoadAssetAtPath<UnityEngine.Video.VideoClip>("Assets/Video/VID_intro.webm");
             Assert.That(videoClip, Is.Not.Null);
             var interlude = Ui04Rig.Interlude(owned, new Behaviour[0], audio);
             var faderHost = new GameObject("FaderHost");
