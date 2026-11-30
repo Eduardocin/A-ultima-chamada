@@ -10,6 +10,7 @@ Jogo 2D top-down de exploração narrativa em Aurora. O jogador investiga pistas
 | --- | --- |
 | Andar | WASD ou setas |
 | Examinar, conversar e avançar o diálogo | E |
+| Abrir o quadro de memórias | M |
 | Fechar o diálogo, pausar e voltar | Esc |
 | Escolher nos menus | Setas e Enter (o mouse também funciona) |
 | Pular um vídeo ou os créditos | E, Enter ou Esc |
@@ -18,7 +19,7 @@ Jogo 2D top-down de exploração narrativa em Aurora. O jogador investiga pistas
 - **Build de macOS:** abra `UltimaChamada.app`. Se o macOS bloquear por ser de "desenvolvedor não identificado", clique com o botão direito no app e escolha **Abrir**.
 - **Build de Windows:** extraia o zip inteiro e rode `UltimaChamada.exe`.
 - **No Unity Editor (6000.5.9f1):** abra `Assets/Scenes/Title.unity` e aperte Play.
-- **Gerar os builds:** `AgentScripts/Ui02Setup.cs` (`BuildMac` e `BuildWindows`), com as cenas `Title`, `PlazaTerrainV2Prototype`, `Cafeteria`, `Ending` e `CafeteriaEmBreve`.
+- **Gerar os builds:** `AgentScripts/Ui02Setup.cs` (`BuildMac` e `BuildWindows`), com as cenas `Title`, `PlazaTerrainV2Prototype`, `Cafeteria`, `Tower`, `Ending` e `CafeteriaEmBreve`.
 
 **Créditos** (provisórios, até a versão final do Theo)
 - Fernanda: Gameplay
