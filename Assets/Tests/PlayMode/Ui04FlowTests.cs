@@ -88,6 +88,22 @@ namespace UltimaChamada.Tests
             Assert.That(finished, Is.Zero);
         }
 
+        // BUG-021: the project's videos share one size, so a texture of another size stands in for the previous clip's.
+        [Test]
+        public void TheTextureFollowsTheClipSize()
+        {
+            var clip = Ui04Rig.Clip();
+            var field = typeof(VideoInterlude).GetField("target",
+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+            var old = new RenderTexture((int)clip.width / 2, (int)clip.height / 2, 0);
+            owned.Add(old);
+            field.SetValue(interlude, old);
+            interlude.Play(clip, Done);
+            var texture = interlude.GetComponent<UnityEngine.Video.VideoPlayer>().targetTexture;
+            Assert.That(texture.width, Is.EqualTo((int)clip.width));
+            Assert.That(texture.height, Is.EqualTo((int)clip.height));
+        }
+
         [Test]
         public void EscSkipsWithoutOpeningThePause()
         {
