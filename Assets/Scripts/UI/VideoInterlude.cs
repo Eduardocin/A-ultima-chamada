@@ -76,11 +76,7 @@ namespace UltimaChamada.UI
 
         private void PreparePlayer(VideoClip clip)
         {
-            if (target == null)
-            {
-                target = new RenderTexture((int)Mathf.Max(16, clip.width), (int)Mathf.Max(16, clip.height), 0);
-                target.Create();
-            }
+            PrepareTarget((int)Mathf.Max(16, clip.width), (int)Mathf.Max(16, clip.height));
             player.playOnAwake = false;
             player.isLooping = false;
             player.timeUpdateMode = VideoTimeUpdateMode.UnscaledGameTime;
@@ -92,6 +88,24 @@ namespace UltimaChamada.UI
             player.loopPointReached += OnReachedEnd;
             player.errorReceived -= OnError;
             player.errorReceived += OnError;
+        }
+
+        // BUG-021: the texture always matches the clip being played.
+        private void PrepareTarget(int width, int height)
+        {
+            if (target != null && target.width == width && target.height == height) return;
+            ReleaseTarget();
+            target = new RenderTexture(width, height, 0);
+            target.Create();
+        }
+
+        private void ReleaseTarget()
+        {
+            if (target == null) return;
+            if (player != null && player.targetTexture == target) player.targetTexture = null;
+            target.Release();
+            Destroy(target);
+            target = null;
         }
 
         public void Skip() => QueueFinish();
@@ -175,11 +189,6 @@ namespace UltimaChamada.UI
             Finish();
         }
 
-        private void OnDestroy()
-        {
-            if (target == null) return;
-            target.Release();
-            Destroy(target);
-        }
+        private void OnDestroy() => ReleaseTarget();
     }
 }

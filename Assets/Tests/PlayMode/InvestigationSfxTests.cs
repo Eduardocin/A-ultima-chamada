@@ -71,6 +71,26 @@ namespace UltimaChamada.Tests
             Assert.That(sfx.PlayCount, Is.Zero);
         }
 
+        // BUG-019: reconfiguring an active component moves the subscription to the new state.
+        [Test]
+        public void ReconfiguringWhileActiveFollowsTheNewState()
+        {
+            var other = Own(new GameObject("OtherState")).AddComponent<InvestigationState>();
+            sfx.Configure(other, sfx.GetComponent<AudioSource>(), clue, found, recovered);
+            state.DiscoverClue(photo);
+            Assert.That(sfx.PlayCount, Is.Zero, "The old state no longer plays.");
+            other.DiscoverClue(photo);
+            Assert.That(sfx.PlayCount, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void DisabledSourcePlaysNothing()
+        {
+            sfx.GetComponent<AudioSource>().enabled = false;
+            state.DiscoverClue(photo);
+            Assert.That(sfx.PlayCount, Is.Zero);
+        }
+
         [Test]
         public void MissingClipIsSafe()
         {

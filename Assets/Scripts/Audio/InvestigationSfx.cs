@@ -27,11 +27,27 @@ namespace UltimaChamada.Audio
             clueClip = clue;
             memoryFoundClip = memoryFound;
             memoryRecoveredClip = memoryRecovered;
+            Resubscribe();
         }
 
-        public void WaitFor(MemoryPresentation presentation) => this.presentation = presentation;
+        public void WaitFor(MemoryPresentation presentation)
+        {
+            this.presentation = presentation;
+            Resubscribe();
+        }
 
-        private void OnEnable()
+        // BUG-019: reconfigured while active, it follows the new references. Not in edit-time authoring, where OnEnable never ran.
+        private void Resubscribe()
+        {
+            if (!Application.isPlaying || !isActiveAndEnabled) return;
+            Unsubscribe();
+            Subscribe();
+        }
+
+        private void OnEnable() => Subscribe();
+        private void OnDisable() => Unsubscribe();
+
+        private void Subscribe()
         {
             subscribedState = state;
             if (subscribedState == null) return;
@@ -42,7 +58,7 @@ namespace UltimaChamada.Audio
             else subscribedState.MemoryRecovered += OnMemoryRecovered;
         }
 
-        private void OnDisable()
+        private void Unsubscribe()
         {
             if (subscribedState != null)
             {
@@ -61,7 +77,7 @@ namespace UltimaChamada.Audio
 
         private void Play(AudioClip clip)
         {
-            if (clip == null || source == null) return;
+            if (clip == null || source == null || !source.isActiveAndEnabled) return;
             source.PlayOneShot(clip, volume);
             LastPlayed = clip;
             PlayCount++;
