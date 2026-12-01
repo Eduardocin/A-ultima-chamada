@@ -4,7 +4,7 @@ Duas pessoas de fora do grupo, uma de cada vez. Estende o [roteiro da Sprint 3](
 
 ## Antes de começar
 
-- Use o zip mais recente de `Builds/`, com `bb6ea6a` no nome. **Os zips sem esse sufixo, de 26/11, não servem: não têm a Torre.**
+- Use o zip mais recente de `Builds/`, com `81d934a` no nome. **Os outros não servem:** os sem sufixo, de 26/11, não têm a Torre, e os `bb6ea6a` não têm as correções do PR 26 (o de macOS também tem a assinatura inválida, BUG-025).
 - Antes da primeira pessoa, jogue você mesmo do menu ao fim.
 - Confirme que o som está ligado, de preferência com fone.
 - Diga só: *"É um jogo de exploração. Jogue até achar que acabou. Pense em voz alta, se puder."* **Não explique os controles.** Se a pessoa ficar travada neles por 1 minuto, explique e anote.
