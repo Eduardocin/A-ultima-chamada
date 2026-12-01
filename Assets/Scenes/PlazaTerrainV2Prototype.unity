@@ -20741,6 +20741,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 905157345546511131, guid: 765ef1c23486d634994689e783d698c7, type: 3}
   m_PrefabInstance: {fileID: 155279681}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &159474361
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 159474362}
+  m_Layer: 0
+  m_Name: ArrivalFromTower
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &159474362
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 159474361}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -21.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 222283624}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &160123766
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33727,6 +33758,8 @@ MonoBehaviour:
   markers:
   - id: from_cafe
     point: {fileID: 1922020668}
+  - id: from_tower
+    point: {fileID: 159474362}
 --- !u!4 &222283624
 Transform:
   m_ObjectHideFlags: 0
@@ -33741,6 +33774,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1922020668}
+  - {fileID: 159474362}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &226973376

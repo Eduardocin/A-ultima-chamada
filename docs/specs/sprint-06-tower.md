@@ -76,7 +76,7 @@ A regra de animação do item 3 registra a escolha anterior. Para a revisão atu
 - O novo `MemoryGate` depende exclusivamente de `Memory_music`: antes de Música recuperada, inclusive após Amizade, o portão permanece fechado, oferece diálogo de bloqueio e impede a travessia física e a troca de cena. Após recuperar Música na Cafeteria e voltar à Praça, aparece aberto e permite atravessar para `Tower`.
 - A saída usa uma instância do prefab `Door`, vinculada ao novo portão, ao `InvestigationState` e ao `SceneFader`, com `arrivalId = from_plaza`. A Torre recebe um `SceneArrival` na entrada sul interna, fora de triggers e colisores. Pistas e memórias atravessam com `SceneTravelSession`; abrir a Torre diretamente preserva seu spawn padrão.
 - O `PlazaPlayer` inicia em espaço caminhável entre Caio e a fonte, aproximadamente em `(-10.4, 1.0)`, calibrado no Editor para não sobrepor obstáculos nem acionar passagens. O início direto ou pela tela de título usa esse ponto. O retorno da Cafeteria continua chegando em `from_cafe`, ao norte da Praça.
-- A saída norte da Praça continua levando à Cafeteria e a porta da Cafeteria continua trazendo o jogador à Praça, antes e depois de Música. O portão de Amizade conserva seu destino e sua condição. O retorno da Torre à Praça não integra S06-ENTRY.
+- A saída norte da Praça continua levando à Cafeteria e a porta da Cafeteria continua trazendo o jogador à Praça, antes e depois de Música. O portão de Amizade conserva seu destino e sua condição. O retorno da Torre à Praça é definido separadamente em S06-RETURN.
 - Validar bloqueio, abertura, física, transições, estado transportado, chegadas e novo spawn em EditMode/PlayMode e em percurso real no Unity `6000.5.9f1`; registrar erros de Console, referências ausentes e limitações.
 
 ### S06-INTG — Verificação automatizada e captura visual
@@ -84,3 +84,33 @@ A regra de animação do item 3 registra a escolha anterior. Para a revisão atu
 - A revisão exige testes EditMode de estado `Before`/`After`, seleção e reinicialização das sequências, e imobilidade dos suportes, com integração de colisões/interação na cena em Play Mode. O teste antigo que exigia oscilação horizontal deve ser substituído por testes do novo contrato, sem usar testes de estado como prova de qualidade visual.
 - Registrar novas capturas equivalentes `Before`/`After`, percurso real e pelo menos três ciclos do sino no Unity `6000.5.9f1`, conforme TOW-R06. Zero scripts/referências ausentes introduzidos e 768 células no Tilemap `32 × 24`.
 - `docs/evidence/tower-scene-2026-11-15/validation.json` é evidência histórica da montagem anterior; não comprova esta revisão.
+
+### S06-RETURN — Volta à Praça pela entrada da Torre (decisão de 2026-11-30)
+
+- Na soleira sul interna, uma interação identificada como “Voltar à Praça” permite retornar pelo mesmo acesso em qualquer momento, antes ou depois de recuperar `Memory_tower`. A interação não depende de `EntranceThreshold` nem altera a saída para o Ending.
+- Ao voltar, o jogador aparece junto ao portão sul da Praça, em posição caminhável fora do gatilho de entrada; pistas e memórias mantêm seu estado. O caminho Praça → Torre continua condicionado a `Memory_music`.
+
+### S06-ART — Transparência dos objetos da Torre
+
+- Remover somente o fundo branco acidental dos PNGs `InvestigationBoardDesk`, `WideBookcaseWithLadder`, `TowerBanner`, `TallArchedBookcase`, `BrassTelescope`, `CartographyTable` e `CornerFlowerPlanter`, em `Before` e `After`, preservando arte original, dimensões, alinhamento e `.meta`. Os objetos espelhados usam o mesmo asset quando aplicável.
+
+### S06-HUD — Resumo legível
+
+- O painel de pistas da Torre deve exibir o texto completo em todos os estados da memória, sem reticências nem corte, preservando ancoragem e leitura.
+
+### Plano de implementação desta correção
+
+1. Adicionar interação de retorno e marcador de chegada nas cenas via Unity Editor; validar viagem e estado em Play Mode (`S06-RETURN`).
+2. Identificar fundo branco conectado aos espaços transparentes, ajustar alfa somente desses pixels e revisar versões antes/depois (`S06-ART`).
+3. Ajustar altura do resumo conforme texto gerado e conferir estado com pistas e memórias (`S06-HUD`).
+
+### S06-CLUE-REACH — Acesso frontal a ClueFramedPhotos (2026-12-01)
+
+- Pela frente sul de InvestigationBoardDesk, com o jogador junto à borda física e voltado para a pista, a interação Examinar fica disponível e registra ClueFramedPhotos. A aproximação por trás continua possível.
+- O ponto de interação da Torre é um filho do Player e acompanha a direção de movimento; não altera o alcance global nem os demais cenários.
+
+### S06-COLL-CASE — Base física de StarryScrollCase
+
+- O collider sólido acompanha a base de madeira do suporte, inclusive na borda inferior, sem bloquear o livro aberto no chão. O jogador não atravessa a base e consegue circular ao redor do suporte sem prender.
+
+Plano: corrigir as referências e o BoxCollider2D na cena pelo Editor; verificar alvos frontal/traseiro e contatos físicos em Play Mode, sem modificar sprites ou outros colliders.
