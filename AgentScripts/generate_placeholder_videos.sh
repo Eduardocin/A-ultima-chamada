@@ -1,14 +1,11 @@
 #!/bin/zsh
-# UI04-VIDEO: provisional videos until Narrativa (Theo) delivers the real ones. Each is a dark title card
-# that fades in and out, VP8 WebM 1280x720 without sound. BUG-022: the Unity Editor on Linux only imports
-# VP8, so every video in the project is WebM/VP8 (it plays on macOS, Windows and Linux alike). Replace the
-# .webm keeping the file name (and its .meta) and nothing else changes; convert a delivered .mp4 with
-#   ffmpeg -i in.mp4 -c:v libvpx -b:v 2M -c:a libvorbis out.webm
+# UI10-TEST: the short silent video the tests play (VP8 WebM 1280x720, dark card fading in and out). It was the
+# provisional intro of UI04. The delivered videos of Assets/Video come from convert_videos.sh; this never writes there.
 # Needs Xcode's swift (text rendering) and ffmpeg with libvpx.
 # Usage: zsh AgentScripts/generate_placeholder_videos.sh
 set -euo pipefail
 cd "${0:A:h}/.."
-out=Assets/Video
+out=Assets/Tests/Fixtures
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$out"
@@ -45,5 +42,4 @@ card() {
     echo "$out/$name.webm"
 }
 
-card VID_intro "Última Chamada" "Vídeo de introdução (provisório)" 4
-card VID_memory_friendship "Uma praça e um sino" "Vídeo da primeira memória (provisório)" 4
+card VID_test "Última Chamada" "Vídeo de teste" 4
