@@ -83,6 +83,9 @@ namespace UltimaChamada.UI
             player.renderMode = VideoRenderMode.RenderTexture;
             player.targetTexture = target;
             player.clip = clip;
+            // UI10-VOLUME: the sound inside the clip bypasses AudioManager. Options cannot open during a video, so once is enough.
+            for (ushort track = 0; track < clip.audioTrackCount; track++)
+                player.SetDirectAudioVolume(track, AudioPreferences.Music);
             if (screen != null) screen.texture = target;
             player.loopPointReached -= OnReachedEnd;
             player.loopPointReached += OnReachedEnd;

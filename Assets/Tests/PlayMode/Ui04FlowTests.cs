@@ -17,9 +17,9 @@ namespace UltimaChamada.Tests
 {
     internal static class Ui04Rig
     {
-        public const string IntroVideo = "Assets/Video/VID_intro.webm";
+        public const string ShortVideo = "Assets/Tests/Fixtures/VID_test.webm"; // UI10: 4 s, silent
 
-        public static VideoClip Clip() => AssetDatabase.LoadAssetAtPath<VideoClip>(IntroVideo);
+        public static VideoClip Clip() => AssetDatabase.LoadAssetAtPath<VideoClip>(ShortVideo);
 
         public static VideoInterlude Interlude(List<Object> owned, Behaviour[] input, AudioManager audio,
             params UnityEngine.InputSystem.InputActionReference[] skip)
@@ -162,7 +162,7 @@ namespace UltimaChamada.Tests
             var interlude = Ui04Rig.Interlude(owned, new Behaviour[0], null);
             var finished = 0;
             var clip = Ui04Rig.Clip();
-            Assert.That(clip, Is.Not.Null, Ui04Rig.IntroVideo);
+            Assert.That(clip, Is.Not.Null, Ui04Rig.ShortVideo);
             interlude.Play(clip, () => finished++);
             Assert.That(interlude.IsPlaying, Is.True);
             yield return Ui04Rig.Until(() => finished > 0, 9f);
