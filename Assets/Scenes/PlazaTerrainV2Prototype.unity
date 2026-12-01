@@ -40792,6 +40792,9 @@ MonoBehaviour:
   blocker: {fileID: 271329654}
   openVisuals: {fileID: 393447749}
   closedSprite: {fileID: 21300000, guid: 24827a4d5ff53dc44a21131f81c0e26f, type: 3}
+  afterMemory: {fileID: 11400000, guid: 3285a3c2a3d14914db559e09650f2778, type: 2}
+  closedAfterSprite: {fileID: 21300000, guid: c955390b8ce37a0c0a19faa5058356b2, type: 3}
+  openAfterSprite: {fileID: 21300000, guid: 9f1fd2de2692212b0900bf6aedc8ce3f, type: 3}
 --- !u!61 &271329654
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -146219,6 +146222,9 @@ MonoBehaviour:
   blocker: {fileID: 752071457}
   openVisuals: {fileID: 1654743325}
   closedSprite: {fileID: 21300000, guid: 24827a4d5ff53dc44a21131f81c0e26f, type: 3}
+  afterMemory: {fileID: 11400000, guid: 3285a3c2a3d14914db559e09650f2778, type: 2}
+  closedAfterSprite: {fileID: 21300000, guid: c955390b8ce37a0c0a19faa5058356b2, type: 3}
+  openAfterSprite: {fileID: 21300000, guid: 9f1fd2de2692212b0900bf6aedc8ce3f, type: 3}
 --- !u!1 &752652830
 GameObject:
   m_ObjectHideFlags: 0
