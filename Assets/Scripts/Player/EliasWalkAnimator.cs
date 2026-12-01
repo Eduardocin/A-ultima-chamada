@@ -22,6 +22,7 @@ namespace UltimaChamada.Player
         [SerializeField] private DirectionSprites left = new DirectionSprites();
         [SerializeField] private DirectionSprites right = new DirectionSprites();
         [SerializeField] private DirectionSprites up = new DirectionSprites();
+        [SerializeField] private FacingDirection initialFacing = FacingDirection.Down;
 
         // Four phases per 2.5 world units: 8 frames/s at the existing speed of 5 units/s.
         private const float FramesPerUnit = 1.6f;
@@ -35,6 +36,7 @@ namespace UltimaChamada.Player
 
         private void OnEnable()
         {
+            Facing = initialFacing;
             previousPosition = body ? body.position : Vector2.zero;
             phase = 0;
             IsWalking = false;

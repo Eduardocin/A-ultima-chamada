@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 0d7d18be3e0fba818a718e3971487111
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5939827093574185570
+    second: SouthEntranceArch_0
+  - first:
+      213: 2956953490761675880
+    second: SouthEntranceArch_1
+  - first:
+      213: 1032976521667653235
+    second: SouthEntranceArch_2
+  - first:
+      213: 7877954749793897914
+    second: SouthEntranceArch_3
+  - first:
+      213: 8378398614164354029
+    second: SouthEntranceArch_4
+  - first:
+      213: -8990088198509452100
+    second: SouthEntranceArch_5
+  - first:
+      213: -6537100265436279613
+    second: SouthEntranceArch_6
+  - first:
+      213: -2148970287262248666
+    second: SouthEntranceArch_7
+  - first:
+      213: 4154324969876438616
+    second: SouthEntranceArch_8
+  - first:
+      213: 8940868760474246219
+    second: SouthEntranceArch_9
+  - first:
+      213: -3188668633152874248
+    second: SouthEntranceArch_10
+  - first:
+      213: -3412799139190990042
+    second: SouthEntranceArch_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SouthEntranceArch_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 703
+        width: 171
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d054c9abe719da0800000000000000
+      internalID: -5939827093574185570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 929
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86473328885390920800000000000000
+      internalID: 2956953490761675880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_2
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 867
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ea15b6caed55e00800000000000000
+      internalID: 1032976521667653235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 1367
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd01121b1e145d60800000000000000
+      internalID: 7877954749793897914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_4
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 959
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de334ef162d064470800000000000000
+      internalID: 8378398614164354029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_5
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 631
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4a96c3a6acc3380800000000000000
+      internalID: -8990088198509452100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_6
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 645
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc0f8191fd8745a0800000000000000
+      internalID: -6537100265436279613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_7
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 505
+        width: 35
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6215dd2d8e25d22e0800000000000000
+      internalID: -2148970287262248666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_8
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 599
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e350fac8027a930800000000000000
+      internalID: 4154324969876438616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_9
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 593
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c547354c8541c70800000000000000
+      internalID: 8940868760474246219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_10
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 593
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f81e7eb5c29fb3d0800000000000000
+      internalID: -3188668633152874248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SouthEntranceArch_11
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 565
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b13c2c34d43a0d0800000000000000
+      internalID: -3412799139190990042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SouthEntranceArch_0: -5939827093574185570
+      SouthEntranceArch_1: 2956953490761675880
+      SouthEntranceArch_10: -3188668633152874248
+      SouthEntranceArch_11: -3412799139190990042
+      SouthEntranceArch_2: 1032976521667653235
+      SouthEntranceArch_3: 7877954749793897914
+      SouthEntranceArch_4: 8378398614164354029
+      SouthEntranceArch_5: -8990088198509452100
+      SouthEntranceArch_6: -6537100265436279613
+      SouthEntranceArch_7: -2148970287262248666
+      SouthEntranceArch_8: 4154324969876438616
+      SouthEntranceArch_9: 8940868760474246219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
