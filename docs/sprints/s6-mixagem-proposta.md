@@ -1,6 +1,8 @@
 # Mixagem — medição e proposta (S6-MA-04, S7-MA-04, BUG-018)
 
-Data: 2026-11-30, `development` em `bb6ea6a`. **Rascunho: nada foi aplicado.** São números dos arquivos, sem escuta.
+Data: 2026-11-30, `development` em `bb6ea6a`. **Rascunho de 30/11, aplicado só em parte pela UI11 em 2026-12-01.** São números dos arquivos, sem escuta.
+
+> **Correção de 2026-12-01:** os itens 1 e 3 da proposta estavam errados e não valem mais. Nenhuma cena usa `SFX_memory_recovered` (toca o sino), e pista e memória encontrada nunca tocam junto com a música. O item 2 continua. Os valores atuais estão na [UI11](../specs/ui-11-mixagem.md).
 
 ## Medição
 
