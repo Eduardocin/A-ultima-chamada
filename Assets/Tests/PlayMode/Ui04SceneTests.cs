@@ -152,6 +152,57 @@ namespace UltimaChamada.Tests
         }
 
         [UnityTest]
+        public IEnumerator V2NorthBoundaryAndObjectiveFollowTheRecoveredMemories()
+        {
+            SceneTravelSession.Reset();
+            yield return Load(V2);
+            var state = One<InvestigationState>();
+            var banner = One<ObjectiveBannerView>();
+            var label = (TMPro.TMP_Text)Field(banner, "objectiveLabel");
+            var friendship = (MemoryData)Field(NorthGate(), "memory");
+            var music = AssetDatabase.LoadAssetAtPath<MemoryData>(
+                "Assets/ScriptableObjects/Investigation/Cafeteria/Memory_music.asset");
+            Assert.That(label.text, Does.Contain("fragmentos"));
+            Assert.That(Field(banner, "nextMemory"), Is.SameAs(music));
+            foreach (var x in new[] { -4.5f, 0f, 4.5f })
+                Assert.That(Physics2D.OverlapPointAll(new Vector2(x, 22.29f))
+                    .Any(c => c.enabled && !c.isTrigger), Is.True, $"Closed north boundary at x={x}.");
+            var player = GameObject.Find("PlazaPlayer");
+            player.GetComponent<UltimaChamada.Player.FoundationInputRouter>().enabled = false;
+            var movement = player.GetComponent<UltimaChamada.Player.PlayerMovement>();
+            var body = player.GetComponent<Rigidbody2D>();
+            foreach (var x in new[] { -4.5f, 4.5f })
+            {
+                body.position = new Vector2(x, 21.6f);
+                movement.SetMoveInput(Vector2.up);
+                for (var frame = 0; frame < 30; frame++) yield return new WaitForFixedUpdate();
+                Assert.That(body.position.y, Is.LessThan(22.05f), $"Player cannot walk around the locked gate at x={x}.");
+                movement.SetMoveInput(Vector2.zero);
+            }
+
+            SceneTravelSession.Prepare("PlazaTerrainV2Prototype", "from_cafe",
+                new SceneTravelSession.Snapshot(null, new[] { friendship.Id }, new[] { friendship.Id }));
+            yield return Load(V2);
+            state = One<InvestigationState>();
+            banner = One<ObjectiveBannerView>();
+            label = (TMPro.TMP_Text)Field(banner, "objectiveLabel");
+            Assert.That(label.text, Does.Contain("Cafeteria"));
+            Assert.That(NorthGate().IsOpen, Is.True);
+            Assert.That(Physics2D.OverlapPointAll(new Vector2(0f, 22.29f))
+                .Any(c => c.enabled && !c.isTrigger), Is.False, "The opened gate keeps its center passable.");
+            foreach (var x in new[] { -4.5f, 4.5f })
+                Assert.That(Physics2D.OverlapPointAll(new Vector2(x, 22.29f))
+                    .Any(c => c.enabled && !c.isTrigger), Is.True, $"Side boundary at x={x} remains solid.");
+
+            SceneTravelSession.Prepare("PlazaTerrainV2Prototype", "from_cafe",
+                new SceneTravelSession.Snapshot(null, new[] { friendship.Id, music.Id }, new[] { friendship.Id, music.Id }));
+            yield return Load(V2);
+            label = (TMPro.TMP_Text)Field(One<ObjectiveBannerView>(), "objectiveLabel");
+            Assert.That(label.text, Is.EqualTo("Atravesse o portão ao sul, rumo à Torre."));
+            SceneTravelSession.Reset();
+        }
+
+        [UnityTest]
         public IEnumerator PauseQuitReturnsToTheTitle()
         {
             yield return Load(V2);
