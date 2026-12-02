@@ -13,8 +13,6 @@ MonoBehaviour:
   m_Name: Clue_tower_framed_photos
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: clue_tower_framed_photos
-  title: "Retratos do Observat\xF3rio"
-  description: "Fotografias antigas presas no mural ligando a torre em festa aos
-    rostos que esperavam na pra\xE7a."
-  memoryFragment: "Fios dourados ligam a vig\xEDlia do sino ao reencontro da cidade
-    inteira sob a rosa-dos-ventos."
+  title: Retratos da Torre
+  description: "Num dos retratos, voc\xEA e uma mo\xE7a de m\xE3os dadas."
+  memoryFragment: "duas m\xE3os dadas"

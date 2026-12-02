@@ -83,7 +83,7 @@ namespace UltimaChamada.Audio
 
         public void PlaySfx(AudioClip clip, float volumeScale = 1f)
         {
-            if (clip == null || sfx == null) return;
+            if (clip == null || sfx == null || !sfx.isActiveAndEnabled) return;
             sfx.PlayOneShot(clip, Mathf.Clamp01(volumeScale));
             LastSfx = clip;
             SfxPlayCount++;

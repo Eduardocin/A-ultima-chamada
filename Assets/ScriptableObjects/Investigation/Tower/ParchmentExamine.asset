@@ -12,9 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
   m_Name: ParchmentExamine
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
-  speaker: Elias
+  speaker: "Voc\xEA"
   lines:
-  - "Um pergaminho com a \xC1rvore da Vida desenhada \xE0 m\xE3o. H\xE1 anota\xE7\xF5es
-    sobre o compasso e o toque do sino."
-  - "Anota\xE7\xE3o de Helena: 'Quando o som calou, at\xE9 as p\xE9talas da camp\xE2nula
-    congelaram'."
+  - "Uma \xE1rvore desenhada numa folha. Embaixo, uma pergunta riscada e reescrita."
+  - "A letra \xE9 minha. Eu n\xE3o lembro de ter escrito isso."

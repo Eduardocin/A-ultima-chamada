@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: "Voc\xEA"
   lines:
-  - "\xC9 a vitrola da fotografia. O disco continua no prato, \xE0 espera de algu\xE9m
-    que o fa\xE7a tocar."
+  - "\xC9 a vitrola da fotografia. A mo\xE7a cantava bem aqui."
+  - O disco parou no meio da faixa.

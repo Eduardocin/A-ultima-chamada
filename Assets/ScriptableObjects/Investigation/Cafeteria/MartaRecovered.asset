@@ -14,5 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Dona Marta
   lines:
-  - "Ou\xE7a como a vitrola encheu a cafeteria de vida. A porta est\xE1 aberta; Helena
-    espera na Torre."
+  - "A vitrola voltou a tocar e o caf\xE9 voltou a ter cheiro. Senta, hoje \xE9 por
+    conta da casa."
+  - "Fico pensando naquele rapaz da janela. \xC0s vezes acho que ele est\xE1 bem
+    na minha frente."

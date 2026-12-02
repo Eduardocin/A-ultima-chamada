@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: cafe_photo
   title: Fotografia da cafeteria
-  description: Retrato antigo sobre a mesa do canto na cafeteria.
-  memoryFragment: a mesa guardada todas as tardes
+  description: "Uma senhora e uma mo\xE7a ao lado da vitrola. A mo\xE7a canta."
+  memoryFragment: "uma mo\xE7a cantando"

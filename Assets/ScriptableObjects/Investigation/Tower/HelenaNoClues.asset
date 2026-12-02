@@ -14,7 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Helena
   lines:
-  - "Elias... o grande sino parou no meio do sopro, e desde ent\xE3o o tempo aqui
-    em cima n\xE3o avan\xE7a."
-  - "Olhe com calma a mesa de cartografia, o ba\xFA de lembran\xE7as e o mural ao
-    sul. Cada vest\xEDgio ajuda a lembrar."
+  - "Eu n\xE3o sei quem estou esperando. S\xF3 sei que \xE9 aqui."
+  - "Lembro de uma pergunta... e de uma luz. O resto n\xE3o vem."
+  - Acendo a lamparina toda noite, na hora em que o sino tocava.

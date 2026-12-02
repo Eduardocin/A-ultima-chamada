@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Helena
   lines:
-  - O pergaminho, a ampulheta suspensa e os retratos do mural... tudo aponta para
-    o mesmo instante.
-  - "Feche os olhos um segundo comigo. Quando o sino voltar a balan\xE7ar, Aurora
-    inteira sentir\xE1 o calor deste som."
+  - A folha, a areia, os retratos... Espere.
+  - "Voc\xEA subiu comigo. Caio esperava aqui em cima, mais nervoso que voc\xEA."
+  - "Na hora da \xFAltima chamada, voc\xEA se ajoelhou e me fez a pergunta."
+  - Eu respondi que sim.
+  - "E voc\xEA desejou, com toda a for\xE7a, que aquela noite nunca fosse esquecida."
+  - "O sino tocou diferente, veio a luz, e a noite se partiu em todos n\xF3s."
+  - "Foi o seu desejo, Elias. Por isso s\xF3 voc\xEA enxergava os peda\xE7os."

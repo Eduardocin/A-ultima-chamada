@@ -57,6 +57,17 @@ namespace UltimaChamada.Tests
             Assert.That(scene.Panel.activeSelf, Is.False);
         }
 
+        // BUG-019: hiding in the middle of a reveal does not leave the label partially visible.
+        [Test]
+        public void HidingDuringRevealLeavesNoPartialText()
+        {
+            scene.Controller.TryOpen(scene.Data);
+            scene.View.Tick(1f);
+            Assert.That(scene.LineLabel.maxVisibleCharacters, Is.EqualTo(4));
+            scene.View.Hide();
+            Assert.That(scene.LineLabel.maxVisibleCharacters, Is.GreaterThanOrEqualTo("Primeira".Length));
+        }
+
         [Test]
         public void DisabledViewDoesNotBlockAdvance()
         {

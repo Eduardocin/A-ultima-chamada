@@ -13,8 +13,6 @@ MonoBehaviour:
   m_Name: Clue_tower_parchment
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: clue_tower_parchment
-  title: "Pergaminho da \xC1rvore da Vida"
-  description: "Diagrama tra\xE7ado por Helena mostrando como o toque do sino sustenta
-    a mem\xF3ria de Aurora."
-  memoryFragment: "Um rascunho de mesa estelar onde ra\xEDzes douradas ligam o sino
-    da torre \xE0s ruas da cidade."
+  title: A pergunta ensaiada
+  description: "Uma folha com uma \xE1rvore e uma pergunta reescrita v\xE1rias vezes."
+  memoryFragment: Uma pergunta ensaiada
