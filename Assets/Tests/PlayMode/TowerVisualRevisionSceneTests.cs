@@ -173,7 +173,7 @@ namespace UltimaChamada.Tests
         }
         [UnityTest] public IEnumerator BothCompassSides_AllowPlayerPassage()
         {
-            foreach(var destination in new[]{new Vector2(-6,-1),new Vector2(-11,-4.5f),new Vector2(6,-1),new Vector2(11,-4.5f)})
+            foreach(var destination in new[]{new Vector2(-6,-1),new Vector2(-11,-4.5f),new Vector2(6,-1),new Vector2(9,-6.5f)})
                 yield return WalkTo(p=>Vector2.Distance(p,destination)<.2f, destination.ToString());
         }
         [UnityTest] public IEnumerator MovedClues_RemainReachableAndExistingFlowCompletes()
