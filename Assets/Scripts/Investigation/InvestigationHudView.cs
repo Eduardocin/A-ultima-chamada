@@ -43,6 +43,7 @@ namespace UltimaChamada.Investigation
         [SerializeField] private bool showObjectiveLine = true;
         [SerializeField, Tooltip("UI05-HUD: em ordem de jogo. Se preenchida, substitui os três campos acima.")]
         private Entry[] memories = Array.Empty<Entry>();
+        [SerializeField] private bool fitPanelToText;
 
         public void Configure(InvestigationState state, TMPro.TMP_Text label, Entry[] memories)
         {
@@ -136,6 +137,11 @@ namespace UltimaChamada.Investigation
             label.text = memories != null && memories.Length > 0
                 ? Format(state, memories, showObjectiveLine)
                 : Format(state, clues, memory, recoveredObjective, readyObjective, showObjectiveLine);
+            if (fitPanelToText && label.transform.parent is RectTransform panel)
+            {
+                var requiredHeight = Mathf.Ceil(label.GetPreferredValues(label.text, label.rectTransform.rect.width, 0).y) + 28f;
+                panel.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, Mathf.Max(204f, requiredHeight));
+            }
         }
     }
 }

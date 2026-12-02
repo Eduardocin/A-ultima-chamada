@@ -186,6 +186,47 @@ namespace UltimaChamada.Tests
             }
             movement.SetMoveInput(Vector2.zero);yield return new WaitForFixedUpdate();
         }
+        [UnityTest] public IEnumerator GlobeCabinetChangesAfterAndGlobeRendersAboveTable()
+        {
+            var table=All<SpriteRenderer>().Single(r=>r.name=="LeftSideCabinet (1)");
+            var globe=All<SpriteRenderer>().Single(r=>r.name=="AntiqueGlobe");
+            const string before="Assets/Art/Environment/Cafeteria/Before/SideCabinet.png";
+            const string after="Assets/Art/Environment/Cafeteria/After/SideCabinet.png";
+            yield return null;
+            Assert.That(AssetDatabase.GetAssetPath(table.sprite),Is.EqualTo(before));
+            Assert.That(globe.sortingOrder,Is.GreaterThan(table.sortingOrder),"Globe must render over its support in Play Mode");
+            Recover();yield return null;
+            Assert.That(AssetDatabase.GetAssetPath(table.sprite),Is.EqualTo(after));
+            Assert.That(globe.sortingOrder,Is.GreaterThan(table.sortingOrder));
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(ScenePath,new LoadSceneParameters(LoadSceneMode.Single));
+            scene=SceneManager.GetSceneByPath(ScenePath);yield return null;
+            Assert.That(AssetDatabase.GetAssetPath(All<SpriteRenderer>().Single(r=>r.name=="LeftSideCabinet (1)").sprite),Is.EqualTo(before));
+        }
+        [UnityTest] public IEnumerator DecorativeExaminationKeepsOriginalColorAndClueCount()
+        {
+            var state=All<InvestigationState>().Single();
+            var dialogue=All<DialogueController>().Single();
+            var music=Music;
+            var initialClueCount=state.CountFound(music);
+            foreach(var name in new[]{"AntiqueGlobe","StorageChest"})
+            {
+                var target=All<InspectableObject>().Single(x=>x.name==name);
+                var renderer=target.GetComponent<SpriteRenderer>();
+                var initial=renderer.color;
+                Assert.That(target.CanInteract,Is.True,name);
+                target.Interact();
+                Assert.That(dialogue.IsOpen,Is.True,name);
+                Assert.That(renderer.color,Is.EqualTo(initial),name+" changed color on first examination");
+                dialogue.Close();
+                yield return null;
+                target.Interact();
+                Assert.That(dialogue.IsOpen,Is.True,name+" cannot be reexamined");
+                Assert.That(renderer.color,Is.EqualTo(initial),name+" changed color on second examination");
+                dialogue.Close();
+                yield return null;
+                Assert.That(state.CountFound(music),Is.EqualTo(initialClueCount),name+" added a clue");
+            }
+        }
         [UnityTest] public IEnumerator ExistingInvestigationLoopStillCompletes()
         {
             var layers=Layers();var interaction=All<PlayerInteraction>().Single();var dialogue=All<DialogueController>().Single();

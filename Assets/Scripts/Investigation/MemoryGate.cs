@@ -16,6 +16,9 @@ namespace UltimaChamada.Investigation
         [SerializeField] private Collider2D blocker;
         [SerializeField] private GameObject openVisuals;
         [SerializeField] private Sprite closedSprite;
+        [SerializeField] private MemoryData afterMemory;
+        [SerializeField] private Sprite closedAfterSprite;
+        [SerializeField] private Sprite openAfterSprite;
 
         public bool IsOpen { get; private set; }
         public string Prompt => "Examinar portão";
@@ -37,7 +40,7 @@ namespace UltimaChamada.Investigation
 
         private void OnRecovered(MemoryData recovered)
         {
-            if (recovered == memory) RefreshPresentation();
+            if (recovered == memory || recovered == afterMemory) RefreshPresentation();
         }
 
         public void Interact()
@@ -48,17 +51,18 @@ namespace UltimaChamada.Investigation
         public void RefreshPresentation()
         {
             IsOpen = state != null && state.IsRecovered(memory);
+            bool after = state != null && afterMemory != null && state.IsRecovered(afterMemory);
             if (blocker != null) blocker.enabled = !IsOpen;
-            if (openVisuals != null)
-            {
-                openVisuals.SetActive(IsOpen);
-                if (spriteRenderer != null) spriteRenderer.enabled = !IsOpen;
-            }
-            else if (spriteRenderer != null)
-            {
-                var sprite = IsOpen ? openSprite : closedSprite;
-                if (sprite != null) spriteRenderer.sprite = sprite;
-            }
+
+            bool useAfterOpenSprite = IsOpen && after && openAfterSprite != null;
+            if (openVisuals != null) openVisuals.SetActive(IsOpen && !useAfterOpenSprite);
+            if (spriteRenderer == null) return;
+
+            spriteRenderer.enabled = !IsOpen || useAfterOpenSprite || openVisuals == null;
+            var sprite = IsOpen
+                ? (useAfterOpenSprite ? openAfterSprite : openSprite)
+                : (after && closedAfterSprite != null ? closedAfterSprite : closedSprite);
+            if (sprite != null) spriteRenderer.sprite = sprite;
         }
     }
 }

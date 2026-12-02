@@ -8,6 +8,7 @@ namespace UltimaChamada.Interaction
     {
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private Color inspectedColor = Color.yellow;
+        [SerializeField] private bool tintOnInspect = true;
         [SerializeField] private ClueData clue;
         [SerializeField] private DialogueData examineDialogue;
         [SerializeField] private ClueManager clueManager;
@@ -38,7 +39,7 @@ namespace UltimaChamada.Interaction
                 inspected = true;
             }
             else inspected = !inspected;
-            spriteRenderer.color = inspected ? inspectedColor : initialColor;
+            if (tintOnInspect) spriteRenderer.color = inspected ? inspectedColor : initialColor;
         }
     }
 }
