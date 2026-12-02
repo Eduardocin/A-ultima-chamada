@@ -19,3 +19,9 @@ Fonte: [spec](../../specs/2026-12-02-scene-corrections.md).
 - Inspeção dos pares Before/After sobre fundo contrastante; limpeza localizada do contorno claro em 46 PNGs. Renda, porcelana e demais áreas claras da arte permaneceram.
 - Comparação com os originais do Git LFS: todos mantêm dimensões e RGB idênticos; somente alfa diminuiu nas regiões selecionadas. Os arquivos `.meta` e GUIDs não foram alterados.
 - Unity 6000.5.9f1: `CafeteriaAmbientSceneTests` passou em Play Mode (7/7), incluindo troca de sprites após concluir a apresentação, cena recarregada e percurso completo de investigação. Compilação sem erro.
+
+## Evidência — Torre (TOW-CASE, TOW-ALPHA)
+
+- `StarryScrollCase`: collider ajustado no Editor para cobrir caixote e livro aberto; teste Play Mode confirmou bloqueio com movimento físico e corredor frontal/lateral livres.
+- `ArmillarySphere` e região da ampulheta em `CartographyTable`: inspeção ampliada e limpeza de transparência nos pares Before/After. Comparação com os originais Git LFS confirmou RGB e dimensões inalterados; `.meta`/GUIDs preservados.
+- Unity 6000.5.9f1: `TowerVisualRevisionSceneTests` passou em Play Mode (8/8), incluindo alcance das pistas, troca de estado após conclusão do vídeo e verificação de referências. Compilação sem erro.
