@@ -153,6 +153,27 @@ public static class Ui04Setup
         Debug.Log("UI12 updated the Tower HUD lines.");
     }
 
+    // UI14-WIRE: Theo's Música and final videos arrived after the areas were configured. Only the video of each
+    // MemoryPresentation changes; ConfigureArea would recreate the fader and the flow (and break the Tower bell).
+    public static void UpdateMemoryVideos()
+    {
+        foreach (var (path, area) in new[] { (Cafeteria, CafeArea), (Tower, TowerArea) })
+        {
+            var scene = Open(path);
+            var presentation = One<MemoryPresentation>();
+            var settings = new SerializedObject(presentation);
+            var memory = (MemoryData)settings.FindProperty("memory").objectReferenceValue;
+            if (memory == null || memory.Id != area.MemoryId)
+                throw new InvalidOperationException($"UI14: {path} presents '{memory?.Id}', expected '{area.MemoryId}'.");
+            settings.FindProperty("video").objectReferenceValue = VideoClip(area.Video);
+            settings.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(presentation);
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene);
+            Debug.Log($"UI14 {area.Name} now presents its memory with {area.Video}.");
+        }
+    }
+
     // One HUD entry: the memory by id, plus its own objective phrases (UI05-OBJ); null keeps the defaults.
     private sealed class HudLine
     {

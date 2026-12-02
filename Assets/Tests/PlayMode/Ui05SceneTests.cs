@@ -92,6 +92,9 @@ namespace UltimaChamada.Tests
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             Assert.That(audio.CurrentMusic, Is.Null, "No gramophone under the recovery dialogue.");
             dialogue.Close();
+            var interlude = One<VideoInterlude>(); // UI14: the gramophone comes after the Música video
+            if (interlude.IsPlaying) interlude.Skip();
+            yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
             yield return null;
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_cafe_gramophone"));
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_cafe_recovered"));
