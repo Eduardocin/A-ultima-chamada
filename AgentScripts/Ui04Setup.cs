@@ -469,41 +469,63 @@ public static class Ui04Setup
         EditorSceneManager.SaveScene(scene, Title);
     }
 
-    // UI07 (S5-MA-01): the ending. A provisional background (dark with a gold glow, as if the city were lit far
-    // below) until Eduardo's panorama (S5-ED-04) goes underneath the canvas; texts provisional until Theo (S5-TH-04).
+    // UI07 (S5-MA-01): the ending; texts provisional until Theo (S5-TH-04). UI13, style B: the lit city of the
+    // title screen (Eduardo, PR #25) darkened behind the credits, darkest across the middle where they pass.
+    private const string UiArt = "Assets/Art/UI/";
+    private const string EndingTextMaterial = UiArt + "UI_EndingText.mat";
+    private static readonly Color CreditsLilac = new Color32(0xB9, 0xA8, 0xDA, 0xFF);
+    private static readonly (string role, string name)[] Credits =
+    {
+        ("Gameplay", "Fernanda"), ("Narrativa", "Theo"), ("Mundo", "Eduardo"), ("Sistemas", "Iasmin"),
+        ("UI, Áudio e Integração", "Marcos")
+    };
+
     public static void CreateEnding()
     {
         var scene = NewScene();
         var manager = CreateAudioManager(0f);
         var canvas = CreateCanvas("EndingCanvas", 10);
-        Stretch("Background", canvas.transform).AddComponent<Image>().color = Night;
-        const int bands = 8; // a cheap vertical gradient, brightest at the bottom
-        for (var i = 0; i < bands; i++)
-        {
-            var band = Rect("Glow" + i, canvas.transform, new Vector2(0f, 60f));
-            var rect = (RectTransform)band.transform;
-            rect.anchorMin = new Vector2(0f, 0f);
-            rect.anchorMax = new Vector2(1f, 0f);
-            rect.pivot = new Vector2(0.5f, 0f);
-            rect.anchoredPosition = new Vector2(0f, i * 60f);
-            var image = band.AddComponent<Image>();
-            image.color = new Color(Gold.r, Gold.g, Gold.b, 0.22f * (1f - i / (float)bands));
-            image.raycastTarget = false;
-        }
+        var city = Stretch("Background", canvas.transform).AddComponent<Image>();
+        city.sprite = UiSprite("Generated/TitlePauseBackground.png");
+        city.color = new Color(0.6f, 0.6f, 0.62f, 1f);
+        city.raycastTarget = false;
+        var fitter = city.gameObject.AddComponent<AspectRatioFitter>(); // covers any screen without stretching the art
+        fitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        fitter.aspectRatio = city.sprite.rect.width / city.sprite.rect.height;
+        var shade = Stretch("Shade", canvas.transform).AddComponent<Image>();
+        shade.sprite = ShadeSprite();
+        shade.raycastTarget = false;
         var font = Font();
+        var shadow = ShadowMaterial(font);
 
         var closingLabel = Label(canvas.transform, "Closing", "", font, 56f, new Vector2(0f, 40f), new Vector2(1500f, 200f),
             Color.white);
+        closingLabel.fontSharedMaterial = shadow;
         var closing = closingLabel.gameObject.AddComponent<CanvasGroup>();
         closing.alpha = 0f;
 
-        var creditsLabel = Label(canvas.transform, "Credits", "", font, 40f, new Vector2(0f, -950f), new Vector2(1200f, 700f),
+        var creditsLabel = Label(canvas.transform, "Credits", "", font, 40f, new Vector2(0f, -950f), new Vector2(1200f, 760f),
             Color.white);
         creditsLabel.alignment = TMPro.TextAlignmentOptions.Top;
+        creditsLabel.fontSharedMaterial = shadow;
+        // UI13-CREDITS: each person under their axis (lilac, small capitals); the gap under the title holds the diamonds.
         var gold = ColorUtility.ToHtmlStringRGB(Gold);
-        var creditsText = $"<size=84><color=#{gold}>Última Chamada</color></size>\n\n" +
-            "Fernanda — Gameplay\nTheo — Narrativa\nEduardo — Mundo\nIasmin — Sistemas\n" +
-            "Marcos — UI, Áudio e Integração\n\n" + $"<color=#{gold}>Obrigado por jogar</color>";
+        var lilac = ColorUtility.ToHtmlStringRGB(CreditsLilac);
+        var creditsText = $"<size=84><color=#{gold}>Última Chamada</color></size>\n<size=56> </size>\n" +
+            string.Join("\n<size=14> </size>\n", Credits.Select(c =>
+                $"<size=24><cspace=0.12em><color=#{lilac}>{c.role.ToUpperInvariant()}</color></cspace></size>\n{c.name}")) +
+            $"\n<size=36> </size>\n<color=#{gold}>Obrigado por jogar</color>";
+        var diamond = UiSprite("Generated/UC_IconDiamond.png");
+        for (var i = 0; i < 3; i++)
+        {
+            var icon = Rect("Diamond" + i, creditsLabel.transform, new Vector2(24f, 24f));
+            var rect = (RectTransform)icon.transform;
+            rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 1f);
+            rect.anchoredPosition = new Vector2((i - 1) * 48f, -128f);
+            var image = icon.AddComponent<Image>();
+            image.sprite = diamond;
+            image.raycastTarget = false;
+        }
 
         var back = MenuButton(canvas.transform, "Back", "Voltar ao início", font, new Vector2(0f, -420f), 460f);
         var fader = CreateFader(new Behaviour[0], manager);
@@ -518,9 +540,58 @@ public static class Ui04Setup
         var screen = canvas.AddComponent<EndingScreen>();
         screen.Configure(manager, Clip(TowerSound.RecoveredMusic), interlude, video, closing, closingLabel,
             (RectTransform)creditsLabel.transform, creditsLabel, creditsText, back, skip);
+        var rise = new SerializedObject(screen); // UI13: rise from below the screen to the top margin
+        rise.FindProperty("creditsStartY").floatValue = -940f;
+        rise.FindProperty("creditsEndY").floatValue = 90f;
+        rise.ApplyModifiedPropertiesWithoutUndo();
         EditorUtility.SetDirty(screen);
         EditorSceneManager.SaveScene(scene, Ending);
         Debug.Log($"UI07 created {Ending} (video: {(video != null ? video.name : "none")}).");
+    }
+
+    private static Sprite UiSprite(string path)
+    {
+        var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(UiArt + path);
+        if (sprite == null) throw new InvalidOperationException($"UI13: {UiArt + path} is not a sprite.");
+        return sprite;
+    }
+
+    // UI13-BG: generate_ui_sprites.py writes it; stretched over the screen, so bilinear and clamped.
+    private static Sprite ShadeSprite()
+    {
+        const string path = UiArt + "UI_EndingShade.png";
+        var importer = AssetImporter.GetAtPath(path) as TextureImporter;
+        if (importer == null) throw new InvalidOperationException($"UI13: missing {path}; run generate_ui_sprites.py.");
+        importer.textureType = TextureImporterType.Sprite;
+        importer.spriteImportMode = SpriteImportMode.Single;
+        importer.filterMode = FilterMode.Bilinear;
+        importer.wrapMode = TextureWrapMode.Clamp;
+        importer.textureCompression = TextureImporterCompression.Uncompressed;
+        importer.mipmapEnabled = false;
+        importer.alphaIsTransparency = true;
+        importer.SaveAndReimport();
+        return UiSprite("UI_EndingShade.png");
+    }
+
+    // UI13-CREDITS: the font's own material with a soft dark underlay, so the text reads over any part of the city.
+    private static Material ShadowMaterial(TMPro.TMP_FontAsset font)
+    {
+        var material = AssetDatabase.LoadAssetAtPath<Material>(EndingTextMaterial);
+        if (material == null)
+        {
+            material = new Material(font.material) { name = "UI_EndingText" };
+            AssetDatabase.CreateAsset(material, EndingTextMaterial);
+        }
+        material.CopyPropertiesFromMaterial(font.material);
+        material.EnableKeyword("UNDERLAY_ON");
+        material.SetColor("_UnderlayColor", new Color(0.04f, 0.02f, 0.08f, 0.9f));
+        material.SetFloat("_UnderlayOffsetX", 0.5f);
+        material.SetFloat("_UnderlayOffsetY", -0.5f);
+        material.SetFloat("_UnderlayDilate", 0.3f);
+        material.SetFloat("_UnderlaySoftness", 0.4f);
+        EditorUtility.SetDirty(material);
+        AssetDatabase.SaveAssets();
+        return material;
     }
 
     // UI04-EXIT: stands in for the Cafeteria until it exists.
