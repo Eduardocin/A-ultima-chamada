@@ -42,7 +42,7 @@ namespace UltimaChamada.UI
         {
             if (subscribedState != null)
             {
-                subscribedState.MemoryRecovered -= OnMemoryRecovered;
+                subscribedState.PresentationChanged -= OnMemoryRecovered;
                 subscribedState.Changed -= OnStateChanged;
             }
             subscribedState = null;
@@ -52,13 +52,13 @@ namespace UltimaChamada.UI
         {
             if (subscribedState != null)
             {
-                subscribedState.MemoryRecovered -= OnMemoryRecovered;
+                subscribedState.PresentationChanged -= OnMemoryRecovered;
                 subscribedState.Changed -= OnStateChanged;
             }
             subscribedState = state;
             if (subscribedState != null)
             {
-                subscribedState.MemoryRecovered += OnMemoryRecovered;
+                subscribedState.PresentationChanged += OnMemoryRecovered;
                 subscribedState.Changed += OnStateChanged;
             }
 
@@ -67,7 +67,7 @@ namespace UltimaChamada.UI
             ApplyColors(AfterWeight);
         }
 
-        private bool IsRecovered() => state != null && memory != null && state.IsRecovered(memory);
+        private bool IsRecovered() => state != null && memory != null && state.IsPresented(memory);
 
         private void OnMemoryRecovered(MemoryData recovered)
         {

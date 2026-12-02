@@ -61,6 +61,22 @@ namespace UltimaChamada.Tests
         }
 
         private static MemoryGate NorthGate() => GameObject.Find("ClosedGate").GetComponent<MemoryGate>();
+
+        private static (SpriteRenderer renderer, Sprite before, Sprite after) FirstVisualPair()
+        {
+            var bindings = new SerializedObject(One<UltimaChamada.World.PlazaNarrativePresentation>())
+                .FindProperty("sprites");
+            for (var i = 0; i < bindings.arraySize; i++)
+            {
+                var item = bindings.GetArrayElementAtIndex(i);
+                var renderer = item.FindPropertyRelative("renderer").objectReferenceValue as SpriteRenderer;
+                var before = item.FindPropertyRelative("before").objectReferenceValue as Sprite;
+                var after = item.FindPropertyRelative("after").objectReferenceValue as Sprite;
+                if (renderer != null && before != null && after != null) return (renderer, before, after);
+            }
+            Assert.Fail("The plaza needs a valid Before/After visual pair.");
+            return default;
+        }
         private static SceneExit NorthExit() => GameObject.Find("GateExit").GetComponent<SceneExit>();
 
         private static IEnumerator WaitForScene(string name, float seconds)
@@ -106,16 +122,27 @@ namespace UltimaChamada.Tests
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             var bell = One<InvestigationSfx>();
             var before = bell.PlayCount;
+            var visual = FirstVisualPair();
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before));
             Assert.That(dialogue.TryOpen(lines), Is.True);
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
+            Assert.That(state.IsRecovered(memory), Is.True);
+            Assert.That(state.IsPresented(memory), Is.False);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before), "The dialogue keeps the plaza in Before.");
+            Assert.That(NorthGate().IsOpen, Is.False);
             Assert.That(audio.CurrentMusic, Is.Null, "No music under the recovery dialogue.");
             Assert.That(bell.PlayCount, Is.EqualTo(before), "No bell under the recovery dialogue.");
             dialogue.Close();
             Assert.That(interlude.IsPlaying, Is.True);
             Assert.That(interlude.CurrentClip.name, Is.EqualTo("VID_memory_friendship"));
             Assert.That(Time.timeScale, Is.Zero);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before), "The running video keeps the plaza in Before.");
+            Assert.That(NorthGate().IsOpen, Is.False);
             interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
+            Assert.That(state.IsPresented(memory), Is.True);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.after), "After starts when the video finishes.");
+            Assert.That(NorthGate().IsOpen, Is.True);
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_plaza_recovered"));
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_plaza_recovered"));
             Assert.That(One<InvestigationSfx>().LastPlayed.name, Is.EqualTo("SFX_bell_toll"));

@@ -49,6 +49,22 @@ namespace UltimaChamada.Tests
 
         private static MemoryData Load(string path) => AssetDatabase.LoadAssetAtPath<MemoryData>(path);
 
+        private static (SpriteRenderer renderer, Sprite before, Sprite after) FirstVisualPair()
+        {
+            var bindings = new SerializedObject(One<UltimaChamada.World.PlazaNarrativePresentation>())
+                .FindProperty("sprites");
+            for (var i = 0; i < bindings.arraySize; i++)
+            {
+                var item = bindings.GetArrayElementAtIndex(i);
+                var renderer = item.FindPropertyRelative("renderer").objectReferenceValue as SpriteRenderer;
+                var before = item.FindPropertyRelative("before").objectReferenceValue as Sprite;
+                var after = item.FindPropertyRelative("after").objectReferenceValue as Sprite;
+                if (renderer != null && before != null && after != null) return (renderer, before, after);
+            }
+            Assert.Fail("The scene needs a valid Before/After visual pair.");
+            return default;
+        }
+
         [UnityTest]
         public IEnumerator TheCafeteriaPlaysTheMusicVideoBeforeTheGramophone()
         {
@@ -77,14 +93,22 @@ namespace UltimaChamada.Tests
         {
             var audio = One<AudioManager>();
             var interlude = One<VideoInterlude>();
-            Recover(One<InvestigationState>(), Load(memoryPath));
+            var visuals = FirstVisualPair();
+            var state = One<InvestigationState>();
+            var memory = Load(memoryPath);
+            Assert.That(visuals.renderer.sprite, Is.SameAs(visuals.before));
+            Recover(state, memory);
             yield return null;
             Assert.That(interlude.IsPlaying, Is.True, "The memory video plays on recovery.");
             Assert.That(interlude.CurrentClip.name, Is.EqualTo(video));
+            Assert.That(state.IsPresented(memory), Is.False);
+            Assert.That(visuals.renderer.sprite, Is.SameAs(visuals.before));
             Assert.That(audio.CurrentMusic == null || audio.CurrentMusic.name != music, Is.True, "The music waits for the video.");
             interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
             yield return null;
+            Assert.That(state.IsPresented(memory), Is.True);
+            Assert.That(visuals.renderer.sprite, Is.SameAs(visuals.after));
             Assert.That(audio.CurrentMusic.name, Is.EqualTo(music));
         }
     }

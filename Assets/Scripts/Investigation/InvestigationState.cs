@@ -12,11 +12,14 @@ namespace UltimaChamada.Investigation
         private readonly HashSet<string> clues = new HashSet<string>();
         private readonly HashSet<string> discoveredMemories = new HashSet<string>();
         private readonly HashSet<string> memories = new HashSet<string>();
+        private readonly HashSet<string> presentedByVideo = new HashSet<string>();
+        private readonly HashSet<string> presentationPending = new HashSet<string>();
 
         public int ClueCount => clues.Count;
         public event Action Changed;
         public event Action<ClueData> ClueDiscovered;
         public event Action<MemoryData> MemoryRecovered;
+        public event Action<MemoryData> PresentationChanged;
         public event Action<MemoryData> MemoryDiscovered;
 
         private void Awake()
@@ -34,6 +37,7 @@ namespace UltimaChamada.Investigation
             clues.Clear();
             discoveredMemories.Clear();
             memories.Clear();
+            presentationPending.Clear();
             foreach (var id in snapshot.Clues) clues.Add(id);
             foreach (var id in snapshot.DiscoveredMemories) discoveredMemories.Add(id);
             foreach (var id in snapshot.RecoveredMemories) memories.Add(id);
@@ -75,11 +79,38 @@ namespace UltimaChamada.Investigation
 
         public bool IsRecovered(MemoryData memory) => memory != null && memory.IsValid && memories.Contains(memory.Id);
 
+        // A video presentation defers only the visual reward, not the recovered memory or its dialogue.
+        public bool IsPresented(MemoryData memory)
+            => IsRecovered(memory) && !presentationPending.Contains(memory.Id);
+
+        public void RegisterPresentation(MemoryData memory)
+        {
+            if (memory != null && memory.IsValid) presentedByVideo.Add(memory.Id);
+        }
+
+        public void CompletePresentation(MemoryData memory)
+        {
+            if (memory != null && presentationPending.Remove(memory.Id))
+            {
+                PresentationChanged?.Invoke(memory);
+                Changed?.Invoke();
+            }
+        }
+
+        public void UnregisterPresentation(MemoryData memory)
+        {
+            if (memory == null) return;
+            presentedByVideo.Remove(memory.Id);
+            CompletePresentation(memory);
+        }
+
         public bool TryReconstruct(MemoryData memory, string npcId)
         {
             if (!CanReconstruct(memory) || memory.AssociatedNpcId != npcId) return false;
             memories.Add(memory.Id);
+            if (presentedByVideo.Contains(memory.Id)) presentationPending.Add(memory.Id);
             MemoryRecovered?.Invoke(memory);
+            if (!presentedByVideo.Contains(memory.Id)) PresentationChanged?.Invoke(memory);
             Changed?.Invoke();
             return true;
         }
