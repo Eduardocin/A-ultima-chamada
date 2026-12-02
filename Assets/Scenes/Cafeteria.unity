@@ -8903,7 +8903,7 @@ MonoBehaviour:
   memory: {fileID: 11400000, guid: 41e3c20e68204fe49955290f9d3561d9, type: 2}
   dialogueController: {fileID: 1502198204}
   interlude: {fileID: 1717959975}
-  video: {fileID: 0}
+  video: {fileID: 32900000, guid: 2b69712d483b24cfdb81e12f65a68919, type: 3}
 --- !u!4 &688998737
 Transform:
   m_ObjectHideFlags: 0

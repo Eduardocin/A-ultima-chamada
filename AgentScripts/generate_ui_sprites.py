@@ -80,3 +80,10 @@ if __name__ == "__main__":
     fill(handle, 1, 1, 4, 8, WHITE)
     fill(handle, 2, 3, 2, 4, GOLD)
     write_png("UI_SliderHandle.png", handle)
+    # UI13: the Ending's shade over the city, darkest across the middle where the credits pass. Stretched with
+    # bilinear filtering, so 4 x 128 is enough.
+    shade = canvas(4, 128)
+    for y in range(128):
+        t = abs(y - 63.5) / 63.5
+        fill(shade, 0, y, 4, 1, (0x0C, 0x08, 0x1C, round(90 + 120 * (1 - t))))
+    write_png("UI_EndingShade.png", shade)

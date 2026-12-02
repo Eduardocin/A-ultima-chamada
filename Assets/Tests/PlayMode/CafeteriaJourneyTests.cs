@@ -135,6 +135,9 @@ namespace UltimaChamada.Tests
             state.DiscoverMemory(music);
             foreach (var clue in music.RequiredClues) state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(music, music.AssociatedNpcId), Is.True);
+            var interlude = One<VideoInterlude>(); // UI14: the gramophone comes after the Música video
+            if (interlude.IsPlaying) interlude.Skip();
+            yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
             yield return null;
             Assert.That(One<AudioManager>().CurrentMusic.name, Is.EqualTo("MUS_cafe_gramophone"));
             var label = (TMPro.TMP_Text)Reference(One<InvestigationHudView>(), "label");
