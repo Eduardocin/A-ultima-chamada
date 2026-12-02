@@ -13,3 +13,9 @@ Fonte: [spec](../../specs/2026-12-02-scene-corrections.md).
 - Editor 6000.5.9f1: `Ui04SceneTests.V2NorthBoundaryAndObjectiveFollowTheRecoveredMemories` passou em Play Mode (1/1) após percorrer ambos os lados com o Rigidbody2D e recarregar a Praça com snapshots de Amizade e Música. O vão central abre com Amizade; o banner mostra Cafeteria e depois Torre.
 - `Ui04SceneTests` anterior: 5/6 passaram; a falha era um snapshot de teste sem a memória descoberta. O teste foi corrigido para reproduzir o estado de viagem real, sem mudar o comportamento de produção. Reexecução dirigida passou.
 - Console após o teste dirigido: sem erro de compilação; validação final dos contadores ao finalizar a entrega.
+
+## Evidência — Cafeteria (CAF-ALPHA)
+
+- Inspeção dos pares Before/After sobre fundo contrastante; limpeza localizada do contorno claro em 46 PNGs. Renda, porcelana e demais áreas claras da arte permaneceram.
+- Comparação com os originais do Git LFS: todos mantêm dimensões e RGB idênticos; somente alfa diminuiu nas regiões selecionadas. Os arquivos `.meta` e GUIDs não foram alterados.
+- Unity 6000.5.9f1: `CafeteriaAmbientSceneTests` passou em Play Mode (7/7), incluindo troca de sprites após concluir a apresentação, cena recarregada e percurso completo de investigação. Compilação sem erro.
