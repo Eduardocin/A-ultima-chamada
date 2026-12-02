@@ -10528,7 +10528,7 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 8601ce3cfc033c746950370f43d7e4fe, type: 2}
     exploreObjective: "Objetivo: suba at\xE9 o alto da Torre."
     readyObjective: "Objetivo: mostre as pistas \xE0 Helena."
-    recoveredObjective: 'Objetivo: saia da Torre.'
+    recoveredObjective: 'Objetivo: examine o sino.'
   fitPanelToText: 1
 --- !u!114 &932612269
 MonoBehaviour:
@@ -13049,7 +13049,7 @@ MonoBehaviour:
   areaSubtitle: "Torre de Aurora \xB7 WASD mover \xB7 Esc pausa"
   undiscoveredObjective: Explore a torre e procure fragmentos.
   readyObjective: "Mostre as pistas \xE0 Helena."
-  recoveredObjective: "A mem\xF3ria final foi restaurada."
+  recoveredObjective: Examine o sino.
   fadeSeconds: 0.15
   pulseSeconds: 0.42
   pulsePeakScale: 1.25

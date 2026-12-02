@@ -186,14 +186,22 @@ namespace UltimaChamada.Tests
             foreach(var target in targets)
             {
                 var collider=target.GetComponent<Collider2D>();
-                yield return WalkTo(p=>Vector2.Distance(p,collider.ClosestPoint(p))<.75f);
-                interaction.SetFacingInput(target.transform.position-interaction.transform.position);interaction.RefreshTarget();
+                // UI12-REACH: the game's own reach, a point facingDistance ahead with a range radius (PlayerInteraction),
+                // facing the target; the old fixed .75 failed the desk clue PR #25 moved against the back wall.
+                var fields=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+                var ahead=(float)typeof(PlayerInteraction).GetField("facingDistance",fields).GetValue(interaction);
+                var range=(float)typeof(PlayerInteraction).GetField("range",fields).GetValue(interaction)*.9f;
+                yield return WalkTo(p=>{var facing=((Vector2)collider.bounds.center-p).normalized;var point=p+facing*ahead;
+                    return Vector2.Distance(point,collider.ClosestPoint(point))<range;});
+                interaction.SetFacingInput(collider.bounds.center-interaction.transform.position);interaction.RefreshTarget();
                 Assert.That(interaction.CurrentTarget,Is.SameAs(target),"Actual interaction cannot reach "+target.name);
                 Assert.That(interaction.TryInteract(),Is.True);dialogue.Close();yield return null;
             }
             Assert.That(state.CountFound(memory),Is.EqualTo(3));
             Assert.That(state.IsRecovered(memory),Is.True);
-            Assert.That(All<MemoryGate>().Single().IsOpen,Is.True);
+            // UI12-REACH: S06-RETURN-REV took the door's MemoryGate away and S06-ENDING-ALTAR moved the ending to the bell.
+            Assert.That(All<MemoryGate>(),Is.Empty,"The way back to the plaza is never locked.");
+            Assert.That(All<SceneEndingInteractable>().Single().CanInteract,Is.True,"The bell is there to end the game.");
         }
     }
 }

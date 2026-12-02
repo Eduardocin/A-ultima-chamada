@@ -20,7 +20,7 @@ Recompilação do Editor: concluída sem erros. Em Play Mode, a cena avançou at
 | --- | --- | --- | --- |
 | Nenhuma | Before fechado | Before fechado | Ambos ativos |
 | Amizade | After aberto | After fechado | Só o inferior ativo |
-| Amizade e memória da Torre | After aberto | After aberto | Ambos desativados |
+| Amizade e Música | After aberto | After aberto | Ambos desativados |
 
 Os visuais abertos antigos permaneceram inativos no After. O Console não registrou erros novos desde o cursor 390. Houve um aviso do pacote Unity AI sobre acesso à API da conta, sem relação com os portões. A composição visual foi inspecionada na Game View com a praça inteira em After. Capturas: [norte aberto](../evidence/plaza-gate-after/plaza-gate-after-north.png), [inferior fechado](../evidence/plaza-gate-after/plaza-gate-after-south.png) e [inferior aberto](../evidence/plaza-gate-after/plaza-gate-after-south-open.png). O percurso físico completo de passagem não foi inspecionado nesta verificação.
 

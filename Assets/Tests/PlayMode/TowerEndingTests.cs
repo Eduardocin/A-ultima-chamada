@@ -16,8 +16,9 @@ using UnityEngine.TestTools;
 
 namespace UltimaChamada.Tests
 {
-    // S5-MA-02 and S5-MA-03 on the real Tower (PR #22, wired by Ui04Setup.ConfigureTower): it starts with the wind,
-    // the final memory brings the theme, and leaving through the opened entrance reaches the Ending.
+    // S5-MA-02 and S5-MA-03 on the real Tower (PR #22, wired by Ui04Setup.ConfigureTower): it starts with the wind and
+    // the final memory brings the theme. UI12-END: since PR #25 (S06-ENDING-ALTAR) the bell ends the game and the
+    // opened entrance leads back to the plaza.
     public class TowerEndingTests
     {
         [UnityTearDown]
@@ -98,32 +99,51 @@ namespace UltimaChamada.Tests
             Assert.That(label.text, Does.Contain("— recuperada\n").Or.EndsWith("— recuperada"), label.text);
         }
 
+        private static IEnumerator WaitForScene(string name)
+        {
+            for (var t = 0f; t < 10f && SceneManager.GetActiveScene().name != name; t += Time.unscaledDeltaTime) yield return null;
+            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo(name));
+            yield return null;
+        }
+
         [UnityTest]
-        public IEnumerator LeavingTheTowerAfterTheMemoryReachesTheEnding()
+        public IEnumerator AfterTheMemoryTheBellEndsTheGameWithTheTheme()
+        {
+            yield return LoadTower();
+            var bell = One<SceneEndingInteractable>();
+            var dialogue = One<DialogueController>();
+            Assert.That(bell.Prompt, Is.EqualTo("Examinar sino"));
+            yield return RecoverTheFinalMemory();
+            Assert.That(One<AudioManager>().CurrentMusic.name, Is.EqualTo("MUS_final"));
+            var banner = (TMPro.TMP_Text)new SerializedObject(One<ObjectiveBannerView>()).FindProperty("objectiveLabel").objectReferenceValue;
+            Assert.That(banner.text, Is.EqualTo("Examine o sino."), "UI12-END: the objective points at the bell.");
+            Assert.That(bell.CanInteract, Is.True);
+            bell.Interact(); // the After inspection first
+            Assert.That(dialogue.IsOpen, Is.True);
+            dialogue.Close();
+            yield return null;
+            Assert.That(bell.Prompt, Is.EqualTo("Concluir a história"));
+            bell.Interact();
+            Assert.That(One<SceneFader>().IsLeaving, Is.True);
+            yield return WaitForScene("Ending");
+            Assert.That(One<AudioManager>().CurrentMusic.name, Is.EqualTo("MUS_final"), "The theme carries on into the Ending.");
+        }
+
+        [UnityTest]
+        public IEnumerator LeavingThroughTheOpenedEntranceReturnsToThePlaza()
         {
             yield return LoadTower();
             var exit = One<SceneExit>();
-            Assert.That(exit.Destination, Is.EqualTo("Ending"));
+            Assert.That(exit.Destination, Is.Not.EqualTo("Ending"), "UI12-END: the door no longer ends the game.");
             var body = One<PlayerMovement>().GetComponent<Rigidbody2D>();
-
-            body.position = exit.transform.position; // before the memory the entrance stays shut
-            for (var i = 0; i < 10; i++) yield return new WaitForFixedUpdate();
-            Assert.That(One<SceneFader>().IsLeaving, Is.False, "No ending before the final memory.");
-
-            body.position = new Vector2(0f, -6.15f);
-            for (var i = 0; i < 10; i++) yield return new WaitForFixedUpdate(); // let physics register leaving the trigger
             yield return RecoverTheFinalMemory();
-            Assert.That(One<MemoryGate>().IsOpen, Is.True);
             var audio = One<AudioManager>();
             var before = audio.SfxPlayCount;
             body.position = exit.transform.position;
             for (var t = 0f; t < 3f && !One<SceneFader>().IsLeaving; t += Time.unscaledDeltaTime) yield return null;
             Assert.That(audio.LastSfx.name, Is.EqualTo("SFX_door"));
             Assert.That(audio.SfxPlayCount, Is.GreaterThan(before));
-            for (var t = 0f; t < 10f && SceneManager.GetActiveScene().name != "Ending"; t += Time.unscaledDeltaTime) yield return null;
-            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("Ending"));
-            yield return null;
-            Assert.That(One<AudioManager>().CurrentMusic.name, Is.EqualTo("MUS_final"), "The theme carries on into the Ending.");
+            yield return WaitForScene("PlazaTerrainV2Prototype");
         }
     }
 }

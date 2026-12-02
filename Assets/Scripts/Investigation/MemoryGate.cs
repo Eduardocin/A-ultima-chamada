@@ -55,7 +55,14 @@ namespace UltimaChamada.Investigation
             if (blocker != null) blocker.enabled = !IsOpen;
 
             bool useAfterOpenSprite = IsOpen && after && openAfterSprite != null;
-            if (openVisuals != null) openVisuals.SetActive(IsOpen && !useAfterOpenSprite);
+            if (openVisuals != null)
+            {
+                // UI12-GATE: the After open sprite draws its own columns, so only the old art hides; the columns'
+                // colliders inside openVisuals keep blocking.
+                openVisuals.SetActive(IsOpen);
+                foreach (var post in openVisuals.GetComponentsInChildren<SpriteRenderer>(true))
+                    post.enabled = !useAfterOpenSprite;
+            }
             if (spriteRenderer == null) return;
 
             spriteRenderer.enabled = !IsOpen || useAfterOpenSprite || openVisuals == null;
