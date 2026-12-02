@@ -135,6 +135,24 @@ public static class Ui04Setup
 
     public static void ConfigureTower(string scenePath, string savePath) => ConfigureArea(TowerArea, scenePath, savePath);
 
+    // UI12-END: only the Tower's objective texts (the HUD's memory lines and Eduardo's objective banner), leaving the
+    // rest of the scene (rebuilt by PR #25) untouched. ConfigureTower recreates the fader, the video and the memory flow.
+    public const string TowerBannerRecovered = "Examine o sino.";
+
+    public static void UpdateTowerHud()
+    {
+        var scene = Open(Tower);
+        var memories = TowerArea.Hud.Select(line => MemoryById(line.Id)).ToArray();
+        ConfigureHud(One<InvestigationState>(), TowerArea.Hud, memories);
+        var banner = new SerializedObject(One<ObjectiveBannerView>());
+        banner.FindProperty("recoveredObjective").stringValue = TowerBannerRecovered;
+        banner.ApplyModifiedPropertiesWithoutUndo();
+        EditorUtility.SetDirty(banner.targetObject);
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        Debug.Log("UI12 updated the Tower HUD lines.");
+    }
+
     // One HUD entry: the memory by id, plus its own objective phrases (UI05-OBJ); null keeps the defaults.
     private sealed class HudLine
     {
@@ -144,7 +162,6 @@ public static class Ui04Setup
     private sealed class Area
     {
         public string Name, Owner, MemoryId, Video;
-        public string ExitTarget; // UI07: a scene reached past the area's gate once its memory returns (the Tower's Ending)
         public AreaSound Sound;
         public HudLine[] Hud;
     }
@@ -156,11 +173,12 @@ public static class Ui04Setup
         Recovered = "Objetivo: siga o caminho até a Torre."
     };
     // UI06 decision 6: the ready phrase waits for Theo's revelation (S5-TH-02); the game ends after the recovery.
-    // UI06 decision 6, now that the owner is known (Helena, PR #22); after the memory the Tower door leads to the Ending.
+    // UI06 decision 6, now that the owner is known (Helena, PR #22). UI12-END: since PR #25 the bell ends the game
+    // (S06-ENDING-ALTAR) and the door leads back to the plaza.
     private static readonly HudLine FinalLine = new HudLine
     {
         Id = FinalId, Explore = "Objetivo: suba até o alto da Torre.", Ready = "Objetivo: mostre as pistas à Helena.",
-        Recovered = "Objetivo: saia da Torre."
+        Recovered = "Objetivo: examine o sino."
     };
 
     private static readonly Area CafeArea = new Area
@@ -171,7 +189,6 @@ public static class Ui04Setup
     private static readonly Area TowerArea = new Area
     {
         Name = "Torre", Owner = "S5-ED-01", MemoryId = FinalId, Video = "VID_memory_final", Sound = TowerSound,
-        ExitTarget = EndingName,
         Hud = new[] { FriendshipLine, MusicLine, FinalLine }
     };
 
@@ -193,11 +210,6 @@ public static class Ui04Setup
         // UI05 decision 7 / UI06: the memory video is optional; without one the reward comes when the dialogue closes.
         var video = AssetDatabase.LoadAssetAtPath<VideoClip>(Video + area.Video + ".webm");
         ConfigureFlow(plaza, video);
-        if (!string.IsNullOrEmpty(area.ExitTarget))
-        {
-            if (plaza.Gate == null) throw new InvalidOperationException($"UI07: the {area.Name} has no MemoryGate to lead past.");
-            EnsureExitPastGate("EndingExit", plaza.Gate, plaza.Fader, plaza.State, area.ExitTarget, "", "");
-        }
         WireDoorSounds(plaza.Manager);
         ConfigureHud(plaza.State, area.Hud, memories);
         EditorSceneManager.MarkSceneDirty(scene);
@@ -253,8 +265,16 @@ public static class Ui04Setup
     }
 
     // Every SceneExit keeps its target, gate and arrival; only the fader (recreated above) and a missing state change.
+    // UI12-END: the Tower bell (SceneEndingInteractable, PR #25) also fades through that fader.
     private static void RebindExits(SceneFader fader, InvestigationState state)
     {
+        foreach (var ending in Object.FindObjectsByType<SceneEndingInteractable>(FindObjectsInactive.Include))
+        {
+            var settings = new SerializedObject(ending);
+            settings.FindProperty("fader").objectReferenceValue = fader;
+            settings.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(ending);
+        }
         foreach (var exit in Object.FindObjectsByType<SceneExit>(FindObjectsInactive.Include))
         {
             var settings = new SerializedObject(exit);
