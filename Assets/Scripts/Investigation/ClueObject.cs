@@ -16,9 +16,18 @@ namespace UltimaChamada.Investigation
         [SerializeField] private bool collectOnExamine;
         private bool examined;
 
+        private void Start()
+        {
+            if (clueManager == null || !clueManager.HasClue(clue)) return;
+            examined = true;
+            if (spriteRenderer == null) return;
+            if (collectOnExamine) spriteRenderer.enabled = false;
+            else if (examinedSprite != null) spriteRenderer.sprite = examinedSprite;
+        }
+
         public string Prompt => examined ? "Examinar novamente" : "Examinar";
         public bool CanInteract => isActiveAndEnabled && !(collectOnExamine && examined)
-            && clue != null && clue.IsValid && clueManager != null && clueManager.CanRegister
+            && clue != null && clue.IsValid && clueManager != null && clueManager.CanRegister && (!collectOnExamine || !clueManager.HasClue(clue))
             && examineDialogue != null && examineDialogue.IsValid
             && dialogueController != null && dialogueController.isActiveAndEnabled && !dialogueController.IsOpen
             && spriteRenderer != null;
