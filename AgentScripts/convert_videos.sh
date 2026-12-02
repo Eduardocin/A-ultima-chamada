@@ -2,14 +2,16 @@
 # UI10-CLIPS: Theo's two silent MP4s plus the approved soundtracks, as WebM (VP8 + Vorbis, 1280x720; see BUG-022),
 # written over Assets/Video/*.webm. The .meta files (GUIDs) stay, so no scene changes.
 # Needs uv and ffmpeg with libvpx. The Vorbis track comes from libsndfile: Homebrew's ffmpeg has no libvorbis.
-# Usage: zsh AgentScripts/convert_videos.sh intro.mp4 friendship.mp4
+# UI14 adds the Música and final videos. Each argument is track=file, so one video can be redone alone.
+# Usage: zsh AgentScripts/convert_videos.sh intro=intro.mp4 amizade=friendship.mp4 musica=music.mp4 final=final.mp4
 set -euo pipefail
-intro=${1:A} friendship=${2:A}
+typeset -A files
+for arg in "$@"; do files[${arg%%=*}]=${arg#*=}; files[${arg%%=*}]=${files[${arg%%=*}]:A}; done
 cd "${0:A:h}/.."
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 python() { uv run -q --no-project --with numpy --with scipy --with soundfile python "$@" }
-python AgentScripts/generate_video_soundtracks.py . "$work"
+python AgentScripts/generate_video_soundtracks.py . "$work" ${(k)files}
 
 convert() {
     local video=$1 track=$2 name=$3 rate=$4
@@ -31,5 +33,7 @@ PY
     echo "Assets/Video/$name.webm"
 }
 
-convert "$intro" intro VID_intro 3000k
-convert "$friendship" amizade VID_memory_friendship 4000k
+typeset -A names rates
+names=(intro VID_intro amizade VID_memory_friendship musica VID_memory_music final VID_memory_final)
+rates=(intro 3000k amizade 4000k musica 4000k final 4000k)
+for track in ${(k)files}; do convert "${files[$track]}" $track ${names[$track]} ${rates[$track]}; done
