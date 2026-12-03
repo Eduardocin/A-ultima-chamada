@@ -240,9 +240,11 @@ namespace UltimaChamada.Tests
             RecoverInDialogue();
             Assert.That(presented, Is.Zero);
             Assert.That(presentation.IsPending, Is.True);
+            Assert.That(state.IsPresented(memory), Is.False);
             dialogue.Close();
             Assert.That(presented, Is.EqualTo(1));
             Assert.That(presentation.IsPresented(memory), Is.True);
+            Assert.That(state.IsPresented(memory), Is.True);
         }
 
         [UnityTest]
@@ -255,10 +257,12 @@ namespace UltimaChamada.Tests
             RecoverInDialogue();
             dialogue.Close();
             Assert.That(interlude.IsPlaying, Is.True);
+            Assert.That(state.IsPresented(memory), Is.False);
             Assert.That(presented, Is.Zero);
             interlude.Skip();
             yield return Ui04Rig.Until(() => presented > 0, 2f);
             Assert.That(presented, Is.EqualTo(1));
+            Assert.That(state.IsPresented(memory), Is.True);
         }
 
         [Test]
@@ -271,6 +275,7 @@ namespace UltimaChamada.Tests
             var presentation = Create(interlude, Ui04Rig.Clip());
             Assert.That(presentation.IsPresented(memory), Is.True);
             Assert.That(interlude.PlayCount, Is.Zero);
+            Assert.That(state.IsPresented(memory), Is.True);
         }
 
         [UnityTest]

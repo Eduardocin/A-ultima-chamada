@@ -42,6 +42,8 @@ namespace UltimaChamada.Tests
             var state=All<InvestigationState>().Single();state.DiscoverMemory(Music);
             foreach(var clue in Music.RequiredClues)state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(Music,"marta"),Is.True);
+            Assert.That(state.IsPresented(Music),Is.False,"After must wait for the recovery video");
+            state.CompletePresentation(Music);
         }
         [UnityTearDown] public IEnumerator Unload()
         {

@@ -37,6 +37,23 @@ namespace UltimaChamada.Tests
             SceneManager.SetActiveScene(SceneManager.CreateScene("Tower test cleanup"));
             yield return SceneManager.UnloadSceneAsync(scene);
         }
+        [UnityTest] public IEnumerator StarryScrollCase_BlocksTheOpenBookAndKeepsTheFrontWalkable()
+        {
+            var box = All<BoxCollider2D>().Single(c => c.name == "StarryScrollCase");
+            Physics2D.SyncTransforms();
+            Assert.That(box.OverlapPoint(new Vector2(-10.1f, -2.9f)), Is.True, "The crate base remains solid.");
+            Assert.That(box.OverlapPoint(new Vector2(-8.5f, -2.9f)), Is.True, "The open book is also solid.");
+            Assert.That(box.OverlapPoint(new Vector2(-8.5f, -3.6f)), Is.False, "The approach in front stays open.");
+            Assert.That(box.OverlapPoint(new Vector2(-7.9f, -2.9f)), Is.False, "The right corridor stays open.");
+            var movement = All<PlayerMovement>().Single();
+            movement.GetComponent<FoundationInputRouter>().enabled = false;
+            var body = movement.GetComponent<Rigidbody2D>();
+            body.position = new Vector2(-8.5f, -3.8f);
+            movement.SetMoveInput(Vector2.up);
+            for (var frame = 0; frame < 30; frame++) yield return new WaitForFixedUpdate();
+            movement.SetMoveInput(Vector2.zero);
+            Assert.That(body.position.y, Is.LessThan(-3.2f), "Elias cannot walk through the book.");
+        }
         [Test] public void Ground_Has768CellsAndEveryTileHasBeforeAfterPair()
         {
             var map = All<Tilemap>().Single();
@@ -111,6 +128,8 @@ namespace UltimaChamada.Tests
             var memory=AssetDatabase.LoadAssetAtPath<MemoryData>("Assets/ScriptableObjects/Investigation/Tower/Memory_tower.asset");
             state.DiscoverMemory(memory);foreach(var clue in memory.RequiredClues) state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(memory,"helena"),Is.True);
+            Assert.That(state.IsPresented(memory),Is.False,"After must wait for the recovery video");
+            state.CompletePresentation(memory);
             yield return null;
             Assert.That(sequences.All(s=>s.GetComponent<SpriteRenderer>().enabled),Is.True);
             var bell=sequences.SingleOrDefault(s=>s.name=="BellSwing");

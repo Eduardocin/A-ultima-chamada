@@ -47,7 +47,7 @@ namespace UltimaChamada.World
         public void RefreshPresentation()
         {
             bool playing = Application.IsPlaying(gameObject);
-            bool after = playing ? state && memory && state.IsRecovered(memory)
+            bool after = playing ? state && memory && state.IsPresented(memory)
                 : afterSprite && sourceRenderer && sourceRenderer.sprite == afterSprite;
             bool visible = isActiveAndEnabled && sourceRenderer && sourceRenderer.enabled
                 && sourceRenderer.gameObject.activeInHierarchy && after;

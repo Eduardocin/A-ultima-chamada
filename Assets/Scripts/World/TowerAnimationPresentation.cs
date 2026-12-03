@@ -74,11 +74,11 @@ namespace UltimaChamada.World
         {
             if (!isActiveAndEnabled || !state || subscribedState == state) return;
             subscribedState = state;
-            subscribedState.MemoryRecovered += OnRecovered;
+            subscribedState.PresentationChanged += OnRecovered;
         }
         private void Unsubscribe()
         {
-            if (subscribedState) subscribedState.MemoryRecovered -= OnRecovered;
+            if (subscribedState) subscribedState.PresentationChanged -= OnRecovered;
             subscribedState = null;
         }
         private void OnRecovered(MemoryData recovered) { if (recovered == memory) RefreshPresentation(); }
@@ -90,7 +90,7 @@ namespace UltimaChamada.World
 
         public void RefreshPresentation()
         {
-            bool after = isActiveAndEnabled && state && memory && state.IsRecovered(memory);
+            bool after = isActiveAndEnabled && state && memory && state.IsPresented(memory);
             if (hasPresentation && after == presentedAfter) return;
             hasPresentation = true;
             presentedAfter = after;
@@ -101,7 +101,7 @@ namespace UltimaChamada.World
 
         public void EvaluateAt(float elapsedSeconds)
         {
-            if (!isActiveAndEnabled || !state || !memory || !state.IsRecovered(memory)) { Hide(); return; }
+            if (!isActiveAndEnabled || !state || !memory || !state.IsPresented(memory)) { Hide(); return; }
             elapsed = float.IsNaN(elapsedSeconds) || float.IsInfinity(elapsedSeconds) ? 0f : Mathf.Max(0f, elapsedSeconds);
             foreach (var sequence in sequences)
             {

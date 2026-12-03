@@ -13,13 +13,13 @@ namespace UltimaChamada.Investigation
         private void OnEnable()
         {
             if (state == null) return;
-            state.MemoryRecovered += OnRecovered;
+            state.PresentationChanged += OnRecovered;
             Apply();
         }
 
         private void OnDisable()
         {
-            if (state != null) state.MemoryRecovered -= OnRecovered;
+            if (state != null) state.PresentationChanged -= OnRecovered;
         }
 
         private void OnRecovered(MemoryData recovered)
@@ -29,7 +29,7 @@ namespace UltimaChamada.Investigation
 
         private void Apply()
         {
-            if (spriteRenderer != null && afterSprite != null && state.IsRecovered(memory)) spriteRenderer.sprite = afterSprite;
+            if (spriteRenderer != null && afterSprite != null && state.IsPresented(memory)) spriteRenderer.sprite = afterSprite;
         }
     }
 }
