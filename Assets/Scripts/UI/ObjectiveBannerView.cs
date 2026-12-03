@@ -15,6 +15,8 @@ namespace UltimaChamada.UI
         [SerializeField] private string undiscoveredObjective = "Explore a praça e procure fragmentos.";
         [SerializeField] private string readyObjective = "Mostre as pistas ao Caio.";
         [SerializeField] private string recoveredObjective = "Atravesse o portão ao norte, rumo à Cafeteria.";
+        [SerializeField] private MemoryData nextMemory;
+        [SerializeField] private string nextRecoveredObjective = "Atravesse o portão ao sul, rumo à Torre.";
         [SerializeField, Min(0f)] private float fadeSeconds = 0.15f;
         [SerializeField, Min(0f)] private float pulseSeconds = 0.42f;
         [SerializeField, Min(1f)] private float pulsePeakScale = 1.25f;
@@ -110,7 +112,9 @@ namespace UltimaChamada.UI
         private void ApplyObjective(bool animate)
         {
             if (state == null || memory == null || objectiveLabel == null) return;
-            var next = FormatObjective(
+            var next = nextMemory != null && state.IsRecovered(nextMemory)
+                ? nextRecoveredObjective
+                : FormatObjective(
                 state.CountFound(memory),
                 memory.RequiredClues.Count,
                 state.IsRecovered(memory),

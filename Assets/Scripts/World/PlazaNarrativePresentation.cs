@@ -49,13 +49,13 @@ namespace UltimaChamada.World
                 tilePairs[pair.before] = pair;
                 tilePairs[pair.after] = pair;
             }
-            if (state) state.MemoryRecovered += OnMemoryRecovered;
+            if (state) state.PresentationChanged += OnMemoryRecovered;
             RefreshPresentation();
         }
 
         private void OnDisable()
         {
-            if (state) state.MemoryRecovered -= OnMemoryRecovered;
+            if (state) state.PresentationChanged -= OnMemoryRecovered;
             hasPresentation = false;
         }
 
@@ -67,7 +67,7 @@ namespace UltimaChamada.World
         public void RefreshPresentation()
         {
             if (!state || !memory) return;
-            bool after = state.IsRecovered(memory);
+            bool after = state.IsPresented(memory);
             if (hasPresentation && presentedAfter == after) return;
             foreach (var binding in sprites)
             {

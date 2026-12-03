@@ -29,13 +29,13 @@ namespace UltimaChamada.Investigation
         private void OnEnable()
         {
             if (state == null) return;
-            state.MemoryRecovered += OnRecovered;
+            state.PresentationChanged += OnRecovered;
             RefreshPresentation();
         }
 
         private void OnDisable()
         {
-            if (state != null) state.MemoryRecovered -= OnRecovered;
+            if (state != null) state.PresentationChanged -= OnRecovered;
         }
 
         private void OnRecovered(MemoryData recovered)
@@ -50,8 +50,8 @@ namespace UltimaChamada.Investigation
 
         public void RefreshPresentation()
         {
-            IsOpen = state != null && state.IsRecovered(memory);
-            bool after = state != null && afterMemory != null && state.IsRecovered(afterMemory);
+            IsOpen = state != null && state.IsPresented(memory);
+            bool after = state != null && afterMemory != null && state.IsPresented(afterMemory);
             if (blocker != null) blocker.enabled = !IsOpen;
 
             bool useAfterOpenSprite = IsOpen && after && openAfterSprite != null;

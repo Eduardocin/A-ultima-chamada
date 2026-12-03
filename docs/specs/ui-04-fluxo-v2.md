@@ -60,6 +60,8 @@ Aceite: **PlayMode:** a troca de cena passa por preto e chega à cena certa; a e
 
 ### UI04-VIDEO — Vídeos de introdução e da primeira memória
 
+> **Revisão aprovada em 2026-12-02 (UI04-AFTER):** a memória permanece recuperada quando o diálogo abre, mas a apresentação visual da cena (sprites, tilemap, efeitos, animações, portões e paleta) permanece em Before durante o diálogo e o vídeo. Ao terminar ou pular o vídeo, a cena muda para After junto das recompensas sonoras. Sem vídeo disponível, a apresentação ocorre ao fechar o diálogo. Uma cena carregada com a memória já recuperada aparece imediatamente em After. Aceite em Play Mode: conferir Before no diálogo e com vídeo em curso, After somente após conclusão ou pulo, e After ao retornar à cena com a memória recuperada.
+
 > **Adendo 2026-11-16 (BUG-022), aprovado pelo Marcos ("Sim, converte"):** todos os vídeos do projeto ficam em **WebM/VP8**, porque o Editor da Unity no Linux só importa VP8, e o WebM toca igual no macOS e no Windows. Os provisórios `VID_intro` e `VID_memory_friendship` foram reencodados com os mesmos GUIDs (o `.meta` foi renomeado junto), então as cenas não mudam. Os vídeos do Theo devem ser entregues em `.webm` com os mesmos nomes, ou convertidos com `ffmpeg -i entrada.mp4 -c:v libvpx -b:v 2M -c:a libvorbis saida.webm`. A Fernanda tinha decidido, em 2026-11-12, manter os MP4 na consolidação; este adendo depende do aceite dela no PR.
 
 - Um componente `VideoInterlude` reproduz um vídeo em tela cheia, com `VideoPlayer`, e avisa quando acaba. Apertar a tecla de pular (decisão 5) encerra o vídeo.

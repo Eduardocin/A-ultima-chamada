@@ -32,16 +32,16 @@ namespace UltimaChamada.World
             RefreshPresentation();
         }
 
-        private bool IsAfter => isActiveAndEnabled && state && memory && state.IsRecovered(memory);
+        private bool IsAfter => isActiveAndEnabled && state && memory && state.IsPresented(memory);
         private void Subscribe()
         {
             if (!isActiveAndEnabled || !state) return;
             subscribedState = state;
-            subscribedState.MemoryRecovered += OnRecovered;
+            subscribedState.PresentationChanged += OnRecovered;
         }
         private void Unsubscribe()
         {
-            if (subscribedState) subscribedState.MemoryRecovered -= OnRecovered;
+            if (subscribedState) subscribedState.PresentationChanged -= OnRecovered;
             subscribedState = null;
         }
         private void OnEnable()
