@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: "Voc\xEA"
   lines:
-  - Uma fotografia antiga da cafeteria com a vitrola ao fundo.
+  - "Uma senhora e uma mo\xE7a ao lado da vitrola. A mo\xE7a est\xE1 cantando."

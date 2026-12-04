@@ -16,6 +16,9 @@ namespace UltimaChamada.Investigation
         [SerializeField] private Collider2D blocker;
         [SerializeField] private GameObject openVisuals;
         [SerializeField] private Sprite closedSprite;
+        [SerializeField] private MemoryData afterMemory;
+        [SerializeField] private Sprite closedAfterSprite;
+        [SerializeField] private Sprite openAfterSprite;
 
         public bool IsOpen { get; private set; }
         public string Prompt => "Examinar portão";
@@ -26,18 +29,18 @@ namespace UltimaChamada.Investigation
         private void OnEnable()
         {
             if (state == null) return;
-            state.MemoryRecovered += OnRecovered;
+            state.PresentationChanged += OnRecovered;
             RefreshPresentation();
         }
 
         private void OnDisable()
         {
-            if (state != null) state.MemoryRecovered -= OnRecovered;
+            if (state != null) state.PresentationChanged -= OnRecovered;
         }
 
         private void OnRecovered(MemoryData recovered)
         {
-            if (recovered == memory) RefreshPresentation();
+            if (recovered == memory || recovered == afterMemory) RefreshPresentation();
         }
 
         public void Interact()
@@ -47,18 +50,26 @@ namespace UltimaChamada.Investigation
 
         public void RefreshPresentation()
         {
-            IsOpen = state != null && state.IsRecovered(memory);
+            IsOpen = state != null && state.IsPresented(memory);
+            bool after = state != null && afterMemory != null && state.IsPresented(afterMemory);
             if (blocker != null) blocker.enabled = !IsOpen;
+
+            bool useAfterOpenSprite = IsOpen && after && openAfterSprite != null;
             if (openVisuals != null)
             {
+                // UI12-GATE: the After open sprite draws its own columns, so only the old art hides; the columns'
+                // colliders inside openVisuals keep blocking.
                 openVisuals.SetActive(IsOpen);
-                if (spriteRenderer != null) spriteRenderer.enabled = !IsOpen;
+                foreach (var post in openVisuals.GetComponentsInChildren<SpriteRenderer>(true))
+                    post.enabled = !useAfterOpenSprite;
             }
-            else if (spriteRenderer != null)
-            {
-                var sprite = IsOpen ? openSprite : closedSprite;
-                if (sprite != null) spriteRenderer.sprite = sprite;
-            }
+            if (spriteRenderer == null) return;
+
+            spriteRenderer.enabled = !IsOpen || useAfterOpenSprite || openVisuals == null;
+            var sprite = IsOpen
+                ? (useAfterOpenSprite ? openAfterSprite : openSprite)
+                : (after && closedAfterSprite != null ? closedAfterSprite : closedSprite);
+            if (sprite != null) spriteRenderer.sprite = sprite;
         }
     }
 }

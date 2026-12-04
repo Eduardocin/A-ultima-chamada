@@ -53,6 +53,9 @@ namespace UltimaChamada.Tests
         private static Object Reference(Object target, string name)
             => new SerializedObject(target).FindProperty(name).objectReferenceValue;
 
+        private static MemoryGate NorthGate() => GameObject.Find("ClosedGate").GetComponent<MemoryGate>();
+        private static SceneExit NorthExit() => GameObject.Find("GateExit").GetComponent<SceneExit>();
+
         [UnityTest]
         public IEnumerator TheCafeteriaStartsQuietWithItsHudAndFlow()
         {
@@ -89,6 +92,9 @@ namespace UltimaChamada.Tests
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             Assert.That(audio.CurrentMusic, Is.Null, "No gramophone under the recovery dialogue.");
             dialogue.Close();
+            var interlude = One<VideoInterlude>(); // UI14: the gramophone comes after the Música video
+            if (interlude.IsPlaying) interlude.Skip();
+            yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
             yield return null;
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_cafe_gramophone"));
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_cafe_recovered"));
@@ -101,17 +107,17 @@ namespace UltimaChamada.Tests
         {
             yield return Load(V2);
             var state = One<InvestigationState>();
-            var memory = (MemoryData)Reference(One<MemoryGate>(), "memory");
+            var memory = (MemoryData)Reference(NorthGate(), "memory");
             state.DiscoverMemory(memory);
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
             var interlude = One<VideoInterlude>();
             if (interlude.IsPlaying) interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
-            Assert.That(One<MemoryGate>().IsOpen, Is.True);
+            Assert.That(NorthGate().IsOpen, Is.True);
 
             var body = One<PlayerMovement>().GetComponent<Rigidbody2D>();
-            body.position = One<SceneExit>().transform.position;
+            body.position = NorthExit().transform.position;
             for (var t = 0f; t < 10f && SceneManager.GetActiveScene().name != "Cafeteria"; t += Time.unscaledDeltaTime)
                 yield return null;
             Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("Cafeteria"));

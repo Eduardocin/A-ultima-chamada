@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-15",
+  "branch": "codex/torre",
+  "tool": "built-in imagegen",
+  "referencePaths": [
+    "docs/evidence/tower-assets-pairs-2026-11-15/reference-before.jpg",
+    "docs/evidence/tower-assets-pairs-2026-11-15/reference-after.jpg"
+  ],
+  "status": "completed",
+  "scope": "paired Before/After Tower assets (TOW-01 to TOW-15, 34 pairs) sliced into Assets/Art/Environment/Tower/{Before,After}; no Unity scene created yet",
+  "jobs": [
+    {
+      "id": "TOW-01",
+      "file": "TOW-01-StoneFloor-BeforeAfter-Candidate01.png",
+      "pairCount": 1,
+      "label": "Piso de pedra",
+      "layout": "2x1",
+      "pairs": [
+        "StoneFloor"
+      ],
+      "prompt": "2x1 paired Before/After square orthographic seamless stone floor flagstone tile: Left cold gray-violet dusty stone; Right warm lavender-plum cleaned stone with subtle warm amber-gold glow.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-02",
+      "file": "TOW-02-WallModules-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Módulos de parede, pilar e parapeito (ortográfico)",
+      "layout": "3x2",
+      "pairs": [
+        "StoneWallPanel",
+        "TimberPillar",
+        "ParapetWallSegment"
+      ],
+      "prompt": "3x2 strictly flat front-facing 2D orthographic wall modules with identical geometry parity: Column 1 StoneWallPanel; Column 2 TimberPillar; Column 3 ParapetWallSegment.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-03",
+      "file": "TOW-03-GothicWindow-BeforeAfter-Candidate01.png",
+      "pairCount": 1,
+      "label": "Janela gótica arqueada",
+      "layout": "2x1",
+      "pairs": [
+        "GothicWindow"
+      ],
+      "prompt": "2x1 paired Before/After Gothic arched tracery window with windowsill foliage/flower box: Left cold twilight dim sky glass and dry ivy; Right warm sunrise golden-pink glowing stained glass and blooming flowers.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-04",
+      "file": "TOW-04-GreatBellAltar-BeforeAfter-Candidate01.png",
+      "pairCount": 1,
+      "label": "Grande Sino e altar com degraus",
+      "layout": "2x1",
+      "pairs": [
+        "GreatBellAltar"
+      ],
+      "prompt": "2x1 paired Before/After monumental Great Bell with Tree of Life relief, heavy timber frame, candle pedestals, and 3-step semicircular stone dais: Left oxidized bronze & unlit candles; Right gleaming golden bronze bell with luminous Tree of Life, lit candles, and swirling golden-violet light ribbons.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-05",
+      "file": "TOW-05-BellBannersAndAura-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Estandarte, engrenagem e aura do sino",
+      "layout": "3x2",
+      "pairs": [
+        "TowerBanner",
+        "BellGearWheel",
+        "BellResonanceAura"
+      ],
+      "prompt": "3x2 paired Before/After bell monument details: Column 1 TowerBanner; Column 2 BellGearWheel; Column 3 BellResonanceAura.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-06",
+      "file": "TOW-06-CentralCompassDais-BeforeAfter-Candidate01.png",
+      "pairCount": 1,
+      "label": "Mandala / Rosa-dos-Ventos central",
+      "layout": "2x1",
+      "pairs": [
+        "CentralCompassDais"
+      ],
+      "prompt": "2x1 paired Before/After 3-tier circular stone compass dais with crescent moons, cardinal arrows, and 8-pointed star: Left weathered gray-violet stone & dim inlay; Right blazing golden star, glowing moons, and floating violet-gold runic energy arcs.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-07",
+      "file": "TOW-07-StaircaseAndEntrance-BeforeAfter-Candidate01.png",
+      "pairCount": 2,
+      "label": "Escadaria curva e soleira sul",
+      "layout": "2x2",
+      "pairs": [
+        "SpiralStaircase",
+        "EntranceThreshold"
+      ],
+      "prompt": "2x2 paired Before/After architectural access: Column 1 matching 90-degree curved staircase (v3); Column 2 orthographic recessed stone entrance threshold portico (v1).",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-08",
+      "file": "TOW-08-TowerBookcases-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Estantes antigas da Torre",
+      "layout": "3x2",
+      "pairs": [
+        "TallArchedBookcase",
+        "WideBookcaseWithLadder",
+        "LowCornerBookcase"
+      ],
+      "prompt": "3x2 paired Before/After library bookcases: Column 1 TallArchedBookcase; Column 2 WideBookcaseWithLadder; Column 3 LowCornerBookcase.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-09",
+      "file": "TOW-09-CartographyTableSet-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Mesa de cartografia, banquinho e ampulheta",
+      "layout": "3x2",
+      "pairs": [
+        "CartographyTable",
+        "RoundWoodenStool",
+        "HourglassAndQuillClue"
+      ],
+      "prompt": "3x2 paired Before/After worktable set: Column 1 CartographyTable; Column 2 RoundWoodenStool; Column 3 HourglassAndQuillClue.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-10",
+      "file": "TOW-10-InvestigationBoardDesk-BeforeAfter-Candidate01.png",
+      "pairCount": 1,
+      "label": "Bancada e mural de investigação",
+      "layout": "2x1",
+      "pairs": [
+        "InvestigationBoardDesk"
+      ],
+      "prompt": "2x1 paired Before/After curved investigation desk & arched pinboard with scroll rack, books, lantern, and corner foliage.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-11",
+      "file": "TOW-11-AstronomyCornerSet-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Canto astronômico (luneta, esfera armilar, tapete)",
+      "layout": "3x2",
+      "pairs": [
+        "BrassTelescope",
+        "ArmillarySphere",
+        "AstrologyRoundRug"
+      ],
+      "prompt": "3x2 paired Before/After astronomy corner props: Column 1 BrassTelescope; Column 2 ArmillarySphere; Column 3 AstrologyRoundRug.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-12",
+      "file": "TOW-12-LeftRelicTables-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Mesas de relíquias esquerdas e cúpula com flor",
+      "layout": "3x2",
+      "pairs": [
+        "GlassDomeFlowerTable",
+        "PhotoMemoryChestTable",
+        "EnchantedFlowerCloche"
+      ],
+      "prompt": "3x2 paired Before/After left-side Tower relic tables: Column 1 GlassDomeFlowerTable; Column 2 PhotoMemoryChestTable; Column 3 EnchantedFlowerCloche.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-13",
+      "file": "TOW-13-TowerClueItems-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Pistas e pergaminhos isolados da Torre",
+      "layout": "3x2",
+      "pairs": [
+        "TreeOfLifeParchment",
+        "FramedTowerPhotos",
+        "StarryScrollCase"
+      ],
+      "prompt": "3x2 paired Before/After standalone Tower clue items: Column 1 TreeOfLifeParchment; Column 2 FramedTowerPhotos; Column 3 StarryScrollCase.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-14",
+      "file": "TOW-14-LanternsBooksAndPapers-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Lanterna, pilhas de tomos e notas espalhadas",
+      "layout": "3x2",
+      "pairs": [
+        "TowerLantern",
+        "TomeStack",
+        "ScatteredNotes"
+      ],
+      "prompt": "3x2 paired Before/After small props: Column 1 TowerLantern; Column 2 TomeStack; Column 3 ScatteredNotes.",
+      "status": "generated"
+    },
+    {
+      "id": "TOW-15",
+      "file": "TOW-15-FoliageAndWallDressing-BeforeAfter-Candidate01.png",
+      "pairCount": 3,
+      "label": "Glicínias, vasos de canto e floreiras",
+      "layout": "3x2",
+      "pairs": [
+        "WisteriaWallGarland",
+        "CornerFlowerPlanter",
+        "WindowSillFlowerBox"
+      ],
+      "prompt": "3x2 paired Before/After Tower botanical props: Column 1 WisteriaWallGarland; Column 2 CornerFlowerPlanter; Column 3 WindowSillFlowerBox.",
+      "status": "generated"
+    }
+  ]
+}

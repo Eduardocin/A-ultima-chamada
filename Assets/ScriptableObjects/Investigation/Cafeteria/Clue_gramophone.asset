@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: gramophone
   title: Disco na vitrola
-  description: Disco de vinil repousando na vitrola silenciosa.
-  memoryFragment: o disco que tocava na vitrola
+  description: Um disco parado no meio da faixa.
+  memoryFragment: um disco interrompido

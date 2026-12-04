@@ -1,0 +1,77 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": {
+      "status": "completed",
+      "duration": 30.53,
+      "summary": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.BothCompassSides_AllowPlayerPassage",
+          "Status": "Passed",
+          "Duration": 15.5048062,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair",
+          "Status": "Passed",
+          "Duration": 0.6854508,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.MovedClues_RemainReachableAndExistingFlowCompletes",
+          "Status": "Passed",
+          "Duration": 11.2904497,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders",
+          "Status": "Passed",
+          "Duration": 0.630689,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Recovery_ActivatesSequencesAndPreservesSupports",
+          "Status": "Passed",
+          "Duration": 0.9406209,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects",
+          "Status": "Passed",
+          "Duration": 0.6744207,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+          "Status": "Passed",
+          "Duration": 0.6760539,
+          "Message": null,
+          "StackTrace": null
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

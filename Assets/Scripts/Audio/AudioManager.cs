@@ -83,7 +83,7 @@ namespace UltimaChamada.Audio
 
         public void PlaySfx(AudioClip clip, float volumeScale = 1f)
         {
-            if (clip == null || sfx == null) return;
+            if (clip == null || sfx == null || !sfx.isActiveAndEnabled) return;
             sfx.PlayOneShot(clip, Mathf.Clamp01(volumeScale));
             LastSfx = clip;
             SfxPlayCount++;
@@ -96,10 +96,10 @@ namespace UltimaChamada.Audio
 
         public void Tick(float deltaTime)
         {
-            var duck = Mathf.Clamp01(MusicDuck);
-            Music.Tick(deltaTime, musicVolume * duck);
-            Ambience.Tick(deltaTime, ambienceVolume * duck);
-            if (sfx != null) sfx.volume = sfxVolume;
+            // UI08-VOLUME: the player's music and sounds volumes multiply each channel's scene volume.
+            Music.Tick(deltaTime, AudioPreferences.Effective(musicVolume, AudioPreferences.Music, MusicDuck));
+            Ambience.Tick(deltaTime, AudioPreferences.Effective(ambienceVolume, AudioPreferences.Sounds, MusicDuck));
+            if (sfx != null) sfx.volume = AudioPreferences.Effective(sfxVolume, AudioPreferences.Sounds);
         }
 
         // Two looping sources; Play swaps which one is current and fades between them.

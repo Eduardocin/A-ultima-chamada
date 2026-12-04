@@ -1,11 +1,11 @@
 #!/bin/zsh
-# UI04-VIDEO: provisional videos until Narrativa (Theo) delivers the real ones. Each is a dark title card
-# that fades in and out, H.264 1280x720 without sound. Replace the .mp4 keeping the file name (and its
-# .meta) and nothing else changes. Needs Xcode's swift (text rendering) and ffmpeg with libx264.
+# UI10-TEST: the short silent video the tests play (VP8 WebM 1280x720, dark card fading in and out). It was the
+# provisional intro of UI04. The delivered videos of Assets/Video come from convert_videos.sh; this never writes there.
+# Needs Xcode's swift (text rendering) and ffmpeg with libvpx.
 # Usage: zsh AgentScripts/generate_placeholder_videos.sh
 set -euo pipefail
 cd "${0:A:h}/.."
-out=Assets/Video
+out=Assets/Tests/Fixtures
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$out"
@@ -37,10 +37,9 @@ card() {
     xcrun swift "$work/card.swift" "$title" "$subtitle" "$work/$name.png"
     ffmpeg -loglevel error -y -loop 1 -i "$work/$name.png" -t "$seconds" -r 30 \
         -vf "scale=1280:720,fade=in:0:15,fade=out:st=$((seconds - 1)):d=0.8,format=yuv420p" \
-        -c:v libx264 -preset slow -crf 20 -movflags +faststart -fflags +bitexact -flags:v +bitexact \
-        "$out/$name.mp4"
-    echo "$out/$name.mp4"
+        -c:v libvpx -b:v 1M -crf 10 -auto-alt-ref 0 -an -fflags +bitexact -flags:v +bitexact \
+        "$out/$name.webm"
+    echo "$out/$name.webm"
 }
 
-card VID_intro "Última Chamada" "Vídeo de introdução (provisório)" 4
-card VID_memory_friendship "Uma praça e um sino" "Vídeo da primeira memória (provisório)" 4
+card VID_test "Última Chamada" "Vídeo de teste" 4

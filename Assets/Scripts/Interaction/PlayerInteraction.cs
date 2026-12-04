@@ -9,6 +9,7 @@ namespace UltimaChamada.Interaction
         [SerializeField] private Transform interactionPoint;
         [SerializeField, Min(0f)] private float facingDistance = 0.5f;
         private Vector2 facing = Vector2.down;
+        [SerializeField] private Vector2 initialFacing = Vector2.down;
         [SerializeField, Min(0f)] private float range = 1.25f;
         [SerializeField] private LayerMask interactionLayers = ~0;
         [SerializeField] private UltimaChamada.UI.InteractionPromptView promptView;
@@ -21,7 +22,11 @@ namespace UltimaChamada.Interaction
         public IInteractable CurrentTarget => current != null ? (IInteractable)current : null;
         public event Action<IInteractable> TargetChanged;
 
-        private void OnEnable() => UpdatePoint();
+        private void OnEnable()
+        {
+            facing = initialFacing.sqrMagnitude > 0f ? initialFacing.normalized : Vector2.down;
+            UpdatePoint();
+        }
         private void Update() => RefreshTarget();
 
         private void UpdatePoint()

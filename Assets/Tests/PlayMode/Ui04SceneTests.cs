@@ -60,6 +60,25 @@ namespace UltimaChamada.Tests
                 : (object)property.stringValue;
         }
 
+        private static MemoryGate NorthGate() => GameObject.Find("ClosedGate").GetComponent<MemoryGate>();
+
+        private static (SpriteRenderer renderer, Sprite before, Sprite after) FirstVisualPair()
+        {
+            var bindings = new SerializedObject(One<UltimaChamada.World.PlazaNarrativePresentation>())
+                .FindProperty("sprites");
+            for (var i = 0; i < bindings.arraySize; i++)
+            {
+                var item = bindings.GetArrayElementAtIndex(i);
+                var renderer = item.FindPropertyRelative("renderer").objectReferenceValue as SpriteRenderer;
+                var before = item.FindPropertyRelative("before").objectReferenceValue as Sprite;
+                var after = item.FindPropertyRelative("after").objectReferenceValue as Sprite;
+                if (renderer != null && before != null && after != null) return (renderer, before, after);
+            }
+            Assert.Fail("The plaza needs a valid Before/After visual pair.");
+            return default;
+        }
+        private static SceneExit NorthExit() => GameObject.Find("GateExit").GetComponent<SceneExit>();
+
         private static IEnumerator WaitForScene(string name, float seconds)
         {
             for (var t = 0f; t < seconds && SceneManager.GetActiveScene().name != name; t += Time.unscaledDeltaTime)
@@ -82,9 +101,9 @@ namespace UltimaChamada.Tests
             Assert.That(Field(One<PauseMenu>(), "interlude"), Is.SameAs(One<VideoInterlude>()));
             Assert.That(Field(One<PauseMenu>(), "titleScene"), Is.EqualTo("Title"));
             Assert.That(One<EventSystem>(), Is.Not.Null);
-            var exit = One<SceneExit>();
+            var exit = NorthExit();
             Assert.That(exit.Destination, Is.EqualTo("Cafeteria"), "S4-MA-05: the gate leads to the Cafeteria in the build.");
-            Assert.That(exit.transform.position.y, Is.GreaterThan(One<MemoryGate>().transform.position.y - 0.01f),
+            Assert.That(exit.transform.position.y, Is.GreaterThan(NorthGate().transform.position.y - 0.01f),
                 "The exit lies past the north gate.");
         }
 
@@ -96,29 +115,91 @@ namespace UltimaChamada.Tests
             var state = One<InvestigationState>();
             var dialogue = One<DialogueController>();
             var interlude = One<VideoInterlude>();
-            var memory = (MemoryData)Field(One<MemoryGate>(), "memory");
+            var memory = (MemoryData)Field(NorthGate(), "memory");
             var lines = ScriptableObject.CreateInstance<DialogueData>();
             lines.Initialize("Caio", new[] { "Lembro." });
             state.DiscoverMemory(memory);
             foreach (var clue in memory.RequiredClues) state.DiscoverClue(clue);
             var bell = One<InvestigationSfx>();
             var before = bell.PlayCount;
+            var visual = FirstVisualPair();
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before));
             Assert.That(dialogue.TryOpen(lines), Is.True);
             Assert.That(state.TryReconstruct(memory, memory.AssociatedNpcId), Is.True);
+            Assert.That(state.IsRecovered(memory), Is.True);
+            Assert.That(state.IsPresented(memory), Is.False);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before), "The dialogue keeps the plaza in Before.");
+            Assert.That(NorthGate().IsOpen, Is.False);
             Assert.That(audio.CurrentMusic, Is.Null, "No music under the recovery dialogue.");
             Assert.That(bell.PlayCount, Is.EqualTo(before), "No bell under the recovery dialogue.");
             dialogue.Close();
             Assert.That(interlude.IsPlaying, Is.True);
             Assert.That(interlude.CurrentClip.name, Is.EqualTo("VID_memory_friendship"));
             Assert.That(Time.timeScale, Is.Zero);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.before), "The running video keeps the plaza in Before.");
+            Assert.That(NorthGate().IsOpen, Is.False);
             interlude.Skip();
             yield return Ui04Rig.Until(() => !interlude.IsPlaying, 2f);
+            Assert.That(state.IsPresented(memory), Is.True);
+            Assert.That(visual.renderer.sprite, Is.SameAs(visual.after), "After starts when the video finishes.");
+            Assert.That(NorthGate().IsOpen, Is.True);
             Assert.That(audio.CurrentMusic.name, Is.EqualTo("MUS_plaza_recovered"));
             Assert.That(audio.AmbienceSource.clip.name, Is.EqualTo("AMB_plaza_recovered"));
             Assert.That(One<InvestigationSfx>().LastPlayed.name, Is.EqualTo("SFX_bell_toll"));
             yield return new WaitForSeconds(1.7f);
             Assert.That(audio.LastSfx.name, Is.EqualTo("SFX_gate_open"));
             Object.Destroy(lines);
+        }
+
+        [UnityTest]
+        public IEnumerator V2NorthBoundaryAndObjectiveFollowTheRecoveredMemories()
+        {
+            SceneTravelSession.Reset();
+            yield return Load(V2);
+            var state = One<InvestigationState>();
+            var banner = One<ObjectiveBannerView>();
+            var label = (TMPro.TMP_Text)Field(banner, "objectiveLabel");
+            var friendship = (MemoryData)Field(NorthGate(), "memory");
+            var music = AssetDatabase.LoadAssetAtPath<MemoryData>(
+                "Assets/ScriptableObjects/Investigation/Cafeteria/Memory_music.asset");
+            Assert.That(label.text, Does.Contain("fragmentos"));
+            Assert.That(Field(banner, "nextMemory"), Is.SameAs(music));
+            foreach (var x in new[] { -4.5f, 0f, 4.5f })
+                Assert.That(Physics2D.OverlapPointAll(new Vector2(x, 22.29f))
+                    .Any(c => c.enabled && !c.isTrigger), Is.True, $"Closed north boundary at x={x}.");
+            var player = GameObject.Find("PlazaPlayer");
+            player.GetComponent<UltimaChamada.Player.FoundationInputRouter>().enabled = false;
+            var movement = player.GetComponent<UltimaChamada.Player.PlayerMovement>();
+            var body = player.GetComponent<Rigidbody2D>();
+            foreach (var x in new[] { -4.5f, 4.5f })
+            {
+                body.position = new Vector2(x, 21.6f);
+                movement.SetMoveInput(Vector2.up);
+                for (var frame = 0; frame < 30; frame++) yield return new WaitForFixedUpdate();
+                Assert.That(body.position.y, Is.LessThan(22.05f), $"Player cannot walk around the locked gate at x={x}.");
+                movement.SetMoveInput(Vector2.zero);
+            }
+
+            SceneTravelSession.Prepare("PlazaTerrainV2Prototype", "from_cafe",
+                new SceneTravelSession.Snapshot(null, new[] { friendship.Id }, new[] { friendship.Id }));
+            yield return Load(V2);
+            state = One<InvestigationState>();
+            banner = One<ObjectiveBannerView>();
+            label = (TMPro.TMP_Text)Field(banner, "objectiveLabel");
+            Assert.That(label.text, Does.Contain("Cafeteria"));
+            Assert.That(NorthGate().IsOpen, Is.True);
+            Assert.That(Physics2D.OverlapPointAll(new Vector2(0f, 22.29f))
+                .Any(c => c.enabled && !c.isTrigger), Is.False, "The opened gate keeps its center passable.");
+            foreach (var x in new[] { -4.5f, 4.5f })
+                Assert.That(Physics2D.OverlapPointAll(new Vector2(x, 22.29f))
+                    .Any(c => c.enabled && !c.isTrigger), Is.True, $"Side boundary at x={x} remains solid.");
+
+            SceneTravelSession.Prepare("PlazaTerrainV2Prototype", "from_cafe",
+                new SceneTravelSession.Snapshot(null, new[] { friendship.Id, music.Id }, new[] { friendship.Id, music.Id }));
+            yield return Load(V2);
+            label = (TMPro.TMP_Text)Field(One<ObjectiveBannerView>(), "objectiveLabel");
+            Assert.That(label.text, Is.EqualTo("Atravesse o portão ao sul, rumo à Torre."));
+            SceneTravelSession.Reset();
         }
 
         [UnityTest]

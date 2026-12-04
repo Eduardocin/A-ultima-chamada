@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-17",
+  "method": "static file inspection only; no Unity interaction",
+  "scene": "Assets/Scenes/Tower.unity",
+  "sha256": "985d57846e910d989f1377e34ce54d38bf63cdf3d6fb0ce93f077a74775aa4c8",
+  "missingRequiredObjects": [],
+  "memoryPickupGuidOccurrences": 1,
+  "nullPromptView": false,
+  "nullSpriteBindings": 0,
+  "nullWallTargets": 0,
+  "currentSceneReadyForIntegration": false,
+  "historicalRuntimeResultsDoNotValidateCurrentScene": true
+}

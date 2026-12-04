@@ -42,6 +42,7 @@ namespace UltimaChamada.Investigation
             subscribedDialogue = dialogueController;
             if (subscribedState != null)
             {
+                subscribedState.RegisterPresentation(memory);
                 subscribedState.MemoryRecovered += OnRecovered;
                 if (!presented && !pending && subscribedState.IsRecovered(memory)) presented = true;
             }
@@ -51,7 +52,11 @@ namespace UltimaChamada.Investigation
 
         private void OnDisable()
         {
-            if (subscribedState != null) subscribedState.MemoryRecovered -= OnRecovered;
+            if (subscribedState != null)
+            {
+                subscribedState.MemoryRecovered -= OnRecovered;
+                subscribedState.UnregisterPresentation(memory);
+            }
             if (subscribedDialogue != null) subscribedDialogue.OpenChanged -= OnDialogueOpenChanged;
             subscribedState = null;
             subscribedDialogue = null;
@@ -81,6 +86,7 @@ namespace UltimaChamada.Investigation
         private void Complete()
         {
             presented = true;
+            if (subscribedState != null) subscribedState.CompletePresentation(memory);
             Presented?.Invoke(memory);
         }
     }

@@ -25,6 +25,11 @@ namespace UltimaChamada.Interaction
         private bool HasValidClueConfiguration => clue == null && clueManager == null
             || clue != null && clue.IsValid && clueManager != null && clueManager.CanRegister;
 
+        private void Start()
+        {
+            if (spriteRenderer != null && state != null && state.IsDiscovered(memory)) spriteRenderer.enabled = false;
+        }
+
         public void Interact()
         {
             if (!CanInteract || !dialogueController.TryOpen(pickupDialogue)) return;

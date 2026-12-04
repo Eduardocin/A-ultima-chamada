@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-23",
+  "branch": "codex/torre",
+  "head": "f96f318",
+  "method": "Saved scenes loaded in real PlayMode; keyboard M/Esc; temporary camera-mode canvases and UI-only high sorting for offscreen capture only. Render target 1920x1080; no scene saved.",
+  "sourceFilesChecked": 48,
+  "sourceFilesChangedByVerification": [],
+  "ui04DedicatedPlayMode": {
+    "passed": 18,
+    "failed": 0
+  },
+  "initialBroaderPlayMode": {
+    "total": "74",
+    "passed": "72",
+    "failed": "2",
+    "failures": [
+      {
+        "name": "UltimaChamada.Tests.InteractionPresentationTests.PromptTracksAvailability",
+        "message": "Unhandled log message: '[Exception] Exception: UnityTest yielded WaitForEndOfFrame, which is not evoked in batchmode.'. Use UnityEngine.TestTools.LogAssert.Expect"
+      },
+      {
+        "name": "UltimaChamada.Tests.Ui04VisualEvidenceLocalTests.CaptureSavedScenesBeforeAfterAndMemoryKeys",
+        "message": "  Cafeteria M opens\n  Expected: True\n  But was:  False\n"
+      }
+    ],
+    "interpretation": "72 passed. Temporary visual helper input failure resolved with InputTestFixture; the existing WaitForEndOfFrame test remains an environment limitation."
+  },
+  "sceneChecks": [
+    {
+      "scene": "Cafeteria",
+      "frameBefore": 50,
+      "frameAfter": 641,
+      "width": 640,
+      "height": 480,
+      "timeBefore": 3.8760135173797607,
+      "timeAfter": 5.980562686920166,
+      "mOpened": true,
+      "escClosedWithoutPause": true,
+      "controlsRestored": true,
+      "afterGold": true,
+      "beforeCounter": "MemÃ³rias 0/3",
+      "afterCounter": "MemÃ³rias 1/3",
+      "activeLegacyRoots": []
+    },
+    {
+      "scene": "Tower",
+      "frameBefore": 812,
+      "frameAfter": 1753,
+      "width": 640,
+      "height": 480,
+      "timeBefore": 7.149346828460693,
+      "timeAfter": 9.172669410705566,
+      "mOpened": true,
+      "escClosedWithoutPause": true,
+      "controlsRestored": true,
+      "afterGold": true,
+      "beforeCounter": "MemÃ³rias 0/3",
+      "afterCounter": "MemÃ³rias 1/3",
+      "activeLegacyRoots": []
+    },
+    {
+      "scene": "PlazaTerrainV2Prototype",
+      "frameBefore": 1825,
+      "frameAfter": 2234,
+      "width": 640,
+      "height": 480,
+      "timeBefore": 10.53386116027832,
+      "timeAfter": 12.46469497680664,
+      "mOpened": true,
+      "escClosedWithoutPause": true,
+      "controlsRestored": true,
+      "afterGold": true,
+      "beforeCounter": "MemÃ³rias 0/3",
+      "afterCounter": "MemÃ³rias 1/3",
+      "activeLegacyRoots": []
+    },
+    {
+      "scene": "PracaTeste",
+      "frameBefore": 2429,
+      "frameAfter": 3393,
+      "width": 640,
+      "height": 480,
+      "timeBefore": 13.46915054321289,
+      "timeAfter": 15.380005836486816,
+      "mOpened": true,
+      "escClosedWithoutPause": true,
+      "controlsRestored": true,
+      "afterGold": true,
+      "beforeCounter": "MemÃ³rias 0/3",
+      "afterCounter": "MemÃ³rias 1/3",
+      "activeLegacyRoots": []
+    }
+  ],
+  "remainingEnvironmentLimitation": "InteractionPresentationTests.PromptTracksAvailability uses WaitForEndOfFrame, unsupported in batch; original test unchanged and requires a non-batch Editor run.",
+  "visualAcceptance": {
+    "status": "approved",
+    "date": "2026-11-23",
+    "source": "Usuário aprovou as evidências visuais e solicitou os commits e o PR."
+  },
+  "editMode": {
+    "result": "Passed",
+    "total": "10",
+    "passed": "10",
+    "failed": "0"
+  },
+  "visualFinal": {
+    "result": "Passed",
+    "total": "1",
+    "passed": "1",
+    "failed": "0"
+  },
+  "publicationVerification": {
+    "date": "2026-11-23",
+    "editor": "6000.5.9f1",
+    "results": {
+      "editmode": {
+        "filter": "Ui04LogicTests",
+        "passed": 10,
+        "failed": 0,
+        "reportSha256": "efe57cb6f696706b09b464c421a3956dbaa141be25ddd839a501637e870a71a9"
+      },
+      "playmode": {
+        "filter": "Ui04PresentationTests|MemoryJournalTests|TowerVisualRevisionSceneTests|CafeteriaAmbientSceneTests|InvestigationFlowTests",
+        "passed": 34,
+        "failed": 0,
+        "reportSha256": "29c1057d3e611f022778973f1612084e3d43005220f6c9316437415c2c2102eb"
+      }
+    },
+    "testedSourceHashes": {
+      "Assets/Scenes/PlazaTerrainV2Prototype.unity": "eee062fed546395b1bce0aef4f4bae4a7c61c8a92c8a0a56d97db8ec9fbbf327",
+      "Assets/Scenes/Cafeteria.unity": "a13eb29693835ccc1d64e5831a0fc918150a2c610ee9d53fc8f41a7375a5b5d7",
+      "Assets/Scenes/Tower.unity": "2d8bf176f321e22baaa8d13430852228490ac1149a1ad69294efa773eabb6b64",
+      "Assets/Scenes/PracaTeste.unity": "7283a26eeed295cdfcc0ab746319d40ee4214a13b692d71fa5e03a733a7e4175",
+      "Assets/Scripts/UI/DialoguePanelAnimator.cs": "592351f8e5bfe4f353245b475b6096f1eff421bf7432bae97c49d8781455b424",
+      "Assets/Scripts/UI/DialogueReveal.cs": "9c320108e5d769c5d51b89f0e5269b2999fa77b8107f3eaa96ef4468acca07be",
+      "Assets/Scripts/UI/DialogueView.cs": "667c0230344034a26cced596d53d384edc9b89d51b08bf455a0cd816c99534e7",
+      "Assets/Scripts/UI/InteractionPromptAnimator.cs": "eecd7cb698fc92dfcc0c494db511992c6b7c49103757682717444657feab205a",
+      "Assets/Scripts/UI/InteractionPromptView.cs": "126a1f11c490114745c6822e8691572d2ea03f2908dd505e8afb9dfbcb34af87",
+      "Assets/Scripts/UI/MemoryCardText.cs": "3b4a063cd85b20d1a2ba1df2d2b192bfb99614a257253c20b02f7fd950dacc22",
+      "Assets/Scripts/UI/MemoryCardView.cs": "fe2544ab0102aa8a51498172ff0f5d0c2786ba196476b8f02e30511fd1ab0879",
+      "Assets/Scripts/UI/MemoryJournalView.cs": "67e031b7f8f08d0fa45df9f81909af0ba3887d3aa6ffcd4dffb2619048f2fdf6",
+      "Assets/Scripts/UI/NotificationAnimator.cs": "550e533f3a81ff3f58215ed1dfec757534943b425b43be91169ce945e278a95c",
+      "Assets/Scripts/UI/ObjectiveBannerView.cs": "d431dcf3a2e3b5d45cc28e6d6a33d50bddb304348187f765f40f6fe3239f1581",
+      "Assets/Scripts/UI/ObjectiveView.cs": "d6102025779faec1674b4f6b16265a98af3334aaaf43e5d69cb5c00aeaccaf24",
+      "Assets/Scripts/UI/PauseMenu.cs": "4106185409b77d250e11704afc519221131c855a6e591e3b71ac768f69da9ecd",
+      "Assets/Scripts/UI/UiMotion.cs": "8cba6cb3b4941500b1859480a84c8692a1e2537eaf924335b1871fc04ae332e7",
+      "Assets/Scripts/UI/UiThemePalette.cs": "2d1c368bbc34643dc0193cc45664d52d04773982c42686ae019928ada06008c7",
+      "Assets/Scripts/UI/UiThemePaletteController.cs": "4f8ef53bae491b7af357bc9c2bfd6ae847345943a317bf6dd052cb0864accd76",
+      "Assets/Scripts/Investigation/InvestigationHudView.cs": "a6e4468ae4f670839e562b0066cfdf173bd013013347e403509da8de4e54fac5",
+      "Assets/Scripts/Investigation/NotificationView.cs": "fd6e27cbcd428d916481886a438a678b99a2025aa97cbdf4f5da020a05d1bc1f",
+      "Assets/Editor/UI/UltimaChamadaUiBuilder.cs": "8ed70e81a26464b2e5629ab992b45803a7d54c0119f2daca6d522774494f4a65"
+    }
+  }
+}

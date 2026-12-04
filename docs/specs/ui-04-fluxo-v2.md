@@ -60,6 +60,10 @@ Aceite: **PlayMode:** a troca de cena passa por preto e chega à cena certa; a e
 
 ### UI04-VIDEO — Vídeos de introdução e da primeira memória
 
+> **Revisão aprovada em 2026-12-02 (UI04-AFTER):** a memória permanece recuperada quando o diálogo abre, mas a apresentação visual da cena (sprites, tilemap, efeitos, animações, portões e paleta) permanece em Before durante o diálogo e o vídeo. Ao terminar ou pular o vídeo, a cena muda para After junto das recompensas sonoras. Sem vídeo disponível, a apresentação ocorre ao fechar o diálogo. Uma cena carregada com a memória já recuperada aparece imediatamente em After. Aceite em Play Mode: conferir Before no diálogo e com vídeo em curso, After somente após conclusão ou pulo, e After ao retornar à cena com a memória recuperada.
+
+> **Adendo 2026-11-16 (BUG-022), aprovado pelo Marcos ("Sim, converte"):** todos os vídeos do projeto ficam em **WebM/VP8**, porque o Editor da Unity no Linux só importa VP8, e o WebM toca igual no macOS e no Windows. Os provisórios `VID_intro` e `VID_memory_friendship` foram reencodados com os mesmos GUIDs (o `.meta` foi renomeado junto), então as cenas não mudam. Os vídeos do Theo devem ser entregues em `.webm` com os mesmos nomes, ou convertidos com `ffmpeg -i entrada.mp4 -c:v libvpx -b:v 2M -c:a libvorbis saida.webm`. A Fernanda tinha decidido, em 2026-11-12, manter os MP4 na consolidação; este adendo depende do aceite dela no PR.
+
 - Um componente `VideoInterlude` reproduz um vídeo em tela cheia, com `VideoPlayer`, e avisa quando acaba. Apertar a tecla de pular (decisão 5) encerra o vídeo.
 - **Introdução:** toca entre a tela de início e a V2.
 - **Primeira memória:** toca depois que o diálogo de recuperação com o Caio fecha, com o jogo pausado.
@@ -73,6 +77,8 @@ Aceite:
 - **Playtest:** o Marcos assiste aos dois vídeos no build.
 
 ### UI04-EXIT — Portão até a Cafeteria
+
+> **Adendo 2026-11-16 (S6-MA-03, "porta"), pedido pelo Marcos ("Conferir e som das portas"):** atravessar uma passagem toca um som de porta provisório (`SFX_door.wav`: rangido curto de madeira e trinco, uns 0,5 s), no instante em que o fade de saída começa. Vale para todas as `SceneExit` da cena: o portão norte da praça e a porta de volta da Cafeteria, as duas do PR #16. Na Cafeteria, o som substitui o rangido do antigo `MemoryGate`, que o PR #16 removeu. O `SceneExit` ganha um evento `Leaving`, e um `DoorSfx` no objeto `PlazaAudio` ouve todas as saídas. Os sons definitivos da Sprint 6 trocam o arquivo mantendo o nome.
 
 - Atravessar o portão aberto, na saída norte, chama o `SceneFader` para a cena da Cafeteria.
 - Enquanto a cena da Cafeteria não estiver no build, aparece uma tela provisória: "A Cafeteria chega na próxima versão", com um botão para voltar à tela de início.

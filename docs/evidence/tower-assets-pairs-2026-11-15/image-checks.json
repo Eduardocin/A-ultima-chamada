@@ -1,0 +1,937 @@
+[
+  {
+    "id": "TOW-01",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-01-StoneFloor-BeforeAfter-Candidate01.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 559650,
+    "cells": [
+      {
+        "name": "StoneFloor",
+        "state": "Before",
+        "bboxInCell": [
+          87,
+          87,
+          799,
+          799
+        ]
+      },
+      {
+        "name": "StoneFloor",
+        "state": "After",
+        "bboxInCell": [
+          87,
+          87,
+          799,
+          799
+        ]
+      }
+    ],
+    "sha256": "37512a03c9e86b0254860dcf72b33779b0b3da44c357b28e4b575b598d2f1a77"
+  },
+  {
+    "id": "TOW-02",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-02-WallModules-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1119946,
+    "cells": [
+      {
+        "name": "StoneWallPanel",
+        "state": "Before",
+        "bboxInCell": [
+          27,
+          150,
+          485,
+          419
+        ]
+      },
+      {
+        "name": "StoneWallPanel",
+        "state": "After",
+        "bboxInCell": [
+          27,
+          149,
+          485,
+          419
+        ]
+      },
+      {
+        "name": "TimberPillar",
+        "state": "Before",
+        "bboxInCell": [
+          195,
+          94,
+          317,
+          503
+        ]
+      },
+      {
+        "name": "TimberPillar",
+        "state": "After",
+        "bboxInCell": [
+          194,
+          90,
+          317,
+          503
+        ]
+      },
+      {
+        "name": "ParapetWallSegment",
+        "state": "Before",
+        "bboxInCell": [
+          38,
+          281,
+          474,
+          484
+        ]
+      },
+      {
+        "name": "ParapetWallSegment",
+        "state": "After",
+        "bboxInCell": [
+          37,
+          279,
+          475,
+          484
+        ]
+      }
+    ],
+    "sha256": "ef006c708aacddbb8143fc2f7abc54d4e99c5e94226d1e890276cc9f515379b4"
+  },
+  {
+    "id": "TOW-03",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-03-GothicWindow-BeforeAfter-Candidate01.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 899647,
+    "cells": [
+      {
+        "name": "GothicWindow",
+        "state": "Before",
+        "bboxInCell": [
+          195,
+          30,
+          692,
+          868
+        ]
+      },
+      {
+        "name": "GothicWindow",
+        "state": "After",
+        "bboxInCell": [
+          195,
+          30,
+          698,
+          876
+        ]
+      }
+    ],
+    "sha256": "8c6ec3780e875841a2d5f9cf00f0f51d0de905222c9348e6df83b63bba7609ec"
+  },
+  {
+    "id": "TOW-04",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-04-GreatBellAltar-BeforeAfter-Candidate01.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 826189,
+    "cells": [
+      {
+        "name": "GreatBellAltar",
+        "state": "Before",
+        "bboxInCell": [
+          95,
+          57,
+          802,
+          784
+        ]
+      },
+      {
+        "name": "GreatBellAltar",
+        "state": "After",
+        "bboxInCell": [
+          94,
+          56,
+          810,
+          789
+        ]
+      }
+    ],
+    "sha256": "25c335bcc17597e49c9f8f08312ae1b1c4dcf3d842ee5dd1d2816b52f22d64f1"
+  },
+  {
+    "id": "TOW-05",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-05-BellBannersAndAura-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1148071,
+    "cells": [
+      {
+        "name": "TowerBanner",
+        "state": "Before",
+        "bboxInCell": [
+          127,
+          28,
+          384,
+          492
+        ]
+      },
+      {
+        "name": "TowerBanner",
+        "state": "After",
+        "bboxInCell": [
+          122,
+          38,
+          390,
+          492
+        ]
+      },
+      {
+        "name": "BellGearWheel",
+        "state": "Before",
+        "bboxInCell": [
+          85,
+          63,
+          427,
+          453
+        ]
+      },
+      {
+        "name": "BellGearWheel",
+        "state": "After",
+        "bboxInCell": [
+          83,
+          57,
+          429,
+          452
+        ]
+      },
+      {
+        "name": "BellResonanceAura",
+        "state": "Before",
+        "bboxInCell": [
+          58,
+          143,
+          442,
+          397
+        ]
+      },
+      {
+        "name": "BellResonanceAura",
+        "state": "After",
+        "bboxInCell": [
+          6,
+          80,
+          476,
+          444
+        ]
+      }
+    ],
+    "sha256": "436f9517b999c2e2e208ef61df2cbad9beea386595dbae55f2717633b1a4c742"
+  },
+  {
+    "id": "TOW-06",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-06-CentralCompassDais-BeforeAfter-Candidate01.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 780563,
+    "cells": [
+      {
+        "name": "CentralCompassDais",
+        "state": "Before",
+        "bboxInCell": [
+          73,
+          118,
+          811,
+          821
+        ]
+      },
+      {
+        "name": "CentralCompassDais",
+        "state": "After",
+        "bboxInCell": [
+          74,
+          35,
+          814,
+          821
+        ]
+      }
+    ],
+    "sha256": "27e0c7587ef497ca09074a17849b1a484d37e8813a3e0c2a46886676f3246037"
+  },
+  {
+    "id": "TOW-07",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-07-StaircaseAndEntrance-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 747447,
+    "cells": [
+      {
+        "name": "SpiralStaircase",
+        "state": "Before",
+        "bboxInCell": [
+          71,
+          21,
+          687,
+          508
+        ]
+      },
+      {
+        "name": "SpiralStaircase",
+        "state": "After",
+        "bboxInCell": [
+          70,
+          12,
+          694,
+          506
+        ]
+      },
+      {
+        "name": "EntranceThreshold",
+        "state": "Before",
+        "bboxInCell": [
+          34,
+          22,
+          733,
+          498
+        ]
+      },
+      {
+        "name": "EntranceThreshold",
+        "state": "After",
+        "bboxInCell": [
+          24,
+          14,
+          737,
+          500
+        ]
+      }
+    ],
+    "sha256": "1c7739780621b47eb2f54dc8ab65a9ba4904321433aa7a7cd6491458640d1aa1"
+  },
+  {
+    "id": "TOW-08",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-08-TowerBookcases-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 855609,
+    "cells": [
+      {
+        "name": "TallArchedBookcase",
+        "state": "Before",
+        "bboxInCell": [
+          68,
+          18,
+          430,
+          503
+        ]
+      },
+      {
+        "name": "TallArchedBookcase",
+        "state": "After",
+        "bboxInCell": [
+          87,
+          12,
+          406,
+          498
+        ]
+      },
+      {
+        "name": "WideBookcaseWithLadder",
+        "state": "Before",
+        "bboxInCell": [
+          45,
+          38,
+          475,
+          496
+        ]
+      },
+      {
+        "name": "WideBookcaseWithLadder",
+        "state": "After",
+        "bboxInCell": [
+          46,
+          19,
+          485,
+          482
+        ]
+      },
+      {
+        "name": "LowCornerBookcase",
+        "state": "Before",
+        "bboxInCell": [
+          114,
+          138,
+          431,
+          435
+        ]
+      },
+      {
+        "name": "LowCornerBookcase",
+        "state": "After",
+        "bboxInCell": [
+          105,
+          119,
+          444,
+          430
+        ]
+      }
+    ],
+    "sha256": "720435d543c497c4e9206993f0b54ea2f0b6fd31cc5aea2f28b19d9da280b2e4"
+  },
+  {
+    "id": "TOW-09",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-09-CartographyTableSet-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1261694,
+    "cells": [
+      {
+        "name": "CartographyTable",
+        "state": "Before",
+        "bboxInCell": [
+          27,
+          98,
+          485,
+          451
+        ]
+      },
+      {
+        "name": "CartographyTable",
+        "state": "After",
+        "bboxInCell": [
+          21,
+          89,
+          490,
+          451
+        ]
+      },
+      {
+        "name": "RoundWoodenStool",
+        "state": "Before",
+        "bboxInCell": [
+          172,
+          285,
+          339,
+          503
+        ]
+      },
+      {
+        "name": "RoundWoodenStool",
+        "state": "After",
+        "bboxInCell": [
+          167,
+          277,
+          344,
+          503
+        ]
+      },
+      {
+        "name": "HourglassAndQuillClue",
+        "state": "Before",
+        "bboxInCell": [
+          132,
+          209,
+          380,
+          503
+        ]
+      },
+      {
+        "name": "HourglassAndQuillClue",
+        "state": "After",
+        "bboxInCell": [
+          107,
+          208,
+          404,
+          503
+        ]
+      }
+    ],
+    "sha256": "525a26005078269fe72c3b30059fd6e41ec59df735fa1b2262419a2b67df4fb5"
+  },
+  {
+    "id": "TOW-10",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-10-InvestigationBoardDesk-BeforeAfter-Candidate01.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 589337,
+    "cells": [
+      {
+        "name": "InvestigationBoardDesk",
+        "state": "Before",
+        "bboxInCell": [
+          16,
+          32,
+          871,
+          854
+        ]
+      },
+      {
+        "name": "InvestigationBoardDesk",
+        "state": "After",
+        "bboxInCell": [
+          16,
+          40,
+          871,
+          847
+        ]
+      }
+    ],
+    "sha256": "3d494d602356fc157cb433fbc4e6b433457e3373d5c4a20892d1b131293b34c5"
+  },
+  {
+    "id": "TOW-11",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-11-AstronomyCornerSet-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1113848,
+    "cells": [
+      {
+        "name": "BrassTelescope",
+        "state": "Before",
+        "bboxInCell": [
+          90,
+          32,
+          415,
+          493
+        ]
+      },
+      {
+        "name": "BrassTelescope",
+        "state": "After",
+        "bboxInCell": [
+          90,
+          21,
+          409,
+          481
+        ]
+      },
+      {
+        "name": "ArmillarySphere",
+        "state": "Before",
+        "bboxInCell": [
+          129,
+          45,
+          382,
+          482
+        ]
+      },
+      {
+        "name": "ArmillarySphere",
+        "state": "After",
+        "bboxInCell": [
+          124,
+          28,
+          388,
+          468
+        ]
+      },
+      {
+        "name": "AstrologyRoundRug",
+        "state": "Before",
+        "bboxInCell": [
+          9,
+          97,
+          490,
+          422
+        ]
+      },
+      {
+        "name": "AstrologyRoundRug",
+        "state": "After",
+        "bboxInCell": [
+          9,
+          100,
+          490,
+          420
+        ]
+      }
+    ],
+    "sha256": "5d07685e54c1e626745576de717fcbac2673450923e2df406e40763936bdd289"
+  },
+  {
+    "id": "TOW-12",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-12-LeftRelicTables-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1101787,
+    "cells": [
+      {
+        "name": "GlassDomeFlowerTable",
+        "state": "Before",
+        "bboxInCell": [
+          101,
+          43,
+          411,
+          503
+        ]
+      },
+      {
+        "name": "GlassDomeFlowerTable",
+        "state": "After",
+        "bboxInCell": [
+          98,
+          35,
+          412,
+          503
+        ]
+      },
+      {
+        "name": "PhotoMemoryChestTable",
+        "state": "Before",
+        "bboxInCell": [
+          45,
+          111,
+          466,
+          438
+        ]
+      },
+      {
+        "name": "PhotoMemoryChestTable",
+        "state": "After",
+        "bboxInCell": [
+          52,
+          99,
+          460,
+          438
+        ]
+      },
+      {
+        "name": "EnchantedFlowerCloche",
+        "state": "Before",
+        "bboxInCell": [
+          134,
+          136,
+          377,
+          503
+        ]
+      },
+      {
+        "name": "EnchantedFlowerCloche",
+        "state": "After",
+        "bboxInCell": [
+          132,
+          100,
+          379,
+          503
+        ]
+      }
+    ],
+    "sha256": "398dd6ba83c9ad1669ca84a2a33a51edd4af2b074377e2066ae7512debd40d05"
+  },
+  {
+    "id": "TOW-13",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-13-TowerClueItems-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 964280,
+    "cells": [
+      {
+        "name": "TreeOfLifeParchment",
+        "state": "Before",
+        "bboxInCell": [
+          27,
+          114,
+          484,
+          466
+        ]
+      },
+      {
+        "name": "TreeOfLifeParchment",
+        "state": "After",
+        "bboxInCell": [
+          20,
+          110,
+          492,
+          466
+        ]
+      },
+      {
+        "name": "FramedTowerPhotos",
+        "state": "Before",
+        "bboxInCell": [
+          68,
+          92,
+          442,
+          503
+        ]
+      },
+      {
+        "name": "FramedTowerPhotos",
+        "state": "After",
+        "bboxInCell": [
+          63,
+          85,
+          447,
+          503
+        ]
+      },
+      {
+        "name": "StarryScrollCase",
+        "state": "Before",
+        "bboxInCell": [
+          47,
+          46,
+          463,
+          503
+        ]
+      },
+      {
+        "name": "StarryScrollCase",
+        "state": "After",
+        "bboxInCell": [
+          44,
+          34,
+          467,
+          503
+        ]
+      }
+    ],
+    "sha256": "6b1e4087685f29f02d1387ef009765a2ff6af1a3f5f8c6ebab6e6ef9ba421268"
+  },
+  {
+    "id": "TOW-14",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-14-LanternsBooksAndPapers-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1047375,
+    "cells": [
+      {
+        "name": "TowerLantern",
+        "state": "Before",
+        "bboxInCell": [
+          140,
+          43,
+          366,
+          453
+        ]
+      },
+      {
+        "name": "TowerLantern",
+        "state": "After",
+        "bboxInCell": [
+          139,
+          36,
+          366,
+          461
+        ]
+      },
+      {
+        "name": "TomeStack",
+        "state": "Before",
+        "bboxInCell": [
+          58,
+          51,
+          451,
+          453
+        ]
+      },
+      {
+        "name": "TomeStack",
+        "state": "After",
+        "bboxInCell": [
+          49,
+          54,
+          464,
+          465
+        ]
+      },
+      {
+        "name": "ScatteredNotes",
+        "state": "Before",
+        "bboxInCell": [
+          41,
+          113,
+          478,
+          405
+        ]
+      },
+      {
+        "name": "ScatteredNotes",
+        "state": "After",
+        "bboxInCell": [
+          41,
+          111,
+          478,
+          404
+        ]
+      }
+    ],
+    "sha256": "d192512fa097c517e547ca0d23571902e9067fbdd35f17eed12287be318fba53"
+  },
+  {
+    "id": "TOW-15",
+    "file": "docs/evidence/tower-assets-pairs-2026-11-15/TOW-15-FoliageAndWallDressing-BeforeAfter-Candidate01.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "transparentPixels": 1004059,
+    "cells": [
+      {
+        "name": "WisteriaWallGarland",
+        "state": "Before",
+        "bboxInCell": [
+          24,
+          25,
+          486,
+          491
+        ]
+      },
+      {
+        "name": "WisteriaWallGarland",
+        "state": "After",
+        "bboxInCell": [
+          23,
+          25,
+          489,
+          492
+        ]
+      },
+      {
+        "name": "CornerFlowerPlanter",
+        "state": "Before",
+        "bboxInCell": [
+          94,
+          50,
+          418,
+          458
+        ]
+      },
+      {
+        "name": "CornerFlowerPlanter",
+        "state": "After",
+        "bboxInCell": [
+          84,
+          44,
+          427,
+          471
+        ]
+      },
+      {
+        "name": "WindowSillFlowerBox",
+        "state": "Before",
+        "bboxInCell": [
+          14,
+          67,
+          495,
+          441
+        ]
+      },
+      {
+        "name": "WindowSillFlowerBox",
+        "state": "After",
+        "bboxInCell": [
+          18,
+          77,
+          491,
+          476
+        ]
+      }
+    ],
+    "sha256": "0f07adbb138f7fcd9034f3e23094083ea05eeb375086bc8fc93db6778978edb1"
+  }
+]

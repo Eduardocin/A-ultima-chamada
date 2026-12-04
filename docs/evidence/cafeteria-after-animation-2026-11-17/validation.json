@@ -1,0 +1,588 @@
+{
+  "date": "2026-11-17",
+  "editor": "6000.5.9f1",
+  "status": "Integrated, targeted tests passed and user accepted final result; commit and PR authorized",
+  "scene": "Assets/Scenes/Cafeteria.unity",
+  "sceneSha256": "533beb61bc79669aaaefd7601ba033169e2ff29c3bb5577e17a6cd6762df79f9",
+  "tests": {
+    "controllerRed": {
+      "result": "Failed(Child)",
+      "total": "7",
+      "passed": "0",
+      "failed": "7",
+      "testCases": [
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ConfigureRejectsMismatchedArraysWithoutLosingBindings",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.DisableRestoresSourcesAndStopsPresentation",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.EvaluationPreservesSupportsAndSanitizesTime",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.InvalidReplacementKeepsStaticRenderer",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.OnlyMusicRecoveryActivatesSequences",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ReconfigureRestoresOldSourcesAndSynchronizesNewLayers",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ReenableSynchronizesRecoveredState",
+          "result": "Failed"
+        }
+      ]
+    },
+    "sceneRed": {
+      "result": "Failed(Child)",
+      "total": "5",
+      "passed": "0",
+      "failed": "5",
+      "testCases": [
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.BeforeAndDiscoveryKeepAmbientLayersHidden",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.ExistingInvestigationLoopStillCompletes",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.LayersUseSupportDepthAndPreserveClues",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.RecoveryReplacesVisualsWithoutMovingSupports",
+          "result": "Failed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.ReloadStartsBefore",
+          "result": "Failed"
+        }
+      ]
+    },
+    "editMode": {
+      "result": "Passed",
+      "total": "27",
+      "passed": "27",
+      "failed": "0",
+      "testCases": [
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ConfigureRejectsMismatchedArraysWithoutLosingBindings",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.DisableRestoresSourcesAndStopsPresentation",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.EvaluationPreservesSupportsAndSanitizesTime",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.InvalidReplacementKeepsStaticRenderer",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.OnlyMusicRecoveryActivatesSequences",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ReconfigureRestoresOldSourcesAndSynchronizesNewLayers",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientPresentationTests.ReenableSynchronizesRecoveredState",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Before_HidesAllSequences",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(0.0f)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Configure_InvalidInput_HidesSequence",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.DisableEnable_RebindsOnceAndRestarts",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.EvaluateAt_SelectsFramesAndWraps",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.NewUnrecoveredState_HidesPreviousAfter",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_ChangesWallTextureWithoutMutatingSharedMaterial",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.Recovery_StartsAfterWithoutMovingSupports",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.SetVisible_DoesNotMoveTarget",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerAnimationPresentationTests.UnrelatedMemory_DoesNotActivateOrRestart",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(0.0f)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(-1.0f)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.NaN)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidFps_HidesSequence(float.PositiveInfinity)",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.Configure_InvalidInput_HidesSequence",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.EvaluateAt_SelectsFramesAndWraps",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerSpriteSequenceTests.SetVisible_DoesNotMoveTarget",
+          "result": "Passed"
+        }
+      ]
+    },
+    "playMode": {
+      "result": "Passed",
+      "total": "16",
+      "passed": "16",
+      "failed": "0",
+      "testCases": [
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.BeforeAndDiscoveryKeepAmbientLayersHidden",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.ExistingInvestigationLoopStillCompletes",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.LayersUseSupportDepthAndPreserveClues",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.RecoveryReplacesVisualsWithoutMovingSupports",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.CafeteriaAmbientSceneTests.ReloadStartsBefore",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.InvestigationFlowTests.ClueIsNotRegisteredWhileAnotherDialogueIsOpen",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.InvestigationFlowTests.CluesBeforeFragmentCannotRecoverAndReloadResetsDiscovery",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.InvestigationFlowTests.FullPlazaLoopRecoversTheMemoryAndOpensTheGate",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.InvestigationFlowTests.ThreeCluesIncludingLetterRecoverOnlyThroughCaio",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.BothCompassSides_AllowPlayerPassage",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.MovedClues_RemainReachableAndExistingFlowCompletes",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Recovery_ActivatesSequencesAndPreservesSupports",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects",
+          "result": "Passed"
+        },
+        {
+          "name": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+          "result": "Passed"
+        }
+      ]
+    }
+  },
+  "baselineFilesChecked": 196,
+  "changedOriginalArtOrMeta": [],
+  "layout": {
+    "existingTransformsCompared": 128,
+    "existingCollidersCompared": 30,
+    "changedExistingTransformsOrColliders": [],
+    "removedTransformIds": [
+      "1453970121"
+    ]
+  },
+  "protectedPixels": {
+    "Record": {
+      "frames": 16,
+      "uniqueFrames": 16,
+      "protectedPixelDifferences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "movingPixelDifferences": [
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548,
+        11548
+      ],
+      "originalSourceUnmodified": true
+    },
+    "Vine": {
+      "frames": 16,
+      "uniqueFrames": 16,
+      "protectedPixelDifferences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "movingPixelDifferences": [
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191,
+        26191
+      ],
+      "originalSourceUnmodified": true
+    }
+  },
+  "runtime": {
+    "method": "Real Unity PlayMode frame/time samples and camera renders from RecoveryReplacesVisualsWithoutMovingSupports",
+    "sampleCount": 32,
+    "timeStart": 12.41174,
+    "timeEnd": 17.31124,
+    "elapsedGameSeconds": 4.8995000000000015,
+    "frameStart": 45606,
+    "frameEnd": 45637,
+    "layers": [
+      {
+        "name": "MusicalNotes",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23
+        ],
+        "distinctFrameIndices": 19
+      },
+      {
+        "name": "MachineSteam",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23
+        ],
+        "distinctFrameIndices": 19
+      },
+      {
+        "name": "CupSteam",
+        "frameIndicesSeen": [
+          0,
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          15,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "distinctFrameIndices": 17
+      },
+      {
+        "name": "RecordRotation",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      },
+      {
+        "name": "VineWind_0",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      },
+      {
+        "name": "VineWind_1",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      },
+      {
+        "name": "VineWind_2",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      },
+      {
+        "name": "VineWind_3",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      },
+      {
+        "name": "VineWind_4",
+        "frameIndicesSeen": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "distinctFrameIndices": 16
+      }
+    ]
+  },
+  "firstBatchAcceptance": "User accepted V2 notes and machine steam on 2026-11-17",
+  "limitations": [
+    "Full-project test suite and standalone build were not run.",
+    "Only one standalone cup exists in this layout; no new cup was added."
+  ],
+  "sceneIntegrationPerformed": true,
+  "preexistingProjectSettingsPreserved": {
+    "ProjectSettings/EditorBuildSettings.asset": true,
+    "ProjectSettings/ProjectSettings.asset": true
+  },
+  "authoringHelpers": "Outside Assets in .superpowers/cafeteria-after-animation; CafeteriaSceneBuilder and AgentScripts mirror archived with hashes, no code references remained.",
+  "finalVisualAcceptance": {
+    "date": "2026-11-17",
+    "source": "Usuário: Pronto podemos fechar o commit e subir um PR . junto com o PR da torre",
+    "status": "approved"
+  },
+  "publicationAuthorization": "User authorized commit, push and combined Torre/Cafeteria PR on 2026-11-17; merge not requested."
+}

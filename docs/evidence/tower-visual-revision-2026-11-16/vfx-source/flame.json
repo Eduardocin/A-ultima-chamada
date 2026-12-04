@@ -1,0 +1,235 @@
+{
+ "frames": [
+  {
+   "filename": "aurora-torre-chama 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 1.png",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 2.png",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 3.png",
+   "frame": {
+    "x": 0,
+    "y": 76,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 4.png",
+   "frame": {
+    "x": 48,
+    "y": 76,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 5.png",
+   "frame": {
+    "x": 96,
+    "y": 76,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 6.png",
+   "frame": {
+    "x": 0,
+    "y": 152,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  },
+  {
+   "filename": "aurora-torre-chama 7.png",
+   "frame": {
+    "x": 48,
+    "y": 152,
+    "w": 48,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.7631578947368421
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "aurora-torre-chama.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 144,
+   "h": 228
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 24,
+   "y": 58
+  },
+  "frameTags": [
+   {
+    "name": "aurora-torre-chama",
+    "from": 0,
+    "to": 7,
+    "direction": "forward"
+   }
+  ]
+ }
+}

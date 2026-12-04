@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
   speaker: Dona Marta
   lines:
-  - "Essas lembran\xE7as est\xE3o quase voltando. D\xEA mais uma olhada pelas mesas
-    e na vitrola."
+  - "Essa melodia eu sei de cor, meu bem. S\xF3 falta o final dela."
+  - Minha filha cantava uma assim. Ou era eu que cantava pra ela?
+  - "Se achar o resto dessa m\xFAsica por a\xED, me traz. Eu fico aqui."

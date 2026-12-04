@@ -1,0 +1,443 @@
+{
+ "frames": [
+  {
+   "filename": "cafeteria-after-foliage-wind 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 1.png",
+   "frame": {
+    "x": 445,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 2.png",
+   "frame": {
+    "x": 890,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 3.png",
+   "frame": {
+    "x": 1335,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 4.png",
+   "frame": {
+    "x": 0,
+    "y": 306,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 5.png",
+   "frame": {
+    "x": 445,
+    "y": 306,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 6.png",
+   "frame": {
+    "x": 890,
+    "y": 306,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 7.png",
+   "frame": {
+    "x": 1335,
+    "y": 306,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 8.png",
+   "frame": {
+    "x": 0,
+    "y": 612,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 9.png",
+   "frame": {
+    "x": 445,
+    "y": 612,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 10.png",
+   "frame": {
+    "x": 890,
+    "y": 612,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 11.png",
+   "frame": {
+    "x": 1335,
+    "y": 612,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 12.png",
+   "frame": {
+    "x": 0,
+    "y": 918,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 13.png",
+   "frame": {
+    "x": 445,
+    "y": 918,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 14.png",
+   "frame": {
+    "x": 890,
+    "y": 918,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  },
+  {
+   "filename": "cafeteria-after-foliage-wind 15.png",
+   "frame": {
+    "x": 1335,
+    "y": 918,
+    "w": 445,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 445,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 445,
+    "h": 306
+   },
+   "pivot": {
+    "x": 0.501123595505618,
+    "y": 0.9836601307189542
+   },
+   "duration": 250
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "cafeteria-after-foliage-wind.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1780,
+   "h": 1224
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "feet",
+   "x": 223,
+   "y": 301
+  },
+  "frameTags": [
+   {
+    "name": "cafeteria-after-foliage-wind",
+    "from": 0,
+    "to": 15,
+    "direction": "forward"
+   }
+  ]
+ }
+}

@@ -25,4 +25,4 @@ Data: 2026-11-06. Unity 6000.5.9f1. Spec: [UI06](../specs/ui-06-musicas-torre-fi
 
 - **Ligar na Torre:** rodar `Ui04Setup.ConfigureTower` quando existirem a cena da Torre (Eduardo, S5-ED-01; se o nome não for `Tower`, trocar a constante) e a memória final com o ID `final` (Iasmin, S5-IA-01; se o ID for outro, trocar `FinalId`).
 - **Tela de encerramento:** o `MUS_final` entra junto com a S5-MA-01. Para isso, basta um `PlazaMusic` sem memória e com o tema como faixa base.
-- **Theo:** vídeo da memória final (`Assets/Video/VID_memory_final.mp4`, opcional), frase de pronta da Torre e o sino "diferente" (decisão 7).
+- **Theo:** vídeo da memória final (`Assets/Video/VID_memory_final.webm`, opcional), frase de pronta da Torre e o sino "diferente" (decisão 7).

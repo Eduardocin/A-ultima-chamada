@@ -39,8 +39,11 @@ namespace UltimaChamada.Investigation
         [SerializeField] private MemoryData memory;
         [SerializeField] private TMPro.TMP_Text label;
         [SerializeField] private string recoveredObjective;
+        [SerializeField] private string readyObjective;
+        [SerializeField] private bool showObjectiveLine = true;
         [SerializeField, Tooltip("UI05-HUD: em ordem de jogo. Se preenchida, substitui os três campos acima.")]
         private Entry[] memories = Array.Empty<Entry>();
+        [SerializeField] private bool fitPanelToText;
 
         public void Configure(InvestigationState state, TMPro.TMP_Text label, Entry[] memories)
         {
@@ -49,10 +52,16 @@ namespace UltimaChamada.Investigation
             this.memories = memories ?? Array.Empty<Entry>();
         }
 
-        public static string Format(InvestigationState state, ClueData[] clues, MemoryData memory, string recoveredObjective = null)
-            => Format(state, new[] { new Entry(memory, clues, null, recoveredObjective) });
+        public static string Format(
+            InvestigationState state,
+            ClueData[] clues,
+            MemoryData memory,
+            string recoveredObjective = null,
+            string readyObjective = null,
+            bool showObjectiveLine = true)
+            => Format(state, new[] { new Entry(memory, clues, null, recoveredObjective, readyObjective) }, showObjectiveLine);
 
-        public static string Format(InvestigationState state, IReadOnlyList<Entry> entries)
+        public static string Format(InvestigationState state, IReadOnlyList<Entry> entries, bool showObjectiveLine = true)
         {
             var text = new StringBuilder();
             if (entries == null || entries.Count == 0) return "";
@@ -62,7 +71,7 @@ namespace UltimaChamada.Investigation
                 var title = entries[i].memory != null ? entries[i].memory.Title : "";
                 text.Append("Memória: ").Append(title).Append(" — recuperada\n\n");
             }
-            AppendBlock(text, state, entries[active]);
+            AppendBlock(text, state, entries[active], showObjectiveLine);
             return text.ToString();
         }
 
@@ -74,7 +83,7 @@ namespace UltimaChamada.Investigation
             return entries.Count - 1;
         }
 
-        private static void AppendBlock(StringBuilder text, InvestigationState state, Entry entry)
+        private static void AppendBlock(StringBuilder text, InvestigationState state, Entry entry, bool showObjectiveLine)
         {
             var clues = entry.clues ?? Array.Empty<ClueData>();
             var found = 0;
@@ -90,6 +99,8 @@ namespace UltimaChamada.Investigation
                 : !discovered ? "não descoberta"
                 : state.CanReconstruct(memory) ? "pronta para reconstruir" : "descoberta";
             text.Append("\nMemória: ").Append(memory.Title).Append(" — ").Append(status);
+            if (!showObjectiveLine) return;
+
             string objective;
             if (recovered && !string.IsNullOrWhiteSpace(entry.recoveredObjective)) objective = entry.recoveredObjective;
             else if (!discovered && !recovered && !string.IsNullOrWhiteSpace(entry.exploreObjective)) objective = entry.exploreObjective;
@@ -124,8 +135,13 @@ namespace UltimaChamada.Investigation
         {
             if (state == null || label == null) return;
             label.text = memories != null && memories.Length > 0
-                ? Format(state, memories)
-                : Format(state, clues, memory, recoveredObjective);
+                ? Format(state, memories, showObjectiveLine)
+                : Format(state, clues, memory, recoveredObjective, readyObjective, showObjectiveLine);
+            if (fitPanelToText && label.transform.parent is RectTransform panel)
+            {
+                var requiredHeight = Mathf.Ceil(label.GetPreferredValues(label.text, label.rectTransform.rect.width, 0).y) + 28f;
+                panel.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, Mathf.Max(204f, requiredHeight));
+            }
         }
     }
 }

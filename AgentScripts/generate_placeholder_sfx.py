@@ -1,6 +1,6 @@
 """UI02-SFX / UI03: synthesizes the provisional sounds and music (no external assets, no license).
 
-Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe|tower]
+Run from the repository root:  python3 AgentScripts/generate_placeholder_sfx.py [cafe|tower|door]
 Writes mono 16-bit 44.1 kHz WAVs to Assets/Audio/{SFX,Music,Ambience}/. Final audio replaces these in Sprint 6.
 Deterministic (fixed seeds), so rerunning produces identical files.
 """
@@ -54,6 +54,12 @@ def lowpass(samples, cutoff):
     return out
 
 
+def lowpass_loop(samples, cutoff):
+    """UI11-LOOP: low-pass of a looping buffer. The second lap starts with the filter already settled, so the end
+    meets the start without a jump."""
+    return lowpass(samples + samples, cutoff)[len(samples):]
+
+
 def footstep(seed, thump_hz, cutoff):
     """UI03-SFX: muffled step, a filtered noise scuff over a short low thump."""
     rng = random.Random(seed)
@@ -85,6 +91,32 @@ def gate_creak():
     start = int(RATE * 1.05)
     for i, v in enumerate(thunk):
         if start + i < len(out):
+            out[start + i] += v
+    return out
+
+
+def door_pass():
+    """S6-MA-03 (door): a short wooden creak, higher and quicker than the gate, then a latch click (~0.55 s)."""
+    rng = random.Random(17)
+    n = int(RATE * 0.55)
+    out, phase = [], 0.0
+    for i in range(n):
+        t = i / RATE
+        freq = 260 + 60 * t / 0.35 + 14 * math.sin(2 * math.pi * 9 * t)
+        phase += 2 * math.pi * freq / RATE
+        saw = sum(math.sin(k * phase) / k for k in range(1, 6))
+        grain = 0.55 + 0.45 * rng.random()
+        env = min(1.0, t / 0.03) * (1.0 if t < 0.3 else math.exp(-25 * (t - 0.3)))
+        out.append(0.16 * env * grain * saw)
+    out = lowpass(out, 2400)
+    click = tone([1900.0, 3100.0], 0.08, volume=0.35, attack=0.001, decay=70.0)
+    thunk = tone([110.0, 220.0], 0.15, volume=0.35, attack=0.002, decay=30.0)
+    start = int(RATE * 0.38)
+    for i, v in enumerate(click):
+        if start + i < n:
+            out[start + i] += v
+    for i, v in enumerate(thunk):
+        if start + i < n:
             out[start + i] += v
     return out
 
@@ -269,19 +301,22 @@ def gramophone():
         for step in (1, 2):
             for note in chord:
                 add_note(buffer, start + step * beat, beat * 0.5, note / 2, 0.035, 0.01, 0.2, pad)
-    highpassed = [x - y for x, y in zip(buffer, lowpass(buffer, 280))]
-    record = lowpass(highpassed, 3200)
+    highpassed = [x - y for x, y in zip(buffer, lowpass_loop(buffer, 280))]
+    record = lowpass_loop(highpassed, 3200)
     surface = crackle(31, len(record), 6)
     mixed = [r + c for r, c in zip(record, surface)]
     peak = max(abs(v) for v in mixed)
     return [0.8 * v / peak for v in mixed]
 
 
+CAFE_GAIN = 10 ** (10 / 20)  # UI11-CAFE: +10 dB, the same on both ambiences so they still crossfade in place
+
+
 def write_cafe():
     room = cafe_room()
-    write("AMB_cafe.wav", room, AMBIENCE)
+    write("AMB_cafe.wav", [CAFE_GAIN * r for r in room], AMBIENCE)
     # Same room sample for sample, plus the crackle of a record, so it crossfades in place.
-    write("AMB_cafe_recovered.wav", [r + c for r, c in zip(room, crackle(41, CAFE_LOOP, 4))], AMBIENCE)
+    write("AMB_cafe_recovered.wav", [CAFE_GAIN * (r + c) for r, c in zip(room, crackle(41, CAFE_LOOP, 4))], AMBIENCE)
     write("MUS_cafe_gramophone.wav", gramophone(), MUSIC)
 
 
@@ -382,6 +417,9 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["tower"]:  # UI06: only the Tower and final files
         write_tower()
         sys.exit(0)
+    if sys.argv[1:] == ["door"]:  # S6-MA-03: only the door sound
+        write("SFX_door.wav", door_pass())
+        sys.exit(0)
     os.makedirs(OUT, exist_ok=True)
     # Clue: short bright two-note chime (E6 -> B6).
     write("SFX_clue.wav", sequence([([1318.5, 2637.0], 0.12), ([1975.5, 3951.1], 0.35)]))
@@ -393,8 +431,10 @@ if __name__ == "__main__":
     # UI03-SFX: steps (pitch variation baked into each file), interaction click, gate creak.
     write("SFX_step_1.wav", footstep(11, 95.0, 1400))
     write("SFX_step_2.wav", footstep(12, 110.0, 1700))
-    write("SFX_interact.wav", tone([1180.0, 2360.0], 0.09, volume=0.5, attack=0.002, decay=45.0))
+    # UI11-CLICK: 1.0 (it was 0.5) so it is heard over the music.
+    write("SFX_interact.wav", tone([1180.0, 2360.0], 0.09, volume=1.0, attack=0.002, decay=45.0))
     write("SFX_gate_open.wav", gate_creak())
+    write("SFX_door.wav", door_pass())
 
     # UI03-MUSIC: same gain for both tracks, so the base is sample-identical in each and a linear
     # crossfade keeps it constant while only the bell layer fades in.

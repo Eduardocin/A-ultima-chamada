@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef9748a68d6f280acb05e5c501da6365, type: 3}
+  m_Name: HelenaReady
+  m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Dialogue.DialogueData
+  speaker: Helena
+  lines:
+  - A folha, a areia, os retratos... Espere.
+  - "Voc\xEA subiu comigo. Caio esperava aqui em cima, mais nervoso que voc\xEA."
+  - "Na hora da \xFAltima chamada, voc\xEA se ajoelhou e me fez a pergunta."
+  - Eu respondi que sim.
+  - "E voc\xEA desejou, com toda a for\xE7a, que aquela noite nunca fosse esquecida."
+  - "O sino tocou diferente, veio a luz, e a noite se partiu em todos n\xF3s."
+  - "Foi o seu desejo, Elias. Por isso s\xF3 voc\xEA enxergava os peda\xE7os."

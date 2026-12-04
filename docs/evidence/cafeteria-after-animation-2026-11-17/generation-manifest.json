@@ -1,0 +1,67 @@
+{
+  "status": "Notes and machine steam V2 accepted by user; all families integrated; final scene acceptance pending",
+  "date": "2026-11-17",
+  "tool": "PixelLab vfx_workbench",
+  "notes": {
+    "effectId": "3f03e37c-4f60-4c91-8e21-1622b476d319",
+    "step": "710a57a2-485f-4527-8dec-62fae309afc3",
+    "imageId": "6134ce47-8f9f-4380-aebf-8b93c03c0793",
+    "frames": 24,
+    "fps": 12,
+    "blankFrames1Based": [
+      1,
+      23,
+      24
+    ],
+    "blankFrameReason": "intentional pause between emissions"
+  },
+  "machineSteam": {
+    "effectId": "ff2c557c-41db-4081-b561-c8b2309c0407",
+    "step": "190b13c6-787f-4ce9-8f9c-f8f34651f799",
+    "imageId": "febd72b0-1756-4db7-b1f7-d0ddb06c5a2d",
+    "frames": 24,
+    "fps": 12,
+    "blankFrames1Based": [
+      1,
+      24
+    ],
+    "blankFrameReason": "intentional intermittent steam"
+  },
+  "revision": 2,
+  "feedback": "Usuário considerou notas e vapor discretos demais; aumentar leitura, espessura e presença.",
+  "firstBatchAcceptance": {
+    "date": "2026-11-17",
+    "userReply": "agora ficou melhor"
+  },
+  "cupSteam": {
+    "effectId": "5fe8c459-c3cc-4e36-8ad7-dbb5e62a1074",
+    "imageId": "ee0c93ca-bfd7-4ca6-b61f-9ac536ae1ab2",
+    "frames": 24,
+    "fps": 12,
+    "source": "approved machine steam recipe, scaled 0.65",
+    "instances": 1,
+    "reason": "Only one standalone cup exists in current saved layout; no props added."
+  },
+  "vine": {
+    "effectId": "3215b237-948c-4381-8fcd-831fb50a36f9",
+    "imageId": "26bd09ad-0d1b-4ab3-9eba-8337c5c6bdae",
+    "frames": 16,
+    "fps": 4,
+    "method": "Native PixelLab leaf-colour wave, max 2px, original protected pixels restored in Unity import",
+    "fixedRootRowsTopDown": [
+      0,
+      79
+    ],
+    "rejectedAttempts": "pixelart_workbench draw rejected native-size poses at 1024MB limit; reduced frame count/overview did not resolve it."
+  },
+  "record": {
+    "effectId": "c07ee4f9-cb5e-4b8d-a7c1-24737a119854",
+    "imageId": "9e3b93df-85a0-4249-a25c-160671a86ef1",
+    "frames": 16,
+    "fps": 8,
+    "method": "Rotating groove highlights and label mark in elliptical record plane; fixed spindle and original support pixels restored exactly in Unity import",
+    "sourceUploadAuthorization": "User explicitly authorized Gramophone.png upload to api.pixellab.ai on 2026-11-17",
+    "sourceCrop": "Exact upper half via PixelLab split; full original restored outside moving record ellipse, overcoming 512px input cap."
+  },
+  "sourcePreservation": "See region-preservation-final.json. Initial raw-export alpha differences in region-preservation.json were diagnosed and corrected by exact source recomposition."
+}

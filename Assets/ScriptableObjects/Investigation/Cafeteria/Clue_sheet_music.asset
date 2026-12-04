@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Investigation.ClueData
   id: sheet_music
   title: Partitura dobrada
-  description: Partitura antiga deixada sobre a escrivaninha da cafeteria.
-  memoryFragment: a melodia anotada no papel
+  description: "Uma partitura antiga. A m\xFAsica para no meio."
+  memoryFragment: Uma melodia sem final

@@ -1,0 +1,10 @@
+{
+  "scene": "Assets/Scenes/Tower.unity",
+  "tileCells": 768,
+  "tilePairs": 16,
+  "missingScripts": 0,
+  "objects": 163,
+  "oldEffectsActive": 0,
+  "bellSequenceBound": true,
+  "visualAcceptancePending": true
+}

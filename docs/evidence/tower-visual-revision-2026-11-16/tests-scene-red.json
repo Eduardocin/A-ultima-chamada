@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "command": "command test_status",
+  "data": {
+    "command": "test_status",
+    "parameters": {},
+    "result": {
+      "status": "completed",
+      "duration": 3.8,
+      "summary": {
+        "total": 5,
+        "passed": 0,
+        "failed": 5,
+        "skipped": 0,
+        "inconclusive": 0
+      },
+      "results": [
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair",
+          "Status": "Failed",
+          "Duration": 1.0074143,
+          "Message": "  Expected: 16\r\n  But was:  1\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests.Ground_Has768CellsAndEveryTileHasBeforeAfterPair () [0x00089] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:40\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders",
+          "Status": "Failed",
+          "Duration": 0.6157793,
+          "Message": "  Expected: not null\r\n  But was:  null\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests.Perimeter_HasClosedSidesAndCornerColliders () [0x00000] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:49\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Recovery_ActivatesSequencesAndPreservesSupports",
+          "Status": "Failed",
+          "Duration": 0.8339707,
+          "Message": "  Expected: greater than 4\r\n  But was:  0\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests+<Recovery_ActivatesSequencesAndPreservesSupports>d__7.MoveNext () [0x0002d] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:69\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects",
+          "Status": "Failed",
+          "Duration": 0.6716127,
+          "Message": "  Expected: greater than 0\r\n  But was:  0\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests.Reload_StartsBeforeWithHiddenAfterEffects () [0x00026] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:85\r\n"
+        },
+        {
+          "FullName": "UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline",
+          "Status": "Failed",
+          "Duration": 0.6358853,
+          "Message": "  Expected: 1\r\n  But was:  0\r\n",
+          "StackTrace": "at UltimaChamada.Tests.TowerVisualRevisionSceneTests.Scene_HasNoMissingReferencesAndPreservesNarrativeBaseline () [0x0008f] in C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada\\Assets\\Tests\\PlayMode\\TowerVisualRevisionSceneTests.cs:62\r\n"
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7801,
+      "projectPath": "C:\\Users\\Eduar\\OneDrive\\Documentos\\GitHub\\A ultima chamada"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

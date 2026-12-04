@@ -11,6 +11,8 @@ namespace UltimaChamada.UI
         [SerializeField] private TMPro.TMP_Text lineLabel;
         [SerializeField, Min(0f), Tooltip("Caracteres revelados por segundo (tempo não escalado). 0 mostra a fala inteira de uma vez.")]
         private float charactersPerSecond = 40f;
+        // BUG-019: after a hitch, one frame reveals at most this much time of text.
+        public const float MaxFrameSeconds = 0.1f;
         private DialogueController subscribedController;
         private float revealElapsed;
         private int revealTotal;
@@ -68,7 +70,7 @@ namespace UltimaChamada.UI
             lineLabel.maxVisibleCharacters = IsRevealing ? 0 : 99999;
         }
 
-        private void Update() => Tick(Time.unscaledDeltaTime);
+        private void Update() => Tick(Mathf.Min(Time.unscaledDeltaTime, MaxFrameSeconds));
 
         public void Tick(float unscaledDelta)
         {
@@ -93,7 +95,7 @@ namespace UltimaChamada.UI
         }
         public void Hide()
         {
-            IsRevealing = false;
+            CompleteReveal(); // BUG-019: never leave the label partially revealed
             if (contentRoot != null) contentRoot.SetActive(false);
         }
     }
