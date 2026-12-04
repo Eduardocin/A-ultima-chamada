@@ -1,12 +1,12 @@
 {
     "status": "running",
-    "visited": 5,
+    "visited": 21,
     "total": 47,
-    "firstFrame": 13,
-    "lastFrame": 2502,
-    "elapsed": 10.306923866271973,
+    "firstFrame": 133,
+    "lastFrame": 3262,
+    "elapsed": 32.4365234375,
     "displacement": 0.0,
-    "x": -19.977855682373048,
-    "y": 7.846469402313232,
-    "aspect": 1.7777777910232545
+    "x": 20.078195571899415,
+    "y": 13.43310546875,
+    "aspect": 2.633680582046509
 }

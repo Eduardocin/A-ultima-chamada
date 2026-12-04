@@ -169297,6 +169297,7 @@ MonoBehaviour:
     - {fileID: -1051975886129735328, guid: dd4287db2cc5cc64482de25ef5f4d443, type: 2}
     - {fileID: 5932114716428383317, guid: dd4287db2cc5cc64482de25ef5f4d443, type: 2}
     - {fileID: 278415515512702119, guid: dd4287db2cc5cc64482de25ef5f4d443, type: 2}
+  initialFacing: 0
 --- !u!114 &991954745
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -169311,6 +169312,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UltimaChamada.Runtime::UltimaChamada.Interaction.PlayerInteraction
   interactionPoint: {fileID: 182081649}
   facingDistance: 0.5
+  initialFacing: {x: 0, y: -1}
   range: 1.25
   interactionLayers:
     serializedVersion: 2
@@ -260260,6 +260262,7 @@ MonoBehaviour:
   readyObjective: 'Objetivo: mostre as pistas ao Caio.'
   showObjectiveLine: 0
   memories: []
+  fitPanelToText: 0
 --- !u!114 &1280644119
 MonoBehaviour:
   m_ObjectHideFlags: 0

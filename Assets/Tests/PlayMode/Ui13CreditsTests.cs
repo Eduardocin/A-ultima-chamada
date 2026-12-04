@@ -51,7 +51,7 @@ namespace UltimaChamada.Tests
             Assert.That(All<Transform>().Where(t => t.name.StartsWith("Glow")), Is.Empty, "UI07's provisional bands are gone.");
             var background = All<Image>().Single(i => i.name == "Background");
             Assert.That(background.sprite, Is.Not.Null);
-            Assert.That(background.sprite.name, Is.EqualTo("TitlePauseBackground"));
+            Assert.That(background.sprite.name, Is.EqualTo("EndingAuroraPanorama"));
             Assert.That(background.color.r, Is.LessThan(0.9f), "Darkened, so the credits read over it.");
             Assert.That(background.GetComponent<AspectRatioFitter>()?.aspectMode, Is.EqualTo(AspectRatioFitter.AspectMode.EnvelopeParent),
                 "Covers any screen without stretching the art.");
